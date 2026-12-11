@@ -4,7 +4,7 @@
 
 The reader has two separate content layers:
 
-- **Built-in study companion:** original, concise and expanded high-yield notes are compiled into the Rust application. It is searchable and works offline without the source book files.
+- **Built-in study companion:** original, concise and expanded high-yield notes for supplied Chapters 1–3 and 5 are compiled into the Rust application. Chapter 4 remains pending its source PDF. It is searchable and works offline without the source book files.
 - **Optional original-page package:** the user's own PDFs are processed locally into page images, extracted text and navigation metadata. This package is not stored in the public repository.
 
 This separation keeps the public project lightweight and avoids uploading copyrighted source material.
@@ -25,7 +25,7 @@ Search queries are normalized into FTS5 prefix terms. Study-note hits and import
 - a study-note hit opens its chapter;
 - a page hit opens the corresponding original source page.
 
-The study guide is indexed on app startup. If a local manifest exists, its page text is indexed as well.
+The supplied study chapters (1–3 and 5) are indexed on app startup. If a local manifest exists, its page text is indexed as well.
 
 ## Page rendering
 

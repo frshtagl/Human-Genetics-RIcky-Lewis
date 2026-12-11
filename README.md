@@ -4,13 +4,14 @@ An offline-first human genetics study companion and optional original-page reade
 
 The project has two independent content layers:
 
-1. **Built-in high-yield study guide.** Original, expanded explanations for Chapters 1–3 are compiled into the application. They include core concepts, memory points, common exam confusions and self-test questions. This layer works without images, PDFs, an account or an internet connection.
+1. **Built-in high-yield study guide.** Original, expanded explanations for Chapters 1–3 and 5 are compiled into the application. Chapter 4 is awaiting its source PDF rather than being invented. They include core concepts, memory points, common exam confusions and self-test questions. This layer works without images, PDFs, an account or an internet connection.
 2. **Optional private textbook package.** Run the local importer on your own PDFs to add the original page images and extracted page text. This package remains on your device and is not committed to this public repository.
 
 ## What is included
 
-- Chapter library for the first three supplied chapters.
-- Expanded text-first study notes, available offline.
+- Chapter library for supplied Chapters 1–3 and 5, with Chapter 4 awaiting its source.
+- Expanded text-first study notes for Chapters 1–3 and 5, available offline.
+- Chapter 5 includes deeper molecular explanations, clinical examples, worked inheritance and linkage problems, comparison tables, a glossary and 20 explained MCQs.
 - SQLite FTS5 search across study notes and, when installed, imported textbook pages.
 - Search results that open the matching study chapter or original page.
 - Local bookmarks for study chapters and original pages.
@@ -42,7 +43,7 @@ Install the importer dependencies:
 python -m pip install pymupdf pillow
 ~~~~
 
-Copy your four PDFs into the incoming/ folder using the filenames shown in book-config.example.json. Copy that config to book-config.local.json; edit the paths only if your filenames differ. Then run:
+Copy the front matter and supplied chapter PDFs (Chapters 1–3 and 5; five PDFs total) into incoming/ using the filenames shown in book-config.example.json. Chapter 4 is not included because its source has not yet been supplied. Copy the config to book-config.local.json; edit paths only if your filenames differ. Then run:
 
 ~~~~sh
 python tools/import_pdf.py --config book-config.local.json --output .local-book
@@ -82,7 +83,8 @@ The built-in study guide is included in the app. The current Android build looks
 ├── content/
 │   ├── chapter-01.txt
 │   ├── chapter-02.txt
-│   └── chapter-03.txt
+│   ├── chapter-03.txt
+│   └── chapter-05.txt
 ├── docs/
 │   ├── architecture.md
 │   ├── content-format.md

@@ -37,7 +37,7 @@ The image path and dimensions are optional. The original page image is used when
 
 ## Search and navigation
 
-The app builds a local SQLite FTS5 index from the page records. A search result retains its source ID and page ID so it can open the exact original page. The built-in study companion has its own FTS5 index and does not depend on the page package.
+The app builds a local SQLite FTS5 index from the page records. A search result retains its source ID and page ID so it can open the exact original page. The built-in study companion has its own FTS5 index and does not depend on the page package. Each supplied chapter is maintained as an original text file under content/ and compiled into the application; Chapter 4 is pending its source.
 
 ## Figures
 

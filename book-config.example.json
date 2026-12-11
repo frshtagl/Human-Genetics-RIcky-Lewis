@@ -13,10 +13,26 @@
       "title": "Front Matter",
       "pdf": "incoming/00_Front_Matter_source_pages_01-24.pdf",
       "sections": [
-        { "id": "fm-cover", "title": "Cover", "start_page": 1 },
-        { "id": "fm-contents", "title": "Contents", "start_page": 6 },
-        { "id": "fm-preface", "title": "Preface", "start_page": 11 },
-        { "id": "fm-learning-system", "title": "Guided Learning System", "start_page": 18 }
+        {
+          "id": "fm-cover",
+          "title": "Cover",
+          "start_page": 1
+        },
+        {
+          "id": "fm-contents",
+          "title": "Contents",
+          "start_page": 6
+        },
+        {
+          "id": "fm-preface",
+          "title": "Preface",
+          "start_page": 11
+        },
+        {
+          "id": "fm-learning-system",
+          "title": "Guided Learning System",
+          "start_page": 18
+        }
       ]
     },
     {
@@ -27,15 +43,55 @@
       "pdf": "incoming/01_Chapter_01_The_Information_in_a_Human_Genome.pdf",
       "printed_page_start": 1,
       "sections": [
-        { "id": "ch01-opener", "title": "Chapter opener: Eve's Genome", "start_page": 1 },
-        { "id": "ch01-s11", "number": "1.1", "title": "Introducing Genes and Genomes", "start_page": 2 },
-        { "id": "ch01-s12", "number": "1.2", "title": "Levels of Genetics and Genomics", "start_page": 3 },
-        { "id": "ch01-s13", "number": "1.3", "title": "Applications of Genetics and Genomics", "start_page": 8 },
-        { "id": "ch01-s14", "number": "1.4", "title": "A Global Perspective on Genomes", "start_page": 11 },
-        { "id": "ch01-study-guide", "title": "Study Guide: Summary", "start_page": 13 },
-        { "id": "ch01-key-terms", "title": "Key Terms", "start_page": 14 },
-        { "id": "ch01-review", "title": "Review Questions", "start_page": 15 },
-        { "id": "ch01-case-studies", "title": "Case Studies and Research Results", "start_page": 16 }
+        {
+          "id": "ch01-opener",
+          "title": "Chapter opener: Eve's Genome",
+          "start_page": 1
+        },
+        {
+          "id": "ch01-s11",
+          "number": "1.1",
+          "title": "Introducing Genes and Genomes",
+          "start_page": 2
+        },
+        {
+          "id": "ch01-s12",
+          "number": "1.2",
+          "title": "Levels of Genetics and Genomics",
+          "start_page": 3
+        },
+        {
+          "id": "ch01-s13",
+          "number": "1.3",
+          "title": "Applications of Genetics and Genomics",
+          "start_page": 8
+        },
+        {
+          "id": "ch01-s14",
+          "number": "1.4",
+          "title": "A Global Perspective on Genomes",
+          "start_page": 11
+        },
+        {
+          "id": "ch01-study-guide",
+          "title": "Study Guide: Summary",
+          "start_page": 13
+        },
+        {
+          "id": "ch01-key-terms",
+          "title": "Key Terms",
+          "start_page": 14
+        },
+        {
+          "id": "ch01-review",
+          "title": "Review Questions",
+          "start_page": 15
+        },
+        {
+          "id": "ch01-case-studies",
+          "title": "Case Studies and Research Results",
+          "start_page": 16
+        }
       ]
     },
     {
@@ -46,16 +102,61 @@
       "pdf": "incoming/02_Chapter_02_Cells.pdf",
       "printed_page_start": 17,
       "sections": [
-        { "id": "ch02-opener", "title": "Chapter opener: Diagnosing Rett Syndrome", "start_page": 1 },
-        { "id": "ch02-s21", "number": "2.1", "title": "Introducing Cells", "start_page": 2 },
-        { "id": "ch02-s22", "number": "2.2", "title": "Cell Components", "start_page": 2 },
-        { "id": "ch02-s23", "number": "2.3", "title": "Cell Division and Death", "start_page": 12 },
-        { "id": "ch02-s24", "number": "2.4", "title": "Stem Cells", "start_page": 17 },
-        { "id": "ch02-s25", "number": "2.5", "title": "The Human Microbiome", "start_page": 22 },
-        { "id": "ch02-study-guide", "title": "Study Guide: Summary", "start_page": 23 },
-        { "id": "ch02-key-terms", "title": "Key Terms", "start_page": 24 },
-        { "id": "ch02-review", "title": "Review Questions", "start_page": 25 },
-        { "id": "ch02-case-studies", "title": "Applied Questions and Case Studies", "start_page": 26 }
+        {
+          "id": "ch02-opener",
+          "title": "Chapter opener: Diagnosing Rett Syndrome",
+          "start_page": 1
+        },
+        {
+          "id": "ch02-s21",
+          "number": "2.1",
+          "title": "Introducing Cells",
+          "start_page": 2
+        },
+        {
+          "id": "ch02-s22",
+          "number": "2.2",
+          "title": "Cell Components",
+          "start_page": 2
+        },
+        {
+          "id": "ch02-s23",
+          "number": "2.3",
+          "title": "Cell Division and Death",
+          "start_page": 12
+        },
+        {
+          "id": "ch02-s24",
+          "number": "2.4",
+          "title": "Stem Cells",
+          "start_page": 17
+        },
+        {
+          "id": "ch02-s25",
+          "number": "2.5",
+          "title": "The Human Microbiome",
+          "start_page": 22
+        },
+        {
+          "id": "ch02-study-guide",
+          "title": "Study Guide: Summary",
+          "start_page": 23
+        },
+        {
+          "id": "ch02-key-terms",
+          "title": "Key Terms",
+          "start_page": 24
+        },
+        {
+          "id": "ch02-review",
+          "title": "Review Questions",
+          "start_page": 25
+        },
+        {
+          "id": "ch02-case-studies",
+          "title": "Applied Questions and Case Studies",
+          "start_page": 26
+        }
       ]
     },
     {
@@ -66,73 +167,472 @@
       "pdf": "incoming/03_Chapter_03_Meiosis,_Development,_and_Aging.pdf",
       "printed_page_start": 43,
       "sections": [
-        { "id": "ch03-opener", "title": "Chapter opener: Progeria", "start_page": 1 },
-        { "id": "ch03-s31", "number": "3.1", "title": "The Reproductive System", "start_page": 2 },
-        { "id": "ch03-s32", "number": "3.2", "title": "Meiosis", "start_page": 3 },
-        { "id": "ch03-s33", "number": "3.3", "title": "Gametes Mature", "start_page": 7 },
-        { "id": "ch03-s34", "number": "3.4", "title": "Prenatal Development", "start_page": 11 },
-        { "id": "ch03-s35", "number": "3.5", "title": "Birth Defects", "start_page": 20 },
-        { "id": "ch03-s36", "number": "3.6", "title": "Maturation and Aging", "start_page": 22 },
-        { "id": "ch03-study-guide", "title": "Study Guide: Summary", "start_page": 25 },
-        { "id": "ch03-key-terms", "title": "Key Terms", "start_page": 26 },
-        { "id": "ch03-review", "title": "Review Questions", "start_page": 27 },
-        { "id": "ch03-case-studies", "title": "Case Studies and Research Results", "start_page": 28 }
+        {
+          "id": "ch03-opener",
+          "title": "Chapter opener: Progeria",
+          "start_page": 1
+        },
+        {
+          "id": "ch03-s31",
+          "number": "3.1",
+          "title": "The Reproductive System",
+          "start_page": 2
+        },
+        {
+          "id": "ch03-s32",
+          "number": "3.2",
+          "title": "Meiosis",
+          "start_page": 3
+        },
+        {
+          "id": "ch03-s33",
+          "number": "3.3",
+          "title": "Gametes Mature",
+          "start_page": 7
+        },
+        {
+          "id": "ch03-s34",
+          "number": "3.4",
+          "title": "Prenatal Development",
+          "start_page": 11
+        },
+        {
+          "id": "ch03-s35",
+          "number": "3.5",
+          "title": "Birth Defects",
+          "start_page": 20
+        },
+        {
+          "id": "ch03-s36",
+          "number": "3.6",
+          "title": "Maturation and Aging",
+          "start_page": 22
+        },
+        {
+          "id": "ch03-study-guide",
+          "title": "Study Guide: Summary",
+          "start_page": 25
+        },
+        {
+          "id": "ch03-key-terms",
+          "title": "Key Terms",
+          "start_page": 26
+        },
+        {
+          "id": "ch03-review",
+          "title": "Review Questions",
+          "start_page": 27
+        },
+        {
+          "id": "ch03-case-studies",
+          "title": "Case Studies and Research Results",
+          "start_page": 28
+        }
+      ]
+    },
+    {
+      "id": "chapter-05",
+      "kind": "chapter",
+      "chapter_number": 5,
+      "title": "Beyond Mendel's Laws",
+      "pdf": "incoming/05_Chapter_05_Beyond_Mendel's_Laws.pdf",
+      "printed_page_start": 91,
+      "sections": [
+        {
+          "id": "ch05-opener",
+          "title": "Chapter opener: Complex Inheritance of Red Hair",
+          "start_page": 1
+        },
+        {
+          "id": "ch05-s51",
+          "number": "5.1",
+          "title": "When Gene Expression Appears to Alter Mendelian Ratios",
+          "start_page": 2
+        },
+        {
+          "id": "ch05-lethal",
+          "title": "Lethal Allele Combinations",
+          "start_page": 2
+        },
+        {
+          "id": "ch05-multiple",
+          "title": "Multiple Alleles",
+          "start_page": 2
+        },
+        {
+          "id": "ch05-dominance",
+          "title": "Different Dominance Relationships",
+          "start_page": 2
+        },
+        {
+          "id": "ch05-epistasis",
+          "title": "Epistasis",
+          "start_page": 4
+        },
+        {
+          "id": "ch05-penetrance",
+          "title": "Penetrance and Expressivity",
+          "start_page": 5
+        },
+        {
+          "id": "ch05-pleiotropy",
+          "title": "Pleiotropy",
+          "start_page": 5
+        },
+        {
+          "id": "ch05-heterogeneity",
+          "title": "Genetic Heterogeneity",
+          "start_page": 5
+        },
+        {
+          "id": "ch05-phenocopies",
+          "title": "Phenocopies",
+          "start_page": 7
+        },
+        {
+          "id": "ch05-genome-perspective",
+          "title": "The Human Genome Sequence Adds Perspective",
+          "start_page": 7
+        },
+        {
+          "id": "ch05-s52",
+          "number": "5.2",
+          "title": "Mitochondrial Genes",
+          "start_page": 8
+        },
+        {
+          "id": "ch05-mito-diseases",
+          "title": "Mitochondrial Diseases",
+          "start_page": 9
+        },
+        {
+          "id": "ch05-heteroplasmy",
+          "title": "Heteroplasmy",
+          "start_page": 9
+        },
+        {
+          "id": "ch05-mito-forensics",
+          "title": "Mitochondrial DNA Reveals the Past",
+          "start_page": 11
+        },
+        {
+          "id": "ch05-s53",
+          "number": "5.3",
+          "title": "Linkage",
+          "start_page": 11
+        },
+        {
+          "id": "ch05-discovery",
+          "title": "Discovery in Pea Plants",
+          "start_page": 12
+        },
+        {
+          "id": "ch05-linkage-maps",
+          "title": "Linkage Maps",
+          "start_page": 13
+        },
+        {
+          "id": "ch05-linkage-problems",
+          "title": "Solving Linkage Problems Uses Logic",
+          "start_page": 14
+        },
+        {
+          "id": "ch05-gwas",
+          "title": "From Linkage to Genome-Wide Associations",
+          "start_page": 16
+        },
+        {
+          "id": "ch05-study-guide",
+          "title": "Study Guide: Summary",
+          "start_page": 17
+        },
+        {
+          "id": "ch05-key-terms",
+          "title": "Key Terms",
+          "start_page": 18
+        },
+        {
+          "id": "ch05-review",
+          "title": "Review Questions",
+          "start_page": 18
+        },
+        {
+          "id": "ch05-applied",
+          "title": "Applied Questions",
+          "start_page": 19
+        },
+        {
+          "id": "ch05-forensics",
+          "title": "Forensics Focus",
+          "start_page": 19
+        },
+        {
+          "id": "ch05-cases",
+          "title": "Case Studies and Research Results",
+          "start_page": 20
+        }
       ]
     }
   ],
   "catalogue": [
     {
-      "number": 1, "part_number": 1, "part_title": "Introduction",
-      "title": "The Information in a Human Genome", "printed_page_start": 1,
+      "number": 1,
+      "part_number": 1,
+      "part_title": "Introduction",
+      "title": "The Information in a Human Genome",
+      "printed_page_start": 1,
       "sections": [
-        { "number": "1.1", "title": "Introducing Genes and Genomes", "printed_page": 2 },
-        { "number": "1.2", "title": "Levels of Genetics and Genomics", "printed_page": 3 },
-        { "number": "1.3", "title": "Applications of Genetics and Genomics", "printed_page": 8 },
-        { "number": "1.4", "title": "A Global Perspective on Genomes", "printed_page": 11 }
+        {
+          "number": "1.1",
+          "title": "Introducing Genes and Genomes",
+          "printed_page": 2
+        },
+        {
+          "number": "1.2",
+          "title": "Levels of Genetics and Genomics",
+          "printed_page": 3
+        },
+        {
+          "number": "1.3",
+          "title": "Applications of Genetics and Genomics",
+          "printed_page": 8
+        },
+        {
+          "number": "1.4",
+          "title": "A Global Perspective on Genomes",
+          "printed_page": 11
+        }
       ]
     },
     {
-      "number": 2, "part_number": 1, "part_title": "Introduction",
-      "title": "Cells", "printed_page_start": 17,
+      "number": 2,
+      "part_number": 1,
+      "part_title": "Introduction",
+      "title": "Cells",
+      "printed_page_start": 17,
       "sections": [
-        { "number": "2.1", "title": "Introducing Cells", "printed_page": 18 },
-        { "number": "2.2", "title": "Cell Components", "printed_page": 18 },
-        { "number": "2.3", "title": "Cell Division and Death", "printed_page": 28 },
-        { "number": "2.4", "title": "Stem Cells", "printed_page": 33 },
-        { "number": "2.5", "title": "The Human Microbiome", "printed_page": 38 }
+        {
+          "number": "2.1",
+          "title": "Introducing Cells",
+          "printed_page": 18
+        },
+        {
+          "number": "2.2",
+          "title": "Cell Components",
+          "printed_page": 18
+        },
+        {
+          "number": "2.3",
+          "title": "Cell Division and Death",
+          "printed_page": 28
+        },
+        {
+          "number": "2.4",
+          "title": "Stem Cells",
+          "printed_page": 33
+        },
+        {
+          "number": "2.5",
+          "title": "The Human Microbiome",
+          "printed_page": 38
+        }
       ]
     },
     {
-      "number": 3, "part_number": 1, "part_title": "Introduction",
-      "title": "Meiosis, Development, and Aging", "printed_page_start": 43,
+      "number": 3,
+      "part_number": 1,
+      "part_title": "Introduction",
+      "title": "Meiosis, Development, and Aging",
+      "printed_page_start": 43,
       "sections": [
-        { "number": "3.1", "title": "The Reproductive System", "printed_page": 44 },
-        { "number": "3.2", "title": "Meiosis", "printed_page": 45 },
-        { "number": "3.3", "title": "Gametes Mature", "printed_page": 49 },
-        { "number": "3.4", "title": "Prenatal Development", "printed_page": 53 },
-        { "number": "3.5", "title": "Birth Defects", "printed_page": 62 },
-        { "number": "3.6", "title": "Maturation and Aging", "printed_page": 64 }
+        {
+          "number": "3.1",
+          "title": "The Reproductive System",
+          "printed_page": 44
+        },
+        {
+          "number": "3.2",
+          "title": "Meiosis",
+          "printed_page": 45
+        },
+        {
+          "number": "3.3",
+          "title": "Gametes Mature",
+          "printed_page": 49
+        },
+        {
+          "number": "3.4",
+          "title": "Prenatal Development",
+          "printed_page": 53
+        },
+        {
+          "number": "3.5",
+          "title": "Birth Defects",
+          "printed_page": 62
+        },
+        {
+          "number": "3.6",
+          "title": "Maturation and Aging",
+          "printed_page": 64
+        }
       ]
     },
-    { "number": 4, "part_number": 2, "part_title": "Transmission Genetics", "title": "Single-Gene Inheritance", "printed_page_start": 71 },
-    { "number": 5, "part_number": 2, "part_title": "Transmission Genetics", "title": "Beyond Mendel's Laws", "printed_page_start": 91 },
-    { "number": 6, "part_number": 2, "part_title": "Transmission Genetics", "title": "Matters of Sex", "printed_page_start": 111 },
-    { "number": 7, "part_number": 2, "part_title": "Transmission Genetics", "title": "Complex Traits", "printed_page_start": 130 },
-    { "number": 8, "part_number": 2, "part_title": "Transmission Genetics", "title": "Genetics of Behavior", "printed_page_start": 148 },
-    { "number": 9, "part_number": 3, "part_title": "DNA and Chromosomes", "title": "DNA Structure and Replication", "printed_page_start": 165 },
-    { "number": 10, "part_number": 3, "part_title": "DNA and Chromosomes", "title": "Gene Action: From DNA to Protein", "printed_page_start": 182 },
-    { "number": 11, "part_number": 3, "part_title": "DNA and Chromosomes", "title": "Gene Expression and Epigenetics", "printed_page_start": 202 },
-    { "number": 12, "part_number": 3, "part_title": "DNA and Chromosomes", "title": "Gene Mutation", "printed_page_start": 217 },
-    { "number": 13, "part_number": 3, "part_title": "DNA and Chromosomes", "title": "Chromosomes", "printed_page_start": 241 },
-    { "number": 14, "part_number": 3, "part_title": "DNA and Chromosomes", "title": "Genomes", "printed_page_start": 265 },
-    { "number": 15, "part_number": 4, "part_title": "Population Genetics", "title": "Constant Allele Frequencies", "printed_page_start": 277 },
-    { "number": 16, "part_number": 4, "part_title": "Population Genetics", "title": "Changing Allele Frequencies", "printed_page_start": 286 },
-    { "number": 17, "part_number": 4, "part_title": "Population Genetics", "title": "Human Ancestry and Evolution", "printed_page_start": 306 },
-    { "number": 18, "part_number": 4, "part_title": "Population Genetics", "title": "The Genetics of Identity", "printed_page_start": 328 },
-    { "number": 19, "part_number": 5, "part_title": "Immunity and Cancer", "title": "Genetics of Immunity", "printed_page_start": 347 },
-    { "number": 20, "part_number": 5, "part_title": "Immunity and Cancer", "title": "Cancer Genetics and Genomics", "printed_page_start": 373 },
-    { "number": 21, "part_number": 6, "part_title": "Genetic Technology", "title": "DNA Technologies", "printed_page_start": 395 },
-    { "number": 22, "part_number": 6, "part_title": "Genetic Technology", "title": "Genetic Testing and Treatment", "printed_page_start": 414 },
-    { "number": 23, "part_number": 6, "part_title": "Genetic Technology", "title": "Reproductive Technologies", "printed_page_start": 433 }
+    {
+      "number": 4,
+      "part_number": 2,
+      "part_title": "Transmission Genetics",
+      "title": "Single-Gene Inheritance",
+      "printed_page_start": 71
+    },
+    {
+      "number": 5,
+      "part_number": 2,
+      "part_title": "Transmission Genetics",
+      "title": "Beyond Mendel's Laws",
+      "printed_page_start": 91,
+      "sections": [
+        {
+          "number": "5.1",
+          "title": "When Gene Expression Appears to Alter Mendelian Ratios",
+          "printed_page": 92
+        },
+        {
+          "number": "5.2",
+          "title": "Mitochondrial Genes",
+          "printed_page": 98
+        },
+        {
+          "number": "5.3",
+          "title": "Linkage",
+          "printed_page": 101
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "part_number": 2,
+      "part_title": "Transmission Genetics",
+      "title": "Matters of Sex",
+      "printed_page_start": 111
+    },
+    {
+      "number": 7,
+      "part_number": 2,
+      "part_title": "Transmission Genetics",
+      "title": "Complex Traits",
+      "printed_page_start": 130
+    },
+    {
+      "number": 8,
+      "part_number": 2,
+      "part_title": "Transmission Genetics",
+      "title": "Genetics of Behavior",
+      "printed_page_start": 148
+    },
+    {
+      "number": 9,
+      "part_number": 3,
+      "part_title": "DNA and Chromosomes",
+      "title": "DNA Structure and Replication",
+      "printed_page_start": 165
+    },
+    {
+      "number": 10,
+      "part_number": 3,
+      "part_title": "DNA and Chromosomes",
+      "title": "Gene Action: From DNA to Protein",
+      "printed_page_start": 182
+    },
+    {
+      "number": 11,
+      "part_number": 3,
+      "part_title": "DNA and Chromosomes",
+      "title": "Gene Expression and Epigenetics",
+      "printed_page_start": 202
+    },
+    {
+      "number": 12,
+      "part_number": 3,
+      "part_title": "DNA and Chromosomes",
+      "title": "Gene Mutation",
+      "printed_page_start": 217
+    },
+    {
+      "number": 13,
+      "part_number": 3,
+      "part_title": "DNA and Chromosomes",
+      "title": "Chromosomes",
+      "printed_page_start": 241
+    },
+    {
+      "number": 14,
+      "part_number": 3,
+      "part_title": "DNA and Chromosomes",
+      "title": "Genomes",
+      "printed_page_start": 265
+    },
+    {
+      "number": 15,
+      "part_number": 4,
+      "part_title": "Population Genetics",
+      "title": "Constant Allele Frequencies",
+      "printed_page_start": 277
+    },
+    {
+      "number": 16,
+      "part_number": 4,
+      "part_title": "Population Genetics",
+      "title": "Changing Allele Frequencies",
+      "printed_page_start": 286
+    },
+    {
+      "number": 17,
+      "part_number": 4,
+      "part_title": "Population Genetics",
+      "title": "Human Ancestry and Evolution",
+      "printed_page_start": 306
+    },
+    {
+      "number": 18,
+      "part_number": 4,
+      "part_title": "Population Genetics",
+      "title": "The Genetics of Identity",
+      "printed_page_start": 328
+    },
+    {
+      "number": 19,
+      "part_number": 5,
+      "part_title": "Immunity and Cancer",
+      "title": "Genetics of Immunity",
+      "printed_page_start": 347
+    },
+    {
+      "number": 20,
+      "part_number": 5,
+      "part_title": "Immunity and Cancer",
+      "title": "Cancer Genetics and Genomics",
+      "printed_page_start": 373
+    },
+    {
+      "number": 21,
+      "part_number": 6,
+      "part_title": "Genetic Technology",
+      "title": "DNA Technologies",
+      "printed_page_start": 395
+    },
+    {
+      "number": 22,
+      "part_number": 6,
+      "part_title": "Genetic Technology",
+      "title": "Genetic Testing and Treatment",
+      "printed_page_start": 414
+    },
+    {
+      "number": 23,
+      "part_number": 6,
+      "part_title": "Genetic Technology",
+      "title": "Reproductive Technologies",
+      "printed_page_start": 433
+    }
   ]
 }

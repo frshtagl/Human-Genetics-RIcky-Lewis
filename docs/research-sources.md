@@ -36,3 +36,31 @@ The built-in study notes were written as original explanations based on the supp
 - Do not describe every DNA variant as harmful.
 - Treat population-level age-related risks as statistical patterns, not individual predictions.
 - Keep clinical testing and treatment decisions within the scope of qualified healthcare professionals.
+
+
+## Chapter 5 — Beyond Mendel's Laws
+
+- NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — allele, epistasis, polygenic traits, haplotypes and related terms.
+- GeneReviews, [Achondroplasia](https://www.ncbi.nlm.nih.gov/books/NBK1152/) — FGFR3 mechanism, de novo variants, inheritance and reproductive risks; updated 2026.
+- Morgan et al., [Genome-wide study of hair colour in UK Biobank explains most of the SNP heritability](https://www.nature.com/articles/s41467-018-07691-z), *Nature Communications* (2018) — MC1R and additional modifier loci in hair pigmentation.
+- NCBI Bookshelf, [The ABO Blood Group](https://www.ncbi.nlm.nih.gov/books/NBK2267/) and [The Hh Blood Group](https://www.ncbi.nlm.nih.gov/books/NBK2268/) — ABO codominance, H-antigen synthesis and the Bombay phenotype.
+- MedlinePlus Genetics, [Reduced Penetrance and Variable Expressivity](https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/) — definitions and clinical examples.
+- GeneReviews, [Familial Hypercholesterolemia](https://www.ncbi.nlm.nih.gov/books/NBK174884/) — LDLR, APOB and PCSK9 mechanisms; heterozygous and biallelic disease.
+- National Lipid Association, [Update on Familial Hypercholesterolemia: Expert Clinical Consensus](https://www.lipidjournal.com/article/S1933-2874(26)00010-3/fulltext), *Journal of Clinical Lipidology* (2026) — current semidominant/gene-dosage framing.
+- NCBI Bookshelf, [Genetic Testing](https://www.ncbi.nlm.nih.gov/books/NBK425801/) — allelic heterogeneity, locus heterogeneity, penetrance and variable expressivity.
+- MedlinePlus Genetics, [Mitochondrial DNA](https://medlineplus.gov/genetics/chromosome/mitochondrial-dna/) — 37 mtDNA genes, oxidative phosphorylation and heteroplasmy.
+- GeneReviews, [Primary Mitochondrial Disorders Overview](https://www.ncbi.nlm.nih.gov/books/NBK1224/) — mtDNA and nuclear causes, inheritance patterns and clinical interpretation.
+- GeneReviews, [MELAS](https://www.ncbi.nlm.nih.gov/books/NBK1233/) — MT-TL1 variants, heteroplasmy, tissue distribution and threshold effects.
+- NIH, [LDlink: Understanding Linkage Disequilibrium](https://ldlink.nih.gov/help) — population-level LD, haplotypes and LD measures.
+- NCBI Bookshelf, [Mapping Genomes](https://www.ncbi.nlm.nih.gov/books/NBK21116/) — recombination, linkage maps and LOD-score analysis.
+- Nature Genetics, [Guidance for estimating penetrance of monogenic disease-causing variants in population cohorts](https://www.nature.com/articles/s41588-024-01842-3) (2024) — ascertainment bias and population-based penetrance estimation.
+
+## Chapter 5 editorial checks
+
+- Correct OCR errors in the supplied PDF's MC1R references; do not use MC7R or MCIR.
+- Describe complete dominance as a phenotype relationship, not proof that the recessive allele is never expressed.
+- Describe familial hypercholesterolemia with its gene-dosage and semidominant features rather than presenting it as a universal simple incomplete-dominance model.
+- Distinguish mtDNA disorders from mitochondrial disorders caused by nuclear-gene variants.
+- Treat mitochondrial mutation-rate comparisons as context-dependent.
+- Explain that a LOD score measures statistical evidence for linkage, not physical distance.
+- Distinguish physical linkage within families from linkage disequilibrium in populations.

@@ -32,6 +32,13 @@ pub fn chapters() -> Vec<StudyChapter> {
             subtitle: "Gametes, inheritance, prenatal development and the biology of aging",
             body: include_str!("../content/chapter-03.txt"),
         },
+        StudyChapter {
+            id: "study-ch05",
+            number: 5,
+            title: "Beyond Mendel's Laws",
+            subtitle: "Gene interactions, penetrance, mitochondrial inheritance, heteroplasmy and linkage",
+            body: include_str!("../content/chapter-05.txt"),
+        },
     ]
 }
 
@@ -46,4 +53,30 @@ pub fn search_documents(chapters: &[StudyChapter]) -> Vec<StudyDocument> {
             content: format!("{}\n{}", chapter.subtitle, chapter.body),
         })
         .collect()
+}
+
+
+#[cfg(test)]
+mod tests {
+    use super::chapters;
+
+    #[test]
+    fn supplied_study_chapters_are_embedded_in_book_order() {
+        let chapters = chapters();
+        let numbers: Vec<u32> = chapters.iter().map(|chapter| chapter.number).collect();
+        assert_eq!(numbers, vec![1, 2, 3, 5]);
+    }
+
+    #[test]
+    fn chapter_five_contains_advanced_genetics_topics_and_revision() {
+        let chapter = chapters()
+            .into_iter()
+            .find(|chapter| chapter.number == 5)
+            .expect("Chapter 5 is embedded");
+
+        assert!(chapter.body.contains("MITOCHONDRIAL BOTTLENECK"));
+        assert!(chapter.body.contains("LINKAGE DISEQUILIBRIUM"));
+        assert!(chapter.body.contains("MCQ SELF-TEST"));
+        assert!(chapter.body.contains("LOD score"));
+    }
 }
