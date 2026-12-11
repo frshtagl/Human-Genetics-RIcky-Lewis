@@ -1,0 +1,111 @@
+# Content Authoring and Scientific Quality Standard
+
+## Purpose
+
+Keep the Human Genetics Reader deep, accurate, readable and consistent as the library grows. The objective is not maximum word count; it is maximum useful understanding per section.
+
+## Required teaching sequence
+
+For each major concept, answer in this order where appropriate:
+
+1. **Definition:** What exactly is the term?
+2. **Mechanism:** What happens at the molecular or cellular level?
+3. **Causal chain:** How does the mechanism produce the observed phenotype or data?
+4. **Context:** When does this model apply, and what are its exceptions?
+5. **Application:** How is it used in diagnosis, laboratory work, research or risk calculation?
+6. **Interpretation:** What can and cannot be concluded from the evidence?
+7. **Recall:** What must a learner be able to explain, calculate or distinguish?
+
+## Depth layers
+
+Every full chapter should provide several levels without making the main explanation unreadable:
+
+- **Core:** the minimum concept needed to understand the topic.
+- **Mechanistic depth:** molecular details, pathways, cell biology and causal logic.
+- **Clinical/research application:** real genes, disorders, tests, datasets or study designs.
+- **Advanced nuance:** exceptions, limitations, contested evidence and common analytical pitfalls.
+- **Exam focus:** concise facts, comparisons, calculations and common traps.
+
+## Evidence and source hierarchy
+
+Use sources according to the claim being made:
+
+1. Current professional consensus guidelines and curated expert frameworks for clinical interpretation (for example ACMG/AMP, ClinGen, CPIC and relevant specialty societies).
+2. GeneReviews and authoritative clinical resources for disease-specific mechanisms, inheritance, testing and counselling.
+3. NCBI Bookshelf, NHGRI, MedlinePlus Genetics, CDC and high-quality university resources for foundational teaching.
+4. Primary research and systematic reviews for emerging findings, novel mechanisms and performance claims.
+5. Curated databases (ClinVar, gnomAD, Ensembl, RefSeq, MANE, OMIM, DECIPHER, Orphanet, PGS Catalog) for the specific data they host.
+
+A database entry is evidence to inspect, not an automatic truth label. Record review status, submitter, date, reference build, transcript and phenotype context when those details matter.
+
+## Scientific writing rules
+
+- Use current gene symbols and distinguish gene symbols from protein names.
+- Italicize gene symbols in prose where formatting permits; use protein symbols in roman type.
+- Distinguish a DNA variant from its RNA and protein consequence.
+- Use HGVS-style variant descriptions only when the reference accession/version and transcript are known.
+- Distinguish pathogenicity from clinical significance in a particular patient.
+- Distinguish association from causation.
+- Distinguish penetrance from expressivity, heritability from individual determinism, and linkage from linkage disequilibrium.
+- Avoid saying that all variants are mutations or that all mutations are harmful.
+- Avoid treating a negative result as proof of no genetic cause.
+- State the population, denominator, age range, assay and assumptions behind numerical risks.
+- Avoid universal recurrence percentages for de novo conditions or mosaicism.
+- Explain that short-read exome/genome sequencing has technical blind spots; do not claim that one test detects everything.
+- Include disease-specific caveats when a textbook rule has important exceptions.
+
+## Chapter structure
+
+Use plain UTF-8 text files in content/ so they can be compiled into the offline app without a web runtime. Recommended headings:
+
+- CHAPTER SNAPSHOT
+- LEARNING OBJECTIVES
+- CORE CONCEPTS
+- MECHANISM / PATHWAY
+- CLINICAL OR RESEARCH APPLICATION
+- HOW TO INTERPRET / CALCULATE
+- COMPARISON TABLES
+- HIGH-YIELD FACTS
+- COMMON EXAM TRAPS
+- WORKED PROBLEMS
+- CASE-BASED REASONING
+- ACTIVE RECALL
+- MCQ SELF-TEST
+- ANSWER KEY WITH EXPLANATIONS
+- GLOSSARY
+- SELECTED REFERENCES
+- EDITORIAL / LIMITATION NOTE
+
+A short module may omit sections that genuinely do not apply. Do not add filler just to satisfy a template.
+
+## Question-writing standard
+
+- Test understanding, not only isolated recall.
+- Use plausible distractors that expose a specific misconception.
+- Avoid ambiguous wording and unstated assumptions.
+- Explain why the correct answer is correct and why tempting alternatives are wrong.
+- Include calculation questions with transparent working.
+- Mix foundational, applied and advanced questions.
+- Never use an MCQ as a substitute for explaining the concept.
+
+## Reference maintenance
+
+Each chapter must list source title, organization/authors, year or last update where available, and a stable URL. For fast-changing standards, state the version/date consulted. Recheck clinical guidance and database interfaces before making current claims.
+
+## Copyright and privacy
+
+Write original explanations and examples. Do not copy textbook passages, figures, tables or extracted page text into the public repository. Keep user-owned PDFs, page images, extracted text and local book packages on the user's device. Public source references and original summaries are acceptable.
+
+## Review checklist before merging
+
+- [ ] No unsupported or fabricated factual claims.
+- [ ] Mechanisms are biologically coherent and appropriately qualified.
+- [ ] All probabilities state their assumptions and denominator.
+- [ ] Clinical examples are checked against authoritative disease-specific sources.
+- [ ] Test limitations are explicit.
+- [ ] VUS, penetrance, expressivity and risk are not conflated.
+- [ ] References are relevant and traceable.
+- [ ] Questions and answer key agree.
+- [ ] Chapter is readable on a phone without images.
+- [ ] Searchable headings and stable terminology are present.
+- [ ] No private textbook material or personal data has been committed.

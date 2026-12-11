@@ -130,7 +130,7 @@ export component AppWindow inherits Window {
                             width: 100%;
                         }
                         Text {
-                            text: "A focused, searchable companion for learning DNA, cells, meiosis, development and aging. The high-yield study notes are built in and work offline.";
+                            text: "A deep, searchable genetics library covering genomes, cells, inheritance, molecular mechanisms, clinical genetics and modern genomics. Original high-yield study notes are built in and work offline.";
                             color: #4e5748;
                             font-size: 13px;
                             wrap: word-wrap;
@@ -287,7 +287,7 @@ export component AppWindow inherits Window {
                 font-weight: 700;
             }
             LineEdit {
-                placeholder-text: "Try DNA, meiosis, apoptosis, stem cells…";
+                placeholder-text: "Try pedigrees, penetrance, DNA repair, variant classification…";
                 input-type: search;
                 edited(text) => { root.search-request(text); }
                 accepted(text) => { root.search-request(text); }

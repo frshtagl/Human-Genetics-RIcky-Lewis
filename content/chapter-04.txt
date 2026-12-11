@@ -1,0 +1,672 @@
+HUMAN GENETICS READER
+CHAPTER 4 — SINGLE-GENE INHERITANCE
+From alleles and meiosis to pedigrees, recurrence risk and molecular disease mechanisms
+
+HOW TO USE THIS CHAPTER
+Read the mechanism first, then work the crosses without looking at the answer. For every family, separate three questions:
+1. What is the likely inheritance pattern?
+2. What genotype or genotypes are compatible with the observed phenotype?
+3. What is the probability for a specified relative or future pregnancy, given the assumptions?
+
+A pedigree is evidence, not a diagnosis. A recurrence risk is conditional on the gene, variant, penetrance, family structure and testing information available.
+
+LEARNING OBJECTIVES
+By the end of this chapter, you should be able to:
+• Explain segregation at the chromosome and allele levels.
+• Distinguish genotype, phenotype, allele, locus, carrier, hemizygosity, homozygosity and compound heterozygosity.
+• Solve monohybrid and simple two-locus crosses using probability rather than memorized ratios alone.
+• Interpret autosomal dominant, autosomal recessive, X-linked, Y-linked and mitochondrial pedigrees.
+• Calculate recurrence risks for common family structures and identify the assumptions behind each number.
+• Explain why dominant disease can result from haploinsufficiency, dominant-negative effects or gain-of-function variants.
+• Recognize de novo variants, germline mosaicism, variable penetrance, anticipation, imprinting and other exceptions that can mislead pedigree interpretation.
+• Communicate the difference between a Mendelian transmission probability and an individual's probability of developing disease.
+
+CHAPTER SNAPSHOT
+A single-gene disorder is associated primarily with variation in one gene, but its inheritance pattern is determined by several interacting features:
+• The chromosome carrying the gene: autosome, X chromosome, Y chromosome or mitochondrial DNA.
+• The number of altered copies required to produce the phenotype.
+• The molecular effect of the variant: loss of function, gain of function, dominant negative, altered dosage or another mechanism.
+• Penetrance, expressivity, age of onset, sex-related biology and modifying factors.
+• The family relationship and the specific question being asked.
+
+The familiar patterns are autosomal dominant, autosomal recessive, X-linked dominant, X-linked recessive, Y-linked and mitochondrial. These are useful models, not rigid boxes. Real families may show exceptions because of de novo variants, mosaicism, reduced penetrance, small family size, inaccurate diagnoses, variable expression or more complex molecular mechanisms.
+
+PART I — THE MOLECULAR AND CHROMOSOMAL BASIS
+
+1. GENES, LOCI AND ALLELES
+A gene is a genomic region whose sequence contributes to a functional product, which may be a protein or a functional RNA. A locus is the physical position of a sequence in the genome. An allele is one version of a sequence at a locus.
+
+At most autosomal loci, a person with two chromosome sets carries two homologous copies: one inherited through the egg and one through the sperm. The two copies may have the same allele or different alleles.
+• Homozygous: the two alleles at a locus are the same with respect to the variant being considered.
+• Heterozygous: the two alleles differ.
+• Hemizygous: only one copy of a locus is present, as commonly occurs for many X-chromosome genes in people with one X and one Y chromosome.
+• Compound heterozygous: two different pathogenic variants affect the two copies of the same gene, usually one on each homolog. The variants are in trans.
+• Carrier: a person who carries a disease-associated allele but does not meet the clinical definition of the disorder. In a typical autosomal recessive condition, a carrier has one pathogenic allele and one functioning allele. Carrier status does not always mean zero symptoms.
+
+Do not use “gene,” “allele,” “variant,” “genotype” and “trait” as interchangeable words. A variant is a sequence difference; whether it is pathogenic depends on the gene, mechanism, evidence and clinical context.
+
+2. WHY ALLELES SEGREGATE
+Before meiosis, DNA is replicated. Each chromosome then consists of two sister chromatids. During meiosis I, homologous chromosomes pair and separate. The two alleles at an autosomal locus are therefore normally separated into different gametes. This is the cellular basis of Mendel's law of segregation.
+
+A heterozygous individual A/a ordinarily produces A-bearing and a-bearing gametes in equal proportions, assuming normal meiosis, no segregation distortion and no relevant selection. Fertilization combines one gamete from each parent. The genotype probabilities of offspring follow from the gamete probabilities.
+
+Important distinction:
+• Allele segregation describes the separation of homologous chromosome copies.
+• Independent assortment describes the behavior of loci on different chromosomes, or loci sufficiently far apart on the same chromosome that recombination makes them behave approximately independently.
+• Linkage occurs when loci are close enough on the same chromosome that parental allele combinations are transmitted more often than recombinant combinations. Chapter 5 develops linkage and recombination in detail.
+
+3. GENOTYPE DOES NOT EQUAL PHENOTYPE
+Genotype is the genetic constitution being examined. Phenotype is the observable or measurable outcome, which may include clinical features, biochemical measurements, cellular behavior or molecular findings.
+
+The same genotype can produce different phenotypes because of:
+• Incomplete or age-dependent penetrance.
+• Variable expressivity.
+• Modifier genes and polygenic background.
+• Environmental exposures, nutrition, medication and stochastic developmental effects.
+• Epigenetic regulation and tissue-specific gene expression.
+• Sex-related biological factors.
+• Differences in the variant itself, transcript, protein domain or residual function.
+
+A phenotype can also arise from different genotypes. Different pathogenic variants in one gene are allelic heterogeneity; variants in different genes producing a similar phenotype are locus heterogeneity. These concepts are expanded in Chapter 5.
+
+4. DOMINANCE IS A RELATIONSHIP, NOT A MOLECULAR VERDICT
+A dominant allele is one whose associated phenotype is observed in a heterozygote under the stated conditions. A recessive phenotype generally requires two relevant altered alleles at the locus. Dominance does not mean that one allele is stronger, more common, more useful or more biologically active in every tissue.
+
+At the molecular level, a dominant disorder may result from:
+• Haploinsufficiency: one functional copy does not produce enough gene product for normal function.
+• Dominant-negative effect: the altered product interferes with the function of the product made by the normal allele, often in a multimeric protein or complex.
+• Gain of function: the altered product has increased, new or inappropriate activity.
+• Toxic gain of function: the altered product causes cellular injury through a harmful property, such as abnormal aggregation.
+• Dosage sensitivity: too little or too much gene product disrupts development or physiology.
+
+A recessive disorder often results from loss of function in both copies of a gene, but this is not a universal rule. Some recessive conditions involve specific altered-function mechanisms. Always learn the established disease mechanism rather than inferring it from the inheritance label alone.
+
+PART II — MENDELIAN PROBABILITY
+
+5. THE MONOHYBRID CROSS
+Suppose A is a disease-associated dominant allele and a is the other allele. If an affected heterozygous parent (A/a) has children with an unaffected parent (a/a), each pregnancy has:
+• 1/2 probability of A/a.
+• 1/2 probability of a/a.
+
+The 1/2 is the probability of inheriting the allele, not automatically a 1/2 probability of clinical disease. That equality assumes the allele is fully penetrant and the phenotype definition is appropriate.
+
+For a typical autosomal recessive condition, let a be a pathogenic allele and A a functioning allele. Two carrier parents (A/a × A/a) have the following conception probabilities:
+• 1/4 A/A: inherits neither familial pathogenic allele.
+• 1/2 A/a: carrier.
+• 1/4 a/a: affected, if the genotype causes the condition under the relevant clinical model.
+
+The familiar 1:2:1 genotype ratio is not the same as the 3:1 phenotype ratio unless the phenotype categories map exactly onto those genotypes.
+
+6. THE PUNNETT SQUARE IS A MODEL OF GAMETE COMBINATION
+A Punnett square lists possible gametes from one parent on one axis and possible gametes from the other parent on the other axis. Each cell represents a possible zygote genotype. For a simple autosomal locus, it is a visual form of probability multiplication.
+
+Use a Punnett square when it clarifies the cross. For more complex problems, write the gamete probabilities and use probability rules directly. This prevents large squares from hiding the logic.
+
+7. PROBABILITY RULES THAT SOLVE MOST EXAM QUESTIONS
+Multiplication rule — independent events must both occur:
+P(A and B) = P(A) × P(B), when A and B are independent.
+Example: with two carrier parents, the probability that a child is affected by a typical autosomal recessive disorder is 1/4. The probability that two independent pregnancies both result in affected children is 1/4 × 1/4 = 1/16.
+
+Addition rule — mutually exclusive routes can be added:
+P(A or B) = P(A) + P(B), when A and B cannot occur together.
+Example: in a carrier-by-carrier cross, the probability of a child being a carrier is the sum of the two heterozygous gamete combinations: 1/4 + 1/4 = 1/2.
+
+Conditional probability — the probability changes when information is supplied:
+P(A given B) = P(A and B) / P(B), provided P(B) is not zero.
+Example: for an unaffected sibling of a person with a fully penetrant autosomal recessive disorder, born to two confirmed carrier parents, the possible unaffected genotypes are A/A and A/a in the ratio 1:2. The probability that this unaffected sibling is a carrier is therefore 2/3, not 1/2.
+
+Bayesian reasoning — update a prior probability using new evidence. In clinical genetics, family history, test sensitivity, penetrance and segregation results can change the probability that a person carries or expresses a disease-associated variant. Do not treat a prior family-risk estimate as fixed after informative testing.
+
+8. EACH PREGNANCY IS A NEW EVENT
+For a standard Mendelian cross, each conception has the same probability, assuming the parents' genotypes and the biological process remain unchanged. Previous children do not alter the probability for the next child.
+
+If two carrier parents already have three unaffected children, the risk for the next child with a typical autosomal recessive condition remains 1/4. The family may feel that an affected child is “due,” but probability does not keep a running score.
+
+Do not confuse:
+• The probability of an affected child in one pregnancy.
+• The probability of at least one affected child among several pregnancies.
+• The probability that an unaffected child is a carrier.
+• The probability that a parent carries a variant.
+These are different questions and have different denominators.
+
+9. MULTIPLE LOCI AND THE PRODUCT RULE
+For two unlinked loci, the probability of a combined genotype can often be found by multiplying the independent probabilities at each locus. This is the logic behind the forked-line method.
+
+Example: if a cross gives a 1/2 probability of genotype Aa at locus 1 and a 1/4 probability of genotype bb at an unlinked locus 2, then P(Aa and bb) = 1/2 × 1/4 = 1/8.
+
+The independence assumption fails when loci are linked or when biological selection, segregation distortion or other dependencies alter gamete probabilities. Chapter 5 covers linkage and recombination.
+
+PART III — RECOGNIZING INHERITANCE PATTERNS
+
+10. AUTOSOMAL DOMINANT INHERITANCE
+An autosomal dominant condition can be produced by one pathogenic allele on an autosome. A heterozygous affected individual and a non-carrier partner have a 1/2 chance of transmitting the variant in each pregnancy.
+
+Typical pedigree clues:
+• Affected individuals may appear in successive generations (vertical transmission).
+• All sexes can be affected.
+• Both sexes can transmit the condition.
+• Male-to-male transmission is possible.
+• An affected heterozygous parent transmits the variant to approximately half of offspring, on average.
+
+These clues are suggestive, not absolute. A family may appear to skip a generation because of reduced penetrance, late onset, a small number of children, inaccurate family diagnoses or a de novo variant.
+
+Common examples include Huntington disease, Marfan syndrome and many forms of achondroplasia. Their molecular mechanisms differ; do not assume every autosomal dominant disorder has the same mechanism or age of onset.
+
+Recurrence risk:
+If one parent is heterozygous for a fully penetrant autosomal dominant pathogenic variant and the other parent does not carry it, each child has a 50% chance of inheriting it. If penetrance is incomplete, the chance of developing the phenotype is the transmission probability multiplied by the relevant penetrance estimate only when the penetrance estimate applies to the person's age and context.
+
+Homozygous or biallelic states may have a substantially different phenotype and must not be inferred from the heterozygous risk calculation.
+
+11. AUTOSOMAL RECESSIVE INHERITANCE
+A typical autosomal recessive disorder occurs when both copies of a gene are affected by pathogenic variants. Parents may be clinically unaffected carriers.
+
+Typical pedigree clues:
+• Affected siblings may have unaffected parents.
+• The condition may appear among siblings but not in every generation.
+• All sexes are generally affected at similar rates.
+• Consanguinity or shared ancestry may increase the probability that both parents carry the same rare familial allele.
+• Two pathogenic variants may be identical (homozygous) or different (compound heterozygous).
+
+If both parents are confirmed carriers of pathogenic variants in the same gene and the variants are relevant to the disease mechanism, the usual conception probabilities are 1/4 affected, 1/2 carrier and 1/4 inheriting neither familial variant.
+
+Clinical examples include cystic fibrosis, sickle cell disease, phenylketonuria and many forms of inherited metabolic disease. The phenotype depends on the gene, the specific variants and residual function; “recessive” does not mean every affected person has identical severity.
+
+Carrier-risk calculation:
+If an unaffected sibling of an affected person has two carrier parents, and the disorder is fully penetrant with no other relevant information, the sibling's carrier probability is 2/3. If that sibling's reproductive partner has a carrier probability C, the risk of an affected child is:
+(2/3) × C × (1/4),
+assuming the same autosomal recessive gene, appropriate test detection and the usual Mendelian model.
+
+12. X-LINKED INHERITANCE
+An X-linked gene is located on the X chromosome. In individuals with one X chromosome, many X-linked genes are hemizygous: there is no second allele at that locus to mask a recessive variant. X-linked disorders do not always fit a simple dominant/recessive division; expression can vary with X-inactivation, sex chromosome complement, variant mechanism and other factors.
+
+X-linked recessive pattern:
+• More males with one X chromosome may be clinically affected.
+• There is no father-to-son transmission of an X-linked variant.
+• An affected father transmits his X chromosome to all daughters and his Y chromosome to all sons.
+• A heterozygous mother has a 1/2 chance of transmitting the variant in each pregnancy; the clinical consequence depends on the child's chromosome complement and the specific condition.
+
+For a heterozygous carrier mother and a father who does not carry the variant:
+• Each son with one X and one Y has a 1/2 chance of inheriting the variant.
+• Each daughter with two X chromosomes has a 1/2 chance of inheriting the variant.
+• Do not automatically label every daughter who inherits the variant as unaffected. Some carrier females have clinical manifestations, particularly in conditions such as dystrophinopathies, because of X-inactivation patterns or other biological factors.
+
+X-linked dominant pattern:
+• A heterozygous affected mother may transmit the variant to half of children, regardless of sex, under a standard model.
+• An affected father transmits the altered X to all daughters and to none of his sons.
+• Severity may differ by sex or chromosome complement.
+• Some X-linked dominant variants are associated with male lethality or markedly different severity, so the simple pedigree model may not describe every family.
+
+Examples include haemophilia A and Duchenne muscular dystrophy for X-linked recessive inheritance, and selected disorders involving MECP2 or other X-linked genes for dominant or variable X-linked patterns. Use disease-specific references for precise counselling.
+
+13. Y-LINKED INHERITANCE
+A Y-linked variant is located in a Y-chromosome region transmitted from father to son. Only individuals who inherit that Y chromosome can carry the variant. A Y-linked condition may therefore show father-to-son transmission and is not transmitted through daughters.
+
+Y-linked disorders are uncommon. Some forms of Y-chromosome infertility are associated with deletions in azoospermia factor regions. Do not confuse a Y-linked trait with a trait that merely appears only in one sex.
+
+14. MITOCHONDRIAL INHERITANCE
+Mitochondrial DNA is usually transmitted through the egg. A mother with a pathogenic mitochondrial DNA variant may transmit it to children of any sex, while an affected father does not ordinarily transmit his mitochondrial DNA to offspring.
+
+The phenotype can vary markedly among relatives because cells and tissues may contain different proportions of normal and altered mitochondrial genomes (heteroplasmy). A threshold effect, tissue energy demand and the mitochondrial bottleneck influence clinical expression. Nuclear genes also encode many mitochondrial proteins; disorders caused by nuclear genes may follow autosomal or X-linked inheritance rather than maternal mitochondrial inheritance.
+
+For mitochondrial disease, maternal transmission is a clue, not a complete diagnostic rule. Chapter 5 discusses heteroplasmy, the bottleneck, threshold effects and mitochondrial disease in depth.
+
+PART IV — PEDIGREES AND FAMILY RISK
+
+15. HOW TO READ A PEDIGREE
+A pedigree is a structured diagram of family relationships and selected phenotypes. Standard conventions commonly include:
+• Square: individual recorded as male in the pedigree convention.
+• Circle: individual recorded as female in the pedigree convention.
+• Filled symbol: affected according to the defined phenotype.
+• Half-filled or central dot: may indicate carrier status, depending on the legend.
+• Horizontal line: partnership or parental relationship.
+• Vertical line: descent to offspring.
+• Roman numerals: generations.
+• Arabic numerals: individuals within a generation.
+• Arrow: proband or consultand, as specified by the legend.
+
+Always read the legend. Conventions may differ between diagrams and clinical records. Record age, age at onset, current health, cause of death, biological relationships, consanguinity, pregnancy losses and whether diagnoses were confirmed. Do not assume that an unfilled symbol means a person was tested and found not to carry a variant; it may mean only that the person is not known to be affected.
+
+16. A PRACTICAL PEDIGREE ANALYSIS ALGORITHM
+Step 1 — Define the phenotype precisely. “Affected” must refer to a specific clinical or laboratory finding, not a vague family label.
+Step 2 — Check biological relationships and generations. Confirm who is related to whom and whether the pedigree is complete.
+Step 3 — Ask whether both sexes are affected. A sex imbalance may suggest X-linked inheritance, but small samples and ascertainment can mislead.
+Step 4 — Look for male-to-male transmission. Confirmed father-to-son transmission argues against X-linked transmission of the same variant.
+Step 5 — Look for vertical or horizontal clustering. Multiple successive generations may support dominant inheritance; affected siblings with unaffected parents may support recessive inheritance.
+Step 6 — Consider age-dependent penetrance and variable expression. A currently unaffected young adult may develop a late-onset condition later.
+Step 7 — Consider de novo variants, mosaicism, phenocopies and locus heterogeneity.
+Step 8 — Use molecular testing and segregation analysis where appropriate. A pedigree pattern alone rarely proves a specific gene or variant.
+Step 9 — State the assumptions behind the recurrence-risk calculation.
+
+17. WHY PEDIGREES CAN MISLEAD
+• Small family size: a 50% transmission probability does not guarantee half the children will be affected.
+• Reduced penetrance: a person may carry a disease-associated variant without the defining phenotype.
+• Variable expressivity: relatives with the same variant may have different severity or features.
+• Late onset: a person may be classified as unaffected before the usual age of onset.
+• De novo variant: the affected individual may be the first recognized person in the family.
+• Germline mosaicism: a parent may have the variant in some egg or sperm precursor cells but not in the tested blood sample.
+• Somatic mosaicism: a variant may be present in only a subset of body cells, producing a variable phenotype.
+• Phenocopy: an environmental or different genetic cause can produce a similar phenotype.
+• Misdiagnosis or incomplete records: historical labels may be inaccurate.
+• Adoption, donor conception, non-paternity or unknown biological relationships: these may change the interpretation of a family history and should be handled sensitively and confidentially.
+
+18. DE NOVO VARIANTS AND GERMLINE MOSAICISM
+A de novo variant is detected in an affected individual but is not identified in the tested biological parents using the methods and tissues examined. It may have arisen in a parental germ cell, early after fertilization or in a parental mosaic cell lineage.
+
+“Not detected in parental blood” does not prove that recurrence risk is zero. A parent may have gonadal or low-level somatic-and-gonadal mosaicism. The recurrence risk depends on the gene, disorder, variant, evidence of mosaicism and testing method. Avoid assigning a universal recurrence percentage to all de novo conditions.
+
+19. ANTICIPATION AND REPEAT EXPANSIONS
+Anticipation describes a pattern in which a genetic condition appears at an earlier age or with greater severity in successive generations. In several disorders this is related to unstable expansion of short tandem repeats during transmission. The direction and magnitude of repeat change can depend on the locus and transmitting parent.
+
+Huntington disease is caused by a CAG repeat expansion in HTT. Larger expansions are generally associated with earlier onset, and large expansions occur more often through paternal transmission. Repeat-size categories and penetrance require disease-specific interpretation; do not reduce all repeat disorders to one threshold or assume all expansions behave identically.
+
+20. GENOMIC IMPRINTING AND UNIPARENTAL DISOMY
+For a small subset of genes, expression depends on whether the allele was inherited from the mother or father. This parent-of-origin-specific regulation is genomic imprinting, an epigenetic process involving marks such as DNA methylation and chromatin states.
+
+Uniparental disomy (UPD) occurs when both copies of a chromosome or chromosome segment are inherited from one parent. UPD can cause disease if it changes the parent-of-origin pattern for imprinted genes or unmasks a recessive pathogenic variant through isodisomy.
+
+A pedigree that appears to show ordinary autosomal inheritance may therefore be misleading. Parent-of-origin effects, imprinting defects and UPD require specific molecular testing strategies.
+
+21. X-INACTIVATION AND MANIFESTING CARRIERS
+In many cells of individuals with two X chromosomes, one X chromosome is largely inactivated early in development. The process is mosaic across cell lineages and is usually maintained in daughter cells. Some genes escape inactivation.
+
+If X-inactivation is skewed, a larger proportion of cells may keep the X chromosome carrying a particular allele active. This can modify phenotype severity in some X-linked disorders. Blood X-inactivation patterns do not always represent the relevant target tissue. Therefore, a carrier result should not be translated into “always asymptomatic.”
+
+PART V — MOLECULAR MECHANISMS AND CLINICAL REASONING
+
+22. LOSS OF FUNCTION
+A loss-of-function variant reduces or abolishes normal gene-product activity. In a typical recessive condition, one functioning copy may supply enough activity, while biallelic loss reduces function below the threshold required for normal physiology.
+
+Examples include many enzyme deficiencies. In a metabolic pathway, a block at one step may cause accumulation of an upstream substrate, deficiency of a downstream product, or both. The clinical effect depends on pathway position, residual enzyme activity, tissue expression and compensatory pathways.
+
+23. HAPLOINSUFFICIENCY
+Haploinsufficiency occurs when one functional copy of a gene does not produce enough product for normal function. A heterozygous loss-of-function variant can therefore cause an autosomal dominant phenotype.
+
+The concept explains why “one normal copy” does not always protect an individual. Dosage-sensitive developmental regulators and structural proteins are common conceptual examples. The mechanism must be supported for the specific gene-disease relationship; it should not be assumed for every heterozygous deletion.
+
+24. DOMINANT-NEGATIVE EFFECT
+A dominant-negative variant produces an altered gene product that interferes with the normal product. This is particularly plausible when proteins assemble into dimers, multimers or larger complexes. The altered subunit may disrupt the whole complex.
+
+This differs from haploinsufficiency:
+• Haploinsufficiency: not enough normal product is made.
+• Dominant negative: the altered product actively interferes with normal product function.
+
+A variant can have more than one molecular consequence, and experimental evidence may be needed to distinguish mechanisms.
+
+25. GAIN OF FUNCTION AND TOXIC GAIN OF FUNCTION
+A gain-of-function variant increases activity, changes the normal site or timing of activity, or creates a new activity. A toxic gain-of-function variant produces a harmful effect not simply explained by excess normal function.
+
+For example, repeat expansion in a coding region can create an abnormal protein with altered properties. In other disorders, activating variants may drive a signalling pathway when it should be inactive. These mechanisms help explain why some dominant disorders cannot be treated as simple loss of one functional copy.
+
+26. GENOTYPE–PHENOTYPE CORRELATION
+A genotype–phenotype correlation links particular variant classes, locations or functional effects with clinical patterns. It is often probabilistic rather than absolute.
+
+Possible influences include:
+• Variant type: missense, nonsense, frameshift, splice-altering, deletion or duplication.
+• Variant position and affected protein domain.
+• Residual protein or enzyme function.
+• Transcript usage and tissue-specific expression.
+• Modifier genes and environmental influences.
+• Mosaic variant fraction and tissue distribution.
+• Age, sex-related biology and other acquired conditions.
+
+Do not infer severity from the label “missense” or “truncating” alone. A truncating variant may escape nonsense-mediated decay in some contexts; a missense variant may disrupt a critical active site or have little functional effect. Interpretation is gene- and transcript-specific.
+
+27. ALLELIC HETEROGENEITY, LOCUS HETEROGENEITY AND PHENOCOPIES
+Allelic heterogeneity: different pathogenic variants in the same gene cause the same or related conditions.
+Locus heterogeneity: pathogenic variants in different genes cause a similar clinical phenotype.
+Phenocopy: a non-allelic or environmental cause produces a phenotype resembling a genetic disorder.
+
+These distinctions explain why a single-gene test may be negative even when a condition is genetic, why panel or exome testing may be considered, and why a clinical diagnosis must be integrated with molecular findings.
+
+PART VI — CLINICAL APPLICATION
+
+28. FROM FAMILY HISTORY TO A TESTABLE HYPOTHESIS
+A good genetic assessment begins with the clinical question, not with ordering the broadest test available.
+
+Collect:
+• A three-generation family history when possible.
+• A precise phenotype and age of onset.
+• Relevant examination, biochemical and imaging findings.
+• Ancestry and shared familial background when relevant to variant interpretation.
+• Previous genetic reports, including the exact gene, variant, transcript and laboratory classification.
+• Pregnancy history, neonatal deaths and unexplained early deaths where relevant.
+• Consanguinity and known founder ancestry, handled without stigma.
+
+Then formulate a differential diagnosis. Consider whether the phenotype is highly specific, whether one gene is strongly implicated, whether multiple genes can cause the phenotype, and whether a chromosome-level or non-sequence mechanism is plausible.
+
+29. TESTING STRATEGY DEPENDS ON THE VARIANT CLASS
+Different tests detect different types of variation. A sequence test may detect single-nucleotide variants and small insertions/deletions but may miss some repeat expansions, methylation abnormalities, balanced rearrangements or low-level mosaicism. A copy-number assay may detect deletions and duplications but may not define every nucleotide-level breakpoint.
+
+Examples of methods:
+• Sanger sequencing: targeted sequence analysis, useful for selected variants and confirmation in appropriate settings.
+• Targeted gene panel: examines a defined set of genes, often with high coverage of those regions.
+• Whole-exome sequencing: focuses primarily on coding exons and nearby splice regions; coverage is not uniform and noncoding or structural variants may be missed.
+• Whole-genome sequencing: surveys coding and noncoding regions, but detection and interpretation depend on platform, coverage, pipeline and variant class.
+• Chromosomal microarray: detects many copy-number changes; it does not detect every balanced rearrangement or sequence variant.
+• Karyotype: evaluates chromosome number and large structural changes.
+• FISH: uses labelled probes to assess targeted chromosome regions or rearrangements.
+• MLPA: can assess dosage of selected exons or regions.
+• Repeat-primed PCR or validated repeat-sizing methods: used for selected repeat expansion disorders.
+• Methylation testing: assesses parent-of-origin or imprinting-related methylation patterns in relevant disorders.
+
+No single method detects every variant class. A negative result means that the test did not identify a reportable finding within its technical and interpretive scope; it does not exclude every genetic cause.
+
+30. VARIANT CLASSIFICATION IS NOT THE SAME AS DIAGNOSIS
+For many Mendelian disorders, the ACMG/AMP five-tier terminology is:
+• Pathogenic.
+• Likely pathogenic.
+• Variant of uncertain significance (VUS).
+• Likely benign.
+• Benign.
+
+Classification integrates multiple evidence types, including population frequency, computational predictions, functional data, segregation, de novo status, allelic data and phenotype consistency. ClinGen expert specifications may refine the criteria for particular genes or diseases.
+
+A VUS is not a positive molecular diagnosis and should not be used alone to make irreversible clinical decisions. A variant classified as pathogenic in one context is not automatically causal for every phenotype or every individual. Gene-disease validity, variant classification and patient-level diagnosis are related but distinct assessments.
+
+31. GENETIC COUNSELLING PRINCIPLES
+Genetic counselling supports informed, voluntary decisions. It should explain:
+• The suspected or established diagnosis and what is still uncertain.
+• The inheritance pattern and what it means for relatives.
+• The difference between transmission probability and disease penetrance.
+• Test purpose, scope, limitations and possible outcomes.
+• Possible secondary or incidental findings.
+• Psychological, family, reproductive, privacy and social implications.
+• Options for relatives who may wish to pursue cascade testing.
+• Whether future reinterpretation may be appropriate as evidence changes.
+
+Respect autonomy and the right not to know. A result may have implications for biological relatives, but disclosure and family communication require careful attention to confidentiality, local law and professional standards. A genetic result should be discussed in its clinical context and not treated as a deterministic prediction when penetrance or risk is uncertain.
+
+PART VII — HIGH-YIELD COMPARISONS
+
+32. INHERITANCE PATTERN COMPARISON
+
+Autosomal dominant:
+• Typical clue: vertical pattern; both sexes; male-to-male transmission possible.
+• Typical cross: heterozygous affected × non-carrier gives 1/2 variant transmission per pregnancy.
+• Common trap: reduced penetrance or de novo disease can make a generation appear unaffected.
+
+Autosomal recessive:
+• Typical clue: affected siblings with unaffected carrier parents; both sexes.
+• Typical cross: two carriers give 1/4 affected, 1/2 carrier, 1/4 non-carrier.
+• Common trap: an unaffected sibling of an affected child has a 2/3 carrier probability only under the stated assumptions.
+
+X-linked recessive:
+• Typical clue: more affected individuals with one X chromosome; no father-to-son transmission.
+• Typical cross: a heterozygous mother transmits the variant to half of children of either sex; phenotype differs by chromosome complement and condition.
+• Common trap: heterozygous females are not invariably asymptomatic.
+
+X-linked dominant:
+• Typical clue: no father-to-son transmission; affected father transmits his X to all daughters.
+• Typical cross: heterozygous mother transmits the variant to half of children.
+• Common trap: severity may differ by sex, X-inactivation and specific disease mechanism.
+
+Y-linked:
+• Typical clue: father-to-son transmission through the Y chromosome.
+• Typical cross: transmission depends on the father passing the relevant Y chromosome.
+• Common trap: a male-limited phenotype is not automatically Y-linked.
+
+Mitochondrial:
+• Typical clue: maternal lineage; both sexes may be affected.
+• Typical cross: maternal transmission is variable because of heteroplasmy and tissue distribution.
+• Common trap: not all mitochondrial disorders are caused by mitochondrial DNA; many are caused by nuclear genes.
+
+33. QUICK DIFFERENTIATION: DOMINANT MECHANISMS
+Haploinsufficiency — one working copy is insufficient.
+Dominant negative — altered product interferes with normal product.
+Gain of function — altered product has increased, new or misregulated activity.
+Toxic gain of function — altered product causes a harmful effect.
+Dosage sensitivity — too little or too much product disrupts function.
+
+34. FREQUENT EXAM TRAPS
+• A 50% risk is a per-pregnancy probability, not a promise that half of a small family will be affected.
+• A dominant disorder can be caused by a de novo variant; absence of family history does not exclude it.
+• A recessive condition can appear in successive generations through pseudodominant inheritance.
+• Consanguinity increases the chance of shared alleles but does not prove a specific diagnosis.
+• An unaffected person may carry a pathogenic variant because penetrance is incomplete or onset is late.
+• An X-linked carrier female may have symptoms.
+• A negative blood test in a parent does not exclude gonadal mosaicism.
+• “Mitochondrial disorder” does not automatically mean mitochondrial DNA inheritance.
+• A VUS is not equivalent to a pathogenic result.
+• A negative sequencing test does not exclude every repeat, copy-number, structural, epigenetic or mosaic variant.
+• Pedigree patterns suggest hypotheses; molecular evidence and phenotype correlation are needed for diagnosis.
+
+PART VIII — WORKED PROBLEMS
+
+PROBLEM 1 — AUTOSOMAL DOMINANT TRANSMISSION
+A heterozygous parent with a fully penetrant autosomal dominant condition has children with a partner who does not carry the variant. What is the probability that each child inherits the variant?
+Solution: 1/2, or 50%, for each pregnancy. The result is a transmission probability. The probability of clinical expression is 50% only under full penetrance for the relevant age and context.
+
+PROBLEM 2 — AUTOSOMAL RECESSIVE CROSS
+Two parents are confirmed carriers of pathogenic variants in the same autosomal recessive gene. What are the genotype probabilities?
+Solution: 1/4 affected, 1/2 carrier and 1/4 inheriting neither familial pathogenic allele, assuming the standard model and full penetrance.
+
+PROBLEM 3 — UNAFFECTED SIBLING CARRIER RISK
+An unaffected sibling of a person with a fully penetrant autosomal recessive disorder has two confirmed carrier parents. What is the sibling's carrier probability?
+Solution: The unaffected possibilities are A/A, A/a and A/a. Two of the three are carriers. Risk = 2/3.
+
+PROBLEM 4 — TWO INDEPENDENT PREGNANCIES
+Two carrier parents have a 1/4 risk of an affected child in each pregnancy. What is the probability that two consecutive children are both affected?
+Solution: 1/4 × 1/4 = 1/16, or 6.25%, assuming independent conceptions and unchanged parental genotypes.
+
+PROBLEM 5 — X-LINKED RECESSIVE
+A heterozygous mother has children with a father who does not carry the variant. What is the probability that a son with one X and one Y inherits the variant?
+Solution: 1/2. The probability that any child is an affected son is not automatically 1/2; it also depends on the probability of the child's chromosome complement and the condition's expression.
+
+PROBLEM 6 — AFFECTED FATHER WITH AN X-LINKED VARIANT
+An affected father has children with a mother who does not carry the variant. Which children inherit the father's X-linked variant?
+Solution: All daughters inherit the father's X chromosome and therefore the variant; sons inherit the father's Y chromosome and do not inherit that X-linked variant from him.
+
+PROBLEM 7 — BAYESIAN CARRIER RISK
+A person has a 2/3 carrier probability based on being an unaffected sibling in an autosomal recessive family. Their partner has a 1/20 carrier probability for a pathogenic variant in the same gene. What is the risk of an affected child?
+Solution: (2/3) × (1/20) × (1/4) = 1/120. This assumes the partner's 1/20 estimate is appropriate for the relevant ancestry and test, both variants affect the same gene and disease mechanism, and the test's residual risk has been handled correctly.
+
+PROBLEM 8 — A PEDIGREE WITH A DE NOVO VARIANT
+A child has a phenotype associated with an autosomal dominant disorder, but neither parent has the phenotype. Is recurrence risk zero?
+Solution: No. A de novo variant is possible, but parental germline mosaicism may not be detectable in blood. The recurrence estimate must be condition-specific and based on parental testing, variant data and clinical genetics assessment.
+
+PROBLEM 9 — MALE-TO-MALE TRANSMISSION
+An affected father and his son both have the same confirmed pathogenic variant in a gene located on an autosome. Does this support X-linked inheritance?
+Solution: No. A father does not transmit his X chromosome to a son. Confirmed father-to-son transmission of the same variant supports an autosomal or Y-linked location depending on the gene and evidence; if the gene is confirmed autosomal, it supports autosomal inheritance.
+
+PROBLEM 10 — REDUCED PENETRANCE
+A heterozygous parent carries an autosomal dominant variant with age-dependent penetrance. Does a 50% transmission probability mean every child has a 50% probability of being clinically affected at birth?
+Solution: No. The child has a 50% chance of inheriting the variant. Clinical risk depends on penetrance by age, variant-specific evidence and modifying factors.
+
+PART IX — ACTIVE RECALL AND SELF-TEST
+
+SHORT-ANSWER QUESTIONS
+1. Explain the cellular basis of Mendel's law of segregation.
+2. Distinguish homozygous, heterozygous, hemizygous and compound heterozygous.
+3. Why is a 50% recurrence risk not a prediction that half of a small family will be affected?
+4. Explain the difference between transmission probability and penetrance.
+5. Why can an autosomal recessive disorder appear in consecutive generations?
+6. Why does father-to-son transmission argue against X-linked inheritance?
+7. Why may a female heterozygous for an X-linked variant have clinical features?
+8. Distinguish haploinsufficiency from a dominant-negative mechanism.
+9. What is germline mosaicism, and why does it matter after an apparently de novo diagnosis?
+10. Why can a negative exome or genome test fail to exclude a genetic disorder?
+
+MCQ SELF-TEST
+
+1. The physical basis of Mendel's law of segregation is:
+A. Separation of homologous chromosomes during meiosis I
+B. DNA replication during S phase
+C. Separation of sister chromatids during mitosis only
+D. Random fertilization alone
+Answer: A. Homologous chromosomes carrying the two alleles separate during meiosis I.
+
+2. A heterozygous autosomal dominant individual has children with a non-carrier partner. The transmission probability per pregnancy is:
+A. 25%
+B. 50%
+C. 75%
+D. 100%
+Answer: B. Each gamete from the heterozygous parent has a 1/2 probability of carrying the variant.
+
+3. Two heterozygous carriers of a fully penetrant autosomal recessive condition have a child. The probability of an affected genotype is:
+A. 1/2
+B. 1/3
+C. 1/4
+D. 3/4
+Answer: C. The affected genotype requires inheritance of the pathogenic allele from both parents.
+
+4. The carrier probability for an unaffected sibling of an affected individual in a typical autosomal recessive family with two confirmed carrier parents is:
+A. 1/4
+B. 1/2
+C. 2/3
+D. 3/4
+Answer: C. Excluding the affected genotype leaves three equally likely genotype combinations, two of which are carriers.
+
+5. Which observation is incompatible with transmission of the same X-linked variant from father to son?
+A. Affected mother and affected son
+B. Affected father and affected daughter
+C. Affected father and affected son through the father's X chromosome
+D. Carrier mother and affected son
+Answer: C. A father transmits his Y chromosome, not his X chromosome, to a son.
+
+6. A dominant disease caused by insufficient product from one functional gene copy is:
+A. Haploinsufficiency
+B. Codominance
+C. Complementation
+D. Independent assortment
+Answer: A. One functional copy does not supply enough product for normal function.
+
+7. An altered protein that interferes with the normal protein made by the other allele demonstrates:
+A. Haploinsufficiency
+B. Dominant-negative effect
+C. Recessive inheritance by definition
+D. Genetic drift
+Answer: B. The altered product disrupts the function of the normal product.
+
+8. A variant present in some parental germ cells but absent from sampled parental blood is an example of:
+A. Linkage equilibrium
+B. Germline mosaicism
+C. Complete penetrance
+D. Codominance
+Answer: B. Gonadal mosaicism can create recurrence risk even when blood testing is negative.
+
+9. Two different pathogenic variants in the same gene, one on each homolog, are:
+A. Homozygous
+B. Compound heterozygous
+C. Hemizygous
+D. Hemizygous dominant
+Answer: B. The two different alleles are in trans and can produce a recessive disorder.
+
+10. The probability of two independent carrier-by-carrier pregnancies both producing an affected child is:
+A. 1/4
+B. 1/8
+C. 1/16
+D. 1/2
+Answer: C. Multiply 1/4 by 1/4.
+
+11. A parent with a pathogenic mitochondrial DNA variant may transmit it to:
+A. Sons only
+B. Daughters only
+C. Children of any sex, with variable transmission and expression
+D. No children
+Answer: C. Maternal transmission occurs to children of any sex; heteroplasmy makes expression variable.
+
+12. Which mechanism is associated with an altered protein having increased or new activity?
+A. Loss of function
+B. Gain of function
+C. Haploinsufficiency only
+D. Nondisjunction
+Answer: B. Gain-of-function variants increase, alter or misregulate activity.
+
+13. A family history that appears to skip a generation may be explained by:
+A. Reduced penetrance
+B. Small family size
+C. Late onset
+D. All of the above
+Answer: D. Each can obscure an otherwise dominant pattern.
+
+14. A negative exome result:
+A. Excludes all genetic disease
+B. Excludes every structural variant
+C. Means no variant was identified within the test's technical and interpretive scope
+D. Proves the condition is environmental
+Answer: C. Every test has limits in coverage, variant detection and interpretation.
+
+15. A father with an X-linked variant transmits his variant-bearing X chromosome to:
+A. All sons
+B. Half of sons
+C. All daughters
+D. Half of daughters
+Answer: C. Daughters receive the father's X chromosome in the usual XX/XY model.
+
+16. Which is the best definition of a phenocopy?
+A. Two variants in the same gene
+B. An environmental or different cause that produces a similar phenotype
+C. A variant that is always benign
+D. A chromosome inherited from one parent only
+Answer: B. Similar clinical appearances can arise from different causes.
+
+17. A pedigree is best considered:
+A. Definitive proof of a specific variant
+B. A hypothesis-generating family record that must be interpreted with clinical and molecular evidence
+C. A substitute for laboratory testing
+D. A way to determine penetrance from one individual
+Answer: B. Pedigrees support hypotheses but rarely prove the molecular diagnosis alone.
+
+18. Genomic imprinting means:
+A. All genes are expressed equally from both parents
+B. Expression of selected genes depends on parent of origin
+C. Mitochondrial DNA is replicated only in the father
+D. Every allele is silenced after fertilization
+Answer: B. Parent-of-origin marks regulate expression at selected loci.
+
+19. If an unaffected sibling's carrier probability is 2/3 and the reproductive partner's carrier probability for the same gene is 1/20, the affected-child risk is:
+A. 1/20
+B. 1/40
+C. 1/60
+D. 1/120
+Answer: D. Multiply 2/3 × 1/20 × 1/4.
+
+20. Which statement about a VUS is correct?
+A. It is equivalent to a pathogenic variant
+B. It should automatically guide irreversible treatment
+C. It indicates insufficient evidence for confident classification at the time of assessment
+D. It proves that the patient has the disease
+Answer: C. A VUS is an uncertain classification, not a positive molecular diagnosis.
+
+ANSWER KEY QUICK LIST
+1 A | 2 B | 3 C | 4 C | 5 C | 6 A | 7 B | 8 B | 9 B | 10 C
+11 C | 12 B | 13 D | 14 C | 15 C | 16 B | 17 B | 18 B | 19 D | 20 C
+
+GLOSSARY
+Allele — one version of a DNA sequence at a locus.
+Autosomal — located on one of the non-sex chromosomes.
+Bayesian reasoning — updating a probability using new evidence.
+Carrier — an individual who carries a disease-associated allele but does not meet the condition's clinical definition.
+Compound heterozygous — having two different variants affecting the two copies of a gene, usually in trans.
+De novo variant — a variant detected in an individual but not identified in the tested biological parents.
+Dominant — describing a phenotype observed in a heterozygote under defined conditions.
+Expressivity — the range or severity of manifestations among individuals with a genotype.
+Gain of function — increased, new or misregulated activity of a gene product.
+Germline mosaicism — a variant present in a proportion of germ cells.
+Haploinsufficiency — one functional gene copy does not produce enough product for normal function.
+Hemizygous — having one copy of a particular locus.
+Heterozygous — having two different alleles at a locus.
+Homozygous — having the same allele on both homologous copies at a locus.
+Incomplete penetrance — not every person with a genotype develops the associated phenotype.
+Locus — physical location of a gene or sequence in the genome.
+Mendelian inheritance — inheritance patterns that can be modelled through segregation of alleles at one or a few loci.
+Penetrance — proportion of people with a genotype who express the associated phenotype under defined conditions.
+Phenocopy — similar phenotype caused by a different genetic or environmental factor.
+Proband — the individual through whom a family is first brought to attention.
+Recurrence risk — probability that a condition or variant will occur again in a specified relative or pregnancy.
+Segregation — separation of homologous chromosome copies and their alleles into gametes.
+Variable expressivity — different degrees or forms of phenotype among people with the same relevant genotype.
+
+SELECTED REFERENCES AND FURTHER READING
+• MedlinePlus Genetics. Inheritance patterns: https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/
+• OpenStax Biology 2e. Laws of Inheritance: https://openstax.org/books/biology/pages/12-3-laws-of-inheritance
+• NHGRI. Talking Glossary of Genetic Terms: https://www.genome.gov/genetics-glossary
+• NCBI Bookshelf. Genetics and inheritance resources: https://www.ncbi.nlm.nih.gov/books/
+• GeneReviews. Huntington Disease: https://www.ncbi.nlm.nih.gov/books/NBK1305/
+• GeneReviews. Disease-specific clinical summaries: https://www.ncbi.nlm.nih.gov/books/NBK1116/
+• National Cancer Institute. Cancer Genetics Overview: https://www.cancer.gov/publications/pdq/information-summaries/genetics/overview-hp-pdq
+• ACMG/AMP. Standards and guidelines for the interpretation of sequence variants (2015): https://pubmed.ncbi.nlm.nih.gov/25741868/
+• ClinGen. Gene-Disease Validity Standard Operating Procedures, Version 12 (2026): https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedures-version-12/
+
+EDITORIAL AND CLINICAL SAFETY NOTE
+This chapter teaches general inheritance principles. It does not calculate an individual's actual reproductive risk or diagnose a family. Real counselling requires the exact variant, transcript, gene-disease validity, penetrance, family structure, ancestry-relevant test performance and laboratory report. Use current disease-specific guidance and qualified clinical genetics services for patient care.

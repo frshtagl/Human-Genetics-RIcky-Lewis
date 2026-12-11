@@ -13,7 +13,10 @@
 - [x] Add an expanded, research-checked Chapter 5 study text with worked problems, comparison tables, glossary and MCQ self-test.
 - [x] Integrate Chapter 5 into the offline chapter library and search index.
 - [x] Add Chapter 5 to the optional private-PDF import configuration.
-- [ ] Add Chapter 4 (Single-Gene Inheritance) when its source PDF is supplied.
+- [x] Add an original, independently authored Chapter 4 — Single-Gene Inheritance (7,400+ words, worked problems, pedigree logic, glossary and 20 MCQs).
+- [x] Integrate Chapter 4 into the offline chapter library, search index and chapter-order tests.
+- [x] Define a 36-module master curriculum spanning foundations, molecular genetics, population genetics, clinical genetics, laboratory methods, bioinformatics, research and ethics.
+- [x] Establish a consistent scientific content-authoring and review standard.
 - [x] Add authoritative research references and editorial accuracy rules.
 - [x] Add text-only import mode for users who do not want page images.
 
@@ -31,8 +34,12 @@
 - [ ] Add a safe in-app import flow for the private page package on Android.
 - [ ] Test the reader with the user's private 114-page package.
 - [ ] Review imported page numbering, headings, tables and figure references.
-- [ ] Add Chapter 4 when supplied, then continue in source order with the same high-yield format.
-- [ ] Expand the study search index with a structured glossary and more practice questions.
+- [ ] Deepen Chapters 1–3 to match the mechanistic and applied depth of Chapters 4–5.
+- [ ] Add Chapter 6 — Chromosome Genetics and Cytogenomics.
+- [ ] Add Modules 7–11 covering DNA replication/repair, gene expression, regulation, epigenetics and variant consequences.
+- [ ] Add structured glossary, cross-chapter references, section-aware search and topic tags.
+- [ ] Add spaced repetition, flashcards, case-based quizzes and progress tracking.
+- [ ] Continue through the 36-module master curriculum in reviewed releases.
 
 ## Product boundaries
 - Keep the app offline-first and text-first.

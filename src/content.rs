@@ -33,6 +33,13 @@ pub fn chapters() -> Vec<StudyChapter> {
             body: include_str!("../content/chapter-03.txt"),
         },
         StudyChapter {
+            id: "study-ch04",
+            number: 4,
+            title: "Single-Gene Inheritance",
+            subtitle: "Mendelian segregation, probability, pedigrees, recurrence risk and molecular mechanisms",
+            body: include_str!("../content/chapter-04.txt"),
+        },
+        StudyChapter {
             id: "study-ch05",
             number: 5,
             title: "Beyond Mendel's Laws",
@@ -64,7 +71,20 @@ mod tests {
     fn supplied_study_chapters_are_embedded_in_book_order() {
         let chapters = chapters();
         let numbers: Vec<u32> = chapters.iter().map(|chapter| chapter.number).collect();
-        assert_eq!(numbers, vec![1, 2, 3, 5]);
+        assert_eq!(numbers, vec![1, 2, 3, 4, 5]);
+    }
+
+    #[test]
+    fn chapter_four_covers_single_gene_inheritance_and_risk_reasoning() {
+        let chapter = chapters()
+            .into_iter()
+            .find(|chapter| chapter.number == 4)
+            .expect("Chapter 4 is embedded");
+
+        assert!(chapter.body.contains("HAPLOINSUFFICIENCY"));
+        assert!(chapter.body.contains("GERMLINE MOSAICISM"));
+        assert!(chapter.body.contains("MCQ SELF-TEST"));
+        assert!(chapter.body.contains("2/3"));
     }
 
     #[test]

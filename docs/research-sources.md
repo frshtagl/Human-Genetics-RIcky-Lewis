@@ -64,3 +64,39 @@ The built-in study notes were written as original explanations based on the supp
 - Treat mitochondrial mutation-rate comparisons as context-dependent.
 - Explain that a LOD score measures statistical evidence for linkage, not physical distance.
 - Distinguish physical linkage within families from linkage disequilibrium in populations.
+
+
+## Chapter 4 — Single-gene inheritance
+
+- MedlinePlus Genetics, [Inheritance Patterns](https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/) — autosomal dominant/recessive, X-linked, Y-linked, codominant and mitochondrial inheritance.
+- OpenStax Biology 2e, [Laws of Inheritance](https://openstax.org/books/biology/pages/12-3-laws-of-inheritance) — segregation, independent assortment, probability and extensions of Mendelian inheritance.
+- NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — allele, genotype, phenotype, haplotype, linkage and related terminology.
+- GeneReviews, [Huntington Disease](https://www.ncbi.nlm.nih.gov/books/NBK1305/) — HTT CAG repeat ranges, anticipation, parent-of-origin instability and predictive testing.
+- NHGRI, [Duchenne Muscular Dystrophy](https://www.genome.gov/Genetic-Disorders/Duchenne-Muscular-Dystrophy) — X-linked inheritance and manifestations in carrier females.
+- CDC, [Genetic Testing](https://www.cdc.gov/genomics-and-health/counseling-testing/genetic-testing.html) — test selection, secondary findings and the difference between clinical and direct-to-consumer testing.
+- ACMG/AMP, [Standards and Guidelines for the Interpretation of Sequence Variants](https://pubmed.ncbi.nlm.nih.gov/25741868/) — five-tier variant classification and evidence framework.
+- ClinGen, [Gene-Disease Validity SOP Version 12](https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedures-version-12/) — current framework for evaluating evidence that variation in a gene causes a disease; released February 2026.
+
+## Master curriculum — cross-cutting references
+
+- NCBI Bookshelf, [Molecular Biology of the Cell](https://www.ncbi.nlm.nih.gov/books/NBK21054/) — DNA replication, repair, recombination, transcription, RNA processing and translation.
+- HGVS, [General Variant Description Recommendations](https://hgvs-nomenclature.org/stable/recommendations/general/) — reference sequences and standardized variant descriptions at DNA, RNA and protein levels.
+- ClinGen, [Gene-Disease Validity Curation](https://www.clinicalgenome.org/curation-activities/gene-disease-validity/) — evidence-based gene–disease relationships.
+- ClinGen, [Dosage Sensitivity Curation](https://www.clinicalgenome.org/curation-activities/dosage-sensitivity/) — haploinsufficiency and triplosensitivity evidence.
+- CPIC, [Clinical Pharmacogenetics Implementation Consortium Guidelines](https://www.clinpgx.org/cpic/guidelines) — use of available genotype results to guide selected medication decisions.
+- National Cancer Institute, [Cancer Genetics Overview](https://www.cancer.gov/publications/pdq/information-summaries/genetics/overview-hp-pdq) — germline and somatic variation and hereditary cancer concepts.
+- NCBI Bookshelf, [Genetic Testing: Current Approaches](https://www.ncbi.nlm.nih.gov/books/NBK279899/) — strengths and limitations of sequencing, chromosomal microarray and other test modalities.
+- NHGRI, [Educational Resources](https://www.genome.gov/About-Genomics/Educational-Resources) — genomics education and healthcare-provider resources.
+- Nature Reviews Genetics, [Principles and methods for transferring polygenic risk scores across global populations](https://www.nature.com/articles/s41576-023-00637-2) (2024) — ancestry-related limits to polygenic score transferability.
+- EMBL-EBI, [Evaluating Polygenic Score Performance](https://www.ebi.ac.uk/training/online/courses/polygenic-scores-pgs-catalog/pgs-development-and-evaluation/evaluating-pgs-performance/) — population composition, ancestry and model-performance considerations.
+- ClinGen, [Gene-Disease Validity SOP Version 12](https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedures-version-12/) (2026) — updated gene–disease evidence curation framework.
+
+## Chapter 4 editorial checks
+
+- A 50% transmission probability is not automatically a 50% probability of clinical disease when penetrance is incomplete or age-dependent.
+- An unaffected sibling's 2/3 carrier probability applies only under the stated fully penetrant autosomal recessive carrier-parent model.
+- Do not claim that heterozygous females are always asymptomatic in X-linked disorders.
+- Do not assume that a negative parental blood test excludes germline mosaicism.
+- Distinguish mitochondrial DNA disorders from disorders caused by nuclear genes encoding mitochondrial proteins.
+- A VUS is not a positive molecular diagnosis; variant classification and patient-level diagnosis are distinct.
+- A negative test only addresses variant classes within that assay's validated technical and interpretive scope.
