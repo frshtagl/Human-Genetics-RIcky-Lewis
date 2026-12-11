@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Create a local searchable page-image package from textbook PDFs.
+"""Create a local textbook package for Human Genetics Reader.
 
-Requires: pip install pymupdf pillow
+Requires: pip install pymupdf
+Optional for original page images: pip install pillow
 
-The source PDFs are never copied to the output. Each page is rendered to a
-high-resolution WebP image; its embedded text layer is retained for search.
+The source PDFs are never copied to the output. By default, pages are rendered
+to high-resolution WebP images and their extracted text is retained. Use
+--text-only to create a lightweight text package without page-image rendering.
 """
 from __future__ import annotations
 
@@ -17,7 +19,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import fitz
-from PIL import Image
+
+try:
+    from PIL import Image
+except ImportError:  # Pillow is optional when --text-only is selected.
+    Image = None
 
 
 def sha256_file(path: Path) -> str:
@@ -55,6 +61,12 @@ def detect_figures(page: fitz.Page, source_id: str, source_page: int, printed_pa
 
 
 def render_page(page: fitz.Page, destination: Path, scale: float, quality: int):
+    if Image is None:
+        raise RuntimeError(
+            "Pillow is required for page images. Install it with "
+            "'python -m pip install pillow' or use --text-only."
+        )
+
     destination.parent.mkdir(parents=True, exist_ok=True)
     pixmap = page.get_pixmap(
         matrix=fitz.Matrix(scale, scale),
@@ -74,7 +86,15 @@ def main():
     parser.add_argument("--scale", type=float, default=4.0)
     parser.add_argument("--quality", type=int, default=90)
     parser.add_argument("--force", action="store_true")
+    parser.add_argument(
+        "--text-only",
+        action="store_true",
+        help="Keep extracted page text and search metadata, but do not render images.",
+    )
     args = parser.parse_args()
+
+    if not args.text_only and Image is None:
+        parser.error("Pillow is required for image mode. Install pillow or pass --text-only.")
 
     config_path = args.config.resolve()
     config = json.loads(config_path.read_text(encoding="utf-8"))
@@ -111,13 +131,17 @@ def main():
                 else:
                     break
 
-            image_rel = f"pages/{source_id}/page-{source_page:04d}.webp"
-            image_path = output / image_rel
-            if image_path.exists() and image_path.stat().st_size > 0 and not args.force:
-                with Image.open(image_path) as cached:
-                    width, height = cached.size
-            else:
-                width, height = render_page(page, image_path, args.scale, args.quality)
+            image_rel = None
+            width = None
+            height = None
+            if not args.text_only:
+                image_rel = f"pages/{source_id}/page-{source_page:04d}.webp"
+                image_path = output / image_rel
+                if image_path.exists() and image_path.stat().st_size > 0 and not args.force:
+                    with Image.open(image_path) as cached:
+                        width, height = cached.size
+                else:
+                    width, height = render_page(page, image_path, args.scale, args.quality)
 
             text = page.get_text("text") or ""
             page_id = f"{source_id}-p{source_page:04d}"
@@ -166,7 +190,11 @@ def main():
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "book": config.get("book", {}),
         "catalogue": config.get("catalogue", []),
-        "render": {"format": "webp", "scale": args.scale, "quality": args.quality},
+        "render": {
+            "format": "text-only" if args.text_only else "webp",
+            "scale": None if args.text_only else args.scale,
+            "quality": None if args.text_only else args.quality,
+        },
         "sources": source_summaries,
         "sections": all_sections,
         "figures": all_figures,
@@ -197,7 +225,8 @@ def main():
         "page_count": len(all_pages),
         "section_count": len(all_sections),
         "figure_count": len(all_figures),
-        "image_count": len(all_pages),
+        "image_count": sum(page["image"] is not None for page in all_pages),
+        "text_only": args.text_only,
         "catalogue_chapter_count": len(config.get("catalogue", [])),
         "catalogue_section_count": sum(len(chapter.get("sections", [])) for chapter in config.get("catalogue", [])),
     }

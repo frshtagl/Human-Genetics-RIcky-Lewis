@@ -36,3 +36,6 @@ jobs:
 
       - name: Run tests
         run: cargo test
+
+      - name: Validate PDF importer syntax
+        run: python -m py_compile tools/import_pdf.py

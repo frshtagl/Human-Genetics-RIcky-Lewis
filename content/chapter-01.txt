@@ -1,0 +1,112 @@
+HUMAN GENETICS READER
+CHAPTER 1 — THE INFORMATION IN A HUMAN GENOME
+HIGH-YIELD STUDY NOTES | ORIGINAL EXPLANATIONS
+
+CHAPTER SNAPSHOT
+Human genetics studies how DNA variation is inherited and how it contributes to human traits, health, disease, ancestry and identity. The central idea is that DNA stores biological information, but a person's phenotype is shaped by gene activity, development and the environment together. A genome is not a fixed prediction of a person's future: it is a source of biological information that must be interpreted in context.
+
+1. GENES, DNA AND GENOMES
+DNA (deoxyribonucleic acid) is a double-stranded molecule built from nucleotides. Each nucleotide contains deoxyribose sugar, phosphate and one nitrogenous base. The four DNA bases are adenine (A), thymine (T), cytosine (C) and guanine (G). Complementary base pairing is specific: A pairs with T, while C pairs with G. The order of bases stores information.
+
+A gene is a region of DNA that contributes to a functional product. Many genes provide instructions for proteins, while others produce functional RNA molecules. A gene is not the same thing as a trait: a trait may depend on several genes, regulation, development and environmental influences. Many genes contain coding regions (exons) and intervening regions (introns), together with regulatory sequences that influence when and where the gene is used.
+
+A chromosome is one long DNA molecule packaged with proteins, especially histones. Packaging allows DNA to fit inside the nucleus and helps regulate access to genetic information. Most human somatic cells contain 46 nuclear chromosomes arranged in 23 pairs: 22 pairs of autosomes and one pair of sex chromosomes. Mature sperm and egg cells are haploid and contain 23 nuclear chromosomes. Mitochondria also contain a small, separate genome.
+
+The genome is the complete set of DNA instructions in a cell or organism. The human nuclear genome contains roughly 3 billion base pairs in one haploid set. The exome is the collection of exons; it represents only a small fraction of the genome, roughly 1–2 percent. Whole-genome analysis examines coding and noncoding regions, whereas exome sequencing focuses on protein-coding exons. Neither approach automatically explains every trait or disease.
+
+2. FROM DNA TO A FUNCTIONAL PRODUCT
+DNA replication copies the genetic information before a cell divides. Each original DNA strand serves as a template for a new complementary strand. Accurate replication helps preserve genetic continuity, although errors can occasionally occur.
+
+Gene expression converts stored information into a functional product:
+• Transcription: RNA polymerase uses a DNA template to produce RNA. In protein-coding genes, the initial RNA is processed; introns are removed and exons are joined to form mature messenger RNA (mRNA).
+• Translation: ribosomes read mRNA in three-base units called codons. Transfer RNA (tRNA) brings amino acids, which are joined into a polypeptide.
+• Protein processing and targeting: the polypeptide folds and may be modified or transported to the location where it performs its function.
+
+The useful memory sequence is DNA → RNA → protein. This is a simplified model: not every gene makes a protein, and some RNA molecules perform functions directly. Gene regulation determines which genes are active, in which cells, at what time and at what level.
+
+3. VARIATION, GENOTYPE AND PHENOTYPE
+An allele is an alternative version of a DNA sequence at a particular gene or genomic location. People usually inherit one allele from each parent at an autosomal locus. The combination of alleles is part of the genotype. The phenotype is the observable or measurable characteristic produced through the interaction of genotype, gene regulation, development and environment.
+
+A DNA variant is a sequence difference. A variant may be benign, harmful, or of uncertain significance; the word variant does not itself mean disease. Mutation describes a change in DNA sequence and can also refer to the process that creates such a change. A mutation can alter a protein, change gene expression, have no detectable effect, or sometimes provide an advantage in a particular environment.
+
+Dominant and recessive describe relationships between alleles for a particular trait, not whether an allele is common, strong or better. A dominant disease-associated allele may affect a person when one copy is present. A recessive condition usually requires disease-causing variants in both copies of a gene. Real inheritance can be more complicated because of incomplete dominance, codominance, variable expressivity, reduced penetrance, new mutations and interactions among genes.
+
+Mendelian traits are strongly influenced by variation in one gene and may follow recognizable family patterns. Complex or multifactorial traits reflect contributions from multiple genes and environmental factors. Height, blood pressure and many common diseases are examples of traits that cannot be predicted accurately from one gene alone.
+
+4. LEVELS OF GENETIC ORGANIZATION
+Think from small to large:
+• Nucleotide: one DNA building block.
+• Gene: a functional DNA region.
+• Chromosome: a packaged DNA molecule containing many genes and other sequences.
+• Genome: the complete genetic information.
+• Genotype: the allele combination carried by an individual at relevant loci.
+• Phenotype: the resulting observable or measurable characteristics.
+A gene pool is different: it means all alleles present in a population, not the DNA of one individual. A pedigree is a family diagram used to track the inheritance of a trait. A karyotype is an arranged image of chromosomes used to examine chromosome number and large structural changes.
+
+5. APPLICATIONS OF HUMAN GENETICS
+Clinical genetics can help diagnose inherited conditions, estimate risk, guide screening and inform treatment. A genetic test may examine a single gene, a panel of genes, chromosomes, proteins or a much larger portion of the genome. A negative result does not always exclude a genetic condition: the relevant variant may be outside the regions tested, technically difficult to detect, or not yet understood.
+
+Pharmacogenetics studies how genetic differences influence responses to medicines. A variant can affect drug metabolism, transport, target binding or the risk of adverse effects. Precision medicine combines genetic information with clinical history, environment, lifestyle and other data; it does not mean that treatment is determined by DNA alone.
+
+DNA profiling compares selected DNA markers to assess identity or biological relationships. It is used in forensic investigations, missing-person identification and family relationship testing. A match is statistical evidence, not a complete story: sample quality, contamination, close relatives, population frequencies, laboratory methods and chain of custody all matter.
+
+Genetic engineering and genome editing change DNA for a defined purpose. Recombinant DNA methods can place a useful gene into a cell or organism. Genome editing tools can make targeted changes, but accuracy, unintended effects, delivery, consent and long-term consequences must be considered. A genetically modified organism has had its genetic material altered using biotechnology; this term does not by itself establish whether the change is safe or unsafe.
+
+6. GENOMICS, POPULATIONS AND ETHICS
+Genomics studies the full genome and how its parts interact. Comparing genomes can reveal shared ancestry, population history and biological relationships. Population genetics examines how allele frequencies vary and change across generations. Metagenomics sequences genetic material from a mixed sample, such as soil, water or a microbial community, rather than studying only one isolated organism.
+
+Human genetic diversity is continuous and complex. A person's ancestry cannot be reduced to a single label, and population averages should not be used to make unsupported assumptions about an individual. Reference databases have historically represented some populations better than others; underrepresentation can reduce the accuracy and fairness of genetic interpretation.
+
+Genetic information can reveal facts about relatives as well as the person tested. Important bioethical principles include informed consent, privacy, confidentiality, autonomy, justice, equitable access and the right not to know. Consumer DNA tests may provide useful ancestry or health clues, but their limitations, data-sharing policies, possible unexpected family findings and commercial uses should be understood before testing.
+
+HIGH-YIELD FACTS TO MEMORIZE
+• DNA bases: A pairs with T; C pairs with G.
+• RNA uses uracil (U) instead of thymine (T).
+• A nucleotide contains sugar, phosphate and a nitrogenous base.
+• Most human somatic cells have 46 chromosomes; mature gametes have 23.
+• The 22 autosome pairs are separate from the sex-chromosome pair.
+• A gene is a DNA region; an allele is a version of that region.
+• Genome means all genetic information; exome means all exons.
+• Transcription makes RNA; translation makes a polypeptide.
+• Genotype is genetic constitution; phenotype is the expressed characteristic.
+• A variant is not automatically pathogenic.
+• Complex traits reflect multiple genetic and environmental influences.
+• Pharmacogenetics concerns gene-related differences in drug response.
+• Metagenomics studies genetic material from mixed environmental or microbial samples.
+• Genetic privacy can affect biological relatives, not only the person tested.
+
+COMMON EXAM CONFUSIONS
+Gene versus allele: a gene is a functional DNA region; alleles are alternative versions.
+Genome versus exome: the genome includes coding and noncoding DNA; the exome is the collection of exons.
+Genotype versus phenotype: genotype refers to genetic constitution; phenotype refers to observable or measurable outcomes.
+Mutation versus disease: a DNA change does not always cause disease.
+Genetics versus genomics: genetics often focuses on inheritance and particular genes; genomics studies the genome and interactions among its parts.
+Dominant versus common: dominance describes expression in a particular inheritance context, not how frequent an allele is in a population.
+
+SELF-TEST — ANSWER BEFORE READING THE EXPLANATION
+1. What is the difference between a gene and an allele?
+Answer: A gene is a functional DNA region; an allele is one version of the DNA sequence at that locus.
+Why it matters: Inheritance patterns concern which alleles are passed on, not the transfer of an entire trait as a single object.
+
+2. Why do mature gametes contain 23 chromosomes?
+Answer: They are haploid products of meiosis. Fertilization combines two haploid sets and restores the diploid number.
+Why it matters: Without reduction during meiosis, chromosome number would double in each generation.
+
+3. Distinguish transcription from translation.
+Answer: Transcription produces RNA from a DNA template; translation uses mRNA codons to assemble an amino-acid chain.
+Why it matters: These are different stages of gene expression and occur in different cellular locations in eukaryotic cells.
+
+4. Does finding a DNA variant prove that it caused a disease?
+Answer: No. The variant may be benign, uncertain, or associated with risk rather than directly causal. Interpretation requires evidence and clinical context.
+Why it matters: Genetic association, biological mechanism and clinical diagnosis are not interchangeable.
+
+5. What is the difference between a genome and an exome?
+Answer: The genome includes all DNA; the exome is the collection of exons and represents only a small portion of the genome.
+Why it matters: Exome sequencing can miss relevant changes in noncoding regions.
+
+6. Give two ethical issues raised by consumer DNA testing.
+Answer: Privacy and data sharing; unexpected family relationships; informed consent; possible discrimination; unequal access; and the right not to know are all valid examples.
+Why it matters: Genetic information may have consequences beyond the individual who submits a sample.
+
+FURTHER READING
+NHGRI DNA Fact Sheet and Genetics Glossary; CDC Genetics Basics; MedlinePlus Genetics — DNA, inheritance and genetic testing. Full source list: docs/research-sources.md.

@@ -14,6 +14,24 @@ pub struct SearchHit {
 }
 
 #[derive(Debug, Clone)]
+pub struct StudyDocument {
+    pub id: String,
+    pub chapter_number: u32,
+    pub chapter_title: String,
+    pub section_title: String,
+    pub content: String,
+}
+
+#[derive(Debug, Clone)]
+pub struct StudySearchHit {
+    pub id: String,
+    pub chapter_number: u32,
+    pub chapter_title: String,
+    pub section_title: String,
+    pub excerpt: String,
+}
+
+#[derive(Debug, Clone)]
 pub struct Bookmark {
     pub page_id: String,
     pub note: Option<String>,
@@ -44,6 +62,15 @@ impl LocalStore {
                 source_id UNINDEXED,
                 source_page UNINDEXED,
                 printed_page UNINDEXED,
+                section_title,
+                content,
+                tokenize = 'unicode61 remove_diacritics 2'
+            );
+
+            CREATE VIRTUAL TABLE IF NOT EXISTS study_search USING fts5(
+                id UNINDEXED,
+                chapter_number UNINDEXED,
+                chapter_title,
                 section_title,
                 content,
                 tokenize = 'unicode61 remove_diacritics 2'
@@ -89,13 +116,44 @@ impl LocalStore {
                     .and_then(|id| section_titles.get(id).copied())
                     .unwrap_or("");
 
+                let searchable = if page.search_text.is_empty() {
+                    &page.text
+                } else {
+                    &page.search_text
+                };
+
                 insert.execute(params![
                     page.id,
                     page.source_id,
                     page.source_page,
                     page.printed_page,
                     section_title,
-                    page.search_text
+                    searchable
+                ])?;
+            }
+        }
+
+        transaction.commit()
+    }
+
+    pub fn rebuild_study_index(&mut self, documents: &[StudyDocument]) -> Result<()> {
+        let transaction = self.connection.transaction()?;
+        transaction.execute("DELETE FROM study_search", [])?;
+
+        {
+            let mut insert = transaction.prepare(
+                "INSERT INTO study_search
+                 (id, chapter_number, chapter_title, section_title, content)
+                 VALUES (?1, ?2, ?3, ?4, ?5)",
+            )?;
+
+            for document in documents {
+                insert.execute(params![
+                    document.id,
+                    document.chapter_number,
+                    document.chapter_title,
+                    document.section_title,
+                    document.content
                 ])?;
             }
         }
@@ -136,6 +194,37 @@ impl LocalStore {
         rows.collect()
     }
 
+    pub fn search_study(&self, query: &str, limit: usize) -> Result<Vec<StudySearchHit>> {
+        let Some(fts_query) = make_fts_query(query) else {
+            return Ok(Vec::new());
+        };
+
+        let mut statement = self.connection.prepare(
+            "SELECT
+                id,
+                CAST(chapter_number AS INTEGER),
+                chapter_title,
+                section_title,
+                snippet(study_search, 4, '[', ']', ' … ', 22)
+             FROM study_search
+             WHERE study_search MATCH ?1
+             ORDER BY bm25(study_search)
+             LIMIT ?2",
+        )?;
+
+        let rows = statement.query_map(params![fts_query, limit.max(1) as i64], |row| {
+            Ok(StudySearchHit {
+                id: row.get(0)?,
+                chapter_number: row.get(1)?,
+                chapter_title: row.get(2)?,
+                section_title: row.get(3)?,
+                excerpt: row.get(4)?,
+            })
+        })?;
+
+        rows.collect()
+    }
+
     pub fn save_reading_position(&self, source_id: &str, page_id: &str) -> Result<()> {
         self.connection.execute(
             "INSERT INTO reading_position (source_id, page_id, updated_at)
@@ -154,6 +243,19 @@ impl LocalStore {
                 "SELECT page_id FROM reading_position WHERE source_id = ?1",
                 [source_id],
                 |row| row.get(0),
+            )
+            .optional()
+    }
+
+    pub fn last_reading_position(&self) -> Result<Option<(String, String)>> {
+        self.connection
+            .query_row(
+                "SELECT source_id, page_id
+                 FROM reading_position
+                 ORDER BY updated_at DESC
+                 LIMIT 1",
+                [],
+                |row| Ok((row.get(0)?, row.get(1)?)),
             )
             .optional()
     }
@@ -209,12 +311,12 @@ fn now_unix() -> i64 {
     SystemTime::now()
         .duration_since(UNIX_EPOCH)
         .unwrap_or_default()
-        .as_secs() as i64
+        .as_micros() as i64
 }
 
 #[cfg(test)]
 mod tests {
-    use super::make_fts_query;
+    use super::{make_fts_query, LocalStore, StudyDocument};
 
     #[test]
     fn query_builder_handles_genetics_terms() {
@@ -227,9 +329,7 @@ mod tests {
 
     #[test]
     fn fts5_finds_a_page_and_keeps_its_location() {
-        use super::LocalStore;
-
-        let store = LocalStore::in_memory().expect("in-memory database");
+        let mut store = LocalStore::in_memory().expect("in-memory database");
         store
             .connection
             .execute(
@@ -246,5 +346,42 @@ mod tests {
         assert_eq!(hits[0].page_id, "chapter-01-p0005");
         assert_eq!(hits[0].source_page, 5);
         assert!(hits[0].excerpt.contains("[CFTR]"));
+    }
+
+    #[test]
+    fn study_notes_are_searchable() {
+        let mut store = LocalStore::in_memory().expect("in-memory database");
+        store
+            .rebuild_study_index(&[StudyDocument {
+                id: "study-ch01".into(),
+                chapter_number: 1,
+                chapter_title: "The Information in a Human Genome".into(),
+                section_title: "DNA and gene expression".into(),
+                content: "Transcription makes RNA and translation builds a protein.".into(),
+            }])
+            .expect("build study index");
+
+        let hits = store.search_study("transcription", 5).expect("study search");
+        assert_eq!(hits.len(), 1);
+        assert_eq!(hits[0].id, "study-ch01");
+        assert!(hits[0].excerpt.contains("[Transcription]"));
+    }
+
+    #[test]
+    fn latest_reading_position_can_be_resumed() {
+        let store = LocalStore::in_memory().expect("in-memory database");
+        store
+            .save_reading_position("chapter-01", "chapter-01-p0004")
+            .expect("save first page");
+        store
+            .save_reading_position("chapter-02", "chapter-02-p0008")
+            .expect("save second source");
+
+        let latest = store
+            .last_reading_position()
+            .expect("query latest position")
+            .expect("a reading position exists");
+        assert_eq!(latest.0, "chapter-02");
+        assert_eq!(latest.1, "chapter-02-p0008");
     }
 }

@@ -1,68 +1,440 @@
-import { Button, LineEdit, VerticalBox } from "std-widgets.slint";
+import { Button, LineEdit, ScrollView, VerticalBox, HorizontalBox } from "std-widgets.slint";
+
+export struct ChapterRow {
+    number: string,
+    title: string,
+    subtitle: string,
+    index: int,
+}
+
+export struct SearchRow {
+    title: string,
+    detail: string,
+    excerpt: string,
+    index: int,
+}
+
+export struct BookmarkRow {
+    title: string,
+    detail: string,
+    index: int,
+}
 
 export component AppWindow inherits Window {
     title: "Human Genetics Reader";
-    preferred-width: 420px;
-    preferred-height: 760px;
-    background: #faf9f6;
+    preferred-width: 980px;
+    preferred-height: 820px;
+    min-width: 360px;
+    min-height: 620px;
+    background: #f4f5f2;
+
+    in-out property<string> active-view: "home";
+    in-out property<string> app-status: "Offline study library ready";
+    in-out property<[ChapterRow]> chapters: [];
+    in-out property<string> study-title: "Choose a chapter";
+    in-out property<string> study-subtitle: "";
+    in-out property<string> study-body: "";
+    in-out property<[SearchRow]> search-results: [];
+    in-out property<[BookmarkRow]> bookmark-items: [];
+    in-out property<string> page-label: "Original textbook reader";
+    in-out property<string> page-text: "";
+    in-out property<image> page-image;
+    in-out property<bool> has-page-image: false;
+
+    callback navigate(string);
+    callback select-chapter(int);
+    callback search-request(string);
+    callback open-search-result(int);
+    callback bookmark-current();
+    callback open-bookmark(int);
+    callback previous-page();
+    callback next-page();
+    callback resume-reading();
 
     VerticalBox {
-        padding: 24px;
-        spacing: 16px;
-
-        Text {
-            text: "Human Genetics";
-            font-size: 28px;
-            font-weight: 700;
-            color: #20231f;
-        }
-
-        Text {
-            text: "Your personal textbook";
-            font-size: 14px;
-            color: #777b73;
-        }
-
-        LineEdit {
-            placeholder-text: "Search the textbook";
-        }
-
-        Text {
-            text: "CONTENTS";
-            font-size: 11px;
-            font-weight: 700;
-            color: #777b73;
-        }
-
-        Text {
-            text: "Your chapters will appear here after the textbook is imported.";
-            color: #555a52;
-            wrap: word-wrap;
-        }
+        padding: 16px;
+        spacing: 10px;
 
         Rectangle {
-            background: #e8e9e3;
-            border-radius: 8px;
-            height: 1px;
+            height: 58px;
+            background: #ffffff;
+            border-radius: 14px;
+            HorizontalBox {
+                padding: 10px;
+                spacing: 10px;
+                Text {
+                    text: "⌬";
+                    font-size: 25px;
+                    color: #60743b;
+                    vertical-alignment: center;
+                }
+                VerticalBox {
+                    spacing: 1px;
+                    Text {
+                        text: "Human Genetics Reader";
+                        color: #20251f;
+                        font-size: 18px;
+                        font-weight: 700;
+                    }
+                    Text {
+                        text: "PERSONAL OFFLINE STUDY LIBRARY";
+                        color: #777e72;
+                        font-size: 9px;
+                        font-weight: 700;
+                    }
+                }
+                Rectangle { }
+                Text {
+                    text: root.app-status;
+                    width: 110px;
+                    color: #687260;
+                    font-size: 9px;
+                    horizontal-alignment: right;
+                    vertical-alignment: center;
+                    wrap: word-wrap;
+                }
+            }
         }
 
-        Text {
-            text: "Reader foundation";
-            font-size: 16px;
-            font-weight: 600;
-            color: #20231f;
+        HorizontalBox {
+            height: 42px;
+            spacing: 6px;
+            Button { text: "Home"; clicked => { root.navigate("home"); } }
+            Button { text: "Study"; clicked => { root.navigate("study"); } }
+            Button { text: "Search"; clicked => { root.navigate("search"); } }
+            Button { text: "Saved"; clicked => { root.navigate("bookmarks"); } }
         }
 
-        Text {
-            text: "Offline reading • Search • Bookmarks • Reading progress";
-            font-size: 13px;
-            color: #777b73;
-            wrap: word-wrap;
+        if root.active-view == "home" : ScrollView {
+            VerticalBox {
+                spacing: 12px;
+
+                Rectangle {
+                    background: #e8eddf;
+                    border-radius: 16px;
+                    VerticalBox {
+                        padding: 18px;
+                        spacing: 8px;
+                        Text {
+                            text: "YOUR GENETICS STUDY DESK";
+                            color: #65774a;
+                            font-size: 10px;
+                            font-weight: 700;
+                        }
+                        Text {
+                            text: "Understand the human genome.";
+                            color: #20251f;
+                            font-size: 25px;
+                            font-weight: 700;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        Text {
+                            text: "A focused, searchable companion for learning DNA, cells, meiosis, development and aging. The high-yield study notes are built in and work offline.";
+                            color: #4e5748;
+                            font-size: 13px;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                    }
+                }
+
+                Text {
+                    text: "CHAPTER LIBRARY";
+                    color: #747b70;
+                    font-size: 10px;
+                    font-weight: 700;
+                }
+
+                for chapter in root.chapters : Rectangle {
+                    background: #ffffff;
+                    border-radius: 12px;
+                    HorizontalBox {
+                        padding: 12px;
+                        spacing: 10px;
+                        Rectangle {
+                            width: 38px;
+                            height: 38px;
+                            background: #eef1e8;
+                            border-radius: 10px;
+                            Text {
+                                text: chapter.number;
+                                color: #627442;
+                                font-size: 15px;
+                                font-weight: 700;
+                                horizontal-alignment: center;
+                                vertical-alignment: center;
+                            }
+                        }
+                        VerticalBox {
+                            spacing: 3px;
+                            Text {
+                                text: chapter.title;
+                                color: #252a23;
+                                font-size: 14px;
+                                font-weight: 700;
+                                wrap: word-wrap;
+                                width: 100%;
+                            }
+                            Text {
+                                text: chapter.subtitle;
+                                color: #737a6e;
+                                font-size: 11px;
+                                wrap: word-wrap;
+                                width: 100%;
+                            }
+                        }
+                        Button {
+                            text: "Study";
+                            clicked => { root.select-chapter(chapter.index); }
+                        }
+                    }
+                }
+
+                Rectangle {
+                    background: #ffffff;
+                    border-radius: 12px;
+                    VerticalBox {
+                        padding: 14px;
+                        spacing: 6px;
+                        Text {
+                            text: "ORIGINAL TEXTBOOK PAGES";
+                            color: #747b70;
+                            font-size: 10px;
+                            font-weight: 700;
+                        }
+                        Text {
+                            text: "The original-page reader is optional. Add your locally generated .local-book package to browse the source pages and search their extracted text. The study companion above does not require those files.";
+                            color: #4e5748;
+                            font-size: 12px;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        HorizontalBox {
+                            spacing: 8px;
+                            Button {
+                                text: "Open reader";
+                                clicked => { root.navigate("reader"); }
+                            }
+                            Button {
+                                text: "Resume last page";
+                                clicked => { root.resume-reading(); }
+                            }
+                        }
+                    }
+                }
+            }
         }
 
-        Button {
-            text: "Import textbook";
-            enabled: false;
+        if root.active-view == "study" : ScrollView {
+            VerticalBox {
+                spacing: 10px;
+                Text {
+                    text: "HIGH-YIELD CHAPTER GUIDE";
+                    color: #747b70;
+                    font-size: 10px;
+                    font-weight: 700;
+                }
+                Text {
+                    text: root.study-title;
+                    color: #20251f;
+                    font-size: 24px;
+                    font-weight: 700;
+                    wrap: word-wrap;
+                    width: 100%;
+                }
+                Text {
+                    text: root.study-subtitle;
+                    color: #697260;
+                    font-size: 12px;
+                    wrap: word-wrap;
+                    width: 100%;
+                }
+                HorizontalBox {
+                    spacing: 8px;
+                    Button { text: "Save chapter"; clicked => { root.bookmark-current(); } }
+                    Button { text: "All chapters"; clicked => { root.navigate("home"); } }
+                }
+                Rectangle {
+                    background: #ffffff;
+                    border-radius: 12px;
+                    VerticalBox {
+                        padding: 16px;
+                        Text {
+                            text: root.study-body;
+                            color: #2e342b;
+                            font-size: 13px;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+
+        if root.active-view == "search" : VerticalBox {
+            spacing: 10px;
+            Text {
+                text: "SEARCH THE STUDY LIBRARY";
+                color: #747b70;
+                font-size: 10px;
+                font-weight: 700;
+            }
+            Text {
+                text: "Find a concept";
+                color: #20251f;
+                font-size: 24px;
+                font-weight: 700;
+            }
+            LineEdit {
+                placeholder-text: "Try DNA, meiosis, apoptosis, stem cells…";
+                input-type: search;
+                edited(text) => { root.search-request(text); }
+                accepted(text) => { root.search-request(text); }
+            }
+            ScrollView {
+                VerticalBox {
+                    spacing: 8px;
+                    for result in root.search-results : Rectangle {
+                        background: #ffffff;
+                        border-radius: 10px;
+                        VerticalBox {
+                            padding: 10px;
+                            spacing: 5px;
+                            Button {
+                                text: result.title;
+                                clicked => { root.open-search-result(result.index); }
+                            }
+                            Text {
+                                text: result.detail;
+                                color: #697260;
+                                font-size: 10px;
+                                width: 100%;
+                                wrap: word-wrap;
+                            }
+                            Text {
+                                text: result.excerpt;
+                                color: #3f473a;
+                                font-size: 12px;
+                                wrap: word-wrap;
+                                width: 100%;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        if root.active-view == "bookmarks" : ScrollView {
+            VerticalBox {
+                spacing: 10px;
+                Text {
+                    text: "YOUR SAVED LOCATIONS";
+                    color: #747b70;
+                    font-size: 10px;
+                    font-weight: 700;
+                }
+                Text {
+                    text: "Bookmarks";
+                    color: #20251f;
+                    font-size: 24px;
+                    font-weight: 700;
+                }
+                for item in root.bookmark-items : Rectangle {
+                    background: #ffffff;
+                    border-radius: 10px;
+                    VerticalBox {
+                        padding: 10px;
+                        spacing: 4px;
+                        Button {
+                            text: item.title;
+                            clicked => { root.open-bookmark(item.index); }
+                        }
+                        Text {
+                            text: item.detail;
+                            color: #697260;
+                            font-size: 11px;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                    }
+                }
+                if root.bookmark-items.length == 0 : Text {
+                    text: "No bookmarks yet. Save a study chapter or an original textbook page to keep it here.";
+                    color: #697260;
+                    font-size: 13px;
+                    wrap: word-wrap;
+                    width: 100%;
+                }
+            }
+        }
+
+        if root.active-view == "reader" : ScrollView {
+            VerticalBox {
+                spacing: 10px;
+                Text {
+                    text: "ORIGINAL TEXTBOOK READER";
+                    color: #747b70;
+                    font-size: 10px;
+                    font-weight: 700;
+                }
+                Text {
+                    text: root.page-label;
+                    color: #20251f;
+                    font-size: 18px;
+                    font-weight: 700;
+                    wrap: word-wrap;
+                    width: 100%;
+                }
+                HorizontalBox {
+                    spacing: 8px;
+                    Button { text: "← Previous"; clicked => { root.previous-page(); } }
+                    Button { text: "Save page"; clicked => { root.bookmark-current(); } }
+                    Button { text: "Next →"; clicked => { root.next-page(); } }
+                }
+                if root.has-page-image : Rectangle {
+                    background: #ffffff;
+                    border-radius: 10px;
+                    VerticalBox {
+                        padding: 8px;
+                        Image {
+                            source: root.page-image;
+                            image-fit: contain;
+                            width: 100%;
+                            height: 520px;
+                            accessible-label: "Original textbook page";
+                        }
+                    }
+                }
+                if !root.has-page-image : Rectangle {
+                    background: #e8eddf;
+                    border-radius: 10px;
+                    VerticalBox {
+                        padding: 14px;
+                        Text {
+                            text: "No local page-image package is loaded. The study notes, search and bookmarks remain available without it.";
+                            color: #4e5748;
+                            font-size: 12px;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                    }
+                }
+                Rectangle {
+                    background: #ffffff;
+                    border-radius: 10px;
+                    VerticalBox {
+                        padding: 12px;
+                        Text {
+                            text: root.page-text;
+                            color: #30372d;
+                            font-size: 12px;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                    }
+                }
+            }
         }
     }
 }

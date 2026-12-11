@@ -1,75 +1,96 @@
 # Human Genetics Reader
 
-A small, offline-first Android textbook reader built with Rust and Slint.
+An offline-first human genetics study companion and optional original-page reader, built with Rust and Slint for desktop and Android.
 
-The goal is a calm reading experience: chapter catalogue, full-text search, faithful page reading, bookmarks, and reading-position memory.
+The project has two independent content layers:
 
-## MVP
+1. **Built-in high-yield study guide.** Original, expanded explanations for Chapters 1–3 are compiled into the application. They include core concepts, memory points, common exam confusions and self-test questions. This layer works without images, PDFs, an account or an internet connection.
+2. **Optional private textbook package.** Run the local importer on your own PDFs to add the original page images and extracted page text. This package remains on your device and is not committed to this public repository.
 
-- Browse front matter, chapters, and sections.
-- Search the extracted text across the whole book and jump to the original page.
-- Read original page images, preserving diagrams, tables, equations, and layout.
-- Bookmark pages.
-- Resume from the last page read.
-- Work offline.
+## What is included
 
-No accounts, cloud sync, AI tutor, quizzes, flashcards, analytics, or ads.
+- Chapter library for the first three supplied chapters.
+- Expanded text-first study notes, available offline.
+- SQLite FTS5 search across study notes and, when installed, imported textbook pages.
+- Search results that open the matching study chapter or original page.
+- Local bookmarks for study chapters and original pages.
+- Original page reader with previous/next navigation when a local package is present.
+- Text-only package generation when you do not want page images.
+- Rust + Slint native UI; no HTML runtime is used by the application.
 
-## Stack
+## Content and copyright
 
-- Rust + Slint for the app and Android UI.
-- SQLite FTS5 for offline full-text search and local reading state.
-- PyMuPDF + Pillow for the offline PDF-to-page-package import step. This is a developer-side preparation tool; the Android app itself is Rust.
+The public repository contains original explanatory study notes, app source code and research references. It does **not** contain the source textbook PDFs, copied textbook chapters, extracted page text or page images. Keep your private .local-book package on your own device.
 
-## Book import
+The built-in notes are a study companion, not a replacement for the original textbook or a clinical reference. Medical decisions should be based on qualified clinical advice.
 
-The importer creates a local package containing:
-- one high-resolution WebP image per original PDF page;
-- the original extracted text for each page;
-- a normalized search field for fast indexing;
-- section-to-page mappings and detected figure captions.
+## Desktop
 
-Install the import dependencies:
+Install Rust and the system dependencies required by Slint, then run:
 
-```sh
-python -m pip install pymupdf pillow
-```
-
-Copy the example config to a local file, set each PDF path, then run:
-
-```sh
-python tools/import_pdf.py --config book-config.local.json --output .local-book
-```
-
-The generated `.local-book/` directory is intentionally ignored by Git. Do not commit copyrighted textbook PDFs, extracted book text, or page images to this public repository.
-
-## Desktop preview
-
-```sh
+~~~~sh
 cargo run
-```
+~~~~
 
-## Android build
+The app opens in text-first mode if no original-page package is found. By default, it looks for .local-book/ in the current working directory. Set the HGR_BOOK_DIR environment variable to use another package location.
+
+## Import your own textbook pages
+
+Install the importer dependencies:
+
+~~~~sh
+python -m pip install pymupdf pillow
+~~~~
+
+Copy book-config.example.json to book-config.local.json, update the PDF paths, then run:
+
+~~~~sh
+python tools/import_pdf.py --config book-config.local.json --output .local-book
+~~~~
+
+This creates high-resolution WebP page images, extracted page text, search metadata and section/figure mappings.
+
+### Text-only import
+
+If you want a smaller package without rendered images:
+
+~~~~sh
+python -m pip install pymupdf
+python tools/import_pdf.py --config book-config.local.json --output .local-book --text-only
+~~~~
+
+The app still searches the extracted page text. The built-in high-yield study guide does not depend on this package at all.
+
+## Android
 
 Slint's Android backend requires Android SDK/NDK tooling and Android API 26 or newer.
 
-```sh
+~~~~sh
 rustup target add aarch64-linux-android
 cargo install cargo-apk2
 cargo apk2 build --target aarch64-linux-android --lib --release
-```
+~~~~
 
-Set `ANDROID_HOME`, `ANDROID_NDK_ROOT`, and (if needed) `JAVA_HOME`. See the [official Slint Android guide](https://docs.slint.dev/latest/docs/slint/guide/platforms/mobile/android/).
+Set ANDROID_HOME, ANDROID_NDK_ROOT and, if needed, JAVA_HOME. See the [official Slint Android guide](https://docs.slint.dev/latest/docs/slint/guide/platforms/mobile/android/).
+
+The built-in study guide is included in the app. The current Android build looks for an optional page package in its private data directory under book-package/. It does not yet include an in-app file picker for installing that package; without it, the app remains fully usable in text-first mode.
 
 ## Repository layout
 
-```text
+~~~~text
 .
+├── content/
+│   ├── chapter-01.txt
+│   ├── chapter-02.txt
+│   └── chapter-03.txt
 ├── docs/
 │   ├── architecture.md
-│   └── content-format.md
+│   ├── content-format.md
+│   ├── research-sources.md
+│   └── roadmap.md
 ├── src/
 │   ├── book.rs
+│   ├── content.rs
 │   ├── lib.rs
 │   ├── main.rs
 │   └── storage.rs
@@ -77,9 +98,20 @@ Set `ANDROID_HOME`, `ANDROID_NDK_ROOT`, and (if needed) `JAVA_HOME`. See the [of
 │   └── import_pdf.py
 ├── ui/
 │   └── app-window.slint
+├── build.rs
 └── Cargo.toml
-```
+~~~~
 
-## Privacy and copyright
+## Quality checks
 
-This repository is public. Keep the textbook source PDFs and generated page/text package on your own machine unless the repository is made private and you explicitly choose to store those files there.
+~~~~sh
+cargo fmt --check
+cargo check --all-targets
+cargo test
+~~~~
+
+GitHub Actions runs the Rust checks on pushes and pull requests.
+
+## Privacy
+
+No account, analytics, advertising or cloud sync is used. Search indexes, bookmarks, reading state and any imported textbook package remain local to the device.

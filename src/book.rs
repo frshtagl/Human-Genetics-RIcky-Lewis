@@ -63,10 +63,15 @@ pub struct BookPage {
     pub source_page: u32,
     pub printed_page: Option<String>,
     pub section_id: Option<String>,
-    pub image: String,
-    pub image_width: u32,
-    pub image_height: u32,
+    #[serde(default)]
+    pub image: Option<String>,
+    #[serde(default)]
+    pub image_width: Option<u32>,
+    #[serde(default)]
+    pub image_height: Option<u32>,
+    #[serde(default)]
     pub text: String,
+    #[serde(default)]
     pub search_text: String,
 }
 
@@ -84,12 +89,23 @@ impl BookManifest {
         self.sections.iter().find(|section| section.id == section_id)
     }
 
-    pub fn image_path(&self, package_dir: impl AsRef<Path>, page: &BookPage) -> PathBuf {
-        package_dir.as_ref().join(&page.image)
+    pub fn source(&self, source_id: &str) -> Option<&BookSource> {
+        self.sources.iter().find(|source| source.id == source_id)
     }
 
-    pub fn pages_for_source<'a>(&'a self, source_id: &'a str) -> impl Iterator<Item = &'a BookPage> {
-        self.pages.iter().filter(move |page| page.source_id == source_id)
+    pub fn image_path(&self, package_dir: impl AsRef<Path>, page: &BookPage) -> Option<PathBuf> {
+        page.image
+            .as_ref()
+            .map(|image| package_dir.as_ref().join(image))
+    }
+
+    pub fn pages_for_source<'a>(
+        &'a self,
+        source_id: &'a str,
+    ) -> impl Iterator<Item = &'a BookPage> {
+        self.pages
+            .iter()
+            .filter(move |page| page.source_id == source_id)
     }
 }
 

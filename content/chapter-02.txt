@@ -1,0 +1,149 @@
+HUMAN GENETICS READER
+CHAPTER 2 — CELLS
+HIGH-YIELD STUDY NOTES | ORIGINAL EXPLANATIONS
+
+CHAPTER SNAPSHOT
+Cells are the basic structural and functional units of the human body. Nearly all nucleated body cells contain essentially the same inherited genome, yet they look and behave differently because they express different sets of genes. Cell structure, organelles, membranes, cell division, programmed cell death, stem cells and the microbiome all help explain normal development and disease.
+
+1. CELLS, TISSUES AND GENETIC INFORMATION
+A cell is the smallest unit that can perform the essential processes of life. Human tissues are organized groups of cells and extracellular material that work together. The four broad tissue classes are:
+• Epithelial tissue: covers surfaces and lines organs; it protects, absorbs and secretes.
+• Connective tissue: supports, binds and protects; examples include bone, cartilage, blood and fat.
+• Muscle tissue: contracts to produce movement and force.
+• Nervous tissue: receives and transmits information through neurons, supported by glial cells.
+
+Most nucleated somatic cells are diploid: they contain two sets of nuclear chromosomes, one inherited from each parent. In humans this is usually 46 chromosomes. Mature sperm and egg cells are haploid and contain 23. Germline precursor cells are not all haploid; the cells that enter meiosis begin with a diploid chromosome complement. This distinction prevents the common error of calling every cell in the reproductive lineage haploid.
+
+Cell differentiation occurs when cells activate different gene-expression programs. A neuron and a liver cell can contain essentially the same inherited DNA but use different subsets of genes, producing different proteins and structures. Differentiation is therefore not usually caused by each cell receiving a completely different genome. Exceptions and special cases exist, including mature red blood cells, which lack a nucleus, and certain immune cells that rearrange DNA during development.
+
+2. PROKARYOTIC AND EUKARYOTIC CELLS
+Prokaryotic cells, such as bacteria and archaea, lack a membrane-bound nucleus. Their DNA occupies a region called the nucleoid, and they do not have the same membrane-bound organelles found in eukaryotes. Eukaryotic cells have a nucleus and specialized organelles. Human cells are eukaryotic.
+
+All cells use DNA or RNA-based information systems, ribosomes for protein synthesis, a plasma membrane and chemical reactions that capture and use energy. Ribosomes occur in both prokaryotes and eukaryotes; a nucleus is not required for protein synthesis.
+
+3. THE FOUR MAJOR CLASSES OF BIOLOGICAL MACROMOLECULES
+• Carbohydrates provide energy, energy storage and structural components.
+• Lipids form biological membranes, store energy and participate in signaling.
+• Proteins perform structural, transport, catalytic, regulatory and signaling functions.
+• Nucleic acids (DNA and RNA) store, transmit or help use genetic information.
+Water is the major chemical component of cells and is essential as a solvent and reaction medium. Enzymes, most of which are proteins, speed biochemical reactions by lowering activation energy; they do not change the overall energy balance of a reaction.
+
+4. ORGANELLES — STRUCTURE AND FUNCTION
+Nucleus: houses most cellular DNA and regulates access to genetic information. Nuclear pores control movement of selected molecules between nucleus and cytoplasm.
+Nucleolus: produces ribosomal RNA and helps assemble ribosomal subunits.
+Ribosomes: translate mRNA into proteins. Free ribosomes usually make proteins used in the cytosol or certain organelles; ribosomes attached to rough ER commonly make proteins destined for secretion, membranes or the endomembrane system.
+Rough endoplasmic reticulum (rough ER): has ribosomes on its surface; supports synthesis, folding and early modification of many secreted and membrane proteins.
+Smooth endoplasmic reticulum (smooth ER): participates in lipid synthesis, detoxification and calcium storage, depending on cell type.
+Golgi apparatus: modifies, sorts and packages proteins and lipids into vesicles for delivery to their destinations.
+Vesicles: membrane-bound carriers that move materials within the cell or to and from the plasma membrane.
+Endosomes: receive and sort material taken into the cell by endocytosis; some cargo is delivered to lysosomes.
+Lysosomes: contain digestive enzymes that break down cellular material, worn-out components and material taken up from outside the cell.
+Peroxisomes: contain enzymes involved in oxidation reactions, fatty-acid metabolism and detoxification of certain compounds.
+Mitochondria: generate much of the cell's ATP through aerobic metabolism and contain their own small DNA genome.
+Cytoskeleton: a dynamic network that maintains cell shape, supports movement and helps organize intracellular transport and cell division.
+
+A useful protein-secretion pathway is: ribosome on rough ER → rough ER → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane or destination. The exact route depends on the protein's destination.
+
+5. THE PLASMA MEMBRANE AND CELL COMMUNICATION
+The plasma membrane is a selectively permeable phospholipid bilayer containing proteins, cholesterol and carbohydrate-bearing molecules. The hydrophilic heads of phospholipids face watery environments; the hydrophobic tails face inward. Membrane proteins function as channels, carriers, pumps, receptors, enzymes and adhesion molecules.
+
+Simple diffusion moves substances down a concentration gradient without direct energy input. Facilitated diffusion uses a channel or carrier but still moves down a gradient. Active transport moves substances against a gradient and requires energy, directly or indirectly. Receptors detect signals such as hormones or growth factors and initiate signal-transduction pathways inside the cell. Cell adhesion proteins help cells attach to one another and to extracellular material.
+
+The cytoskeleton has three major filament systems:
+• Microfilaments, made mainly of actin, help with cell shape, contraction and movement.
+• Microtubules, made of tubulin, support intracellular transport, cilia and flagella, and the mitotic spindle.
+• Intermediate filaments, made from different proteins in different tissues, provide mechanical strength.
+
+6. THE CELL CYCLE, MITOSIS AND CYTOKINESIS
+The cell cycle describes growth, DNA replication and cell division. Interphase includes:
+• G1: the cell grows, performs normal functions and prepares for DNA replication.
+• S: DNA is replicated; each chromosome becomes two sister chromatids joined at the centromere.
+• G2: the cell continues growing and checks preparation for division.
+M phase includes mitosis, which separates duplicated chromosomes, and cytokinesis, which divides the cytoplasm. Some cells enter G0, a non-dividing state that may be temporary or long-term.
+
+Mitosis is commonly described in four stages:
+1. Prophase: chromosomes condense; the mitotic spindle begins to form.
+2. Metaphase: chromosomes align near the cell equator.
+3. Anaphase: sister chromatids separate and move toward opposite poles.
+4. Telophase: new nuclear envelopes form and chromosomes begin to decondense.
+Cytokinesis divides the cytoplasm and produces two daughter cells. In typical mitosis, the daughter cells receive matching chromosome sets.
+
+Cell-cycle checkpoints help prevent division when DNA is damaged or conditions are unsuitable. Cyclins and cyclin-dependent kinases (CDKs) regulate progression. Growth signals, nutrient availability, cell contact, DNA damage and chromosome attachment all influence whether a cell proceeds. Telomeres are protective chromosome ends; their shortening is associated with limits on repeated division in many somatic cells, although telomere biology differs among cell types.
+
+7. APOPTOSIS, NECROSIS AND AUTOPHAGY
+Apoptosis is regulated, programmed cell death. Internal or external signals activate pathways that commonly involve caspase enzymes. The cell is dismantled in an organized way and its fragments are cleared, usually with limited inflammation. Apoptosis is important in development, tissue maintenance and removal of damaged cells.
+
+Necrosis is a form of cell death associated with severe injury and loss of membrane integrity; it commonly provokes inflammation. Do not use apoptosis and necrosis as synonyms.
+
+Autophagy is a cellular recycling process. The cell encloses damaged components or other material and delivers them for degradation, often through lysosomes. Autophagy helps maintain cell quality and respond to stress; it is not identical to apoptosis.
+
+Cancer can develop when the balance between cell proliferation, DNA repair and cell death becomes disrupted. Uncontrolled cell-cycle progression, failed checkpoints, resistance to apoptosis and accumulated genetic changes can all contribute.
+
+8. STEM CELLS AND CELL POTENCY
+A stem cell is defined by two central properties: self-renewal (the ability to produce more stem cells) and the capacity to generate differentiated descendants. A progenitor cell is usually more developmentally restricted and has a more limited capacity for self-renewal.
+
+Potency describes the range of cell types a cell can produce:
+• Totipotent cells can generate embryonic and extraembryonic tissues needed for a complete organism.
+• Pluripotent cells can generate nearly all body cell types, but not a complete organism on their own.
+• Multipotent cells can generate several related cell types within a tissue or lineage.
+• Unipotent cells generate one main differentiated cell type while retaining some self-renewal capacity.
+
+Major stem-cell sources include embryonic stem cells derived from early embryos, adult or tissue stem cells found in particular tissues, and induced pluripotent stem (iPS) cells made by reprogramming mature cells. These sources differ in potency, practical use, ethical questions and biological risks. A stem cell does not simply turn into any cell type under all conditions; its potential depends on its developmental state and the signals it receives.
+
+9. THE HUMAN MICROBIOME
+The human body supports communities of microorganisms, including bacteria, archaea, fungi and viruses. The term microbiota usually refers to the organisms themselves; microbiome is often used for the microbial community together with its genes and functional context. Different body sites support different communities because their conditions differ.
+
+Microbes can help digest nutrients, produce useful metabolites, interact with the immune system and resist colonization by pathogens. Microbiome composition is influenced by birth, age, diet, geography, environment, illness, medication and antibiotic exposure. Antibiotics can disrupt microbial communities as well as target pathogens. Probiotics are live microorganisms that may provide a health benefit in specific contexts; effects depend on the strain and the evidence for the intended use. Microbiome research often identifies associations, but association alone does not prove that a microbial change caused a disease.
+
+HIGH-YIELD FACTS TO MEMORIZE
+• The four major tissue classes are epithelial, connective, muscle and nervous.
+• Most nucleated somatic cells are diploid (46 chromosomes); mature gametes are haploid (23).
+• Prokaryotes lack a membrane-bound nucleus; eukaryotes have one.
+• Ribosomes occur in both prokaryotic and eukaryotic cells.
+• Rough ER is associated with many proteins destined for secretion or membranes.
+• Smooth ER is important in lipid synthesis, detoxification and calcium storage.
+• Golgi modifies, sorts and packages cellular products.
+• Lysosomes digest; peroxisomes carry out oxidation reactions; mitochondria generate much ATP.
+• The plasma membrane is a selectively permeable phospholipid bilayer.
+• S phase is when DNA is replicated.
+• Mitosis separates sister chromatids; cytokinesis divides the cytoplasm.
+• Apoptosis is regulated cell death; autophagy is cellular recycling.
+• Stem cells self-renew and produce differentiated descendants.
+• Totipotent > pluripotent > multipotent > unipotent in developmental potential.
+• Microbiome composition is influenced by both biology and environment.
+
+COMMON EXAM CONFUSIONS
+Mitosis versus cytokinesis: mitosis separates chromosomes; cytokinesis divides the cytoplasm.
+Apoptosis versus autophagy: apoptosis removes a cell; autophagy recycles cellular components.
+Rough ER versus smooth ER: rough ER has ribosomes and is central to many protein pathways; smooth ER lacks ribosomes and supports lipid synthesis and other functions.
+Stem cell versus progenitor: stem cells self-renew more extensively; progenitors are usually more restricted.
+Totipotent versus pluripotent: totipotent cells can contribute to all tissues needed for a complete organism; pluripotent cells can make nearly all body cell types but not a complete organism alone.
+Microbiota versus microbiome: microbiota refers to organisms; microbiome often includes their genetic and functional context.
+
+SELF-TEST — ANSWER BEFORE READING THE EXPLANATION
+1. Why can a neuron and a liver cell have the same genome but different functions?
+Answer: They express different subsets of genes and therefore produce different proteins and cellular structures.
+Why it matters: Cell differentiation is largely a matter of regulated gene expression.
+
+2. In which phase is DNA replicated?
+Answer: S phase of interphase.
+Why it matters: Replication occurs before mitosis so each daughter cell can receive a complete genome.
+
+3. Which organelle modifies, sorts and packages many proteins?
+Answer: The Golgi apparatus.
+Why it matters: Protein synthesis, processing and delivery are separate but connected stages.
+
+4. How does apoptosis differ from necrosis?
+Answer: Apoptosis is regulated cell death with organized dismantling and usually limited inflammation; necrosis is associated with injury and commonly causes inflammation.
+Why it matters: The two processes have different biological triggers and consequences.
+
+5. Which stem-cell category has the broadest developmental potential?
+Answer: Totipotent.
+Why it matters: Potency categories describe developmental range, not simply how quickly a cell divides.
+
+6. Does an association between a microbiome pattern and a disease prove causation?
+Answer: No. The pattern may contribute to disease, result from disease, or be associated through another factor.
+Why it matters: Correlation must be tested with appropriate experimental and clinical evidence.
+
+FURTHER READING
+NCBI Bookshelf — Cell Biology; NCBI Bookshelf — Cell Membranes; NHGRI Genetics Glossary; MedlinePlus Genetics. Full source list: docs/research-sources.md.

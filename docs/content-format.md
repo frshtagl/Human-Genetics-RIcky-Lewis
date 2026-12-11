@@ -1,8 +1,12 @@
 # Local book package format
 
-The importer writes a package with this layout:
+The optional package is generated on the user's device by tools/import_pdf.py. It is not committed to the public repository.
 
-```text
+## Package layout
+
+Image mode:
+
+~~~~text
 .local-book/
 ├── manifest.json
 ├── search-index.json
@@ -14,33 +18,35 @@ The importer writes a package with this layout:
     └── chapter-01/
         ├── page-0001.webp
         └── ...
-```
+~~~~
+
+Text-only mode writes the same metadata files but does not create or reference page images.
 
 ## Page record
 
-Each page has:
+Each page stores:
 - a stable page ID;
 - source ID and source PDF page number;
 - original printed page label, when known;
 - section ID for direct navigation;
-- a high-resolution page image;
-- the extracted text as-is;
+- optional image path and dimensions;
+- extracted page text;
 - normalized search text.
 
-The page image is the faithful reading surface. The text layer powers search and navigation; it is not used to reconstruct or reflow the printed page.
+The image path and dimensions are optional. The original page image is used when present; otherwise the app can display extracted text.
 
-## Navigation
+## Search and navigation
 
-Sections store their starting PDF page. The app resolves a section tap to the corresponding page record. Search hits also return the source ID and page number, so a result opens the exact original page.
+The app builds a local SQLite FTS5 index from the page records. A search result retains its source ID and page ID so it can open the exact original page. The built-in study companion has its own FTS5 index and does not depend on the page package.
 
 ## Figures
 
-Figure captions detected as standalone PDF text blocks are stored with the source page. The full figure remains in the original page image, avoiding lossy image cropping or caption separation.
+Figure captions detected as standalone PDF text blocks are stored with the source page. The complete figure remains in the original page image. Figure extraction is best-effort because some PDF captions are split across text blocks or embedded as images.
 
 ## Incremental chapter workflow
 
-Add a new source entry to the local JSON config for each uploaded chapter, then rerun the importer. Existing page images are reused unless `--force` is supplied. The manifest and search index are regenerated from all configured sources.
+Add each supplied PDF to the local JSON config and rerun the importer. Existing page images are reused unless the force option is supplied. The manifest and search index are regenerated from all configured sources.
 
-## Whole-book catalogue
+## Text-only mode
 
-The manifest can also carry the book's complete contents-page catalogue, even when only some chapters have been imported. Each catalogue chapter stores its part, title, printed starting page, and section titles/page numbers. The UI can show the full table of contents while distinguishing imported chapters from chapters still awaiting their PDF.
+Use the text-only option to retain extracted page text, section metadata and search capability without rendering images. The built-in high-yield chapter notes are separate and are always available, even when no local package is installed.

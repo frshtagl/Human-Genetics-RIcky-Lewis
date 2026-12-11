@@ -1,13 +1,16 @@
 /target
 /.slint-build
+/.hgr-data/
 .idea/
 .vscode/
 .DS_Store
 *.apk
 *.aab
 *.pdf
+*.sqlite3
 .local-book/
 book-data/
 incoming/
+book-config.local.json
 __pycache__/
 *.pyc

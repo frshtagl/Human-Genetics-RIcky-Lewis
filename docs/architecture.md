@@ -1,34 +1,40 @@
 # Architecture
 
-## Principles
+## Product direction
 
-1. Offline-first: the textbook and reader state stay on the device.
-2. Preserve the printed source: keep every page, illustration, table, caption, equation, and printed page number.
-3. Keep the interface quiet: contents, search, reader, and bookmarks.
-4. Keep source-PDF preparation separate from the Android reader.
+The reader has two separate content layers:
+
+- **Built-in study companion:** original, concise and expanded high-yield notes are compiled into the Rust application. It is searchable and works offline without the source book files.
+- **Optional original-page package:** the user's own PDFs are processed locally into page images, extracted text and navigation metadata. This package is not stored in the public repository.
+
+This separation keeps the public project lightweight and avoids uploading copyrighted source material.
 
 ## Components
 
-- **UI (Slint):** chapter/section catalogue, search results, page reader, bookmarks.
-- **Core (Rust):** manifest loading, page navigation, search, bookmarks, and reading progress.
-- **Storage (SQLite FTS5):** page text index, bookmarks, and last reading position.
-- **Local book package:** high-resolution page images plus the extracted page text and section/figure metadata.
-- **Import tool (Python, developer-side only):** PyMuPDF and Pillow convert each supplied PDF into the local package. The Android application remains Rust.
+- **UI (Slint):** overview, chapter study view, search, bookmarks and optional original-page reader.
+- **Core (Rust):** embedded study content, manifest loading, chapter/page navigation and callback wiring.
+- **Search (SQLite FTS5):** separate full-text indexes for study notes and imported page text.
+- **Local state (SQLite):** bookmarks and last reading position.
+- **Local book package:** optional page images, extracted page text, sections, figures and source metadata.
+- **Importer (Python):** PyMuPDF extracts page text and optionally renders WebP page images. It is a developer-side preparation tool; the Android application remains Rust.
 
-## Reading and search strategy
+## Search flow
 
-The original page image is the canonical reading surface. This avoids losing two-column order, scientific notation, diagrams, tables, captions, and page layout during text reflow.
+Search queries are normalized into FTS5 prefix terms. Study-note hits and imported-page hits are combined in the results list. Each result retains its target type:
 
-Each page also stores its extracted text. SQLite FTS5 indexes that text and returns the source ID and page number, so a search result opens the exact original page. Section entries point to their first source page. Figure captions are indexed with their source page; the complete figure remains in the page image.
+- a study-note hit opens its chapter;
+- a page hit opens the corresponding original source page.
 
-The importer retains both:
-- `text`: extracted page text, without rewriting;
-- `search_text`: normalized text used only for search (line-break hyphenation and whitespace are normalized).
+The study guide is indexed on app startup. If a local manifest exists, its page text is indexed as well.
 
-## Android
+## Page rendering
 
-Slint's Android activity backend is used through a Rust `cdylib` and `cargo-apk2`. The minimum supported Android API level is 26.
+When an imported page has an image path and the image exists, Slint displays the original page image. If the package is text-only, or a page image is absent, the extracted page text remains available. This makes image rendering optional rather than a dependency of the app.
 
-## Privacy
+## Android storage
 
-The GitHub repository is public. Do not commit source textbook PDFs, page images, or extracted book text to it. Generated content is stored in the ignored local `.local-book/` directory. If the user later wants the book package stored in GitHub, the repository must first be made private with their approval.
+The Android build uses Slint's Android activity backend. Built-in study notes are compiled into the application. An optional local page package is searched for in the application's private data directory at book-package/. The current UI does not yet include a document-picker import flow.
+
+## Privacy and copyright
+
+The public repository must not contain source textbook PDFs, extracted textbook page text or page images. Those files remain in the ignored local .local-book/ directory or another private location selected through HGR_BOOK_DIR.
