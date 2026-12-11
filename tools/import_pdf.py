@@ -165,6 +165,7 @@ def main():
         "schema_version": 1,
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "book": config.get("book", {}),
+        "catalogue": config.get("catalogue", []),
         "render": {"format": "webp", "scale": args.scale, "quality": args.quality},
         "sources": source_summaries,
         "sections": all_sections,
