@@ -67,9 +67,10 @@ pub fn search_documents(chapters: &[StudyChapter]) -> Vec<StudyDocument> {
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct ContentBlock {
     /// 0 paragraph, 2 major heading, 3 section heading, 4 subsection heading,
-    /// 5 bullet, 6 numbered or lettered list item.
+    /// 5 bullet, 6 numbered or lettered list item, 7 table header, 8 table row.
     pub kind: i32,
     pub text: String,
+    pub detail: String,
 }
 
 fn numbered_heading_depth(line: &str) -> Option<usize> {
@@ -122,129 +123,113 @@ fn is_all_caps_heading(line: &str) -> bool {
         && !line.starts_with("B =")
 }
 
-pub fn format_study_body(body: &str) -> Vec<ContentBlock> {
-    let chapter_number = body
-        .lines()
-        .find_map(|line| line.strip_prefix("CHAPTER "))
-        .and_then(|line| line.split_whitespace().next())
-        .and_then(|number| number.parse::<u32>().ok())
-        .unwrap_or(0);
+fn table_row_cells(line: &str) -> Option<Vec<String>> {
+    if !line.starts_with('|') || !line.ends_with('|') { return None; }
+    let cells: Vec<String> = line.trim_matches('|').split('|').map(|cell| cell.trim().to_string()).collect();
+    (cells.len() >= 2).then_some(cells)
+}
 
-    let mut blocks: Vec<ContentBlock> = Vec::new();
+fn is_table_separator(line: &str) -> bool {
+    table_row_cells(line).is_some_and(|cells| cells.iter().all(|cell| {
+        cell.contains('-') && cell.chars().all(|ch| matches!(ch, '-' | ':' | ' ' | '\t'))
+    }))
+}
+
+pub fn format_study_body(body: &str) -> Vec<ContentBlock> {
+    let chapter_number = body.lines().find_map(|line| line.strip_prefix("CHAPTER "))
+        .and_then(|line| line.split_whitespace().next())
+        .and_then(|number| number.parse::<u32>().ok()).unwrap_or(0);
+    let mut blocks = Vec::new();
     let mut paragraph = String::new();
     let mut paragraph_break = false;
     let mut last_list_kind: Option<i32> = None;
+    let mut table_active = false;
 
     for raw_line in body.lines() {
         let line = raw_line.trim();
         if line.is_empty() {
+            if !paragraph.is_empty() { paragraph_break = true; }
+            table_active = false;
+            last_list_kind = None;
+            continue;
+        }
+        if is_table_separator(line) {
             if !paragraph.is_empty() {
-                paragraph_break = true;
+                blocks.push(ContentBlock { kind: 0, text: std::mem::take(&mut paragraph), detail: String::new() });
             }
+            paragraph_break = false;
+            table_active = true;
+            last_list_kind = None;
             continue;
         }
-
-        let is_chapter_title = line
-            .strip_prefix("CHAPTER ")
-            .and_then(|remainder| remainder.chars().next())
-            .is_some_and(|first| first.is_ascii_digit())
-            && line.contains('—');
+        if let Some(cells) = table_row_cells(line) {
+            if !paragraph.is_empty() {
+                blocks.push(ContentBlock { kind: 0, text: std::mem::take(&mut paragraph), detail: String::new() });
+            }
+            let mut cells = cells.into_iter();
+            let text = cells.next().unwrap_or_default();
+            let detail = cells.collect::<Vec<_>>().join(" · ");
+            blocks.push(ContentBlock { kind: if table_active { 8 } else { 7 }, text, detail });
+            paragraph_break = false;
+            table_active = true;
+            last_list_kind = None;
+            continue;
+        }
+        table_active = false;
+        let is_chapter_title = line.strip_prefix("CHAPTER ").and_then(|rest| rest.chars().next())
+            .is_some_and(|first| first.is_ascii_digit()) && line.contains('—');
         let is_metadata = line.to_uppercase().contains("ORIGINAL EXPLANATIONS") && line.contains('|');
+        if line == "HUMAN GENETICS READER" || is_chapter_title
+            || line.contains("HIGH-YIELD STUDY NOTES") || is_metadata { continue; }
 
-        if line == "HUMAN GENETICS READER"
-            || is_chapter_title
-            || line.contains("HIGH-YIELD STUDY NOTES")
-            || is_metadata
-        {
-            continue;
-        }
-
-        let kind = if line.starts_with("PART ") || is_major_heading(line) {
-            2
-        } else if let Some(depth) = numbered_heading_depth(line) {
-            if depth == 2 || (chapter_number == 1 && depth == 3) {
-                3
-            } else {
-                4
-            }
-        } else if line.starts_with("REVIEW ") || line.starts_with("PROBLEM ") {
-            3
-        } else if is_all_caps_heading(line) {
-            4
-        } else if line.starts_with('•') || line.starts_with("- ") || line.starts_with("– ") {
-            5
-        } else if line
-            .split_once(". ")
-            .is_some_and(|(prefix, _)| {
-                !prefix.is_empty() && prefix.chars().all(|character| character.is_ascii_digit())
-            })
-            || line
-                .split_once(". ")
-                .is_some_and(|(prefix, _)| {
-                    prefix.len() == 1 && prefix.chars().all(|character| character.is_ascii_uppercase())
-                })
-        {
-            6
-        } else {
-            0
-        };
+        let kind = if line.starts_with("PART ") || is_major_heading(line) { 2 }
+        else if let Some(depth) = numbered_heading_depth(line) {
+            if depth == 2 || (chapter_number == 1 && depth == 3) { 3 } else { 4 }
+        } else if line.starts_with("REVIEW ") || line.starts_with("PROBLEM ") { 3 }
+        else if is_all_caps_heading(line) { 4 }
+        else if line.starts_with('•') || line.starts_with("- ") || line.starts_with("– ") { 5 }
+        else if line.split_once(". ").is_some_and(|(prefix, _)| !prefix.is_empty()
+            && prefix.chars().all(|ch| ch.is_ascii_digit()))
+            || line.split_once(". ").is_some_and(|(prefix, _)| prefix.len() == 1
+                && prefix.chars().all(|ch| ch.is_ascii_uppercase())) { 6 }
+        else { 0 };
 
         let text = if kind == 5 {
-            line.trim_start_matches(|character| matches!(character, '•' | '-' | '–'))
-                .trim()
-                .to_string()
-        } else {
-            line.to_string()
-        };
+            line.trim_start_matches(|ch| matches!(ch, '•' | '-' | '–')).trim().to_string()
+        } else { line.to_string() };
 
         if kind == 0 {
             last_list_kind = None;
             if !paragraph.is_empty() {
-                if paragraph_break {
-                    paragraph.push_str("\n\n");
-                } else {
-                    paragraph.push(' ');
-                }
+                if paragraph_break { paragraph.push_str("\n\n"); } else { paragraph.push(' '); }
             }
             paragraph.push_str(&text);
             paragraph_break = false;
             continue;
         }
-
         if !paragraph.is_empty() {
-            blocks.push(ContentBlock {
-                kind: 0,
-                text: std::mem::take(&mut paragraph),
-            });
+            blocks.push(ContentBlock { kind: 0, text: std::mem::take(&mut paragraph), detail: String::new() });
         }
         paragraph_break = false;
-
         if kind == 5 || kind == 6 {
             if last_list_kind == Some(kind) {
                 if let Some(previous) = blocks.last_mut() {
                     previous.text.push('\n');
-                    if kind == 5 {
-                        previous.text.push_str("• ");
-                    }
+                    if kind == 5 { previous.text.push_str("• "); }
                     previous.text.push_str(&text);
                 }
             } else {
-                blocks.push(ContentBlock { kind, text });
+                blocks.push(ContentBlock { kind, text, detail: String::new() });
                 last_list_kind = Some(kind);
             }
         } else {
-            blocks.push(ContentBlock { kind, text });
+            blocks.push(ContentBlock { kind, text, detail: String::new() });
             last_list_kind = None;
         }
     }
-
     if !paragraph.is_empty() {
-        blocks.push(ContentBlock {
-            kind: 0,
-            text: paragraph,
-        });
+        blocks.push(ContentBlock { kind: 0, text: paragraph, detail: String::new() });
     }
-
     blocks
 }
 
@@ -312,6 +297,19 @@ mod tests {
     }
 
     use super::chapters;
+
+    #[test]
+    fn formatter_parses_two_column_tables_into_native_rows() {
+        let blocks = super::format_study_body(
+            "CHAPTER 2 — CELLS\n| Category | Developmental range |\n| --- | --- |\n| Totipotent | Embryonic and extraembryonic lineages |\n",
+        );
+        let rows: Vec<_> = blocks.iter().filter(|block| block.kind == 7 || block.kind == 8).collect();
+        assert_eq!(rows.len(), 2);
+        assert_eq!(rows[0].kind, 7);
+        assert_eq!(rows[0].detail, "Developmental range");
+        assert_eq!(rows[1].kind, 8);
+        assert_eq!(rows[1].detail, "Embryonic and extraembryonic lineages");
+    }
 
     #[test]
     fn supplied_study_chapters_are_embedded_in_book_order() {

@@ -124,6 +124,7 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
             .map(|block| StudyBlock {
                 kind: block.kind,
                 text: block.text.into(),
+                detail: block.detail.into(),
             })
             .collect();
         ui.set_study_blocks(model(blocks));
