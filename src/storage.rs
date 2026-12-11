@@ -1,4 +1,4 @@
-use crate::book::{BookManifest, BookPage};
+use crate::book::BookManifest;
 use rusqlite::{params, Connection, OptionalExtension, Result};
 use std::path::Path;
 use std::time::{SystemTime, UNIX_EPOCH};
