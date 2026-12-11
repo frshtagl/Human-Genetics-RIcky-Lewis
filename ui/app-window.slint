@@ -113,6 +113,11 @@ export struct BookmarkRow {
     index: int,
 }
 
+export struct StudyBlock {
+    kind: int,
+    text: string,
+}
+
 export component AppWindow inherits Window {
     title: "Human Genetics";
     preferred-width: 980px;
@@ -140,7 +145,7 @@ export component AppWindow inherits Window {
     in-out property<[ChapterRow]> chapters: [];
     in-out property<string> study-title: "Choose a chapter";
     in-out property<string> study-subtitle: "";
-    in-out property<string> study-body: "";
+    in-out property<[StudyBlock]> study-blocks: [];
     in-out property<[SearchRow]> search-results: [];
     in-out property<[BookmarkRow]> bookmark-items: [];
     in-out property<string> page-label: "Original textbook reader";
@@ -402,14 +407,7 @@ export component AppWindow inherits Window {
                         width: 118px;
                         clicked => { root.bookmark-current(); }
                     }
-                    ActionButton {
 
-                        dark-mode: root.dark-mode;
-                        label: "ALL CHAPTERS";
-                        primary: true;
-                        width: 116px;
-                        clicked => { root.navigate("home"); }
-                    }
                 }
                 FontSizeControl {
                     font-size: root.reading-font-size;
@@ -419,16 +417,57 @@ export component AppWindow inherits Window {
                         root.font-size-changed(value);
                     }
                 }
-                Rectangle {
-                    background: root.surface-color;
-                    border-radius: 16px;
-                    border-width: 1px;
-                    border-color: root.border-color;
-                    VerticalBox {
-                        padding: 19px;
+                VerticalBox {
+                    padding: 2px;
+                    spacing: 9px;
+                    for block in root.study-blocks : VerticalBox {
+                        width: 100%;
                         spacing: 0px;
-                        Text {
-                            text: root.study-body;
+                        if block.kind == 2 : Rectangle { height: 8px; background: transparent; }
+                        if block.kind == 2 : Text {
+                            text: block.text;
+                            color: root.accent-color;
+                            font-size: 13px;
+                            font-weight: 800;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        if block.kind == 3 : Rectangle { height: 7px; background: transparent; }
+                        if block.kind == 3 : Text {
+                            text: block.text;
+                            color: root.text-color;
+                            font-size: 18px;
+                            font-weight: 800;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        if block.kind == 4 : Rectangle { height: 4px; background: transparent; }
+                        if block.kind == 4 : Text {
+                            text: block.text;
+                            color: root.accent-color;
+                            font-size: 14px;
+                            font-weight: 750;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        if block.kind == 5 : Text {
+                            text: "• " + block.text;
+                            color: root.body-color;
+                            font-size: root.reading-font-size * 1px;
+                            font-family: "Noto Serif";
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        if block.kind == 6 : Text {
+                            text: block.text;
+                            color: root.body-color;
+                            font-size: root.reading-font-size * 1px;
+                            font-family: "Noto Serif";
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        if block.kind == 0 : Text {
+                            text: block.text;
                             color: root.body-color;
                             font-size: root.reading-font-size * 1px;
                             font-family: "Noto Serif";
