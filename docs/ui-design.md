@@ -24,7 +24,7 @@ Human Genetics is a private, offline-first scientific reading app. The Android l
 
 - Respect Android status-bar and navigation-bar safe areas. The masthead must begin below the status bar; bottom navigation must sit above the system navigation area.
 - Keep a compact masthead with one app title, the supplied academic byline (Dr. Usman · UHS Lahore), an in-app Back action on secondary screens and a compact light/dark toggle.
-- Use a consistent button system: a consistent 40 logical pixels high, restrained 10–12 px corner radii, and widths that fit the label rather than oversized pills.
+- Use a consistent button system: controls are 40 logical pixels high, restrained 10–12 px corner radii, and widths that fit the label rather than oversized pills.
 - Bottom navigation has four destinations only: Home, Search, Saved and Reader. Use readable text labels rather than unsupported font-glyph icons; do not show tofu boxes or decorative symbols.
 - Keep navigation visible and reachable on small Android screens. Labels must be explicit; do not rely on icons alone.
 
