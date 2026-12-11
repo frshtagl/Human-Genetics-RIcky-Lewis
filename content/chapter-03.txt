@@ -92,7 +92,10 @@ These are broad developmental origins; individual organs often contain tissues d
 The neural tube develops into the brain and spinal cord. The placenta supports exchange of oxygen, nutrients and waste between maternal and fetal circulations without normally mixing the two blood supplies directly. The amniotic sac and fluid protect the developing embryo and fetus.
 
 3.6.3 Embryonic and fetal periods
-In human development, the embryonic period extends through the end of the eighth week after fertilization. From the ninth week onward, the developing organism is generally called a fetus. During the fetal period, organs and body systems grow, mature and become more specialized. Clinical gestational age is usually counted from the first day of the last menstrual period. It is commonly about two weeks greater than post-fertilization age, although the difference varies with ovulation timing.
+In human development, the embryonic period extends through the end of the eighth week after fertilization. From the ninth week onward, the developing organism is generally called a fetus. During the fetal period, organs and body systems grow, mature and become more specialized.
+
+3.6.4 Gestational age versus post-fertilization age
+Clinical gestational age is usually counted from the first day of the last menstrual period. It is commonly about two weeks greater than post-fertilization age, although the difference varies with ovulation timing.
 The lungs and other systems continue developing well beyond the early embryonic stage.
 
 3.7 PRENATAL TESTING AND BIRTH DEFECTS
