@@ -2,9 +2,9 @@
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
   "last_updated": "2026-12-12",
-  "last_verified_at": "2026-12-11T21:03:12Z",
-  "last_verified_commit": "5e1d4ec45ae3a6442a33c58144e15d6fab726950",
-  "last_commit_summary": "Integrating a chapter-filtered One-liners tab with 179 high-yield facts and a unified Human Genetics DNA-helix icon; final CI verification pending.",
+  "last_verified_at": "2026-12-11T21:53:15Z",
+  "last_verified_commit": "6dd7d8702c3d65e901eb346f550728536f8066fc",
+  "last_commit_summary": "Added 179 chapter-wise high-yield one-liners across all nine chapters, a chapter filter and search indexing, and refreshed the Human Genetics icon across the masthead, desktop window and Android launcher. Rust checks, tests, schema validation and Android ARM64 APK build passed.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -24,7 +24,7 @@
       "base": "main",
       "head": "genetics-depth-foundation",
       "status": "open",
-      "mergeable_at_verification": null
+      "mergeable_at_verification": true
     }
   },
   "vision": {
@@ -130,8 +130,8 @@
         "example book-config JSON",
         "manifest JSON Schema validation"
       ],
-      "latest_verified_run_id": 48868742503,
-      "latest_verified_commit": "d99a52182c335941e9f04a38a53ca39256c50ad7"
+      "latest_verified_run_id": 48883200913,
+      "latest_verified_commit": "6dd7d8702c3d65e901eb346f550728536f8066fc"
     },
     "android_apk": {
       "path": ".github/workflows/android-apk.yml",
@@ -150,14 +150,14 @@
         "APK signature verification with apksigner"
       ],
       "artifact": {
-        "name": "Human-Genetics-Reader-Android-APK",
-        "filename": "human-genetics-reader-arm64.apk",
+        "name": "Human-Genetics-Android-APK",
+        "filename": "human-genetics-arm64.apk",
         "retention_days": 30,
-        "verified_run_id": 48868742455,
-        "verified_commit": "d99a52182c335941e9f04a38a53ca39256c50ad7",
-        "verified_artifact_id": 16565822747,
-        "verified_size_bytes": 11802869,
-        "expires_at": "2027-01-10T20:28:56Z"
+        "verified_run_id": 48883200561,
+        "verified_commit": "6dd7d8702c3d65e901eb346f550728536f8066fc",
+        "verified_artifact_id": 16573136062,
+        "verified_size_bytes": 11981395,
+        "expires_at": "2027-01-10T21:53:11Z"
       },
       "signing": {
         "mode": "persistent_development_key_if_secrets_configured_else_ephemeral",
@@ -245,7 +245,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Integrating a chapter-filtered One-liners tab for all nine chapters and a unified Human Genetics DNA-helix icon; final CI verification pending.",
+    "last_commit_summary": "Added 179 chapter-wise high-yield one-liners across all nine chapters, a chapter filter and search indexing, and refreshed the Human Genetics icon across the masthead, desktop window and Android launcher. Rust checks, tests, schema validation and Android ARM64 APK build passed.",
     "checklist": [
       {
         "step": 1,
@@ -280,12 +280,12 @@
       {
         "step": 7,
         "task": "Run schema validation, Rust checks, unit tests and the Android ARM64 APK build after final integration.",
-        "status": "in_progress"
+        "status": "completed"
       },
       {
         "step": 8,
         "task": "Add a chapter-filtered One-liners tab with high-yield statements for all nine chapters and unify the Human Genetics icon across the masthead, desktop window and Android launcher.",
-        "status": "in_progress"
+        "status": "completed"
       }
     ],
     "definition_of_done": [
