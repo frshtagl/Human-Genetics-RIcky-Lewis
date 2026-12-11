@@ -5,95 +5,132 @@ HIGH-YIELD STUDY NOTES | ORIGINAL EXPLANATIONS
 CHAPTER SNAPSHOT
 Cells are the basic structural and functional units of the human body. Nearly all nucleated body cells contain essentially the same inherited genome, yet they look and behave differently because they express different sets of genes. Cell structure, organelles, membranes, cell division, programmed cell death, stem cells and the microbiome all help explain normal development and disease.
 
-1. CELLS, TISSUES AND GENETIC INFORMATION
-A cell is the smallest unit that can perform the essential processes of life. Human tissues are organized groups of cells and extracellular material that work together. The four broad tissue classes are:
+2.1 CELLS, TISSUES AND GENETIC INFORMATION
+2.1.1 The cell as the basic unit of life
+A cell is the smallest unit that can perform the essential processes of life.
+
+2.1.2 Tissue organization
+Human tissues are organized groups of cells and extracellular material that work together. The four broad tissue classes are:
 • Epithelial tissue: covers surfaces and lines organs; it protects, absorbs and secretes.
 • Connective tissue: supports, binds and protects; examples include bone, cartilage, blood and fat.
 • Muscle tissue: contracts to produce movement and force.
 • Nervous tissue: receives and transmits information through neurons, supported by glial cells.
 
+2.1.3 Chromosome complement and ploidy
 Most nucleated somatic cells are diploid: they contain two sets of nuclear chromosomes, one inherited from each parent. In humans this is usually 46 chromosomes. Mature sperm and egg cells are haploid and contain 23. Germline precursor cells are not all haploid; the cells that enter meiosis begin with a diploid chromosome complement. This distinction prevents the common error of calling every cell in the reproductive lineage haploid.
 
+2.1.4 Cell differentiation and genome identity
 Cell differentiation occurs when cells activate different gene-expression programs. A neuron and a liver cell can contain essentially the same inherited DNA but use different subsets of genes, producing different proteins and structures. Differentiation is therefore not usually caused by each cell receiving a completely different genome. Exceptions and special cases exist, including mature red blood cells, which lack a nucleus, and certain immune cells that rearrange DNA during development.
 
-2. PROKARYOTIC AND EUKARYOTIC CELLS
-Prokaryotic cells, such as bacteria and archaea, lack a membrane-bound nucleus. Their DNA occupies a region called the nucleoid, and they do not have the same membrane-bound organelles found in eukaryotes. Eukaryotic cells have a nucleus and specialized organelles. Human cells are eukaryotic.
+2.2 PROKARYOTIC AND EUKARYOTIC CELLS
+2.2.1 Prokaryotic cells
+Prokaryotic cells, such as bacteria and archaea, lack a membrane-bound nucleus. Their DNA occupies a region called the nucleoid, and they do not have the same membrane-bound organelles found in eukaryotes.
 
-All cells use DNA or RNA-based information systems, ribosomes for protein synthesis, a plasma membrane and chemical reactions that capture and use energy. Ribosomes occur in both prokaryotes and eukaryotes; a nucleus is not required for protein synthesis.
+2.2.2 Eukaryotic cells
+Eukaryotic cells have a nucleus and specialized organelles. Human cells are eukaryotic.
 
-3. THE FOUR MAJOR CLASSES OF BIOLOGICAL MACROMOLECULES
+2.2.3 Shared features of cells
+All cellular organisms store hereditary information in DNA. Cells use RNA in gene expression, ribosomes for protein synthesis, a plasma membrane and chemical reactions that capture and use energy. Ribosomes occur in both prokaryotes and eukaryotes; a nucleus is not required for protein synthesis.
+
+2.3 THE FOUR MAJOR CLASSES OF BIOLOGICAL MACROMOLECULES
+2.3.1 Carbohydrates and lipids
 • Carbohydrates provide energy, energy storage and structural components.
 • Lipids form biological membranes, store energy and participate in signaling.
+2.3.2 Proteins and nucleic acids
 • Proteins perform structural, transport, catalytic, regulatory and signaling functions.
 • Nucleic acids (DNA and RNA) store, transmit or help use genetic information.
+2.3.3 Water and enzymes
 Water is the major chemical component of cells and is essential as a solvent and reaction medium. Enzymes, most of which are proteins, speed biochemical reactions by lowering activation energy; they do not change the overall energy balance of a reaction.
 
-4. ORGANELLES — STRUCTURE AND FUNCTION
+2.4 ORGANELLES — STRUCTURE AND FUNCTION
+2.4.1 Nucleus and nucleolus
 Nucleus: houses most cellular DNA and regulates access to genetic information. Nuclear pores control movement of selected molecules between nucleus and cytoplasm.
 Nucleolus: produces ribosomal RNA and helps assemble ribosomal subunits.
+2.4.2 Ribosomes and endoplasmic reticulum
 Ribosomes: translate mRNA into proteins. Free ribosomes usually make proteins used in the cytosol or certain organelles; ribosomes attached to rough ER commonly make proteins destined for secretion, membranes or the endomembrane system.
 Rough endoplasmic reticulum (rough ER): has ribosomes on its surface; supports synthesis, folding and early modification of many secreted and membrane proteins.
 Smooth endoplasmic reticulum (smooth ER): participates in lipid synthesis, detoxification and calcium storage, depending on cell type.
+2.4.3 Golgi apparatus and vesicular trafficking
 Golgi apparatus: modifies, sorts and packages proteins and lipids into vesicles for delivery to their destinations.
 Vesicles: membrane-bound carriers that move materials within the cell or to and from the plasma membrane.
 Endosomes: receive and sort material taken into the cell by endocytosis; some cargo is delivered to lysosomes.
+2.4.4 Lysosomes, peroxisomes and mitochondria
 Lysosomes: contain digestive enzymes that break down cellular material, worn-out components and material taken up from outside the cell.
 Peroxisomes: contain enzymes involved in oxidation reactions, fatty-acid metabolism and detoxification of certain compounds.
 Mitochondria: generate much of the cell's ATP through aerobic metabolism and contain their own small DNA genome.
+2.4.5 The cytoskeleton
 Cytoskeleton: a dynamic network that maintains cell shape, supports movement and helps organize intracellular transport and cell division.
-
-A useful protein-secretion pathway is: ribosome on rough ER → rough ER → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane or destination. The exact route depends on the protein's destination.
-
-5. THE PLASMA MEMBRANE AND CELL COMMUNICATION
-The plasma membrane is a selectively permeable phospholipid bilayer containing proteins, cholesterol and carbohydrate-bearing molecules. The hydrophilic heads of phospholipids face watery environments; the hydrophobic tails face inward. Membrane proteins function as channels, carriers, pumps, receptors, enzymes and adhesion molecules.
-
-Simple diffusion moves substances down a concentration gradient without direct energy input. Facilitated diffusion uses a channel or carrier but still moves down a gradient. Active transport moves substances against a gradient and requires energy, directly or indirectly. Receptors detect signals such as hormones or growth factors and initiate signal-transduction pathways inside the cell. Cell adhesion proteins help cells attach to one another and to extracellular material.
 
 The cytoskeleton has three major filament systems:
 • Microfilaments, made mainly of actin, help with cell shape, contraction and movement.
 • Microtubules, made of tubulin, support intracellular transport, cilia and flagella, and the mitotic spindle.
 • Intermediate filaments, made from different proteins in different tissues, provide mechanical strength.
+2.4.6 Protein synthesis and secretion pathway
+A useful protein-secretion pathway is: ribosome on rough ER → rough ER → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane or destination. The exact route depends on the protein's destination.
 
-6. THE CELL CYCLE, MITOSIS AND CYTOKINESIS
+2.5 THE PLASMA MEMBRANE AND CELL COMMUNICATION
+2.5.1 Membrane structure
+The plasma membrane is a selectively permeable phospholipid bilayer containing proteins, cholesterol and carbohydrate-bearing molecules. The hydrophilic heads of phospholipids face watery environments; the hydrophobic tails face inward. Membrane proteins function as channels, carriers, pumps, receptors, enzymes and adhesion molecules.
+
+2.5.2 Membrane transport
+Simple diffusion moves substances down a concentration gradient without direct energy input. Facilitated diffusion uses a channel or carrier but still moves down a gradient. Active transport moves substances against a gradient and requires energy, directly or indirectly.
+
+2.5.3 Cell signalling and adhesion
+Receptors detect signals such as hormones or growth factors and initiate signal-transduction pathways inside the cell. Cell adhesion proteins help cells attach to one another and to extracellular material.
+
+2.6 THE CELL CYCLE, MITOSIS AND CYTOKINESIS
+2.6.1 Interphase and DNA replication
 The cell cycle describes growth, DNA replication and cell division. Interphase includes:
 • G1: the cell grows, performs normal functions and prepares for DNA replication.
 • S: DNA is replicated; each chromosome becomes two sister chromatids joined at the centromere.
 • G2: the cell continues growing and checks preparation for division.
 M phase includes mitosis, which separates duplicated chromosomes, and cytokinesis, which divides the cytoplasm. Some cells enter G0, a non-dividing state that may be temporary or long-term.
 
+2.6.2 Stages of mitosis
 Mitosis is commonly described in four stages:
 1. Prophase: chromosomes condense; the mitotic spindle begins to form.
 2. Metaphase: chromosomes align near the cell equator.
 3. Anaphase: sister chromatids separate and move toward opposite poles.
 4. Telophase: new nuclear envelopes form and chromosomes begin to decondense.
+2.6.3 Cytokinesis and cell-cycle control
 Cytokinesis divides the cytoplasm and produces two daughter cells. In typical mitosis, the daughter cells receive matching chromosome sets.
 
 Cell-cycle checkpoints help prevent division when DNA is damaged or conditions are unsuitable. Cyclins and cyclin-dependent kinases (CDKs) regulate progression. Growth signals, nutrient availability, cell contact, DNA damage and chromosome attachment all influence whether a cell proceeds. Telomeres are protective chromosome ends; their shortening is associated with limits on repeated division in many somatic cells, although telomere biology differs among cell types.
 
-7. APOPTOSIS, NECROSIS AND AUTOPHAGY
+2.7 APOPTOSIS, NECROSIS AND AUTOPHAGY
+2.7.1 Apoptosis
 Apoptosis is regulated, programmed cell death. Internal or external signals activate pathways that commonly involve caspase enzymes. The cell is dismantled in an organized way and its fragments are cleared, usually with limited inflammation. Apoptosis is important in development, tissue maintenance and removal of damaged cells.
 
+2.7.2 Necrosis
 Necrosis is a form of cell death associated with severe injury and loss of membrane integrity; it commonly provokes inflammation. Do not use apoptosis and necrosis as synonyms.
 
+2.7.3 Autophagy
 Autophagy is a cellular recycling process. The cell encloses damaged components or other material and delivers them for degradation, often through lysosomes. Autophagy helps maintain cell quality and respond to stress; it is not identical to apoptosis.
 
+2.7.4 Cell death, cell-cycle control and cancer
 Cancer can develop when the balance between cell proliferation, DNA repair and cell death becomes disrupted. Uncontrolled cell-cycle progression, failed checkpoints, resistance to apoptosis and accumulated genetic changes can all contribute.
 
-8. STEM CELLS AND CELL POTENCY
+2.8 STEM CELLS AND CELL POTENCY
+2.8.1 Defining stem cells
 A stem cell is defined by two central properties: self-renewal (the ability to produce more stem cells) and the capacity to generate differentiated descendants. A progenitor cell is usually more developmentally restricted and has a more limited capacity for self-renewal.
 
+2.8.2 Developmental potency
 Potency describes the range of cell types a cell can produce:
 • Totipotent cells can generate embryonic and extraembryonic tissues needed for a complete organism.
 • Pluripotent cells can generate nearly all body cell types, but not a complete organism on their own.
 • Multipotent cells can generate several related cell types within a tissue or lineage.
 • Unipotent cells generate one main differentiated cell type while retaining some self-renewal capacity.
 
+2.8.3 Stem-cell sources and limitations
 Major stem-cell sources include embryonic stem cells derived from early embryos, adult or tissue stem cells found in particular tissues, and induced pluripotent stem (iPS) cells made by reprogramming mature cells. These sources differ in potency, practical use, ethical questions and biological risks. A stem cell does not simply turn into any cell type under all conditions; its potential depends on its developmental state and the signals it receives.
 
-9. THE HUMAN MICROBIOME
+2.9 THE HUMAN MICROBIOME
+2.9.1 Microbial communities and terminology
 The human body supports communities of microorganisms, including bacteria, archaea, fungi and viruses. The term microbiota usually refers to the organisms themselves; microbiome is often used for the microbial community together with its genes and functional context. Different body sites support different communities because their conditions differ.
 
-Microbes can help digest nutrients, produce useful metabolites, interact with the immune system and resist colonization by pathogens. Microbiome composition is influenced by birth, age, diet, geography, environment, illness, medication and antibiotic exposure. Antibiotics can disrupt microbial communities as well as target pathogens. Probiotics are live microorganisms that may provide a health benefit in specific contexts; effects depend on the strain and the evidence for the intended use. Microbiome research often identifies associations, but association alone does not prove that a microbial change caused a disease.
+2.9.2 Functions of the human microbiota
+Microbes can help digest nutrients, produce useful metabolites, interact with the immune system and resist colonization by pathogens. 2.9.3 Factors shaping the microbiome and interpreting evidence
+Microbiome composition is influenced by birth, age, diet, geography, environment, illness, medication and antibiotic exposure. Antibiotics can disrupt microbial communities as well as target pathogens. Probiotics are live microorganisms that may provide a health benefit in specific contexts; effects depend on the strain and the evidence for the intended use. Microbiome research often identifies associations, but association alone does not prove that a microbial change caused a disease.
 
 HIGH-YIELD FACTS TO MEMORIZE
 • The four major tissue classes are epithelial, connective, muscle and nervous.

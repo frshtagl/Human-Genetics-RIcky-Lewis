@@ -5,54 +5,71 @@ HIGH-YIELD STUDY NOTES | ORIGINAL EXPLANATIONS
 CHAPTER SNAPSHOT
 Sexual reproduction requires a reduction in chromosome number before fertilization. Meiosis produces haploid gametes and creates genetic variation. Fertilization restores the diploid chromosome complement and begins development. Gene activity, cell signaling and environmental conditions then guide the formation of tissues and organs. Genetic and environmental influences continue to affect health throughout life.
 
-1. THE REPRODUCTIVE SYSTEM AND GAMETES
+3.1 THE REPRODUCTIVE SYSTEM AND GAMETES
+3.1.1 Gonads and sperm production
 The gonads are the reproductive organs that produce gametes and sex hormones. In males, the testes contain seminiferous tubules where sperm develop. Sperm pass through the epididymis, where they mature, and then through the duct system. Secretions from the seminal vesicles, prostate and bulbourethral glands contribute to semen.
 
+3.1.2 Ovaries, oocytes and the reproductive tract
 In females, the ovaries contain developing oocytes within follicles. After ovulation, a secondary oocyte enters a uterine tube. Fertilization usually occurs in the uterine tube; the resulting early embryo then travels toward the uterus, where implantation may occur. The uterus supports pregnancy, while the cervix and vagina have roles in reproduction and childbirth.
 
+3.1.3 Gametes and chromosome number
 A gamete is a mature reproductive cell. Human sperm and eggs are haploid, containing one set of 23 nuclear chromosomes. The diploid number is restored when the two haploid nuclei combine at fertilization.
 
-2. WHY MEIOSIS IS NECESSARY
+3.2 WHY MEIOSIS IS NECESSARY
+3.2.1 Why chromosome reduction is necessary
 If sperm and eggs were diploid, fertilization would double the chromosome number in every generation. Meiosis prevents this by reducing the chromosome complement from diploid to haploid. Fertilization then restores diploidy.
 
 Meiosis includes one round of DNA replication followed by two cell divisions:
-MEIOSIS I — REDUCTIONAL DIVISION
+3.2.2 MEIOSIS I — REDUCTIONAL DIVISION
 • Homologous chromosomes pair during prophase I. Each homolog consists of two sister chromatids.
 • Crossing over occurs between nonsister chromatids of homologous chromosomes. DNA segments are exchanged, creating new allele combinations.
 • Homologous pairs align randomly at metaphase I. Their orientation creates independent assortment.
 • Homologous chromosomes separate during anaphase I. Sister chromatids remain joined.
 The two resulting cells have one chromosome from each homologous pair, but each chromosome is still replicated.
 
-MEIOSIS II — EQUATIONAL DIVISION
+3.2.3 MEIOSIS II — EQUATIONAL DIVISION
 • Chromosomes align in each haploid cell.
 • Sister chromatids separate during anaphase II.
 • The process produces four haploid products in the typical meiotic pathway.
 There is no second round of DNA replication between meiosis I and meiosis II.
 
-3. HOW MEIOSIS CREATES GENETIC VARIATION
-Crossing over reshuffles DNA between homologous chromosomes. Independent assortment distributes maternal and paternal homologs into gametes in different combinations. Random fertilization adds further variation because any one genetically distinct sperm may fertilize any one genetically distinct egg.
+3.3 HOW MEIOSIS CREATES GENETIC VARIATION
+3.3.1 Crossing over
+Crossing over reshuffles DNA between homologous chromosomes.
+
+3.3.2 Independent assortment
+Independent assortment distributes maternal and paternal homologs into gametes in different combinations.
+
+3.3.3 Random fertilization
+Random fertilization adds further variation because any one genetically distinct sperm may fertilize any one genetically distinct egg.
 
 With 23 chromosome pairs, independent assortment alone can produce 2^23 (8,388,608) possible chromosome combinations in a gamete, before considering crossing over. Combining the possible gametes from two parents gives more than 70 trillion potential chromosome combinations in offspring, again before including the additional diversity created by recombination. This is a simplified calculation, not a count of all possible human genomes.
 
+IMPORTANT DISTINCTION
 Crossing over and independent assortment are not the same:
 • Crossing over exchanges DNA between homologous chromosomes.
 • Independent assortment is the random orientation and separation of homologous pairs.
 Both contribute to genetic diversity.
 
-4. SPERMATOGENESIS AND OOGENESIS
+3.4 SPERMATOGENESIS AND OOGENESIS
+3.4.1 Spermatogenesis
 Spermatogenesis is sperm production. It begins with diploid spermatogonia in the testes. A spermatogonium can self-renew or produce a cell that differentiates into a primary spermatocyte. After meiosis I, two haploid secondary spermatocytes form. Meiosis II produces four haploid spermatids, which mature into spermatozoa. The divisions distribute cytoplasm relatively evenly, so one primary spermatocyte can produce four functional sperm.
 
+3.4.2 Oogenesis
 Oogenesis is egg-cell formation. It begins before birth. Primary oocytes start meiosis and remain arrested in prophase I for an extended period. After puberty, selected oocytes resume development during reproductive cycles. Meiosis I produces a large secondary oocyte and a small first polar body because most cytoplasm is retained in the cell that may become the egg. The secondary oocyte begins meiosis II and usually arrests at metaphase II. Meiosis II is completed only if fertilization occurs. The result is one large ovum and polar bodies that usually degenerate.
 
+3.4.3 Comparison of gamete production
 Key comparison:
 • Spermatogenesis begins at puberty and continues through adult life; oogenesis begins before birth.
 • One typical primary spermatocyte produces four functional sperm; one primary oocyte produces one large ovum plus polar bodies.
 • Sperm production involves relatively equal cytoplasmic divisions; oogenesis involves unequal divisions.
 • Female meiosis is arrested at defined stages and meiosis II completes after fertilization.
 
-5. FERTILIZATION AND EARLY DEVELOPMENT
+3.5 FERTILIZATION AND EARLY DEVELOPMENT
+3.5.1 Fertilization and zygote formation
 Fertilization occurs when a sperm penetrates the oocyte's protective layers and the genetic material from the two gametes is brought together. The resulting cell is a zygote, the first diploid cell of the new organism. Changes at the egg surface help prevent additional sperm from entering.
 
+3.5.2 Cleavage and preimplantation development
 The zygote undergoes cleavage: rapid mitotic divisions that increase cell number without a corresponding increase in the overall size of the early conceptus. The early stages are:
 • Zygote: the single fertilized cell.
 • Cleavage: repeated early cell divisions.
@@ -60,24 +77,32 @@ The zygote undergoes cleavage: rapid mitotic divisions that increase cell number
 • Blastocyst: a fluid-containing structure with an outer trophoblast and an inner cell mass.
 • Implantation: attachment and embedding of the blastocyst in the uterine lining.
 
-The trophoblast contributes to the fetal portion of the placenta and produces human chorionic gonadotropin (hCG), which helps maintain the hormonal environment of early pregnancy. The inner cell mass develops into the embryo.
+3.5.3 Blastocyst, trophoblast and implantation
+The trophoblast contributes to the fetal portion of the placenta. Its differentiated outer layer, the syncytiotrophoblast, secretes human chorionic gonadotropin (hCG), which supports the hormonal environment of early pregnancy. The inner cell mass develops into the embryo.
 
-6. EMBRYONIC DEVELOPMENT AND GERM LAYERS
+3.6 EMBRYONIC DEVELOPMENT AND GERM LAYERS
+3.6.1 Gastrulation and establishment of the germ layers
 The embryonic period is a time of major structural development. Gastrulation establishes three primary germ layers:
 • Ectoderm: forms the nervous system and outer epidermal structures.
 • Mesoderm: contributes to muscle, bone, connective tissues, blood, kidneys and much of the reproductive system.
 • Endoderm: contributes to the lining of the digestive and respiratory tracts and associated organs.
 These are broad developmental origins; individual organs often contain tissues derived from more than one germ layer.
 
+3.6.2 Neurulation and placental support
 The neural tube develops into the brain and spinal cord. The placenta supports exchange of oxygen, nutrients and waste between maternal and fetal circulations without normally mixing the two blood supplies directly. The amniotic sac and fluid protect the developing embryo and fetus.
 
-In human development, the embryonic period extends through the end of the eighth week after fertilization. From the ninth week onward, the developing organism is generally called a fetus. During the fetal period, organs and body systems grow, mature and become more specialized. The lungs and other systems continue developing well beyond the early embryonic stage.
+3.6.3 Embryonic and fetal periods
+In human development, the embryonic period extends through the end of the eighth week after fertilization. From the ninth week onward, the developing organism is generally called a fetus. During the fetal period, organs and body systems grow, mature and become more specialized. Clinical gestational age is usually counted from the first day of the last menstrual period. It is commonly about two weeks greater than post-fertilization age, although the difference varies with ovulation timing.
+The lungs and other systems continue developing well beyond the early embryonic stage.
 
-7. PRENATAL TESTING AND BIRTH DEFECTS
+3.7 PRENATAL TESTING AND BIRTH DEFECTS
+3.7.1 Causes of birth defects
 Birth defects can arise from genetic variants, chromosome abnormalities, environmental exposures or combinations of these factors. A teratogen is an environmental agent that can disrupt development and cause a birth defect. Examples include alcohol, certain medications, some infections, ionizing radiation and specific toxic exposures. The effect depends on timing, dose, duration, maternal and fetal biology, and the structure undergoing development.
 
+3.7.2 Teratogens and critical periods
 A critical period is a developmental window when a tissue or organ is especially sensitive to disruption. Early embryonic development is highly sensitive because major body structures are being established. Later exposures may affect growth or function rather than the initial formation of an organ. Not every exposure causes harm, and risk should be assessed using reliable clinical guidance rather than assumptions.
 
+3.7.3 Prenatal diagnostic procedures
 Two prenatal diagnostic procedures are:
 • Chorionic villus sampling (CVS): samples placental chorionic villus tissue for genetic or chromosome analysis. It is generally performed earlier in pregnancy than amniocentesis.
 • Amniocentesis: samples amniotic fluid, which contains fetal cells and biochemical information, for testing.
@@ -85,13 +110,17 @@ These are diagnostic procedures, not the same as screening tests. The appropriat
 
 A genetic variant in a parent's germline may be passed to offspring. A birth defect caused only by an environmental exposure during one pregnancy is not automatically inherited by the next generation, although some exposures can affect reproductive cells or future reproductive health.
 
-8. MATURATION, AGING AND GENETIC INFLUENCES
+3.8 MATURATION, AGING AND GENETIC INFLUENCES
+3.8.1 Aging as a multifactorial process
 Aging is a complex biological process influenced by inherited variation, gene regulation, cell damage, metabolism, immune function, lifestyle and environmental exposures. No single gene determines how long a person will live. Genetic studies identify variants associated with longevity or disease risk, but these associations do not guarantee an individual's outcome.
 
+3.8.2 Cellular mechanisms associated with aging
 Telomeres protect chromosome ends and often shorten as cells divide. DNA repair systems detect and correct many forms of DNA damage. Epigenetic mechanisms, such as DNA methylation and histone modification, influence gene activity without changing the underlying DNA sequence. Changes in these systems can affect development, cell function and age-related processes.
 
+3.8.3 Progeria and lamin A
 Hutchinson-Gilford progeria syndrome is a rare genetic condition usually caused by a pathogenic variant in LMNA that leads to an abnormal lamin A protein called progerin. It causes features of accelerated aging, especially in connective tissues and the cardiovascular system. Progeria illustrates how one molecular defect can reveal biological pathways relevant to broader questions about aging, but it is not a simple model of ordinary aging.
 
+3.8.4 Parental age and genetic risk
 Maternal and paternal age can influence different genetic risks, but neither determines an outcome. Increasing maternal age is associated with a higher chance of certain chromosome-number errors in oocytes, in part because oocytes remain arrested for many years. Increasing paternal age is associated with a higher number of new single-nucleotide variants in offspring, partly because sperm-producing cell lineages continue dividing. These are population-level risk patterns, not predictions for an individual family.
 
 HIGH-YIELD FACTS TO MEMORIZE
