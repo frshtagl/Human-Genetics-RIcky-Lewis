@@ -91,6 +91,24 @@ To build and download an APK manually:
 
 The workflow uses an ephemeral development signing key generated during the run. No signing secrets or keystores are committed to the repository.
 
+### Build the APK locally with one command
+
+`scripts/run-android-build.sh` installs the required toolchain pieces when possible, runs the checks, cross-compiles, signs, verifies, and writes `dist/human-genetics-reader-arm64.apk`.
+
+~~~~sh
+./scripts/run-android-build.sh
+~~~~
+
+Useful options:
+
+~~~~sh
+./scripts/run-android-build.sh --refresh            # fetch and fast-forward before building
+./scripts/run-android-build.sh --push               # push the branch and create a PR with gh
+./scripts/run-android-build.sh --wait               # push, wait for Actions, download the artifact
+./scripts/run-android-build.sh --skip-system-deps   # skip apt package installation
+./scripts/run-android-build.sh --skip-tests         # skip cargo check/test
+~~~~
+
 ### Install the APK on an Android phone
 
 1. Download and extract the APK artifact as described above.
@@ -131,6 +149,8 @@ Only one workflow build per branch runs at a time; a newer push cancels an older
 │   ├── content-format.md
 │   ├── research-sources.md
 │   └── roadmap.md
+├── scripts/
+│   └── run-android-build.sh
 ├── src/
 │   ├── book.rs
 │   ├── content.rs
