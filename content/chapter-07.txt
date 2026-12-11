@@ -106,7 +106,7 @@ These are expectations, not a guarantee that every pair shares exactly that prop
 Heritability estimates how much of the observed variation in a trait, within a specified population and environment, is statistically attributable to genetic differences. It is often written as H-squared or h-squared depending on the model.
 
 Broad-sense heritability includes all genetic variance:
-H² = V(G) / V(P)
+Broad-sense heritability: H² = V(G) / V(P)
 
 Narrow-sense heritability focuses on additive genetic variance:
 h² = V(A) / V(P)
@@ -235,9 +235,9 @@ COMMON EXAM TRAPS
 
 WORKED PROBLEMS
 
-Problem 1 — A rough twin-based heritability estimate
+PROBLEM 1 — A rough twin-based heritability estimate
 
-Suppose a teaching exercise reports MZ concordance of 0.60 and DZ concordance of 0.30. Use the simplified formula h² ≈ 2 × (rMZ − rDZ).
+Suppose a teaching exercise reports MZ twin correlation of 0.60 and DZ twin correlation of 0.30. Use the simplified formula h² ≈ 2 × (rMZ − rDZ).
 
 Solution:
 h² ≈ 2 × (0.60 − 0.30)
@@ -246,11 +246,11 @@ h² ≈ 0.60
 
 Interpretation: under the assumptions of this simplified model, about 60% of the observed variation in this sampled population is attributed to genetic differences. This does not mean that 60% of an individual's trait is genetic, and it is not a universal value for other populations.
 
-Problem 2 — Relative risk versus absolute risk
+PROBLEM 2 — Relative risk versus absolute risk
 
 A hypothetical PRS places a person in a group with twice the relative risk of a reference group. If the baseline absolute risk over a defined period is 2%, a simple illustration gives a risk near 4%, not 100%. Real PRS interpretation requires calibrated models and may not be a simple multiplication. The key point is that relative risk cannot be interpreted without baseline risk and a defined time horizon.
 
-Problem 3 — BMI
+PROBLEM 3 — BMI
 
 An adult weighs 80 kg and is 1.75 m tall.
 
@@ -260,7 +260,7 @@ BMI ≈ 26.1 kg/m²
 
 Interpretation: BMI is a screening index. It does not reveal body-fat distribution, muscle mass, metabolic status or genetic cause.
 
-Problem 4 — Relatedness
+PROBLEM 4 — Relatedness
 
 A person has a first cousin with a complex condition. The expected coefficient of relatedness between first cousins is 1/8. This indicates an expected average sharing of 12.5% of alleles identical by descent, not a 12.5% disease recurrence risk. Disease risk must be estimated from the condition's empirical data and family structure.
 

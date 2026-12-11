@@ -46,6 +46,34 @@ pub fn chapters() -> Vec<StudyChapter> {
             subtitle: "Gene interactions, penetrance, mitochondrial inheritance, heteroplasmy and linkage",
             body: include_str!("../content/chapter-05.txt"),
         },
+        StudyChapter {
+            id: "study-ch06",
+            number: 6,
+            title: "Matters of Sex",
+            subtitle: "Sex development, sex-linked inheritance, X inactivation and genomic imprinting",
+            body: include_str!("../content/chapter-06.txt"),
+        },
+        StudyChapter {
+            id: "study-ch07",
+            number: 7,
+            title: "Complex Traits",
+            subtitle: "Gene–environment interplay, polygenic traits, heritability, GWAS and body weight",
+            body: include_str!("../content/chapter-07.txt"),
+        },
+        StudyChapter {
+            id: "study-ch08",
+            number: 8,
+            title: "Genetics of Behavior",
+            subtitle: "Neurogenetics, sleep, intelligence, addiction, mood disorders, schizophrenia and autism",
+            body: include_str!("../content/chapter-08.txt"),
+        },
+        StudyChapter {
+            id: "study-ch09",
+            number: 9,
+            title: "DNA Structure and Replication",
+            subtitle: "Genetic material, DNA structure, replication, PCR and sequencing",
+            body: include_str!("../content/chapter-09.txt"),
+        },
     ]
 }
 
@@ -107,6 +135,8 @@ fn is_major_heading(line: &str) -> bool {
         "RESEARCH AND ACCURACY NOTES",
         "WORKED APPLICATIONS",
         "WORKED PROBLEMS",
+        "ACTIVE RECALL",
+        "CASE-BASED REASONING",
         "HOW TO USE THIS CHAPTER",
     ]
     .iter()
@@ -317,7 +347,33 @@ mod tests {
     fn supplied_study_chapters_are_embedded_in_book_order() {
         let chapters = chapters();
         let numbers: Vec<u32> = chapters.iter().map(|chapter| chapter.number).collect();
-        assert_eq!(numbers, vec![1, 2, 3, 4, 5]);
+        assert_eq!(numbers, vec![1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    }
+
+    #[test]
+    fn chapters_six_through_nine_cover_high_yield_topics_and_revision() {
+        let checks: [(u32, &[&str]); 4] = [
+            (6, &["SRY", "SOX9", "XIST", "Prader-Willi", "MCQ SELF-TEST", "SELECTED REFERENCES"]),
+            (7, &["polygenic", "heritability", "GWAS", "polygenic risk score", "MCQ SELF-TEST"]),
+            (8, &["orexin", "C4A", "neurexins", "trio sequencing", "MCQ SELF-TEST"]),
+            (9, &["semiconservative", "Okazaki", "PCR", "Sanger sequencing", "next-generation sequencing"]),
+        ];
+
+        let chapters = super::chapters();
+        for (number, required_terms) in checks {
+            let chapter = chapters
+                .iter()
+                .find(|chapter| chapter.number == number)
+                .unwrap_or_else(|| panic!("Chapter {number} is not embedded"));
+            for term in required_terms {
+                assert!(
+                    chapter.body.contains(term),
+                    "Chapter {number} is missing required topic: {term}"
+                );
+            }
+            assert!(chapter.body.contains("ACTIVE RECALL"));
+            assert!(chapter.body.contains("SELECTED REFERENCES"));
+        }
     }
 
     #[test]

@@ -4,7 +4,7 @@
   "last_updated": "2026-12-12",
   "last_verified_at": "2026-12-11T20:29:31.608Z",
   "last_verified_commit": "d99a52182c335941e9f04a38a53ca39256c50ad7",
-  "last_commit_summary": "Record completed reader/table/Chapter 2 refinement and verified ARM64 APK build.",
+  "last_commit_summary": "Wire Chapters 6–9 into the offline native library, add the Human Genetics launcher identity, and refine the phone reading layout.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -12,9 +12,9 @@
     "conflict": "If manifest and GitHub disagree, verify live state first. Do not blindly follow stale values; update the manifest and report access limitations."
   },
   "project": {
-    "name": "Human Genetics Reader",
+    "name": "Human Genetics",
     "repository": "frshtagl/Human-Genetics-RIcky-Lewis",
-    "product": "Offline-first native genetics reference and study app for Android and desktop.",
+    "product": "Offline-first native Human Genetics study and reference app for Android and desktop.",
     "status": "active_development",
     "default_branch": "main",
     "active_branch": "genetics-depth-foundation",
@@ -30,7 +30,7 @@
   "vision": {
     "codename": "Offline-First Vertical Knowledge and Simulation Suite",
     "goal": "Build reusable, low-bloat Rust foundations for scientific and educational reference apps, study tools, and local simulations, built in the cloud and run offline.",
-    "near_term_priority": "Finish and verify the current Human Genetics Reader before expanding the product or creating additional apps.",
+    "near_term_priority": "Finish and verify the current Human Genetics before expanding the product or creating additional apps.",
     "principles": [
       "Cloud-built, offline-run: GitHub Actions builds; built-in content and core reading work without internet.",
       "Single Rust core: keep parsing, search, storage, and domain logic separate from UI and Android glue.",
@@ -193,11 +193,11 @@
     "Read this manifest and EMPIRE_MANIFEST.schema.json before changing branches, source, content, or workflows.",
     "Fetch live branch refs, default branch, current PR, recent Actions runs, and relevant files before work; GitHub state overrides stale manifest values.",
     "Verify the active branch is genetics-depth-foundation. If branch or PR state differs, stop and report the mismatch; do not silently switch to agent/android-apk-builder.",
-    "Work only on the next unfinished active_milestone item unless the user changes scope.",
+    "Work only on the next unfinished active_milestone item unless the user changes scope; the user explicitly expanded the current scope through Chapter 9 on 2026-12-12.",
     "Do not add, upgrade, or remove Cargo crates without explicit approval.",
     "Do not change chapter order or remove source-derived material without explicit task scope.",
     "During editorial review, preserve meaning and coverage; correct demonstrable errors and cite authoritative sources for new scientific claims.",
-    "Do not add new chapters, flashcards, simulations, AI features, or unrelated UI controls until M3 is complete and the user approves the next phase.",
+    "Do not add chapters beyond Chapter 9, flashcards, simulations, AI features or unrelated UI controls until M3 is complete and the user approves the next phase; Chapters 6–9 are explicitly user-authorized.",
     "Keep the reader text-first; never add fake image placeholders or decorative clutter.",
     "Use repository-relative paths and runner environment variables; do not hardcode machine-specific absolute paths.",
     "Never claim tests, reviews, builds, or milestones are complete without checking evidence."
@@ -235,11 +235,11 @@
   ],
   "active_milestone": {
     "id": "M3",
-    "title": "Polish and validate the existing five chapters and native reader",
+    "title": "Expand the high-yield study library through Chapter 9 and polish Android identity and reading experience",
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Record completed reader/table/Chapter 2 refinement and verified ARM64 APK build.",
+    "last_commit_summary": "Wire Chapters 6–9 into the offline native library, add the Human Genetics launcher identity, and refine the phone reading layout.",
     "checklist": [
       {
         "step": 1,
@@ -253,31 +253,42 @@
       },
       {
         "step": 3,
-        "task": "Complete scientific/editorial audit of all five chapters: definitions, mechanisms, examples, calculations, MCQ explanations and keys, terminology, and references.",
+        "task": "Complete scientific/editorial audit of all nine chapters: definitions, mechanisms, examples, calculations, MCQ explanations and keys, terminology, and references.",
         "status": "in_progress"
       },
       {
         "step": 4,
-        "task": "Install APK on a physical Android device and inspect reading, navigation, dark mode, font sizes, touch targets, and saved state.",
-        "status": "pending"
+        "task": "Add original high-yield Chapter 6–9 study guides aligned to the supplied source chapters, with mechanisms, clinical/research applications, comparison tables, worked reasoning and explained MCQs.",
+        "status": "completed"
       },
       {
         "step": 5,
-        "task": "Polish the Android-first reader, implement native two-column table rendering, and expand Chapter 2 stem-cell and chromosome modules with authoritative references.",
+        "task": "Set the Human Genetics Android label and custom adaptive launcher icon; refine reading rhythm and consistent touch targets.",
         "status": "completed"
+      },
+      {
+        "step": 6,
+        "task": "Install APK on a physical Android device and inspect reading, navigation, dark mode, font sizes, touch targets and saved state.",
+        "status": "pending"
+      },
+      {
+        "step": 7,
+        "task": "Run schema validation, Rust checks, unit tests and the Android ARM64 APK build after final integration.",
+        "status": "pending"
       }
     ],
     "definition_of_done": [
       "Manifest validates against its schema and live GitHub state is accurately recorded.",
-      "All five chapters receive a documented scientific/editorial review without removing material or adding filler.",
-      "Worked examples and MCQ keys are checked against explanations and sources.",
+      "All nine built-in chapters receive a documented scientific/editorial review without removing source-aligned coverage or adding filler.",
+      "Worked examples, calculations and MCQ keys are checked against explanations and references.",
       "Android reader is inspected on a physical device at default and larger font sizes.",
-      "Rust checks, unit tests, and the Android APK build pass after final M3 changes."
+      "Rust checks, unit tests and the Android APK build pass after final M3 changes."
     ],
     "scope_limits": [
-      "Do not add Chapter 6 or later while M3 is active.",
-      "Do not add study systems or simulations during M3.",
-      "Prioritize correcting, organizing, and validating existing material."
+      "Chapters 6–9 were explicitly approved by the project owner on 2026-12-12 and are part of the current M3 scope.",
+      "Do not add Chapter 10 or later until M3 is complete and the user approves the next phase.",
+      "Do not add new study systems, simulations or AI features during M3.",
+      "Keep the reader text-first and uncluttered; do not add fake image placeholders or decorative dashboard elements."
     ]
   },
   "future_roadmap": [

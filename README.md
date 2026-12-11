@@ -1,4 +1,6 @@
-# Human Genetics Reader
+# Human Genetics
+
+![Human Genetics launcher icon](assets/human-genetics-icon.svg)
 
 Academic attribution shown in the app: Dr. Usman · UHS Lahore (as supplied by the project owner).
 
@@ -6,15 +8,15 @@ An offline-first human genetics study companion and optional original-page reade
 
 The project has two independent content layers:
 
-1. **Built-in high-yield study guide.** Original, expanded explanations for Chapters 1–5 are compiled into the application. Chapter 1 is now a 13,448-word foundation covering DNA chemistry, genome architecture, gene expression, variation, reference genomes, pangenomes, clinical applications, metagenomics and bioethics. Chapter 4 is an independently authored 7,444-word module on single-gene inheritance; it does not reconstruct an unavailable textbook chapter. The library is being expanded into a broader genetics reference across molecular, clinical, population, laboratory and computational genetics. This layer works without images, PDFs, an account or an internet connection.
+1. **Built-in high-yield study guide.** Original, expanded explanations for Chapters 1–5 are compiled into the application. Chapter 1 is now a 13,448-word foundation covering DNA chemistry, genome architecture, gene expression, variation, reference genomes, pangenomes, clinical applications, metagenomics and bioethics. Chapter 4 is an independently authored 7,444-word module on single-gene inheritance; it does not reconstruct an unavailable textbook chapter. Chapters 6–9 now add original, high-yield modules on sex development, complex traits, behavioural genetics, and DNA structure, replication and sequencing. This layer works without images, PDFs, an account or an internet connection.
 2. **Optional private textbook package.** Run the local importer on your own PDFs to add the original page images and extracted page text. This package remains on your device and is not committed to this public repository.
 
 ## What is included
 
-- Chapter library for Chapters 1–5, including an original Chapter 4 on single-gene inheritance.
-- Expanded text-first study notes for Chapters 1–5, available offline.
+- Chapter library for Chapters 1–9, including an original Chapter 4 on single-gene inheritance.
+- Expanded text-first study notes for Chapters 1–9, available offline.
 - Chapter 1 includes 12 worked applications, 25 explained MCQs, a glossary and current references on genome assemblies, pangenomes, sequencing, privacy and microbiome research.
-- Chapter 4 includes 10 worked problems, pedigree and recurrence-risk reasoning, molecular disease mechanisms and 20 explained MCQs. Chapter 5 includes deeper gene-interaction, mitochondrial and linkage material, worked problems, comparison tables, a glossary and 20 explained MCQs.
+- Chapters 4–9 include original mechanisms, clinical/research applications, comparison tables, worked reasoning, active recall, glossaries and explained MCQs; Chapters 6–9 are aligned to the newly supplied source chapters.
 - SQLite FTS5 search across study notes and, when installed, imported textbook pages.
 - Search results that open the matching study chapter or original page.
 - Local bookmarks for study chapters and original pages.
@@ -46,7 +48,7 @@ Install the importer dependencies:
 python -m pip install pymupdf pillow
 ~~~~
 
-Copy the front matter and supplied chapter PDFs (Chapters 1–3 and 5; five PDFs total) into incoming/ using the filenames shown in book-config.example.json. Chapter 4's built-in study notes are original material and do not require a source PDF; no original Chapter 4 page package is included. Copy the config to book-config.local.json; edit paths only if your filenames differ. Then run:
+Copy the front matter and supplied chapter PDFs (Chapters 1–3 and 5–9; eight chapter PDFs plus the front matter) into incoming/ using the filenames shown in book-config.example.json. Chapter 4's built-in study notes are original material and do not require a source PDF; no original Chapter 4 page package is included. Copy the config to book-config.local.json; edit paths only if your filenames differ. Then run:
 
 ~~~~sh
 python tools/import_pdf.py --config book-config.local.json --output .local-book
@@ -73,6 +75,8 @@ The active development branch is `genetics-depth-foundation`; the current pull r
 
 ## Android
 
+The Android launcher name is **Human Genetics**. The stable application ID remains `com.frst.humangeneticsreader` so future builds can update the same installation.
+
 The native Android app targets 64-bit ARM devices (\`arm64-v8a\`) running Android 8.0 (API 26) or newer. The built-in genetics study guide is packaged in the APK and works offline. An optional original-page package is read from the app's private \`book-package/\` directory; the app does not yet provide an in-app document picker.
 
 ### Build an APK on GitHub (recommended)
@@ -86,8 +90,8 @@ After this workflow has been merged into the repository's default \`main\` branc
 3. Select **Run workflow**.
 4. Choose the branch to build (for example, \`genetics-depth-foundation\`).
 5. Start the workflow and wait for it to complete successfully.
-6. Download **Human-Genetics-Reader-Android-APK** from the run's **Artifacts** section.
-7. Extract the ZIP to get \`human-genetics-reader-arm64.apk\`.
+6. Download **Human-Genetics-Android-APK** from the run's **Artifacts** section.
+7. Extract the ZIP to get \`human-genetics-arm64.apk\`.
 
 The workflow also runs automatically on pushes to \`main\`, \`agent/**\` and \`genetics-depth-foundation\`, and on pull requests targeting \`main\`. A manual run always uses the branch selected in the Actions form.
 
@@ -104,7 +108,7 @@ chmod +x scripts/run-android-build.sh
 
 The script installs missing Rust/Android tooling when possible, runs the project checks, cross-compiles, signs and verifies the APK, then writes:
 
-\`dist/human-genetics-reader-arm64.apk\`
+\`dist/human-genetics-arm64.apk\`
 
 Useful options:
 
@@ -123,7 +127,7 @@ The \`--wait\` option requires the GitHub CLI (`gh`) to be installed and authent
 Transfer the APK to your Android phone and open it, allowing installation from your file manager if prompted. Alternatively, with USB debugging enabled:
 
 \`\`\`sh
-adb install -r dist/human-genetics-reader-arm64.apk
+adb install -r dist/human-genetics-arm64.apk
 \`\`\`
 
 The \`-r\` flag reinstalls the app while preserving its local app data, including bookmarks, reading position and saved preferences.

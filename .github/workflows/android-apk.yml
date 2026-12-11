@@ -153,13 +153,13 @@ jobs:
           BUILD_TOOLS_DIR="${ANDROID_SDK_ROOT}/build-tools/${ANDROID_BUILD_TOOLS}"
           "${BUILD_TOOLS_DIR}/apksigner" verify --verbose "${APK_PATH}"
           mkdir -p dist
-          cp "${APK_PATH}" dist/human-genetics-reader-arm64.apk
-          ls -lh dist/human-genetics-reader-arm64.apk
+          cp "${APK_PATH}" dist/human-genetics-arm64.apk
+          ls -lh dist/human-genetics-arm64.apk
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Human-Genetics-Reader-Android-APK
-          path: dist/human-genetics-reader-arm64.apk
+          name: Human-Genetics-Android-APK
+          path: dist/human-genetics-arm64.apk
           retention-days: 30
           if-no-files-found: error

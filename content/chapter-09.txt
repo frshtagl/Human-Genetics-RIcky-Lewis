@@ -303,18 +303,18 @@ COMMON EXAM TRAPS
 
 WORKED PROBLEMS
 
-Problem 1 — Complementary DNA strand
+PROBLEM 1 — Complementary DNA strand
 
 Template strand:
-5′-A T G C C A T G-3′
+Template sequence: 5′-A T G C C A T G-3′
 
 Complementary strand aligned antiparallel:
-3′-T A C G G T A C-5′
+Antiparallel complement: 3′-T A C G G T A C-5′
 
 Written 5′→3′:
-5′-C A T G G C A T-3′
+Complement written 5′→3′: 5′-C A T G G C A T-3′
 
-Problem 2 — Chargaff's rule
+PROBLEM 2 — Chargaff's rule
 
 A double-stranded DNA sample contains 18% guanine. What are the percentages of cytosine, adenine and thymine?
 
@@ -324,7 +324,7 @@ G + C = 36%.
 A + T = 64%.
 A = T = 32%.
 
-Problem 3 — PCR amplification
+PROBLEM 3 — PCR amplification
 
 One double-stranded target molecule undergoes 8 ideal PCR cycles.
 
@@ -332,11 +332,11 @@ Copies = 1 × 2⁸ = 256 copies.
 
 This is an idealised calculation. Actual PCR efficiency varies and reactions reach a plateau.
 
-Problem 4 — Enzyme order at a replication fork
+PROBLEM 4 — Enzyme order at a replication fork
 
 A simplified order is: helicase opens the DNA; single-strand binding proteins stabilise the templates; primase makes primers; DNA polymerase extends new strands; primer-removal and gap-filling activities replace RNA primers with DNA; ligase seals nicks. Topoisomerase acts ahead of the fork to relieve torsional strain.
 
-Problem 5 — Sequencing method choice
+PROBLEM 5 — Sequencing method choice
 
 A laboratory wants to confirm one known single-nucleotide variant in a PCR-amplified gene region. Sanger sequencing may be a suitable targeted method. A laboratory investigating thousands of genes across many patients would generally use a high-throughput NGS approach, followed by computational analysis and confirmation as appropriate.
 

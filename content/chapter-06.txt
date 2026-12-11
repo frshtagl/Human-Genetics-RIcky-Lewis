@@ -276,7 +276,7 @@ COMMON EXAM TRAPS
 
 WORKED PROBLEMS
 
-Problem 1 — X-linked recessive risk
+PROBLEM 1 — X-linked recessive risk
 
 A mother is heterozygous for an X-linked recessive allele and the father is unaffected. What is the probability that a child of unspecified sex is affected, assuming equal probability of sons and daughters and no unusual viability effects?
 
@@ -286,18 +286,18 @@ Solution:
 • Probability of an affected child = probability of a son × probability that the son inherits the allele = 1/2 × 1/2 = 1/4, or 25%.
 • Conditional on the child being a son, the risk is 1/2, or 50%.
 
-Problem 2 — Affected father and unaffected non-carrier mother
+PROBLEM 2 — Affected father and unaffected non-carrier mother
 
 An affected father has an X-linked recessive condition; the mother is confirmed not to carry the pathogenic allele. Every daughter receives the father's altered X and the mother's normal X, so all daughters are heterozygous carriers. Every son receives the father's Y and the mother's normal X, so no son inherits the paternal X-linked allele. This illustrates why an affected father cannot transmit an X-linked condition directly to a son.
 
-Problem 3 — Sex ratio
+PROBLEM 3 — Sex ratio
 
 A population contains 48,000 males and 50,000 females in a specified age group. Calculate the sex ratio using males per 1,000 females.
 
 Solution:
 (48,000 / 50,000) × 1,000 = 960 males per 1,000 females.
 
-Problem 4 — Barr bodies
+PROBLEM 4 — Barr bodies
 
 A somatic cell has three X chromosomes. Using the usual Barr-body rule, the expected number is 3 − 1 = 2. Remember that Barr-body counting does not, by itself, predict the full phenotype.
 

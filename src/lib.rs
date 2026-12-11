@@ -601,6 +601,6 @@ fn android_main(app: slint::android::AndroidApp) {
     let app_data_dir = data_dir.join("human-genetics-reader");
 
     if let Err(error) = run_app(app_data_dir, book_dir) {
-        eprintln!("Human Genetics Reader failed: {error}");
+        eprintln!("Human Genetics failed: {error}");
     }
 }

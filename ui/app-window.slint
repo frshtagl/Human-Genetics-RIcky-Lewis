@@ -68,14 +68,14 @@ component FontSizeControl inherits HorizontalBox {
         label: "A−";
         dark-mode: root.dark-mode;
         width: 40px;
-        height: 36px;
+        height: 40px;
         clicked => { root.changed(root.font-size > 12 ? root.font-size - 1 : 12); }
     }
     ActionButton {
         label: "A+";
         dark-mode: root.dark-mode;
         width: 40px;
-        height: 36px;
+        height: 40px;
         clicked => { root.changed(root.font-size < 24 ? root.font-size + 1 : 24); }
     }
 }
@@ -171,7 +171,7 @@ export component AppWindow inherits Window {
                 if root.active-view != "home" : ActionButton {
                     label: "‹ BACK";
                     width: 58px;
-                    height: 34px;
+                    height: 40px;
                     clicked => { root.navigate-back(); }
                 }
                 VerticalBox {
@@ -186,7 +186,7 @@ export component AppWindow inherits Window {
                     Text {
                         text: "Dr. Usman · UHS Lahore";
                         color: #a8bdca;
-                        font-size: 8px;
+                        font-size: 9px;
                         font-weight: 700;
                     }
                 }
@@ -195,7 +195,7 @@ export component AppWindow inherits Window {
                     dark-mode: root.dark-mode;
                     label: root.dark-mode ? "LIGHT" : "DARK";
                     width: 52px;
-                    height: 34px;
+                    height: 40px;
                     clicked => {
                         root.dark-mode = !root.dark-mode;
                         root.dark-mode-changed(root.dark-mode);
@@ -220,13 +220,13 @@ export component AppWindow inherits Window {
                             horizontal-stretch: 1;
                             spacing: 4px;
                             Text {
-                                text: "START STUDYING";
+                                text: "START HERE";
                                 color: #67d3d5;
                                 font-size: 9px;
                                 font-weight: 800;
                             }
                             Text {
-                                text: "The Information in a Human Genome";
+                                text: "Genome foundations";
                                 color: #ffffff;
                                 font-size: 16px;
                                 font-weight: 800;
@@ -234,7 +234,7 @@ export component AppWindow inherits Window {
                                 width: 100%;
                             }
                             Text {
-                                text: "Chapter 1 · DNA and genome foundations";
+                                text: "Chapter 1 · Begin with the essentials";
                                 color: root.hero-muted-color;
                                 font-size: 10px;
                                 wrap: word-wrap;
@@ -246,7 +246,7 @@ export component AppWindow inherits Window {
                             label: "OPEN";
                             primary: true;
                             width: 64px;
-                            height: 38px;
+                            height: 40px;
                             clicked => { root.select-chapter(0); }
                         }
                     }
@@ -302,7 +302,7 @@ export component AppWindow inherits Window {
                             dark-mode: root.dark-mode;
                             label: "OPEN";
                             width: 64px;
-                            height: 36px;
+                            height: 40px;
                             clicked => { root.select-chapter(chapter.index); }
                         }
                     }
@@ -357,7 +357,7 @@ export component AppWindow inherits Window {
                 Text {
                     text: root.study-title;
                     color: root.text-color;
-                    font-size: 25px;
+                    font-size: 23px;
                     font-weight: 800;
                     wrap: word-wrap;
                     width: 100%;
@@ -375,7 +375,7 @@ export component AppWindow inherits Window {
                         dark-mode: root.dark-mode;
                         label: "SAVE";
                         width: 88px;
-                        height: 36px;
+                        height: 40px;
                         clicked => { root.bookmark-current(); }
                     }
                     Rectangle { horizontal-stretch: 1; }
@@ -479,6 +479,7 @@ export component AppWindow inherits Window {
                                 color: root.body-color;
                                 font-size: root.reading-font-size * 1px;
                                 font-family: "Noto Serif";
+                                line-height-factor: 1.32;
                                 wrap: word-wrap;
                                 width: 100%;
                             }
@@ -586,7 +587,7 @@ export component AppWindow inherits Window {
                                     dark-mode: root.dark-mode;
                                     label: "OPEN RESULT";
                                     width: 112px;
-                                    height: 34px;
+                                    height: 40px;
                                     clicked => { root.open-search-result(result.index); }
                                 }
                             }
@@ -675,7 +676,7 @@ export component AppWindow inherits Window {
                             dark-mode: root.dark-mode;
                             label: "OPEN";
                             width: 60px;
-                            height: 34px;
+                            height: 40px;
                             clicked => { root.open-bookmark(item.index); }
                         }
                     }
@@ -709,7 +710,7 @@ export component AppWindow inherits Window {
                         dark-mode: root.dark-mode;
                         label: "PREVIOUS";
                         width: 88px;
-                        height: 36px;
+                        height: 40px;
                         clicked => { root.previous-page(); }
                     }
                     ActionButton {
@@ -717,7 +718,7 @@ export component AppWindow inherits Window {
                         dark-mode: root.dark-mode;
                         label: "SAVE PAGE";
                         width: 88px;
-                        height: 36px;
+                        height: 40px;
                         clicked => { root.bookmark-current(); }
                     }
                     ActionButton {
@@ -726,7 +727,7 @@ export component AppWindow inherits Window {
                         label: "NEXT";
                         primary: true;
                         width: 70px;
-                        height: 36px;
+                        height: 40px;
                         clicked => { root.next-page(); }
                     }
                 }
@@ -773,6 +774,7 @@ export component AppWindow inherits Window {
                             color: root.body-color;
                             font-size: root.reading-font-size * 1px;
                             font-family: "Noto Serif";
+                            line-height-factor: 1.32;
                             wrap: word-wrap;
                             width: 100%;
                         }

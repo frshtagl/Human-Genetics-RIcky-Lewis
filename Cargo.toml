@@ -17,7 +17,8 @@ slint-build = "1.19.0"
 
 [package.metadata.android]
 package = "com.frst.humangeneticsreader"
-label = "Human Genetics Reader"
+resources = "android-res"
+label = "Human Genetics"
 build_targets = ["aarch64-linux-android"]
 include_cplusplus_shared = true
 
