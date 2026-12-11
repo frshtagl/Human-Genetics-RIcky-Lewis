@@ -224,4 +224,27 @@ mod tests {
         );
         assert_eq!(make_fts_query("   "), None);
     }
+
+    #[test]
+    fn fts5_finds_a_page_and_keeps_its_location() {
+        use super::LocalStore;
+
+        let store = LocalStore::in_memory().expect("in-memory database");
+        store
+            .connection
+            .execute(
+                "INSERT INTO page_search
+                 (page_id, source_id, source_page, printed_page, section_title, content)
+                 VALUES ('chapter-01-p0005', 'chapter-01', 5, '5', 'Levels of Genetics',
+                         'The CFTR protein regulates the movement of chloride ions.')",
+                [],
+            )
+            .expect("insert search page");
+
+        let hits = store.search("CFTR", 5).expect("search index");
+        assert_eq!(hits.len(), 1);
+        assert_eq!(hits[0].page_id, "chapter-01-p0005");
+        assert_eq!(hits[0].source_page, 5);
+        assert!(hits[0].excerpt.contains("[CFTR]"));
+    }
 }
