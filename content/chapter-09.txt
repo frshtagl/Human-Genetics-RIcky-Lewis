@@ -206,7 +206,7 @@ A typical PCR cycle contains three stages:
 2. Annealing: cooling allows primers to bind complementary sequences at the target boundaries.
 3. Extension: the polymerase extends from each primer, synthesising new DNA.
 
-The cycle repeats. In an idealised reaction with 100% efficiency, each cycle doubles the number of target molecules:
+The cycle repeats. Typical teaching conditions are approximately 94–98°C for denaturation, an annealing temperature often around 50–65°C selected according to primer melting temperature, and about 72°C for Taq-polymerase extension. Exact temperatures and times depend on the primer pair, polymerase and assay.\n\nIn an idealised reaction with 100% efficiency, each cycle doubles the number of target molecules:
 Copies after n cycles = starting copies × 2ⁿ
 
 Starting with one target molecule, 10 ideal cycles yield 1,024 copies; 20 cycles yield 1,048,576; 30 cycles yield about 1.07 billion. Real reactions do not maintain perfect doubling indefinitely because reagents become limiting, products re-anneal and enzyme activity declines. Amplification eventually reaches a plateau.
@@ -218,7 +218,7 @@ Starting with one target molecule, 10 ideal cycles yield 1,024 copies; 20 cycles
 • Quantitative PCR (qPCR) measures product accumulation during amplification using fluorescence.
 • RT-qPCR combines reverse transcription with real-time quantitative PCR to measure RNA-derived targets.
 
-PCR is used in pathogen detection, forensic analysis, genotyping, cloning, research and conservation genetics. Primer design matters: the target sequence must be known well enough to design primers, and contamination can produce false-positive results.
+PCR is used in pathogen detection, forensic analysis, genotyping, cloning, research and conservation genetics. Primer design matters: the target sequence must be known well enough to design primers, and contamination can produce false-positive results.\n\nThe source chapter's elephant-forensics example shows how DNA can support wildlife-crime investigations. Researchers can compare short tandem-repeat (STR) profiles from reference samples, such as dung collected across geographic regions, with DNA recovered from seized ivory. A match can help infer the likely source region of the ivory; the strength of the inference depends on reference-sample coverage and population structure.
 
 9.4 SEQUENCING DNA
 
@@ -478,7 +478,7 @@ SELECTED REFERENCES
 
 • Lewis, R. Human Genetics: Concepts and Applications, 13th edition. McGraw Hill, 2021. Chapter 9, DNA Structure and Replication, pp. 165–181. User-provided source chapter; these notes are original explanations aligned to its learning outcomes and section order.
 • Chaudhry, R. and Khaddour, K. Biochemistry: DNA Replication. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK482125/
-• National Human Genome Research Institute. DNA Sequencing. Updated December 10, 2026. https://www.genome.gov/genetics-glossary/DNA-Sequencing
+• National Human Genome Research Institute. DNA Sequencing. Updated December 8, 2026. https://www.genome.gov/genetics-glossary/DNA-Sequencing
 • National Human Genome Research Institute. Human Genome Project Fact Sheet. https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project
 • Alberts, B. et al. Molecular Biology of the Cell. Garland Science. Chapters on DNA structure, chromatin and DNA replication.
 • Meselson, M. and Stahl, F. W. The replication of DNA in Escherichia coli. Proceedings of the National Academy of Sciences, 1958.

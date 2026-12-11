@@ -42,7 +42,7 @@ The genetic contribution to a complex phenotype can include several forms of act
 • Gene–environment interaction: the effect of a genetic variant differs across environments, or the effect of an exposure differs by genotype.
 • Gene–environment correlation: genetic differences can influence the environments people encounter or select, making the two sources of variation statistically related.
 
-Example: inherited variants may alter susceptibility to lung cancer, but smoking and air pollution influence whether that susceptibility is expressed. A person with a risk allele is not certain to develop disease, and a person without that allele is not guaranteed protection. The phenotype emerges from interacting causes.
+Example: inherited variants may alter susceptibility to lung cancer, but smoking and air pollution influence whether that susceptibility is expressed. A person with a risk allele is not certain to develop disease, and a person without that allele is not guaranteed protection. The phenotype emerges from interacting causes.\n\nThe athletic-performance example makes the same point. ACTN3 encodes alpha-actinin-3, a protein found in fast-twitch skeletal-muscle fibres; a common variant has been associated with sprint/power performance in some studies. Rare variants affecting muscle growth or oxygen delivery can have larger effects in particular families. None of these findings can reliably predict an individual child's sporting success: training, health, motivation, coaching, opportunity and many other genes matter.
 
 7.1.3 Liability-threshold model
 
@@ -162,7 +162,7 @@ Potential GWAS limitations include:
 • Small effects: a statistically significant variant may have little predictive value for an individual.
 • Environmental confounding: cases and controls may differ in exposures as well as genotypes.
 • Limited ancestry representation: a score developed mainly in one ancestry group may perform less accurately in another.
-• Phenotype heterogeneity: different biological causes may be grouped under one diagnosis.
+• Phenotype heterogeneity: different biological causes may be grouped under one diagnosis.\n\nBecause a GWAS may test millions of variants, a conventional genome-wide significance threshold is approximately P < 5 × 10⁻⁸, although study design and analysis methods determine the appropriate threshold. A very small p-value is evidence against chance association under the model; it does not tell you that the variant has a large biological effect or that it is causal.
 
 7.3.9 Polygenic risk scores
 

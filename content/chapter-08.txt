@@ -379,7 +379,7 @@ SELECTED REFERENCES
 • National Institute of Mental Health. Looking at My Genes: What Can They Tell Me About My Mental Health? https://www.nimh.nih.gov/health/publications/looking-at-my-genes
 • National Institute of Mental Health. Genetic Basis of Mental Disorders Program. https://www.nimh.nih.gov/about/organization/dnbbs/genomics-research-branch/genetic-basis-of-mental-disorders-program
 • Centers for Disease Control and Prevention. About Autism Spectrum Disorder. Updated April 13, 2026. https://www.cdc.gov/autism/about/
-• Centers for Disease Control and Prevention. Screening for Autism Spectrum Disorder. https://www.cdc.gov/autism/diagnosis/
+• Centers for Disease Control and Prevention. Screening for Autism Spectrum Disorder. https://www.cdc.gov/autism/diagnosis/\n• MedlinePlus Genetics. Narcolepsy. U.S. National Library of Medicine. https://medlineplus.gov/genetics/condition/narcolepsy/\n• Klengel T, et al. Allele-specific FKBP5 DNA demethylation mediates gene-childhood trauma interactions. Nature Neuroscience. 2013;16:33–41. https://doi.org/10.1038/nn.3275\n• Sekar A, et al. Schizophrenia risk from complex variation of complement component 4. Nature. 2016;530:177–183. https://doi.org/10.1038/nature16549
 
 EDITORIAL / LIMITATION NOTE
 

@@ -102,7 +102,7 @@ A sex ratio must always specify the age group and denominator. One common conven
 
 Sex ratio = (number of males / number of females) × 1,000
 
-A value of 1,000 means equal numbers of males and females under this convention. The primary sex ratio refers to conception, the secondary sex ratio to birth, and the tertiary sex ratio to a later age group. Survival, migration, conflict, health, social practices and selective birth reporting can change the ratio over time. A distorted birth ratio can affect later population structure, marriage patterns, caregiving and the age distribution of a society.
+A value of 1,000 means equal numbers of males and females under this convention. The primary sex ratio refers to conception, the secondary sex ratio to birth, and the tertiary sex ratio to a later age group. Survival, migration, conflict, health, social practices and selective birth reporting can change the ratio over time. A distorted birth ratio can affect later population structure, marriage patterns, caregiving and the age distribution of a society. The supplied chapter's China one-child-policy case illustrates the long time lag: a sex ratio distorted in one birth cohort can influence marriage markets and the future pool of caregivers decades later. Ending or changing a policy does not immediately remove an imbalance already present in the age structure.
 
 PART II — INHERITANCE ON SEX CHROMOSOMES
 
