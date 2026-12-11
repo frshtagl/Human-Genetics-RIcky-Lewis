@@ -86,7 +86,7 @@ mod tests {
             "1.2 LEVELS OF GENETICS AND GENOMICS",
             "1.3 APPLICATIONS OF GENETICS AND GENOMICS",
             "1.4 A GLOBAL PERSPECTIVE ON GENOMES",
-            "PANGENOME",
+            "Pangenome",
             "METAGENOMICS",
             "MCQ SELF-TEST",
             "ANSWER KEY QUICK LIST",
