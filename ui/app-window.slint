@@ -67,15 +67,15 @@ component FontSizeControl inherits HorizontalBox {
     ActionButton {
         label: "A−";
         dark-mode: root.dark-mode;
-        width: 42px;
-        height: 34px;
+        width: 40px;
+        height: 36px;
         clicked => { root.changed(root.font-size > 12 ? root.font-size - 1 : 12); }
     }
     ActionButton {
         label: "A+";
         dark-mode: root.dark-mode;
-        width: 42px;
-        height: 34px;
+        width: 40px;
+        height: 36px;
         clicked => { root.changed(root.font-size < 24 ? root.font-size + 1 : 24); }
     }
 }

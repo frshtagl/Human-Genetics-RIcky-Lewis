@@ -282,9 +282,11 @@ mod tests {
         for heading in ["1.1.1", "1.4.4"] {
             assert!(chapter_one.body.contains(heading), "Chapter 1 missing {heading}");
         }
-        for heading in ["2.1.1", "2.4.5", "2.6.3", "2.9.3"] {
+        for heading in ["2.1.1", "2.4.5", "2.6.3", "2.8.20", "2.9.3", "2.10.15"] {
             assert!(chapter_two.body.contains(heading), "Chapter 2 missing {heading}");
         }
+        assert!(chapter_two.body.contains("| Totipotent |"), "Chapter 2 is missing the stem-cell potency table");
+        assert!(chapter_two.body.contains("| Conventional karyotype with banding |"), "Chapter 2 is missing the cytogenetic methods table");
         for heading in ["3.1.1", "3.2.2", "3.5.3", "3.6.4", "3.8.4"] {
             assert!(chapter_three.body.contains(heading), "Chapter 3 missing {heading}");
         }
