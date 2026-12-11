@@ -29,34 +29,21 @@ component ActionButton inherits Rectangle {
 
 component NavItem inherits Rectangle {
     in property<string> label;
-    in property<string> symbol;
     in property<bool> selected: false;
     in property<bool> dark-mode: false;
     callback clicked();
-    height: 54px;
+    height: 46px;
     background: root.selected ? (root.dark-mode ? #1b3b45 : #e3f3f5) : transparent;
-    border-radius: 12px;
-    VerticalBox {
-        padding: 5px;
-        spacing: 0px;
-        Text {
-            text: root.symbol;
-            color: root.selected ? (root.dark-mode ? #50c5cf : #087e8b) : (root.dark-mode ? #a4b5c4 : #718096);
-            font-size: 19px;
-            font-weight: 600;
-            horizontal-alignment: center;
-            vertical-alignment: center;
-            height: 23px;
-        }
-        Text {
-            text: root.label;
-            color: root.selected ? (root.dark-mode ? #50c5cf : #075e69) : (root.dark-mode ? #a4b5c4 : #718096);
-            font-size: 9px;
-            font-weight: root.selected ? 700 : 600;
-            horizontal-alignment: center;
-            vertical-alignment: center;
-            height: 16px;
-        }
+    border-radius: 11px;
+    Text {
+        text: root.label;
+        color: root.selected ? (root.dark-mode ? #50c5cf : #087e8b) : (root.dark-mode ? #a4b5c4 : #718096);
+        font-size: 11px;
+        font-weight: root.selected ? 750 : 600;
+        horizontal-alignment: center;
+        vertical-alignment: center;
+        width: 100%;
+        height: 100%;
     }
     TouchArea {
         width: 100%;
@@ -116,6 +103,7 @@ export struct BookmarkRow {
 export struct StudyBlock {
     kind: int,
     text: string,
+    detail: string,
 }
 
 export component AppWindow inherits Window {
@@ -171,15 +159,19 @@ export component AppWindow inherits Window {
         spacing: 0px;
 
         Rectangle {
-            height: 68px;
+            height: 24px;
+            background: root.dark-mode ? #0c1722 : #142638;
+        }
+        Rectangle {
+            height: 56px;
             background: root.dark-mode ? #0c1722 : #142638;
             HorizontalBox {
                 padding: 10px;
                 spacing: 8px;
                 if root.active-view != "home" : ActionButton {
                     label: "‹ BACK";
-                    width: 62px;
-                    height: 36px;
+                    width: 58px;
+                    height: 34px;
                     clicked => { root.navigate-back(); }
                 }
                 VerticalBox {
@@ -192,7 +184,7 @@ export component AppWindow inherits Window {
                         font-weight: 800;
                     }
                     Text {
-                        text: "PERSONAL SCIENCE LIBRARY";
+                        text: "Dr. Usman · UHS Lahore";
                         color: #a8bdca;
                         font-size: 8px;
                         font-weight: 700;
@@ -200,11 +192,10 @@ export component AppWindow inherits Window {
                 }
                 Rectangle { horizontal-stretch: 1; }
                 ActionButton {
-
                     dark-mode: root.dark-mode;
                     label: root.dark-mode ? "LIGHT" : "DARK";
-                    width: 62px;
-                    height: 36px;
+                    width: 52px;
+                    height: 34px;
                     clicked => {
                         root.dark-mode = !root.dark-mode;
                         root.dark-mode-changed(root.dark-mode);
@@ -218,61 +209,44 @@ export component AppWindow inherits Window {
             VerticalBox {
                 padding: 18px;
                 spacing: 15px;
-                VerticalBox {
-                    spacing: 4px;
-                    Text {
-                        text: "YOUR PRIVATE REFERENCE";
-                        color: root.accent-color;
-                        font-size: 10px;
-                        font-weight: 800;
-                    }
-                    Text {
-                        text: "Human Genetics";
-                        color: root.text-color;
-                        font-size: 28px;
-                        font-weight: 800;
-                    }
-                    Text {
-                        text: "A focused, offline guide from DNA to diagnosis.";
-                        color: root.muted-color;
-                        font-size: 13px;
-                        wrap: word-wrap;
-                        width: 100%;
-                    }
-                }
                 Rectangle {
                     background: root.hero-color;
-                    border-radius: 18px;
-                    VerticalBox {
-                        padding: 16px;
-                        spacing: 8px;
-                        Text {
-                            text: "CONTINUE STUDYING";
-                            color: #67d3d5;
-                            font-size: 9px;
-                            font-weight: 800;
-                        }
-                        Text {
-                            text: "The Information in a Human Genome";
-                            color: #ffffff;
-                            font-size: 19px;
-                            font-weight: 800;
-                            wrap: word-wrap;
-                            width: 100%;
-                        }
-                        Text {
-                            text: "Chapter 1  ·  DNA, genes and genome foundations";
-                            color: root.hero-muted-color;
-                            font-size: 11px;
-                            wrap: word-wrap;
-                            width: 100%;
+                    border-radius: 14px;
+                    HorizontalBox {
+                        padding: 13px;
+                        spacing: 10px;
+                        alignment: center;
+                        VerticalBox {
+                            horizontal-stretch: 1;
+                            spacing: 4px;
+                            Text {
+                                text: "START STUDYING";
+                                color: #67d3d5;
+                                font-size: 9px;
+                                font-weight: 800;
+                            }
+                            Text {
+                                text: "The Information in a Human Genome";
+                                color: #ffffff;
+                                font-size: 16px;
+                                font-weight: 800;
+                                wrap: word-wrap;
+                                width: 100%;
+                            }
+                            Text {
+                                text: "Chapter 1 · DNA and genome foundations";
+                                color: root.hero-muted-color;
+                                font-size: 10px;
+                                wrap: word-wrap;
+                                width: 100%;
+                            }
                         }
                         ActionButton {
-
                             dark-mode: root.dark-mode;
-                            label: "OPEN CHAPTER 1";
+                            label: "OPEN";
                             primary: true;
-                            width: 148px;
+                            width: 64px;
+                            height: 38px;
                             clicked => { root.select-chapter(0); }
                         }
                     }
@@ -301,6 +275,9 @@ export component AppWindow inherits Window {
                     border-width: 1px;
                     border-color: root.border-color;
                     HorizontalBox {
+                        padding: 12px;
+                        spacing: 10px;
+                        alignment: center;
                         VerticalBox {
                             horizontal-stretch: 1;
                             spacing: 3px;
@@ -324,8 +301,8 @@ export component AppWindow inherits Window {
 
                             dark-mode: root.dark-mode;
                             label: "OPEN";
-                            width: 60px;
-                            height: 34px;
+                            width: 64px;
+                            height: 36px;
                             clicked => { root.select-chapter(chapter.index); }
                         }
                     }
@@ -375,14 +352,8 @@ export component AppWindow inherits Window {
         if root.active-view == "study" : ScrollView {
             vertical-stretch: 1;
             VerticalBox {
-                padding: 18px;
-                spacing: 13px;
-                Text {
-                    text: "STUDY CHAPTER";
-                    color: root.accent-color;
-                    font-size: 10px;
-                    font-weight: 800;
-                }
+                padding: 16px;
+                spacing: 8px;
                 Text {
                     text: root.study-title;
                     color: root.text-color;
@@ -402,17 +373,19 @@ export component AppWindow inherits Window {
                     spacing: 8px;
                     ActionButton {
                         dark-mode: root.dark-mode;
-                        label: "SAVE CHAPTER";
-                        width: 118px;
+                        label: "SAVE";
+                        width: 88px;
+                        height: 36px;
                         clicked => { root.bookmark-current(); }
                     }
-                }
-                FontSizeControl {
-                    font-size: root.reading-font-size;
-                    dark-mode: root.dark-mode;
-                    changed(value) => {
-                        root.reading-font-size = value;
-                        root.font-size-changed(value);
+                    Rectangle { horizontal-stretch: 1; }
+                    FontSizeControl {
+                        font-size: root.reading-font-size;
+                        dark-mode: root.dark-mode;
+                        changed(value) => {
+                            root.reading-font-size = value;
+                            root.font-size-changed(value);
+                        }
                     }
                 }
                 HorizontalBox {
@@ -421,7 +394,7 @@ export component AppWindow inherits Window {
                         width: 100%;
                         max-width: 760px;
                         padding: 2px;
-                        spacing: 9px;
+                        spacing: 6px;
                         for block in root.study-blocks : VerticalBox {
                             width: 100%;
                             spacing: 0px;
@@ -451,6 +424,55 @@ export component AppWindow inherits Window {
                                 font-weight: 750;
                                 wrap: word-wrap;
                                 width: 100%;
+                            }
+                            if block.kind == 7 : Rectangle {
+                                background: root.accent-soft-color;
+                                border-radius: 7px;
+                                HorizontalBox {
+                                    padding: 8px;
+                                    spacing: 8px;
+                                    Text {
+                                        text: block.text;
+                                        color: root.text-color;
+                                        font-size: 10px;
+                                        font-weight: 800;
+                                        wrap: word-wrap;
+                                        width: 32%;
+                                    }
+                                    Text {
+                                        text: block.detail;
+                                        color: root.text-color;
+                                        font-size: 10px;
+                                        font-weight: 800;
+                                        wrap: word-wrap;
+                                        width: 68%;
+                                    }
+                                }
+                            }
+                            if block.kind == 8 : Rectangle {
+                                background: root.surface-color;
+                                border-radius: 7px;
+                                border-width: 1px;
+                                border-color: root.border-color;
+                                HorizontalBox {
+                                    padding: 8px;
+                                    spacing: 8px;
+                                    Text {
+                                        text: block.text;
+                                        color: root.accent-color;
+                                        font-size: 11px;
+                                        font-weight: 750;
+                                        wrap: word-wrap;
+                                        width: 32%;
+                                    }
+                                    Text {
+                                        text: block.detail;
+                                        color: root.body-color;
+                                        font-size: 11px;
+                                        wrap: word-wrap;
+                                        width: 68%;
+                                    }
+                                }
                             }
                             if block.kind == 5 : Text {
                                 text: "• " + block.text;
@@ -515,12 +537,6 @@ export component AppWindow inherits Window {
                     HorizontalBox {
                         padding: 8px;
                         spacing: 8px;
-                        Text {
-                            text: "⌕";
-                            color: root.accent-color;
-                            font-size: 22px;
-                            vertical-alignment: center;
-                        }
                         LineEdit {
                             horizontal-stretch: 1;
                             placeholder-text: "Search genes, variants, pathways…";
@@ -766,7 +782,7 @@ export component AppWindow inherits Window {
         }
 
         Rectangle {
-            height: 66px;
+            height: 56px;
             background: root.surface-color;
             border-width: 1px;
             border-color: root.border-color;
@@ -774,42 +790,38 @@ export component AppWindow inherits Window {
                 padding: 5px;
                 spacing: 5px;
                 NavItem {
-
                     dark-mode: root.dark-mode;
                     horizontal-stretch: 1;
                     label: "Home";
-                    symbol: "⌂";
                     selected: root.active-view == "home" || root.active-view == "study";
                     clicked => { root.navigate("home"); }
                 }
                 NavItem {
-
                     dark-mode: root.dark-mode;
                     horizontal-stretch: 1;
                     label: "Search";
-                    symbol: "⌕";
                     selected: root.active-view == "search";
                     clicked => { root.navigate("search"); }
                 }
                 NavItem {
-
                     dark-mode: root.dark-mode;
                     horizontal-stretch: 1;
                     label: "Saved";
-                    symbol: "▱";
                     selected: root.active-view == "bookmarks";
                     clicked => { root.navigate("bookmarks"); }
                 }
                 NavItem {
-
                     dark-mode: root.dark-mode;
                     horizontal-stretch: 1;
                     label: "Reader";
-                    symbol: "▤";
                     selected: root.active-view == "reader";
                     clicked => { root.navigate("reader"); }
                 }
             }
+        }
+        Rectangle {
+            height: 24px;
+            background: root.canvas-color;
         }
     }
 }
