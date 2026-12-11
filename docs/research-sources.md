@@ -6,7 +6,6 @@ The built-in study notes were written as original explanations based on the supp
 
 - National Human Genome Research Institute (NHGRI), [DNA Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet) — DNA, chromosomes, nuclear and mitochondrial DNA, and genome organization.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — alleles, chromosomes, exome, genome, genotype, phenotype, gene regulation and related terminology.
-- NHGRI, [Genome](https://www.genome.gov/genetics-glossary/Genome) — current definition of the genome, including nuclear and mitochondrial DNA.
 - Centers for Disease Control and Prevention (CDC), [Genetics Basics](https://www.cdc.gov/genomics-and-health/about/) — DNA, genes, chromosomes and the relationship between genetics and health.
 - MedlinePlus Genetics, [What is DNA?](https://medlineplus.gov/genetics/understanding/basics/dna/) and [What is genetic testing?](https://medlineplus.gov/genetics/understanding/testing/genetictesting/) — accessible explanations of DNA and the scope and limitations of genetic testing.
 
@@ -19,7 +18,10 @@ The built-in study notes were written as original explanations based on the supp
 ## Chapter 3 — Meiosis, development and aging
 
 - NCBI Bookshelf, [Genetics, Meiosis](https://www.ncbi.nlm.nih.gov/books/NBK482462/) — reduction division, gametes, crossing over and independent assortment.
-- MedlinePlus Genetics, [Inheritance Patterns](https://www.medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/) — inheritance concepts, including mitochondrial inheritance.
+- MedlinePlus Genetics, [Inheritance Patterns](https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/) — inheritance concepts, including mitochondrial inheritance.
+- MedlinePlus Genetics, [Hutchinson-Gilford Progeria Syndrome](https://medlineplus.gov/genetics/condition/hutchinson-gilford-progeria-syndrome/) — LMNA variants and the abnormal lamin A protein.
+- CDC, [About Birth Defects](https://www.cdc.gov/birth-defects/about/index.html) — definitions and the multifactorial nature of birth defects.
+- Review, [Parental mosaicism for apparent de novo genetic variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC9995893/) — age-related patterns in de novo variants and the importance of interpreting population-level risks carefully.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — haploid, diploid, chromosome and genetic variation.
 
 ## Application and implementation references

@@ -39,3 +39,6 @@ jobs:
 
       - name: Validate PDF importer syntax
         run: python -m py_compile tools/import_pdf.py
+
+      - name: Validate local book configuration
+        run: python -m json.tool book-config.example.json > /dev/null

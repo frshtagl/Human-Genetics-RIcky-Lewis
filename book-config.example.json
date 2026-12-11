@@ -11,7 +11,7 @@
       "id": "front-matter",
       "kind": "front_matter",
       "title": "Front Matter",
-      "pdf": "incoming/front-matter.pdf",
+      "pdf": "incoming/00_Front_Matter_source_pages_01-24.pdf",
       "sections": [
         { "id": "fm-cover", "title": "Cover", "start_page": 1 },
         { "id": "fm-contents", "title": "Contents", "start_page": 6 },
@@ -24,7 +24,7 @@
       "kind": "chapter",
       "chapter_number": 1,
       "title": "The Information in a Human Genome",
-      "pdf": "incoming/chapter-01.pdf",
+      "pdf": "incoming/01_Chapter_01_The_Information_in_a_Human_Genome.pdf",
       "printed_page_start": 1,
       "sections": [
         { "id": "ch01-opener", "title": "Chapter opener: Eve's Genome", "start_page": 1 },
@@ -43,7 +43,7 @@
       "kind": "chapter",
       "chapter_number": 2,
       "title": "Cells",
-      "pdf": "incoming/chapter-02.pdf",
+      "pdf": "incoming/02_Chapter_02_Cells.pdf",
       "printed_page_start": 17,
       "sections": [
         { "id": "ch02-opener", "title": "Chapter opener: Diagnosing Rett Syndrome", "start_page": 1 },
@@ -63,7 +63,7 @@
       "kind": "chapter",
       "chapter_number": 3,
       "title": "Meiosis, Development, and Aging",
-      "pdf": "incoming/chapter-03.pdf",
+      "pdf": "incoming/03_Chapter_03_Meiosis,_Development,_and_Aging.pdf",
       "printed_page_start": 43,
       "sections": [
         { "id": "ch03-opener", "title": "Chapter opener: Progeria", "start_page": 1 },

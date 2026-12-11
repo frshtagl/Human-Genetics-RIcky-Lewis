@@ -42,7 +42,7 @@ Install the importer dependencies:
 python -m pip install pymupdf pillow
 ~~~~
 
-Copy book-config.example.json to book-config.local.json, update the PDF paths, then run:
+Copy your four PDFs into the incoming/ folder using the filenames shown in book-config.example.json. Copy that config to book-config.local.json; edit the paths only if your filenames differ. Then run:
 
 ~~~~sh
 python tools/import_pdf.py --config book-config.local.json --output .local-book
