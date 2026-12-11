@@ -1,0 +1,68 @@
+import { Button, LineEdit, VerticalBox } from "std-widgets.slint";
+
+export component AppWindow inherits Window {
+    title: "Human Genetics Reader";
+    preferred-width: 420px;
+    preferred-height: 760px;
+    background: #faf9f6;
+
+    VerticalBox {
+        padding: 24px;
+        spacing: 16px;
+
+        Text {
+            text: "Human Genetics";
+            font-size: 28px;
+            font-weight: 700;
+            color: #20231f;
+        }
+
+        Text {
+            text: "Your personal textbook";
+            font-size: 14px;
+            color: #777b73;
+        }
+
+        LineEdit {
+            placeholder-text: "Search the textbook";
+        }
+
+        Text {
+            text: "CONTENTS";
+            font-size: 11px;
+            font-weight: 700;
+            color: #777b73;
+        }
+
+        Text {
+            text: "Your chapters will appear here after the textbook is imported.";
+            color: #555a52;
+            wrap: word-wrap;
+        }
+
+        Rectangle {
+            background: #e8e9e3;
+            border-radius: 8px;
+            height: 1px;
+        }
+
+        Text {
+            text: "Reader foundation";
+            font-size: 16px;
+            font-weight: 600;
+            color: #20231f;
+        }
+
+        Text {
+            text: "Offline reading • Search • Bookmarks • Reading progress";
+            font-size: 13px;
+            color: #777b73;
+            wrap: word-wrap;
+        }
+
+        Button {
+            text: "Import textbook";
+            enabled: false;
+        }
+    }
+}
