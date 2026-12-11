@@ -415,62 +415,67 @@ export component AppWindow inherits Window {
                         root.font-size-changed(value);
                     }
                 }
-                VerticalBox {
-                    padding: 2px;
-                    spacing: 9px;
-                    for block in root.study-blocks : VerticalBox {
+                HorizontalBox {
+                    alignment: center;
+                    VerticalBox {
                         width: 100%;
-                        spacing: 0px;
-                        if block.kind == 2 : Rectangle { height: 8px; background: transparent; }
-                        if block.kind == 2 : Text {
-                            text: block.text;
-                            color: root.accent-color;
-                            font-size: 13px;
-                            font-weight: 800;
-                            wrap: word-wrap;
+                        max-width: 760px;
+                        padding: 2px;
+                        spacing: 9px;
+                        for block in root.study-blocks : VerticalBox {
                             width: 100%;
-                        }
-                        if block.kind == 3 : Rectangle { height: 7px; background: transparent; }
-                        if block.kind == 3 : Text {
-                            text: block.text;
-                            color: root.text-color;
-                            font-size: 18px;
-                            font-weight: 800;
-                            wrap: word-wrap;
-                            width: 100%;
-                        }
-                        if block.kind == 4 : Rectangle { height: 4px; background: transparent; }
-                        if block.kind == 4 : Text {
-                            text: block.text;
-                            color: root.accent-color;
-                            font-size: 14px;
-                            font-weight: 750;
-                            wrap: word-wrap;
-                            width: 100%;
-                        }
-                        if block.kind == 5 : Text {
-                            text: "• " + block.text;
-                            color: root.body-color;
-                            font-size: root.reading-font-size * 1px;
-                            font-family: "Noto Serif";
-                            wrap: word-wrap;
-                            width: 100%;
-                        }
-                        if block.kind == 6 : Text {
-                            text: block.text;
-                            color: root.body-color;
-                            font-size: root.reading-font-size * 1px;
-                            font-family: "Noto Serif";
-                            wrap: word-wrap;
-                            width: 100%;
-                        }
-                        if block.kind == 0 : Text {
-                            text: block.text;
-                            color: root.body-color;
-                            font-size: root.reading-font-size * 1px;
-                            font-family: "Noto Serif";
-                            wrap: word-wrap;
-                            width: 100%;
+                            spacing: 0px;
+                            if block.kind == 2 : Rectangle { height: 8px; background: transparent; }
+                            if block.kind == 2 : Text {
+                                text: block.text;
+                                color: root.accent-color;
+                                font-size: 13px;
+                                font-weight: 800;
+                                wrap: word-wrap;
+                                width: 100%;
+                            }
+                            if block.kind == 3 : Rectangle { height: 7px; background: transparent; }
+                            if block.kind == 3 : Text {
+                                text: block.text;
+                                color: root.text-color;
+                                font-size: 18px;
+                                font-weight: 800;
+                                wrap: word-wrap;
+                                width: 100%;
+                            }
+                            if block.kind == 4 : Rectangle { height: 4px; background: transparent; }
+                            if block.kind == 4 : Text {
+                                text: block.text;
+                                color: root.accent-color;
+                                font-size: 14px;
+                                font-weight: 750;
+                                wrap: word-wrap;
+                                width: 100%;
+                            }
+                            if block.kind == 5 : Text {
+                                text: "• " + block.text;
+                                color: root.body-color;
+                                font-size: root.reading-font-size * 1px;
+                                font-family: "Noto Serif";
+                                wrap: word-wrap;
+                                width: 100%;
+                            }
+                            if block.kind == 6 : Text {
+                                text: block.text;
+                                color: root.body-color;
+                                font-size: root.reading-font-size * 1px;
+                                font-family: "Noto Serif";
+                                wrap: word-wrap;
+                                width: 100%;
+                            }
+                            if block.kind == 0 : Text {
+                                text: block.text;
+                                color: root.body-color;
+                                font-size: root.reading-font-size * 1px;
+                                font-family: "Noto Serif";
+                                wrap: word-wrap;
+                                width: 100%;
+                            }
                         }
                     }
                 }
