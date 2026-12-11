@@ -6,6 +6,8 @@ The built-in study notes were written as original explanations based on the supp
 
 - National Human Genome Research Institute (NHGRI), [DNA Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet) — DNA, chromosomes, nuclear and mitochondrial DNA, and genome organization.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — alleles, chromosomes, exome, genome, genotype, phenotype, gene regulation and related terminology.
+- Human Pangenome Reference Consortium, [HPRC Data Release 2](https://humanpangenome.org/hprc-data-release-2/) and [Release Timeline](https://humanpangenome.org/release-timeline/) — expanded phased assemblies beyond the 2023 first draft.
+- Human Pangenome Reference Consortium, [HPRC2: A human pangenome reference with near-complete coverage of common genetic variation](https://pmc.ncbi.nlm.nih.gov/articles/PMC13419748/) (2026) — 460 haplotypes in the expanded resource.
 - Centers for Disease Control and Prevention (CDC), [Genetics Basics](https://www.cdc.gov/genomics-and-health/about/) — DNA, genes, chromosomes and the relationship between genetics and health.
 - MedlinePlus Genetics, [What is DNA?](https://medlineplus.gov/genetics/understanding/basics/dna/) and [What is genetic testing?](https://medlineplus.gov/genetics/understanding/testing/genetictesting/) — accessible explanations of DNA and the scope and limitations of genetic testing.
 

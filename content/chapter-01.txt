@@ -283,7 +283,7 @@ The Human Genome Project (HGP) was an international effort conducted from 1990 t
 
 In 2022, the Telomere-to-Telomere Consortium published the T2T-CHM13 assembly, which filled major gaps in previously incomplete regions and added more than 250 million bases relative to GRCh38. It resolved difficult regions including centromeric satellite arrays and segmental duplications. The assembly was derived from a nearly homozygous cell line and is a major technical achievement, not a universal representation of all human diversity.
 
-The Human Pangenome Reference Consortium has developed a broader approach. Its 2023 draft included 47 phased diploid genome assemblies, representing 94 haplotypes from genetically diverse individuals. A pangenome aims to represent multiple sequence paths and structural differences rather than forcing all human variation onto a single linear sequence. This can improve variant discovery in regions where a single reference is incomplete or less representative.
+The Human Pangenome Reference Consortium has developed a broader approach. Its first draft in 2023 included 47 phased diploid genome assemblies, representing 94 haplotypes from genetically diverse individuals. The expanded HPRC Data Release 2, announced in 2025 and further described in a 2026 consortium analysis, includes high-quality phased genomes from more than 200 individuals and 460 haplotypes. The 47-assembly figure is therefore the historical first-release count, not the current size of the resource. A pangenome aims to represent multiple sequence paths and structural differences rather than forcing all human variation onto a single linear sequence. This can improve variant discovery in regions where a single reference is incomplete or less representative.
 
 Practical rule for genetics and bioinformatics: always record the reference assembly or genome build, chromosome, coordinate, reference allele, alternate allele and transcript when describing a variant. A coordinate without its reference system can be ambiguous.
 
@@ -1150,6 +1150,9 @@ SELECTED REFERENCES AND FURTHER READING
 13. NIH Human Microbiome Project. https://www.hmpdacc.org/hmp/hmp/
 14. NIH Human Microbiome Project. About the Human Microbiome. https://www.hmpdacc.org/ihmp/overview/
 15. NIH. Data Sharing Policies and Expectations. https://research.nih.gov/about-nhgri/Policies-Guidance/Data-Sharing-Policies-and-Expectations
+16. Human Pangenome Reference Consortium. HPRC Data Release 2. May 12, 2025. https://humanpangenome.org/hprc-data-release-2/
+17. Human Pangenome Reference Consortium. HPRC Release Timeline. https://humanpangenome.org/release-timeline/
+18. Human Pangenome Reference Consortium. HPRC2: A human pangenome reference with near-complete coverage of common genetic variation. 2026. https://pmc.ncbi.nlm.nih.gov/articles/PMC13419748/
 
 EDITORIAL AND CLINICAL SAFETY NOTE
 This chapter provides general educational information. It does not diagnose a person, interpret an individual's genetic test or replace clinical genetics advice. Clinical interpretation requires the exact variant, reference assembly, transcript, gene-disease validity, phenotype, family history, assay limitations and current professional guidance. Genetic risk is not always deterministic. A VUS is not a confirmed diagnosis, and a negative test does not exclude variant classes outside the validated scope of that test.
