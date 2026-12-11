@@ -1,0 +1,227 @@
+use crate::book::{BookManifest, BookPage};
+use rusqlite::{params, Connection, OptionalExtension, Result};
+use std::path::Path;
+use std::time::{SystemTime, UNIX_EPOCH};
+
+#[derive(Debug, Clone)]
+pub struct SearchHit {
+    pub page_id: String,
+    pub source_id: String,
+    pub source_page: u32,
+    pub printed_page: Option<String>,
+    pub section_title: Option<String>,
+    pub excerpt: String,
+}
+
+#[derive(Debug, Clone)]
+pub struct Bookmark {
+    pub page_id: String,
+    pub note: Option<String>,
+    pub created_at: i64,
+}
+
+pub struct LocalStore {
+    connection: Connection,
+}
+
+impl LocalStore {
+    pub fn open(path: impl AsRef<Path>) -> Result<Self> {
+        let connection = Connection::open(path)?;
+        Self::from_connection(connection)
+    }
+
+    pub fn in_memory() -> Result<Self> {
+        Self::from_connection(Connection::open_in_memory()?)
+    }
+
+    fn from_connection(connection: Connection) -> Result<Self> {
+        connection.execute_batch(
+            "
+            PRAGMA foreign_keys = ON;
+
+            CREATE VIRTUAL TABLE IF NOT EXISTS page_search USING fts5(
+                page_id UNINDEXED,
+                source_id UNINDEXED,
+                source_page UNINDEXED,
+                printed_page UNINDEXED,
+                section_title,
+                content,
+                tokenize = 'unicode61 remove_diacritics 2'
+            );
+
+            CREATE TABLE IF NOT EXISTS bookmarks (
+                page_id TEXT PRIMARY KEY NOT NULL,
+                note TEXT,
+                created_at INTEGER NOT NULL
+            );
+
+            CREATE TABLE IF NOT EXISTS reading_position (
+                source_id TEXT PRIMARY KEY NOT NULL,
+                page_id TEXT NOT NULL,
+                updated_at INTEGER NOT NULL
+            );
+            ",
+        )?;
+        Ok(Self { connection })
+    }
+
+    pub fn rebuild_search_index(&mut self, manifest: &BookManifest) -> Result<()> {
+        let section_titles: std::collections::HashMap<&str, &str> = manifest
+            .sections
+            .iter()
+            .map(|section| (section.id.as_str(), section.title.as_str()))
+            .collect();
+
+        let transaction = self.connection.transaction()?;
+        transaction.execute("DELETE FROM page_search", [])?;
+
+        {
+            let mut insert = transaction.prepare(
+                "INSERT INTO page_search
+                 (page_id, source_id, source_page, printed_page, section_title, content)
+                 VALUES (?1, ?2, ?3, ?4, ?5, ?6)",
+            )?;
+
+            for page in &manifest.pages {
+                let section_title = page
+                    .section_id
+                    .as_deref()
+                    .and_then(|id| section_titles.get(id).copied())
+                    .unwrap_or("");
+
+                insert.execute(params![
+                    page.id,
+                    page.source_id,
+                    page.source_page,
+                    page.printed_page,
+                    section_title,
+                    page.search_text
+                ])?;
+            }
+        }
+
+        transaction.commit()
+    }
+
+    pub fn search(&self, query: &str, limit: usize) -> Result<Vec<SearchHit>> {
+        let Some(fts_query) = make_fts_query(query) else {
+            return Ok(Vec::new());
+        };
+
+        let mut statement = self.connection.prepare(
+            "SELECT
+                page_id,
+                source_id,
+                CAST(source_page AS INTEGER),
+                printed_page,
+                section_title,
+                snippet(page_search, 5, '[', ']', ' … ', 18)
+             FROM page_search
+             WHERE page_search MATCH ?1
+             ORDER BY bm25(page_search)
+             LIMIT ?2",
+        )?;
+
+        let rows = statement.query_map(params![fts_query, limit.max(1) as i64], |row| {
+            Ok(SearchHit {
+                page_id: row.get(0)?,
+                source_id: row.get(1)?,
+                source_page: row.get(2)?,
+                printed_page: row.get(3)?,
+                section_title: row.get(4)?,
+                excerpt: row.get(5)?,
+            })
+        })?;
+
+        rows.collect()
+    }
+
+    pub fn save_reading_position(&self, source_id: &str, page_id: &str) -> Result<()> {
+        self.connection.execute(
+            "INSERT INTO reading_position (source_id, page_id, updated_at)
+             VALUES (?1, ?2, ?3)
+             ON CONFLICT(source_id) DO UPDATE SET
+                page_id = excluded.page_id,
+                updated_at = excluded.updated_at",
+            params![source_id, page_id, now_unix()],
+        )?;
+        Ok(())
+    }
+
+    pub fn reading_position(&self, source_id: &str) -> Result<Option<String>> {
+        self.connection
+            .query_row(
+                "SELECT page_id FROM reading_position WHERE source_id = ?1",
+                [source_id],
+                |row| row.get(0),
+            )
+            .optional()
+    }
+
+    pub fn add_bookmark(&self, page_id: &str, note: Option<&str>) -> Result<()> {
+        self.connection.execute(
+            "INSERT INTO bookmarks (page_id, note, created_at)
+             VALUES (?1, ?2, ?3)
+             ON CONFLICT(page_id) DO UPDATE SET
+                note = excluded.note,
+                created_at = excluded.created_at",
+            params![page_id, note, now_unix()],
+        )?;
+        Ok(())
+    }
+
+    pub fn remove_bookmark(&self, page_id: &str) -> Result<()> {
+        self.connection
+            .execute("DELETE FROM bookmarks WHERE page_id = ?1", [page_id])?;
+        Ok(())
+    }
+
+    pub fn bookmarks(&self) -> Result<Vec<Bookmark>> {
+        let mut statement = self.connection.prepare(
+            "SELECT page_id, note, created_at FROM bookmarks ORDER BY created_at DESC",
+        )?;
+        let rows = statement.query_map([], |row| {
+            Ok(Bookmark {
+                page_id: row.get(0)?,
+                note: row.get(1)?,
+                created_at: row.get(2)?,
+            })
+        })?;
+        rows.collect()
+    }
+}
+
+fn make_fts_query(query: &str) -> Option<String> {
+    let terms: Vec<String> = query
+        .split(|character: char| !character.is_alphanumeric())
+        .filter(|term| !term.is_empty())
+        .map(|term| format!("\"{}\"*", term.replace('"', "\"\"")))
+        .collect();
+
+    if terms.is_empty() {
+        None
+    } else {
+        Some(terms.join(" AND "))
+    }
+}
+
+fn now_unix() -> i64 {
+    SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .unwrap_or_default()
+        .as_secs() as i64
+}
+
+#[cfg(test)]
+mod tests {
+    use super::make_fts_query;
+
+    #[test]
+    fn query_builder_handles_genetics_terms() {
+        assert_eq!(
+            make_fts_query("Hardy-Weinberg equilibrium"),
+            Some("\"Hardy\"* AND \"Weinberg\"* AND \"equilibrium\"*".to_string())
+        );
+        assert_eq!(make_fts_query("   "), None);
+    }
+}
