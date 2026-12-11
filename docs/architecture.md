@@ -35,6 +35,18 @@ When an imported page has an image path and the image exists, Slint displays the
 
 The Android build uses Slint's Android activity backend. Built-in study notes are compiled into the application. An optional local page package is searched for in the application's private data directory at book-package/. The current UI does not yet include a document-picker import flow.
 
+## Android build pipeline
+
+`.github/workflows/android-apk.yml` builds the APK on an Ubuntu runner with Java 17, Rust stable, Android platform 35, build tools 35.0.0, and NDK 30.0.16248370.
+
+1. The workflow runs `cargo check --all-targets` and `cargo test` before cross-compiling.
+2. `cargo apk2 build --target aarch64-linux-android --lib --release` produces the arm64 NativeActivity package in `target/release/apk/`.
+3. The build bundles `libc++_shared.so` from the NDK, as required by Slint's Skia renderer on Android.
+4. A temporary development keystore is generated during the run for release signing; it is never committed.
+5. The workflow verifies the APK with `apksigner`, confirms the `arm64-v8a` native library is present, and uploads `human-genetics-reader-arm64.apk` as the **Human-Genetics-Reader-Android-APK** artifact.
+
+The existing `rust-checks.yml` workflow remains separate and unchanged in purpose: it validates the host build and tests on every push and pull request.
+
 ## Privacy and copyright
 
 The public repository must not contain source textbook PDFs, extracted textbook page text or page images. Those files remain in the ignored local .local-book/ directory or another private location selected through HGR_BOOK_DIR.

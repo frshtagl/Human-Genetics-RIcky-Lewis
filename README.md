@@ -76,10 +76,51 @@ Set ANDROID_HOME, ANDROID_NDK_ROOT and, if needed, JAVA_HOME. See the [official 
 
 The built-in study guide is included in the app. The current Android build looks for an optional page package in its private data directory under book-package/. It does not yet include an in-app file picker for installing that package; without it, the app remains fully usable in text-first mode.
 
+### Download an automatically built APK
+
+The **Android APK Builder** workflow in `.github/workflows/android-apk.yml` builds a signed arm64 APK on GitHub's runners. It runs automatically for pushes to `main` and `agent/**` branches, for pull requests targeting `main`, and on demand.
+
+To build and download an APK manually:
+
+1. Open the repository on GitHub and select the **Actions** tab.
+2. Select **Android APK Builder** in the left-hand workflow list.
+3. Choose **Run workflow**, select the branch to build, and confirm.
+4. Wait for the run to finish successfully.
+5. Open the completed run and download the **Human-Genetics-Reader-Android-APK** artifact from the **Artifacts** section.
+6. Extract the downloaded archive to obtain `human-genetics-reader-arm64.apk`.
+
+The workflow uses an ephemeral development signing key generated during the run. No signing secrets or keystores are committed to the repository.
+
+### Install the APK on an Android phone
+
+1. Download and extract the APK artifact as described above.
+2. Transfer `human-genetics-reader-arm64.apk` to the phone, or connect the phone with USB debugging and run:
+
+~~~~sh
+adb install -r human-genetics-reader-arm64.apk
+~~~~
+
+3. If installing directly on the phone, allow installation from the file manager or browser you use, then open the APK.
+4. Launch **Human Genetics Reader** from the app drawer.
+
+The APK targets 64-bit ARM devices (`arm64-v8a`) with Android 8.0 (API 26) or newer. Because it is development-signed, Android may show an "unknown app" warning; that is expected for sideloaded builds.
+
+### Update the app and build another APK
+
+1. Commit and push changes to `main` (or open a pull request that is merged to `main`).
+2. GitHub Actions starts **Android APK Builder** automatically; you can also run it manually as described above.
+3. Download the newest artifact and install it with `adb install -r` or by opening the downloaded APK on the phone. The `-r` flag keeps existing local bookmarks and reading progress.
+
+Only one workflow build per branch runs at a time; a newer push cancels an older in-progress build for the same branch.
+
 ## Repository layout
 
 ~~~~text
 .
+├── .github/
+│   └── workflows/
+│       ├── android-apk.yml
+│       └── rust-checks.yml
 ├── content/
 │   ├── chapter-01.txt
 │   ├── chapter-02.txt
@@ -101,6 +142,7 @@ The built-in study guide is included in the app. The current Android build looks
 ├── ui/
 │   └── app-window.slint
 ├── build.rs
+├── Cargo.lock
 └── Cargo.toml
 ~~~~
 
@@ -112,7 +154,7 @@ cargo check --all-targets
 cargo test
 ~~~~
 
-GitHub Actions runs the Rust checks on pushes and pull requests.
+GitHub Actions runs the Rust checks on pushes and pull requests. The separate **Android APK Builder** workflow repeats those checks and then cross-compiles, signs, verifies, and uploads the arm64 APK.
 
 ## Privacy
 
