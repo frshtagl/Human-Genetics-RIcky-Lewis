@@ -6,3 +6,8 @@
 *.apk
 *.aab
 *.pdf
+.local-book/
+book-data/
+incoming/
+__pycache__/
+*.pyc
