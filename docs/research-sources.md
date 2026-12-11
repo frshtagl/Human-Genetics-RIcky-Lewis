@@ -11,18 +11,27 @@ The built-in study notes were written as original explanations based on the supp
 
 ## Chapter 2 — Cells
 
-- National Center for Biotechnology Information (NCBI) Bookshelf, [Cell Biology](https://www.ncbi.nlm.nih.gov/books/NBK518839/) — cell structure, organelles, differentiation, cell cycle and cell death.
+- NCBI Bookshelf, [Cell Biology](https://www.ncbi.nlm.nih.gov/books/NBK518839/) — National Library of Medicine overview updated September 25, 2025; covers organelles, cell cycle, cell death, differentiation, stem cells, membrane transport and signalling.
+- NCBI Bookshelf, [Cell Membranes](https://www.ncbi.nlm.nih.gov/books/NBK9928/) — phospholipid bilayers, membrane proteins, transport and signalling.
 - NCBI Bookshelf, [Cell Membranes](https://www.ncbi.nlm.nih.gov/books/NBK9928/) — phospholipid bilayers, membrane proteins, transport and signaling.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — chromosome, chromatin, nucleotide, ribosome and related terms.
 
 ## Chapter 3 — Meiosis, development and aging
 
-- NCBI Bookshelf, [Genetics, Meiosis](https://www.ncbi.nlm.nih.gov/books/NBK482462/) — reduction division, gametes, crossing over and independent assortment.
+- NCBI Bookshelf, [Meiosis](https://www.ncbi.nlm.nih.gov/books/NBK26840/) — chromosome pairing, crossing over, reductional and equational divisions.
+- NCBI Bookshelf, [Embryology, Week 1](https://www.ncbi.nlm.nih.gov/books/NBK554562/) and [Embryology, Fertilization](https://www.ncbi.nlm.nih.gov/books/NBK542186/) — fertilization, cleavage, morula, blastocyst and early development.
+- OpenStax, [Embryonic Development](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development) — gastrulation, implantation, and embryonic/fetal period terminology.
 - MedlinePlus Genetics, [Inheritance Patterns](https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/) — inheritance concepts, including mitochondrial inheritance.
 - MedlinePlus Genetics, [Hutchinson-Gilford Progeria Syndrome](https://medlineplus.gov/genetics/condition/hutchinson-gilford-progeria-syndrome/) — LMNA variants and the abnormal lamin A protein.
 - CDC, [About Birth Defects](https://www.cdc.gov/birth-defects/about/index.html) — definitions and the multifactorial nature of birth defects.
 - Review, [Parental mosaicism for apparent de novo genetic variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC9995893/) — age-related patterns in de novo variants and the importance of interpreting population-level risks carefully.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — haploid, diploid, chromosome and genetic variation.
+
+## Chapter 4–5 — Inheritance and clinical interpretation
+
+- ClinGen, [Variant Classification Guidance](https://www.clinicalgenome.org/tools/clingen-variant-classification-guidance) — expert recommendations for applying ACMG/AMP variant interpretation criteria; page updated July 2025.
+- Richards et al., [ACMG/AMP Standards and Guidelines for the Interpretation of Sequence Variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/) — five-tier classification framework and the principle that a VUS should not be used as a clinical decision-making result.
+- GeneReviews, [Primary Mitochondrial Disorders Overview](https://www.ncbi.nlm.nih.gov/books/NBK1224/) — mtDNA and nuclear causes, maternal transmission, heteroplasmy and tissue-specific threshold effects.
 
 ## Application and implementation references
 

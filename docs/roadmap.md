@@ -29,18 +29,22 @@
 - [x] Add page search and page navigation when a local package is installed.
 - [x] Keep original PDFs, extracted textbook text and page images out of the public repository.
 
-## Phase 3 — Validation and expansion
-- [ ] Verify Rust compilation and tests in GitHub Actions.
-- [ ] Build and install the Android APK on a real device.
+## Current priority — polish the existing chapters and reader
+
+- [x] Standardize the chapter-based numbering across Chapters 1–5.
+- [x] Give Chapters 2 and 3 a logical subsection hierarchy without padding them with filler.
+- [x] Add native reader rendering for parts, sections, subsections, paragraphs and lists.
+- [ ] Cross-check definitions, mechanisms, clinical examples, worked calculations and MCQ answer keys across all five chapters.
+- [ ] Review repeated explanations, heading consistency, terminology and reference quality.
+- [ ] Run GitHub Actions, build a fresh APK and inspect the reader on a real Android device at small and large font sizes.
+
+## Deferred — do not start until the existing material is polished
+
 - [ ] Add a safe in-app import flow for the private page package on Android.
-- [ ] Test the reader with the user's private 114-page package.
-- [ ] Review imported page numbering, headings, tables and figure references.
-- [ ] Deepen Chapters 2–3 to match the mechanistic and applied depth of Chapters 1, 4 and 5.
-- [ ] Add Chapter 6 — Chromosome Genetics and Cytogenomics.
-- [ ] Add Modules 7–11 covering DNA replication/repair, gene expression, regulation, epigenetics and variant consequences.
-- [ ] Add structured glossary, cross-chapter references, section-aware search and topic tags.
-- [ ] Add spaced repetition, flashcards, case-based quizzes and progress tracking.
-- [ ] Continue through the 36-module master curriculum in reviewed releases.
+- [ ] Test the reader with the user's private 114-page package and review imported page numbering, headings, tables and figure references.
+- [ ] Reassess whether Chapter 2 or 3 needs further depth after the editorial review; add material only where a verified learning gap remains.
+- [ ] Add Chapter 6 and later modules only after the existing five chapters meet the quality standard.
+- [ ] Consider additional learning tools only when the current reading and reference experience is reliable.
 
 ## Product boundaries
 - Keep the app offline-first and text-first.

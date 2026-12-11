@@ -56,7 +56,23 @@ A database entry is evidence to inspect, not an automatic truth label. Record re
 
 ## Chapter structure
 
-Use plain UTF-8 text files in content/ so they can be compiled into the offline app without a web runtime. Recommended headings:
+Use plain UTF-8 text files in content/ so they can be compiled into the offline app without a web runtime.
+
+Apply one consistent hierarchy across all chapters:
+
+- The app header supplies the chapter title; do not repeat the app masthead inside the reading body.
+- Parts group major themes.
+- Main sections use chapter-based numbering (for example, 2.4 or 4.12).
+- Subsections use a third numbering level (for example, 2.4.1 or 3.6.2).
+- Short internal labels such as CLINICAL EXAMPLE, IMPORTANT DISTINCTION and EXAM TRAP are subordinate headings, not new main sections.
+- Keep the original textbook's chapter map and section order where the material is source-aligned.
+- Numbering must be unique within a chapter and must not be applied to ordinary question or list items.
+
+Do not create a heading for every paragraph. Add a subsection only when it marks a genuine change of concept, mechanism, process stage or application. Keep each paragraph focused on one idea. Consolidate repeated explanations while retaining short revision summaries when they serve a distinct learning purpose.
+
+The native reader interprets these plain-text heading conventions and renders parts, sections, subsections, paragraphs and lists with distinct typography. Do not make the app depend on a web or Markdown runtime.
+
+Recommended chapter content sections:
 
 - CHAPTER SNAPSHOT
 - LEARNING OBJECTIVES
@@ -97,6 +113,14 @@ Each chapter must list source title, organization/authors, year or last update w
 Write original explanations and examples. Do not copy textbook passages, figures, tables or extracted page text into the public repository. Keep user-owned PDFs, page images, extracted text and local book packages on the user's device. Public source references and original summaries are acceptable.
 
 ## Review checklist before merging
+
+- [ ] Every chapter has a clear section and subsection hierarchy.
+- [ ] Numbering agrees with the chapter map and contains no duplicate or skipped sections.
+- [ ] Definitions, mechanisms, examples, calculations and answer keys agree with one another.
+- [ ] Repeated explanations have been consolidated without deleting useful revision summaries.
+- [ ] Clinical and population-level claims are appropriately qualified.
+- [ ] Current references support the claims for which they are cited.
+- [ ] The Android reader displays headings, paragraphs and lists distinctly at small and large font sizes.
 
 - [ ] No unsupported or fabricated factual claims.
 - [ ] Mechanisms are biologically coherent and appropriately qualified.

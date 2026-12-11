@@ -19,7 +19,7 @@ Human Genetics is a private, offline-first scientific reading app. The interface
 - Android-first layout with a compact masthead, persistent bottom navigation, an in-app back control and a persistent light/dark theme toggle.
 - Four destinations only: Home, Search, Saved and Reader. Chapters are opened from the home study library; no separate empty destination is added.
 - Home has one clear next action, then the chapter list and a compact link to original textbook pages.
-- Study content gets the largest visual area. Body text is serif and high contrast, with A−/A+ controls (12–24 px) on study and source-page screens; headings remain sans-serif.
+- Study content gets the largest visual area. The reader renders parts, numbered sections, subsections, internal headings, paragraphs and lists as distinct text levels. Body text is serif and high contrast; headings remain sans-serif. A−/A+ controls (12–24 px) remain available. Do not wrap the whole chapter in a decorative card or repeat navigation actions already provided by Back.
 - Search results show the matching chapter/page, a short excerpt and one clear open action.
 - Empty states explain what is missing and what the user can do next.
 - Use touch targets around 40–54 px high. Keep borders subtle and radii consistent.
