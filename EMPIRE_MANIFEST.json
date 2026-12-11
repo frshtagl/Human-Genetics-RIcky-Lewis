@@ -2,9 +2,9 @@
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
   "last_updated": "2026-12-12",
-  "last_verified_at": "2026-12-12T00:50:53+05:00",
-  "last_verified_commit": "5c42326afc37d7b5f47b61b823d06d3c764a6195",
-  "last_commit_summary": "Polish Android safe areas and controls, add native two-column tables, and expand Chapter 2 stem-cell and chromosome content.",
+  "last_verified_at": "2026-12-11T20:29:31.608Z",
+  "last_verified_commit": "d99a52182c335941e9f04a38a53ca39256c50ad7",
+  "last_commit_summary": "Record successful Rust and Android CI for the polished reader, native comparison tables and expanded Chapter 2.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -126,8 +126,8 @@
         "example book-config JSON",
         "manifest JSON Schema validation"
       ],
-      "latest_verified_run_id": 48862511375,
-      "latest_verified_commit": "5c42326afc37d7b5f47b61b823d06d3c764a6195"
+      "latest_verified_run_id": 48868742503,
+      "latest_verified_commit": "d99a52182c335941e9f04a38a53ca39256c50ad7"
     },
     "android_apk": {
       "path": ".github/workflows/android-apk.yml",
@@ -149,11 +149,11 @@
         "name": "Human-Genetics-Reader-Android-APK",
         "filename": "human-genetics-reader-arm64.apk",
         "retention_days": 30,
-        "verified_run_id": 48862511439,
-        "verified_commit": "5c42326afc37d7b5f47b61b823d06d3c764a6195",
-        "verified_artifact_id": 16562802192,
-        "verified_size_bytes": 11780221,
-        "expires_at": "2027-01-10T19:53:29Z"
+        "verified_run_id": 48868742455,
+        "verified_commit": "d99a52182c335941e9f04a38a53ca39256c50ad7",
+        "verified_artifact_id": 16565822747,
+        "verified_size_bytes": 11802869,
+        "expires_at": "2027-01-10T20:28:56Z"
       },
       "signing": {
         "mode": "persistent_development_key_if_secrets_configured_else_ephemeral",
@@ -239,7 +239,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Polish Android safe areas and controls, add native two-column tables, and expand Chapter 2 stem-cell and chromosome content.",
+    "last_commit_summary": "Record successful Rust and Android CI for the polished reader, native comparison tables and expanded Chapter 2.",
     "checklist": [
       {
         "step": 1,
