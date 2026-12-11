@@ -3,8 +3,8 @@
   "schema_version": "1.0.0",
   "last_updated": "2026-12-12",
   "last_verified_at": "2026-12-12T00:32:00+05:00",
-  "last_verified_commit": "aef62ec2df701167ffe1e708103adb3409ba63dd",
-  "last_commit_summary": "Add optional secret-backed persistent development signing with an ephemeral fallback; document the owner setup.",
+  "last_verified_commit": "9bb0cf590a7571d38d4c3d78da0715c4300e6643",
+  "last_commit_summary": "Validate the project manifest in CI, add optional persistent development signing, and verify the latest Android APK artifact.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -87,8 +87,8 @@
         "main"
       ],
       "required_checks": [
-        "Rust checks",
-        "Android APK Builder"
+        "check",
+        "Build arm64 APK"
       ],
       "enforcement": "not_fully_verified",
       "note": "GitHub rulesets returned an empty list. The legacy branch-protection endpoint was inaccessible to this integration. This manifest states project policy; it does not enforce GitHub permissions."
@@ -125,7 +125,9 @@
         "Python importer syntax",
         "example book-config JSON",
         "manifest JSON Schema validation"
-      ]
+      ],
+      "latest_verified_run_id": 48861863800,
+      "latest_verified_commit": "9bb0cf590a7571d38d4c3d78da0715c4300e6643"
     },
     "android_apk": {
       "path": ".github/workflows/android-apk.yml",
@@ -147,23 +149,23 @@
         "name": "Human-Genetics-Reader-Android-APK",
         "filename": "human-genetics-reader-arm64.apk",
         "retention_days": 30,
-        "verified_run_id": 48858413971,
-        "verified_commit": "31a10cc906a666769461e754a1cba32b9c942961",
-        "verified_artifact_id": 16560523060,
-        "verified_size_bytes": 11780224,
-        "expires_at": "2027-01-10T19:30:04Z"
+        "verified_run_id": 48861863851,
+        "verified_commit": "9bb0cf590a7571d38d4c3d78da0715c4300e6643",
+        "verified_artifact_id": 16563621137,
+        "verified_size_bytes": 11780296,
+        "expires_at": "2027-01-10T19:49:31Z"
       },
       "signing": {
         "mode": "persistent_development_key_if_secrets_configured_else_ephemeral",
         "persistent_keystore_supported": true,
-        "persistent_keystore_status": "not_verified",
+        "persistent_keystore_status": "not_configured",
         "secret_names": [
           "ANDROID_RELEASE_KEYSTORE_BASE64",
           "ANDROID_RELEASE_KEYSTORE_PASSWORD"
         ],
         "production_signing_configured": false,
         "never_commit_secrets": true,
-        "upgrade_note": "If both repository secrets are configured, the workflow reuses that development key. If neither is configured, each build uses a temporary key and may not upgrade an earlier install. If only one secret is set, the build fails. Switching from an old ephemeral-signed install to a new persistent key requires one uninstall/reinstall."
+        "upgrade_note": "The latest verified workflow used the ephemeral fallback (runner environment showed the temporary keystore and default development password). To keep signing identity between builds, configure both repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD. If neither is configured, each build uses a temporary key; if only one is configured, the build fails. Switching from an old ephemeral-signed install to a persistent key requires one uninstall/reinstall."
       }
     }
   },
@@ -218,7 +220,9 @@
         "Rust checks passed on commit 31a10cc906a666769461e754a1cba32b9c942961 (run 48858413930).",
         "Android APK Builder passed on the same commit (run 48858413971).",
         "ARM64 native library and APK signature verification passed.",
-        "Artifact 16560523060 was uploaded as Human-Genetics-Reader-Android-APK."
+        "Artifact 16560523060 was uploaded as Human-Genetics-Reader-Android-APK.",
+        "Latest verification: Rust checks including Draft 2020-12 manifest validation passed (run 48861863800).",
+        "Latest Android APK Builder passed with signing fallback, ARM64 library and signature verification (run 48861863851); artifact 16563621137 uploaded."
       ],
       "limitations": [
         "The APK uses a temporary development signing key.",
@@ -233,7 +237,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Add the authoritative manifest, separate schema, and CI validation; reconcile the active branch and verified APK pipeline.",
+    "last_commit_summary": "Validate the project manifest in CI, add optional persistent development signing, and verify the latest Android APK artifact.",
     "checklist": [
       {
         "step": 1,
@@ -243,7 +247,7 @@
       {
         "step": 2,
         "task": "Add EMPIRE_MANIFEST.json and EMPIRE_MANIFEST.schema.json and enforce schema validation in GitHub Actions.",
-        "status": "in_progress"
+        "status": "completed"
       },
       {
         "step": 3,

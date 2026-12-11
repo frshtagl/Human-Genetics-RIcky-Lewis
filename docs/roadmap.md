@@ -4,6 +4,7 @@
 - [x] Create the Rust + Slint application scaffold.
 - [x] Define the offline-first architecture and public-repository privacy boundary.
 - [x] Add Android backend configuration and CI checks.
+- [x] Add the canonical AI-agent project manifest and separate Draft 2020-12 schema; validate the manifest in GitHub Actions.
 
 ## Phase 1 — First supplied chapters
 - [x] Inspect front matter and Chapters 1–3 supplied by the user.

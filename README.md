@@ -63,6 +63,12 @@ python tools/import_pdf.py --config book-config.local.json --output .local-book 
 
 The app still searches the extracted page text. The built-in high-yield study guide does not depend on this package at all.
 
+## AI-agent and contributor instructions
+
+Before using an AI agent to change this repository, read `EMPIRE_MANIFEST.json` and validate it against `EMPIRE_MANIFEST.schema.json`. The manifest defines the approved project direction, active milestone, branch policy, architecture boundaries, and privacy guardrails. GitHub remains the authority for live branch, pull-request, and CI state.
+
+The active development branch is `genetics-depth-foundation`; the current pull request targets `main`. Do not use the older Android-builder branch unless the user explicitly changes the project direction.
+
 ## Android
 
 The native Android app targets 64-bit ARM devices (\`arm64-v8a\`) running Android 8.0 (API 26) or newer. The built-in genetics study guide is packaged in the APK and works offline. An optional original-page package is read from the app's private \`book-package/\` directory; the app does not yet provide an in-app document picker.
