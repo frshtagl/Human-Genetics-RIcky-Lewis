@@ -35,6 +35,14 @@ When an imported page has an image path and the image exists, Slint displays the
 
 The Android build uses Slint's Android activity backend. Built-in study notes are compiled into the application. An optional local page package is searched for in the application's private data directory at book-package/. The current UI does not yet include a document-picker import flow.
 
+## AI-agent operating contract
+
+The repository-root `EMPIRE_MANIFEST.json` records the approved project direction, active development branch, current milestone, architecture boundaries, and handoff rules. Validate it against `EMPIRE_MANIFEST.schema.json` before relying on it.
+
+The manifest records intent and verified checkpoints; GitHub remains authoritative for live branch heads, pull-request state, commits, workflow runs, artifacts, and repository settings. If those sources disagree, verify the live state and reconcile the manifest rather than following stale instructions.
+
+The active development branch is `genetics-depth-foundation`; PR #1 targets `main`. Do not use the older `agent/android-apk-builder` branch unless the user explicitly changes direction. The Rust checks workflow validates the manifest schema. Project policy prohibits direct commits to `main`, but repository branch-protection enforcement has not been fully verified through the current integration.
+
 ## Android build pipeline
 
 The Android build is reproducible through \`.github/workflows/android-apk.yml\` and the local \`scripts/run-android-build.sh\` helper.

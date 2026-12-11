@@ -1,0 +1,766 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/frshtagl/Human-Genetics-RIcky-Lewis/genetics-depth-foundation/EMPIRE_MANIFEST.schema.json",
+  "title": "Human Genetics Reader Empire Manifest",
+  "description": "Schema for the repository's AI-agent operating manifest.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "manifest_version",
+    "schema_version",
+    "last_updated",
+    "last_verified_at",
+    "last_verified_commit",
+    "last_commit_summary",
+    "purpose",
+    "authority_model",
+    "project",
+    "vision",
+    "execution_model",
+    "repository_context",
+    "git_governance",
+    "ci_pipeline",
+    "architecture_boundaries",
+    "privacy_rules",
+    "agent_guardrails",
+    "verified_milestones",
+    "active_milestone",
+    "future_roadmap",
+    "agent_bootstrap_instructions"
+  ],
+  "properties": {
+    "manifest_version": {
+      "const": "2.1.0"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "last_verified_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "last_verified_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "last_commit_summary": {
+      "type": "string",
+      "minLength": 10
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 20
+    },
+    "authority_model": {
+      "type": "object",
+      "required": [
+        "manifest",
+        "github",
+        "conflict"
+      ],
+      "properties": {
+        "manifest": {
+          "type": "string"
+        },
+        "github": {
+          "type": "string"
+        },
+        "conflict": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "project": {
+      "type": "object",
+      "required": [
+        "name",
+        "repository",
+        "product",
+        "status",
+        "default_branch",
+        "active_branch",
+        "pull_request"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "repository": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+        },
+        "product": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "active_development",
+            "maintenance",
+            "paused",
+            "archived"
+          ]
+        },
+        "default_branch": {
+          "type": "string"
+        },
+        "active_branch": {
+          "type": "string"
+        },
+        "pull_request": {
+          "type": "object",
+          "required": [
+            "number",
+            "title",
+            "base",
+            "head",
+            "status",
+            "mergeable_at_verification"
+          ],
+          "properties": {
+            "number": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "title": {
+              "type": "string"
+            },
+            "base": {
+              "type": "string"
+            },
+            "head": {
+              "type": "string"
+            },
+            "status": {
+              "enum": [
+                "open",
+                "closed",
+                "merged",
+                "none"
+              ]
+            },
+            "mergeable_at_verification": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "vision": {
+      "type": "object",
+      "required": [
+        "codename",
+        "goal",
+        "near_term_priority",
+        "principles"
+      ],
+      "properties": {
+        "codename": {
+          "type": "string"
+        },
+        "goal": {
+          "type": "string"
+        },
+        "near_term_priority": {
+          "type": "string"
+        },
+        "principles": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "execution_model": {
+      "type": "object",
+      "required": [
+        "build",
+        "runtime",
+        "local_development",
+        "device_testing",
+        "meaning"
+      ],
+      "properties": {
+        "build": {
+          "type": "string"
+        },
+        "runtime": {
+          "type": "string"
+        },
+        "local_development": {
+          "type": "string"
+        },
+        "device_testing": {
+          "type": "string"
+        },
+        "meaning": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "repository_context": {
+      "type": "object",
+      "required": [
+        "language",
+        "ui",
+        "database",
+        "android",
+        "built_in_chapters",
+        "content_policy",
+        "private_book_package",
+        "dependency_policy"
+      ],
+      "properties": {
+        "language": {
+          "type": "string"
+        },
+        "ui": {
+          "type": "string"
+        },
+        "database": {
+          "type": "string"
+        },
+        "android": {
+          "type": "object",
+          "required": [
+            "target",
+            "abi",
+            "application_id",
+            "minimum_sdk",
+            "target_sdk",
+            "java",
+            "platform",
+            "build_tools",
+            "ndk",
+            "apk_builder"
+          ],
+          "properties": {
+            "target": {
+              "type": "string"
+            },
+            "abi": {
+              "type": "string"
+            },
+            "application_id": {
+              "type": "string"
+            },
+            "minimum_sdk": {
+              "type": "integer"
+            },
+            "target_sdk": {
+              "type": "integer"
+            },
+            "java": {
+              "type": "string"
+            },
+            "platform": {
+              "type": "string"
+            },
+            "build_tools": {
+              "type": "string"
+            },
+            "ndk": {
+              "type": "string"
+            },
+            "apk_builder": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "built_in_chapters": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "uniqueItems": true
+        },
+        "content_policy": {
+          "type": "string"
+        },
+        "private_book_package": {
+          "type": "object",
+          "required": [
+            "description",
+            "default_directory",
+            "environment_override",
+            "may_be_committed"
+          ],
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "default_directory": {
+              "type": "string"
+            },
+            "environment_override": {
+              "type": "string"
+            },
+            "may_be_committed": {
+              "const": false
+            }
+          },
+          "additionalProperties": false
+        },
+        "dependency_policy": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "git_governance": {
+      "type": "object",
+      "required": [
+        "default_branch",
+        "active_branch",
+        "main_direct_push",
+        "branch_protection",
+        "commit_rules",
+        "pull_request_rules",
+        "handoff"
+      ],
+      "properties": {
+        "default_branch": {
+          "type": "string"
+        },
+        "active_branch": {
+          "type": "string"
+        },
+        "main_direct_push": {
+          "type": "string"
+        },
+        "branch_protection": {
+          "type": "object",
+          "required": [
+            "branches",
+            "required_checks",
+            "enforcement",
+            "note"
+          ],
+          "properties": {
+            "branches": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "required_checks": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "enforcement": {
+              "enum": [
+                "verified",
+                "not_fully_verified",
+                "not_configured",
+                "unknown"
+              ]
+            },
+            "note": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "commit_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "pull_request_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "handoff": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ci_pipeline": {
+      "type": "object",
+      "required": [
+        "provider",
+        "directory",
+        "rust_checks",
+        "android_apk"
+      ],
+      "properties": {
+        "provider": {
+          "const": "GitHub Actions"
+        },
+        "directory": {
+          "type": "string"
+        },
+        "rust_checks": {
+          "$ref": "#/$defs/workflow"
+        },
+        "android_apk": {
+          "allOf": [
+            {
+              "$ref": "#/$defs/workflow"
+            },
+            {
+              "type": "object",
+              "required": [
+                "build_command",
+                "checks",
+                "artifact",
+                "signing"
+              ],
+              "properties": {
+                "build_command": {
+                  "type": "string"
+                },
+                "checks": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "artifact": {
+                  "type": "object",
+                  "required": [
+                    "name",
+                    "filename",
+                    "retention_days",
+                    "verified_run_id",
+                    "verified_commit",
+                    "verified_artifact_id",
+                    "verified_size_bytes",
+                    "expires_at"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "filename": {
+                      "type": "string"
+                    },
+                    "retention_days": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "verified_run_id": {
+                      "type": "integer"
+                    },
+                    "verified_commit": {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{40}$"
+                    },
+                    "verified_artifact_id": {
+                      "type": "integer"
+                    },
+                    "verified_size_bytes": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "expires_at": {
+                      "type": "string",
+                      "format": "date-time"
+                    }
+                  },
+                  "additionalProperties": false
+                },
+                "signing": {
+                  "type": "object",
+                  "required": [
+                    "mode",
+                    "persistent_keystore_configured",
+                    "production_signing_configured",
+                    "never_commit_secrets",
+                    "upgrade_note"
+                  ],
+                  "properties": {
+                    "mode": {
+                      "enum": [
+                        "ephemeral_development_keystore_per_run",
+                        "persistent_development_keystore",
+                        "production_keystore"
+                      ]
+                    },
+                    "persistent_keystore_configured": {
+                      "type": "boolean"
+                    },
+                    "production_signing_configured": {
+                      "type": "boolean"
+                    },
+                    "never_commit_secrets": {
+                      "const": true
+                    },
+                    "upgrade_note": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "additionalProperties": true
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "architecture_boundaries": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "privacy_rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "agent_guardrails": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "verified_milestones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "status",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "completed",
+              "in_progress",
+              "pending",
+              "deferred"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "active_milestone": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "status",
+        "branch",
+        "pull_request",
+        "last_commit_summary",
+        "checklist",
+        "definition_of_done",
+        "scope_limits"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "in_progress",
+            "blocked",
+            "pending",
+            "completed"
+          ]
+        },
+        "branch": {
+          "type": "string"
+        },
+        "pull_request": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "last_commit_summary": {
+          "type": "string"
+        },
+        "checklist": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "step",
+              "task",
+              "status"
+            ],
+            "properties": {
+              "step": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "task": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "completed",
+                  "in_progress",
+                  "pending",
+                  "blocked"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "definition_of_done": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "scope_limits": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "future_roadmap": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "phase",
+          "status",
+          "depends_on",
+          "objective"
+        ],
+        "properties": {
+          "phase": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "deferred",
+              "vision_only",
+              "approved",
+              "in_progress",
+              "completed"
+            ]
+          },
+          "depends_on": {
+            "type": "string"
+          },
+          "objective": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "agent_bootstrap_instructions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "workflow": {
+      "type": "object",
+      "required": [
+        "path",
+        "push_branches",
+        "pull_request_base",
+        "manual_dispatch"
+      ],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "push_branches": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pull_request_base": {
+          "type": "string"
+        },
+        "manual_dispatch": {
+          "type": "boolean"
+        },
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "required_steps": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "build_command": {
+          "type": "string"
+        },
+        "artifact": {
+          "type": "object"
+        },
+        "signing": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

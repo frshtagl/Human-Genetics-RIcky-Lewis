@@ -1,0 +1,297 @@
+{
+  "manifest_version": "2.1.0",
+  "schema_version": "1.0.0",
+  "last_updated": "2026-12-12",
+  "last_verified_at": "2026-12-12T00:32:00+05:00",
+  "last_verified_commit": "31a10cc906a666769461e754a1cba32b9c942961",
+  "last_commit_summary": "Add the project manifest, Draft 2020-12 schema, and CI validation; reconcile the active branch and verified APK pipeline.",
+  "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
+  "authority_model": {
+    "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
+    "github": "Authoritative for live branch heads, PR state, commits, workflow runs, artifacts, repository settings, and actual file contents.",
+    "conflict": "If manifest and GitHub disagree, verify live state first. Do not blindly follow stale values; update the manifest and report access limitations."
+  },
+  "project": {
+    "name": "Human Genetics Reader",
+    "repository": "frshtagl/Human-Genetics-RIcky-Lewis",
+    "product": "Offline-first native genetics reference and study app for Android and desktop.",
+    "status": "active_development",
+    "default_branch": "main",
+    "active_branch": "genetics-depth-foundation",
+    "pull_request": {
+      "number": 1,
+      "title": "Polish genetics chapters and native reading experience",
+      "base": "main",
+      "head": "genetics-depth-foundation",
+      "status": "open",
+      "mergeable_at_verification": true
+    }
+  },
+  "vision": {
+    "codename": "Offline-First Vertical Knowledge and Simulation Suite",
+    "goal": "Build reusable, low-bloat Rust foundations for scientific and educational reference apps, study tools, and local simulations, built in the cloud and run offline.",
+    "near_term_priority": "Finish and verify the current Human Genetics Reader before expanding the product or creating additional apps.",
+    "principles": [
+      "Cloud-built, offline-run: GitHub Actions builds; built-in content and core reading work without internet.",
+      "Single Rust core: keep parsing, search, storage, and domain logic separate from UI and Android glue.",
+      "High-density minimalism: prioritize useful content, clear hierarchy, readable typography, and low clutter.",
+      "Text-first: images are optional enhancements, never fake placeholders or prerequisites.",
+      "CI-gated progress: verify tests and Android builds before claiming success."
+    ]
+  },
+  "execution_model": {
+    "build": "GitHub Actions hosted runners; local Rust, Android SDK, and NDK are not required for CI APK builds.",
+    "runtime": "Built-in study library and reader are designed to work offline.",
+    "local_development": "Optional. Desktop development and private PDF import may use local Rust/Python tools.",
+    "device_testing": "A physical Android device or emulator is still required for visual, touch, installation, and upgrade QA.",
+    "meaning": "Cloud-native describes build and artifact delivery, not the absence of device testing or optional local import workflows."
+  },
+  "repository_context": {
+    "language": "Rust 2024",
+    "ui": "Slint 1.19",
+    "database": "SQLite via rusqlite 0.43.0 with bundled SQLite",
+    "android": {
+      "target": "aarch64-linux-android",
+      "abi": "arm64-v8a",
+      "application_id": "com.frst.humangeneticsreader",
+      "minimum_sdk": 26,
+      "target_sdk": 35,
+      "java": "17",
+      "platform": "android-35",
+      "build_tools": "35.0.0",
+      "ndk": "30.0.16248370",
+      "apk_builder": "cargo-apk2 1.5.0"
+    },
+    "built_in_chapters": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "content_policy": "Original, expanded, text-first study notes. Chapter 4 is independently authored single-gene inheritance material, not a reconstruction of an unavailable source chapter.",
+    "private_book_package": {
+      "description": "Optional user-generated page text, metadata, and images prepared from the user's own PDFs.",
+      "default_directory": ".local-book/",
+      "environment_override": "HGR_BOOK_DIR",
+      "may_be_committed": false
+    },
+    "dependency_policy": "Do not add, upgrade, or remove Cargo dependencies without explicit user approval."
+  },
+  "git_governance": {
+    "default_branch": "main",
+    "active_branch": "genetics-depth-foundation",
+    "main_direct_push": "prohibited_by_project_policy",
+    "branch_protection": {
+      "branches": [
+        "main"
+      ],
+      "required_checks": [
+        "Rust checks",
+        "Android APK Builder"
+      ],
+      "enforcement": "not_fully_verified",
+      "note": "GitHub rulesets returned an empty list. The legacy branch-protection endpoint was inaccessible to this integration. This manifest states project policy; it does not enforce GitHub permissions."
+    },
+    "commit_rules": [
+      "Commit only to the active development branch unless the user explicitly authorizes another branch.",
+      "Never commit directly to main.",
+      "Do not force-push, reset, or rewrite shared history without explicit approval.",
+      "Use small descriptive commits and expected-SHA checks when updating refs."
+    ],
+    "pull_request_rules": [
+      "Keep PR #1 targeting main while it remains open.",
+      "Do not merge, close, retarget, or replace the PR without user authorization.",
+      "Verify live PR head, base, state, and mergeability before each work session.",
+      "Require relevant CI checks to pass before recommending merge."
+    ],
+    "handoff": "Update the manifest when verified project state, milestone, branch, PR, CI evidence, or approved constraints materially change. Prefer the same commit as the corresponding code change. Never create a meaningless end-of-session commit."
+  },
+  "ci_pipeline": {
+    "provider": "GitHub Actions",
+    "directory": ".github/workflows/",
+    "rust_checks": {
+      "path": ".github/workflows/rust-checks.yml",
+      "push_branches": [
+        "main",
+        "agent/**",
+        "genetics-depth-foundation"
+      ],
+      "pull_request_base": "main",
+      "manual_dispatch": true,
+      "checks": [
+        "cargo check --all-targets",
+        "cargo test",
+        "Python importer syntax",
+        "example book-config JSON",
+        "manifest JSON Schema validation"
+      ]
+    },
+    "android_apk": {
+      "path": ".github/workflows/android-apk.yml",
+      "push_branches": [
+        "main",
+        "agent/**",
+        "genetics-depth-foundation"
+      ],
+      "pull_request_base": "main",
+      "manual_dispatch": true,
+      "build_command": "cargo apk2 build --target aarch64-linux-android --lib --release",
+      "checks": [
+        "Rust compilation and tests",
+        "importer and config validation",
+        "ARM64 library presence",
+        "APK signature verification with apksigner"
+      ],
+      "artifact": {
+        "name": "Human-Genetics-Reader-Android-APK",
+        "filename": "human-genetics-reader-arm64.apk",
+        "retention_days": 30,
+        "verified_run_id": 48858413971,
+        "verified_commit": "31a10cc906a666769461e754a1cba32b9c942961",
+        "verified_artifact_id": 16560523060,
+        "verified_size_bytes": 11780224,
+        "expires_at": "2027-01-10T19:30:04Z"
+      },
+      "signing": {
+        "mode": "ephemeral_development_keystore_per_run",
+        "persistent_keystore_configured": false,
+        "production_signing_configured": false,
+        "never_commit_secrets": true,
+        "upgrade_note": "Different ephemeral keys may prevent in-place APK upgrades. Configure a persistent development key in GitHub Secrets only after explicit user approval."
+      }
+    }
+  },
+  "architecture_boundaries": {
+    "src/main.rs": "Desktop entry point.",
+    "src/lib.rs": "Application setup, Slint integration, callbacks, platform glue, and app-state orchestration.",
+    "src/content.rs": "Built-in chapter metadata/loading, plain-text parsing into study blocks, and search-document preparation. This is a file, not a src/content/ directory.",
+    "content/": "Embedded plain-text chapter files.",
+    "src/book.rs": "Loads and deserializes the optional local book package manifest and page metadata.",
+    "src/storage.rs": "SQLite search indexes, bookmarks, and local reading state.",
+    "ui/app-window.slint": "Slint UI and presentation only; no raw content parsing or domain logic.",
+    "tools/import_pdf.py": "Optional local preparation tool for private source PDFs; never upload its private output.",
+    "book-config.example.json": "Example configuration; private source paths stay in untracked local config.",
+    ".github/workflows/": "Cloud CI, Android build, signing, and artifact delivery.",
+    "docs/": "Architecture, content standards, references, UI rules, and roadmap."
+  },
+  "privacy_rules": [
+    "Never commit source textbook PDFs, extracted source-book text, page images, private local book packages, or user-specific source documents.",
+    "Keep .local-book/ and local import configuration private and untracked.",
+    "Never commit signing keystores, passwords, tokens, or other secrets.",
+    "Public content may include original explanatory notes, application code, and bibliographic references.",
+    "No cloud sync, accounts, ads, analytics, telemetry, or remote AI services without explicit user approval."
+  ],
+  "agent_guardrails": [
+    "Read this manifest and EMPIRE_MANIFEST.schema.json before changing branches, source, content, or workflows.",
+    "Fetch live branch refs, default branch, current PR, recent Actions runs, and relevant files before work; GitHub state overrides stale manifest values.",
+    "Verify the active branch is genetics-depth-foundation. If branch or PR state differs, stop and report the mismatch; do not silently switch to agent/android-apk-builder.",
+    "Work only on the next unfinished active_milestone item unless the user changes scope.",
+    "Do not add, upgrade, or remove Cargo crates without explicit approval.",
+    "Do not change chapter order or remove source-derived material without explicit task scope.",
+    "During editorial review, preserve meaning and coverage; correct demonstrable errors and cite authoritative sources for new scientific claims.",
+    "Do not add new chapters, flashcards, simulations, AI features, or unrelated UI controls until M3 is complete and the user approves the next phase.",
+    "Keep the reader text-first; never add fake image placeholders or decorative clutter.",
+    "Use repository-relative paths and runner environment variables; do not hardcode machine-specific absolute paths.",
+    "Never claim tests, reviews, builds, or milestones are complete without checking evidence."
+  ],
+  "verified_milestones": [
+    {
+      "id": "M1",
+      "title": "Core content embedding and book ordering",
+      "status": "completed",
+      "evidence": [
+        "cargo test passed",
+        "content::tests::supplied_study_chapters_are_embedded_in_book_order"
+      ]
+    },
+    {
+      "id": "M2",
+      "title": "GitHub Actions Android APK build and artifact delivery",
+      "status": "completed",
+      "evidence": [
+        "Rust checks passed on commit 31a10cc906a666769461e754a1cba32b9c942961 (run 48858413930).",
+        "Android APK Builder passed on the same commit (run 48858413971).",
+        "ARM64 native library and APK signature verification passed.",
+        "Artifact 16560523060 was uploaded as Human-Genetics-Reader-Android-APK."
+      ],
+      "limitations": [
+        "The APK uses a temporary development signing key.",
+        "Physical-device visual QA is not verified.",
+        "Persistent upgrade signing and Play Store signing are not configured."
+      ]
+    }
+  ],
+  "active_milestone": {
+    "id": "M3",
+    "title": "Polish and validate the existing five chapters and native reader",
+    "status": "in_progress",
+    "branch": "genetics-depth-foundation",
+    "pull_request": 1,
+    "last_commit_summary": "Add the authoritative manifest, separate schema, and CI validation; reconcile the active branch and verified APK pipeline.",
+    "checklist": [
+      {
+        "step": 1,
+        "task": "Reconcile the manifest with live repository, branch, PR, architecture, workflows, and APK evidence.",
+        "status": "completed"
+      },
+      {
+        "step": 2,
+        "task": "Add EMPIRE_MANIFEST.json and EMPIRE_MANIFEST.schema.json and enforce schema validation in GitHub Actions.",
+        "status": "in_progress"
+      },
+      {
+        "step": 3,
+        "task": "Complete scientific/editorial audit of all five chapters: definitions, mechanisms, examples, calculations, MCQ explanations and keys, terminology, and references.",
+        "status": "pending"
+      },
+      {
+        "step": 4,
+        "task": "Install APK on a physical Android device and inspect reading, navigation, dark mode, font sizes, touch targets, and saved state.",
+        "status": "pending"
+      }
+    ],
+    "definition_of_done": [
+      "Manifest validates against its schema and live GitHub state is accurately recorded.",
+      "All five chapters receive a documented scientific/editorial review without removing material or adding filler.",
+      "Worked examples and MCQ keys are checked against explanations and sources.",
+      "Android reader is inspected on a physical device at default and larger font sizes.",
+      "Rust checks, unit tests, and the Android APK build pass after final M3 changes."
+    ],
+    "scope_limits": [
+      "Do not add Chapter 6 or later while M3 is active.",
+      "Do not add study systems or simulations during M3.",
+      "Prioritize correcting, organizing, and validating existing material."
+    ]
+  },
+  "future_roadmap": [
+    {
+      "phase": "M4 — Private local book-package import and verification",
+      "status": "deferred",
+      "depends_on": "M3",
+      "objective": "Provide a safe Android flow for installing the user's private page package and verify page numbering, extracted text, figures, and optional images without uploading private files."
+    },
+    {
+      "phase": "M5 — Reusable reader foundations",
+      "status": "vision_only",
+      "depends_on": "M3 and M4",
+      "objective": "Evaluate reading-progress persistence, reusable book configuration, and standalone book builds only after stability and user approval."
+    },
+    {
+      "phase": "Long-term — Offline study, reference, and simulation tools",
+      "status": "vision_only",
+      "depends_on": "user_approval",
+      "objective": "Consider spaced repetition, local search-assisted Q&A, and scientific visualizations as separate optional modules, not current tasks."
+    }
+  ],
+  "agent_bootstrap_instructions": [
+    "Read EMPIRE_MANIFEST.json and EMPIRE_MANIFEST.schema.json.",
+    "Verify repository, default branch, active branch head, PR #1 state/head SHA, and latest workflow runs directly through GitHub.",
+    "Confirm the next unfinished active_milestone item before making changes.",
+    "Do not work on agent/android-apk-builder unless the user explicitly changes the active branch.",
+    "Make the smallest coherent change; avoid speculative refactors and unrelated features.",
+    "Run relevant Rust tests and CI validation; Android-facing changes require the Android APK workflow to pass.",
+    "Update the manifest and roadmap in the same commit when milestone status or verified state changes.",
+    "Report branch, commit, CI result, artifact link, and remaining device-only checks. Never claim physical-device QA without evidence."
+  ]
+}
