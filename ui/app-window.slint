@@ -1,4 +1,4 @@
-import { LineEdit, ScrollView, VerticalBox, HorizontalBox } from "std-widgets.slint";
+import { LineEdit, ScrollView, VerticalBox, HorizontalBox, ComboBox } from "std-widgets.slint";
 
 component ActionButton inherits Rectangle {
     in property<string> label;
@@ -100,6 +100,20 @@ export struct BookmarkRow {
     index: int,
 }
 
+export struct OneLinerRow {
+    number: string,
+    topic: string,
+    text: string,
+}
+
+export struct OneLinerGroup {
+    chapter_number: int,
+    chapter_label: string,
+    chapter_title: string,
+    count_label: string,
+    lines: [OneLinerRow],
+}
+
 export struct StudyBlock {
     kind: int,
     text: string,
@@ -108,6 +122,7 @@ export struct StudyBlock {
 
 export component AppWindow inherits Window {
     title: "Human Genetics";
+    icon: @image-url("../assets/human-genetics-icon.png");
     preferred-width: 980px;
     preferred-height: 820px;
     min-width: 360px;
@@ -134,6 +149,8 @@ export component AppWindow inherits Window {
     in-out property<string> study-title: "Choose a chapter";
     in-out property<string> study-subtitle: "";
     in-out property<[StudyBlock]> study-blocks: [];
+    in-out property<[OneLinerGroup]> one-liner-groups: [];
+    in-out property<int> one-liner-filter: 0;
     in-out property<[SearchRow]> search-results: [];
     in-out property<[BookmarkRow]> bookmark-items: [];
     in-out property<string> page-label: "Original textbook reader";
@@ -173,6 +190,13 @@ export component AppWindow inherits Window {
                     width: 58px;
                     height: 40px;
                     clicked => { root.navigate-back(); }
+                }
+                Image {
+                    source: @image-url("../assets/human-genetics-icon.png");
+                    image-fit: contain;
+                    width: 36px;
+                    height: 36px;
+                    accessible-label: "Human Genetics DNA helix icon";
                 }
                 VerticalBox {
                     width: 144px;
@@ -505,6 +529,126 @@ export component AppWindow inherits Window {
             }
         }
 
+        if root.active-view == "one-liners" : ScrollView {
+            vertical-stretch: 1;
+            VerticalBox {
+                padding: 18px;
+                spacing: 12px;
+                Text {
+                    text: "HIGH-YIELD REVISION";
+                    color: root.accent-color;
+                    font-size: 10px;
+                    font-weight: 800;
+                }
+                Text {
+                    text: "One-liners";
+                    color: root.text-color;
+                    font-size: 22px;
+                    font-weight: 800;
+                }
+                Text {
+                    text: "179 mechanism-rich revision points across all nine chapters. Filter by chapter to focus.";
+                    color: root.muted-color;
+                    font-size: 12px;
+                    wrap: word-wrap;
+                    width: 100%;
+                }
+                ComboBox {
+                    width: 100%;
+                    height: 40px;
+                    model: [
+                        "All chapters",
+                        "Chapter 1",
+                        "Chapter 2",
+                        "Chapter 3",
+                        "Chapter 4",
+                        "Chapter 5",
+                        "Chapter 6",
+                        "Chapter 7",
+                        "Chapter 8",
+                        "Chapter 9"
+                    ];
+                    current-index <=> root.one-liner-filter;
+                }
+                for group in root.one-liner-groups : Rectangle {
+                    visible: root.one-liner-filter == 0 || root.one-liner-filter == group.chapter_number;
+                    background: root.surface-color;
+                    border-radius: 14px;
+                    border-width: 1px;
+                    border-color: root.border-color;
+                    VerticalBox {
+                        padding: 14px;
+                        spacing: 10px;
+                        HorizontalBox {
+                            spacing: 10px;
+                            Rectangle {
+                                width: 44px;
+                                height: 32px;
+                                background: root.accent-soft-color;
+                                border-radius: 9px;
+                                Text {
+                                    text: group.chapter_label;
+                                    color: root.accent-color;
+                                    font-size: 10px;
+                                    font-weight: 800;
+                                    horizontal-alignment: center;
+                                    vertical-alignment: center;
+                                }
+                            }
+                            VerticalBox {
+                                spacing: 2px;
+                                Text {
+                                    text: group.chapter_title;
+                                    color: root.text-color;
+                                    font-size: 15px;
+                                    font-weight: 800;
+                                    wrap: word-wrap;
+                                    width: 100%;
+                                }
+                                Text {
+                                    text: group.count_label;
+                                    color: root.muted-color;
+                                    font-size: 9px;
+                                    font-weight: 800;
+                                }
+                            }
+                        }
+                        for line in group.lines : HorizontalBox {
+                            spacing: 9px;
+                            Text {
+                                text: line.number;
+                                width: 25px;
+                                color: root.accent-color;
+                                font-size: 10px;
+                                font-weight: 800;
+                                vertical-alignment: top;
+                            }
+                            VerticalBox {
+                                spacing: 3px;
+                                Text {
+                                    text: line.topic;
+                                    color: root.muted-color;
+                                    font-size: 9px;
+                                    font-weight: 800;
+                                    wrap: word-wrap;
+                                    width: 100%;
+                                }
+                                Text {
+                                    text: line.text;
+                                    color: root.body-color;
+                                    font-size: 12px;
+                                    font-family: "Noto Serif";
+                                    line-height-factor: 1.3;
+                                    wrap: word-wrap;
+                                    width: 100%;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
         if root.active-view == "search" : ScrollView {
             vertical-stretch: 1;
             VerticalBox {
@@ -797,6 +941,13 @@ export component AppWindow inherits Window {
                     label: "Home";
                     selected: root.active-view == "home" || root.active-view == "study";
                     clicked => { root.navigate("home"); }
+                }
+                NavItem {
+                    dark-mode: root.dark-mode;
+                    horizontal-stretch: 1;
+                    label: "1-Liners";
+                    selected: root.active-view == "one-liners";
+                    clicked => { root.navigate("one-liners"); }
                 }
                 NavItem {
                     dark-mode: root.dark-mode;

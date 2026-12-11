@@ -1,0 +1,180 @@
+# chapter|chapter title|topic|high-yield one-liner
+1|The Information in a Human Genome|Genome scale|The haploid human nuclear genome contains 23 chromosomes and about 3.2 billion base pairs; most nucleated somatic cells are diploid with 46 chromosomes.
+1|The Information in a Human Genome|Coding and noncoding DNA|Only a small fraction of the human genome directly encodes protein, while noncoding regions include essential regulatory elements, introns, structural sequences and genes for functional RNAs.
+1|The Information in a Human Genome|Gene structure|A typical protein-coding gene contains exons and introns plus regulatory DNA; mature RNA processing removes introns and joins retained exons.
+1|The Information in a Human Genome|Genome expression|Nearly all nucleated cells share essentially the same genome, but cell identity arises because different genes are regulated and expressed in different cell types.
+1|The Information in a Human Genome|Central dogma|Transcription copies information from DNA into RNA, and translation reads messenger-RNA codons to assemble a polypeptide at a ribosome.
+1|The Information in a Human Genome|Genetic code|A codon is a three-nucleotide mRNA sequence; the genetic code is degenerate because several codons can specify the same amino acid, but each codon has only one usual meaning.
+1|The Information in a Human Genome|Alleles and loci|A locus is a gene or genomic position, whereas alleles are alternative DNA sequence versions at that locus; a diploid person usually carries two autosomal alleles.
+1|The Information in a Human Genome|Genotype and phenotype|Genotype describes the genetic constitution being considered, while phenotype is the observable outcome produced by genotype interacting with development and environment.
+1|The Information in a Human Genome|Sequence variation|A single-nucleotide variant changes one DNA base, whereas a copy-number variant changes the number of copies of a larger DNA segment.
+1|The Information in a Human Genome|Variant interpretation|A DNA variant is not automatically pathogenic: interpretation depends on population frequency, molecular consequence, segregation, functional evidence and the clinical context.
+1|The Information in a Human Genome|Mutation and polymorphism|Mutation describes a DNA sequence change, while polymorphism traditionally describes a variant common in a population; neither term alone tells whether the change is harmful.
+1|The Information in a Human Genome|Gene regulation|Promoters, enhancers, silencers, transcription factors and chromatin state regulate when, where and how strongly genes are expressed.
+1|The Information in a Human Genome|Chromosome organization|Nuclear DNA is packaged with proteins into chromatin, allowing metres of DNA to fit inside a nucleus while retaining regulated access for transcription and replication.
+1|The Information in a Human Genome|Genomic medicine|Genomic information can refine diagnosis, risk assessment and drug selection, but a genetic result must be interpreted with clinical findings and limitations of the test.
+1|The Information in a Human Genome|Pharmacogenomics|Pharmacogenomics studies how inherited variation affects drug response, including drug metabolism, transport, targets, efficacy and adverse-effect risk.
+2|Cells|Cell theory|The cell is the basic structural and functional unit of life, and new cells arise from pre-existing cells through cell division.
+2|Cells|Prokaryotes and eukaryotes|Prokaryotic cells lack a membrane-bound nucleus and membrane-bound organelles, whereas eukaryotic cells compartmentalize DNA and many biochemical processes.
+2|Cells|Plasma membrane|The plasma membrane is a selectively permeable phospholipid bilayer whose proteins mediate transport, signalling, adhesion and recognition.
+2|Cells|Nucleus and nucleolus|The nucleus stores most cellular DNA, while the nucleolus is a major site of ribosomal-RNA production and ribosome-subunit assembly.
+2|Cells|Ribosomes|Ribosomes translate mRNA into protein; free ribosomes mainly make proteins used in the cytosol, while rough-ER-bound ribosomes make many secreted, lysosomal and membrane proteins.
+2|Cells|Rough and smooth ER|Rough endoplasmic reticulum supports synthesis and early processing of many proteins, whereas smooth ER contributes to lipid synthesis, detoxification and calcium storage.
+2|Cells|Golgi apparatus|The Golgi apparatus modifies, sorts and packages proteins and lipids into vesicles for delivery to specific cellular destinations.
+2|Cells|Lysosomes and peroxisomes|Lysosomes digest macromolecules using acidic enzymes, whereas peroxisomes carry out oxidation reactions and help break down very-long-chain fatty acids.
+2|Cells|Mitochondria|Mitochondria generate much of the cell's ATP through oxidative phosphorylation and contain their own small genome, which is usually inherited maternally.
+2|Cells|Cytoskeleton|Actin filaments support cell shape and movement, intermediate filaments provide tensile strength, and microtubules organize intracellular transport and the mitotic spindle.
+2|Cells|Cell cycle|The cell cycle comprises G1 growth, S-phase DNA replication, G2 preparation and M-phase chromosome segregation and cell division; checkpoints help prevent propagation of major errors.
+2|Cells|Mitosis and cytokinesis|Mitosis separates duplicated chromosomes into two nuclei, whereas cytokinesis divides the cytoplasm to produce separate daughter cells.
+2|Cells|Apoptosis and necrosis|Apoptosis is regulated cell death with organized dismantling, while necrosis usually follows severe injury and is commonly accompanied by inflammation.
+2|Cells|Autophagy|Autophagy delivers cellular components to lysosomes for degradation and recycling; it is not the same process as apoptosis, which removes the cell itself.
+2|Cells|Stem-cell potency|Totipotent cells can generate all embryonic and extraembryonic lineages, pluripotent cells can form nearly all body cell types, and multipotent cells have a more restricted developmental range.
+2|Cells|Stem-cell properties|A stem cell is defined by self-renewal and the ability to produce differentiated descendants; potency and self-renewal are related but distinct properties.
+2|Cells|Microbiome|The microbiota are the microorganisms in a body site, while the microbiome commonly includes those organisms together with their genes and functional context.
+2|Cells|Nucleosome structure|A nucleosome contains about 147 base pairs of DNA wrapped around a histone octamer containing two copies each of H2A, H2B, H3 and H4.
+2|Cells|Chromatin regulation|Histone modifications, DNA methylation and chromatin-remodelling complexes alter DNA accessibility and help regulate transcription without changing the DNA sequence.
+2|Cells|Centromere and kinetochore|The centromere is the chromosome region where the kinetochore assembles, providing the attachment site for spindle microtubules during chromosome segregation.
+2|Cells|Cohesin|Cohesin holds sister chromatids together after DNA replication, and separase-mediated cohesin cleavage permits their separation at anaphase.
+2|Cells|Condensin|Condensin complexes organize and compact chromatin into mitotic chromosomes so duplicated DNA can be segregated accurately.
+2|Cells|Stem-cell division|Asymmetric stem-cell division produces one self-renewing stem cell and one differentiating daughter, whereas symmetric division can expand or reduce the stem-cell pool.
+2|Cells|Stem-cell niche|A stem-cell niche is the local cellular and extracellular environment that supplies signals controlling stem-cell survival, quiescence, self-renewal and differentiation.
+2|Cells|Hematopoietic stem cells|Hematopoietic stem cells self-renew and generate the myeloid and lymphoid blood-cell lineages, making them multipotent rather than pluripotent.
+2|Cells|Stem-cell signalling|Wnt, Notch and BMP pathways influence stem-cell fate in tissue-specific contexts; none acts as a universal on-off switch for stemness.
+2|Cells|Induced pluripotent stem cells|Induced pluripotent stem cells are reprogrammed from differentiated cells using transcription factors, but genomic instability and residual epigenetic memory remain important quality concerns.
+2|Cells|Organoids|Organoids are self-organizing three-dimensional cultures that reproduce selected structural or functional features of tissues, not complete miniature organs.
+2|Cells|Karyotyping|A conventional karyotype detects chromosome number and many large structural abnormalities, but its resolution is lower than that of molecular copy-number or sequence-based tests.
+2|Cells|Cytogenetic test choice|FISH tests selected loci, chromosomal microarrays detect many copy-number changes but usually miss balanced rearrangements, and sequencing detects nucleotide-level variants.
+3|Meiosis, Development and Aging|Purpose of meiosis|Meiosis reduces the chromosome complement from diploid to haploid so fertilization can restore diploidy without doubling chromosome number each generation.
+3|Meiosis, Development and Aging|Two meiotic divisions|DNA replicates once before meiosis I; meiosis I separates homologous chromosomes, and meiosis II separates sister chromatids without another S phase between them.
+3|Meiosis, Development and Aging|Crossing over|During prophase I, nonsister chromatids of homologous chromosomes exchange corresponding DNA segments, creating recombinant chromosomes with new allele combinations.
+3|Meiosis, Development and Aging|Independent assortment|Random orientation of homologous pairs at metaphase I distributes maternal and paternal homologs into gametes in different combinations.
+3|Meiosis, Development and Aging|Gamete diversity|Independent assortment alone permits 2^23 possible chromosome combinations in a human gamete, before the additional diversity generated by crossing over.
+3|Meiosis, Development and Aging|Spermatogenesis|One typical primary spermatocyte completes meiosis to produce four haploid spermatids that mature into sperm.
+3|Meiosis, Development and Aging|Oogenesis|Oogenesis uses unequal cytoplasmic divisions to produce one large ovum and polar bodies, preserving most cytoplasm in the cell that may support early development.
+3|Meiosis, Development and Aging|Oocyte arrest|Human primary oocytes begin meiosis before birth and arrest in prophase I; the secondary oocyte usually arrests in metaphase II until fertilization.
+3|Meiosis, Development and Aging|Fertilization|Fertilization combines haploid maternal and paternal genomes to form a diploid zygote and activates mechanisms that normally prevent polyspermy.
+3|Meiosis, Development and Aging|Early development|Cleavage produces a morula, which develops into a blastocyst containing an outer trophoblast and an inner cell mass before implantation.
+3|Meiosis, Development and Aging|Placental signalling|The trophoblast contributes to the fetal placenta and produces hCG, which helps maintain the hormonal support of early pregnancy.
+3|Meiosis, Development and Aging|Germ layers|Ectoderm forms much of the nervous system and epidermis, mesoderm contributes to muscle, bone and blood, and endoderm forms much of the digestive and respiratory lining.
+3|Meiosis, Development and Aging|Embryo and fetus|The embryonic period extends through the end of the eighth week after fertilization, while the fetal period from week nine emphasizes growth and maturation.
+3|Meiosis, Development and Aging|Teratogens|Teratogenic risk depends on the agent, dose, duration and developmental timing, because different organs have different critical windows of vulnerability.
+3|Meiosis, Development and Aging|Prenatal diagnosis|Chorionic villus sampling tests placental villus tissue, whereas amniocentesis tests amniotic fluid containing fetal cells and biochemical information.
+3|Meiosis, Development and Aging|Parental age|Increasing maternal age is associated with greater risk of some meiotic chromosome errors, while increasing paternal age is associated with more de novo single-nucleotide variants on average.
+3|Meiosis, Development and Aging|Progeria and aging|Hutchinson-Gilford progeria usually results from an LMNA variant that produces progerin, illustrating one pathway of accelerated-aging features rather than ordinary aging itself.
+4|Single-Gene Inheritance|Gene, locus and allele|A gene is a functional genomic region, a locus is its physical genomic position, and an allele is one sequence version at that locus.
+4|Single-Gene Inheritance|Segregation|For a typical autosomal locus, homologous chromosomes separate in meiosis I so each gamete receives one of the two parental alleles.
+4|Single-Gene Inheritance|Zygosity terms|Homozygous means two matching alleles, heterozygous means two different alleles, and hemizygous means only one copy of the locus is present.
+4|Single-Gene Inheritance|Compound heterozygosity|A compound heterozygote carries two different pathogenic variants in the same gene, usually one on each homolog in trans.
+4|Single-Gene Inheritance|Dominance is phenotypic|Dominance describes the phenotype of a heterozygote under stated conditions; it does not mean that an allele is stronger, more common or more biologically active.
+4|Single-Gene Inheritance|Autosomal dominant risk|If one parent is heterozygous for an autosomal dominant variant and the other parent does not carry it, each conception has a 50% transmission probability, subject to the family model.
+4|Single-Gene Inheritance|Autosomal dominant pedigree|Autosomal dominant disorders often appear in successive generations and affect both sexes; father-to-son transmission is possible because the gene is autosomal.
+4|Single-Gene Inheritance|Autosomal recessive risk|When both parents are carriers of the same autosomal recessive condition, each conception has a 25% affected, 50% carrier and 25% non-carrier probability.
+4|Single-Gene Inheritance|Unaffected sibling carrier risk|If both parents are carriers of an autosomal recessive condition, an unaffected sibling of an affected child has a 2/3 probability of being a carrier, assuming the usual model.
+4|Single-Gene Inheritance|X-linked recessive pedigree|X-linked recessive traits often affect XY individuals more frequently and show no direct father-to-son transmission because fathers pass a Y chromosome to sons.
+4|Single-Gene Inheritance|Affected father and X-linked recessive|With an affected father and a mother who does not carry the familial X-linked recessive variant, all daughters inherit the paternal variant and are carriers, while sons do not inherit his X.
+4|Single-Gene Inheritance|X-linked dominant pedigree|An affected father transmits an X-linked dominant variant to all daughters and no sons; a heterozygous affected mother has a 50% transmission probability per child.
+4|Single-Gene Inheritance|Y-linked inheritance|A Y-linked variant passes from an affected father to all his sons and to none of his daughters.
+4|Single-Gene Inheritance|Mitochondrial inheritance|Mitochondrial DNA is usually inherited from the mother, so an affected mother may transmit a variant to children of either sex while an affected father does not normally transmit it.
+4|Single-Gene Inheritance|De novo variants|A de novo pathogenic variant can explain an affected child born to unaffected parents; recurrence is usually low but is not zero because parental germline mosaicism can occur.
+4|Single-Gene Inheritance|Penetrance and expressivity|Penetrance asks whether a genotype produces the associated phenotype, whereas expressivity describes the range or severity among people who express it.
+4|Single-Gene Inheritance|Age-dependent penetrance|A person who is unaffected at one age may later develop a late-onset phenotype, so pedigree interpretation must account for age-dependent penetrance.
+4|Single-Gene Inheritance|Dominant disease mechanisms|Dominant disorders can result from haploinsufficiency, dominant-negative interference, gain of function, toxic gain of function or dosage sensitivity.
+4|Single-Gene Inheritance|Anticipation|Anticipation is earlier onset or increased severity in successive generations and can occur when unstable DNA-repeat expansions grow during transmission.
+4|Single-Gene Inheritance|Genomic imprinting|Genomic imprinting causes parent-of-origin-specific gene expression through epigenetic marks such as DNA methylation rather than a change in the DNA sequence.
+4|Single-Gene Inheritance|Independent recurrence risk|For a standard Mendelian model, each pregnancy has its own transmission probabilities; a previous unaffected child does not use up or reduce the next pregnancy's risk.
+4|Single-Gene Inheritance|Pedigrees as evidence|A pedigree suggests an inheritance model but is not a molecular diagnosis; small families, phenocopies, de novo variants and reduced penetrance can mislead pattern recognition.
+5|Beyond Mendel's Laws|Lethal alleles|A lethal genotype removes an expected offspring class, so the ratio among surviving offspring can differ from the Mendelian ratio at conception.
+5|Beyond Mendel's Laws|Incomplete dominance|In incomplete dominance, the heterozygote has an intermediate phenotype; this describes a phenotype relationship and does not imply that either allele is absent.
+5|Beyond Mendel's Laws|Codominance|In codominance, both allelic products are detectably expressed in the heterozygote, as with A and B antigens in the AB blood group.
+5|Beyond Mendel's Laws|Multiple alleles|A population may contain more than two alleles at a locus, even though one diploid individual generally carries only two alleles at that autosomal locus.
+5|Beyond Mendel's Laws|Epistasis|Epistasis occurs when a gene at one locus modifies or masks the phenotypic effect of a gene at another locus; it is distinct from dominance within one locus.
+5|Beyond Mendel's Laws|Bombay phenotype|The Bombay phenotype results when an H-antigen synthesis defect prevents A or B antigens from being displayed on red cells, even if A or B alleles are present.
+5|Beyond Mendel's Laws|Penetrance|Penetrance is the proportion of people with a specified genotype who express the associated phenotype, often measured by a defined age.
+5|Beyond Mendel's Laws|Expressivity|Expressivity describes the range or severity of a phenotype among people who express it, whereas penetrance asks whether the phenotype appears at all.
+5|Beyond Mendel's Laws|Pleiotropy|Pleiotropy occurs when variation in one gene affects multiple traits, tissues or organ systems.
+5|Beyond Mendel's Laws|Genetic heterogeneity|Allelic heterogeneity means different variants in one gene cause a condition, while locus heterogeneity means variants in different genes cause similar conditions.
+5|Beyond Mendel's Laws|Complementation|Complementation can restore a normal phenotype when two recessive mutations affect different genes because each parent may supply a functional allele at the gene defective in the other.
+5|Beyond Mendel's Laws|Phenocopy|A phenocopy is an environmentally produced phenotype that resembles a genetic condition but is not necessarily caused by an inherited pathogenic variant.
+5|Beyond Mendel's Laws|MC1R signalling|Alpha-melanocyte-stimulating hormone activates MC1R on melanocytes, increasing cAMP signalling and promoting the eumelanin-producing pathway.
+5|Beyond Mendel's Laws|MC1R loss of function|Reduced MC1R signalling shifts pigment production toward pheomelanin and contributes to red-hair phenotypes, but other genes modify the outcome.
+5|Beyond Mendel's Laws|Eumelanin and pheomelanin|Eumelanin generally provides stronger ultraviolet protection than pheomelanin, so pigment composition affects both visible coloration and UV sensitivity.
+5|Beyond Mendel's Laws|Mitochondrial genome|Human mitochondrial DNA contains 37 genes: 13 protein-coding genes, 22 tRNA genes and 2 rRNA genes.
+5|Beyond Mendel's Laws|Maternal inheritance|Mitochondrial DNA is usually transmitted through the oocyte, so affected mothers may transmit variants to children of either sex while affected fathers do not normally transmit mtDNA.
+5|Beyond Mendel's Laws|Heteroplasmy and threshold|Heteroplasmy is the coexistence of different mtDNA variants, and disease expression often depends on mutant load, tissue distribution and a functional threshold.
+5|Beyond Mendel's Laws|Mitochondrial bottleneck|The mitochondrial bottleneck and replicative segregation can produce substantial differences in mutant mtDNA proportions among siblings and among tissues in one person.
+5|Beyond Mendel's Laws|Linkage and mapping|Recombination frequency is recombinant offspring divided by total informative offspring times 100; for short intervals, 1% recombination approximates 1 centimorgan.
+5|Beyond Mendel's Laws|Linkage phase|In cis phase, specified alleles lie on the same homolog; in trans phase, they lie on opposite homologs, so parental phase must be known before identifying recombinant classes.
+5|Beyond Mendel's Laws|LOD score|A LOD score is the base-10 logarithm of the likelihood ratio for linkage versus no linkage; a score of +3 has traditionally been treated as strong linkage evidence.
+6|Matters of Sex|Sexual development|Chromosomal, gonadal, hormonal and anatomical traits are distinct biological dimensions, while gender identity and sexual orientation are separate aspects of human experience.
+6|Matters of Sex|Bipotential gonads|Early embryos have bipotential gonads and paired Müllerian and Wolffian ducts; developmental gene networks direct which structures persist and differentiate.
+6|Matters of Sex|SRY and SOX9|In the usual testis-development pathway, SRY on the Y chromosome activates a regulatory cascade including SOX9, promoting differentiation of the bipotential gonad into testes.
+6|Matters of Sex|Ovarian development|Ovarian development is an active gene-regulated pathway involving factors such as WNT4 and RSPO1, not simply the passive absence of a Y chromosome.
+6|Matters of Sex|Testicular hormones|Sertoli-cell anti-Müllerian hormone promotes regression of Müllerian ducts, while Leydig-cell testosterone supports Wolffian-duct development.
+6|Matters of Sex|DHT action|The enzyme 5-alpha-reductase converts testosterone to dihydrotestosterone, which is especially important for development of typical male external genitalia and prostate.
+6|Matters of Sex|Sex chromosome regions|The X and Y chromosomes share pseudoautosomal regions that can recombine in meiosis; most of the male-specific Y region does not recombine with the X.
+6|Matters of Sex|Y-linked inheritance|A Y-linked variant is transmitted from an affected father to his sons, not his daughters, because sons inherit the paternal Y chromosome.
+6|Matters of Sex|X-linked recessive inheritance|X-linked recessive traits are often more apparent in XY individuals because one pathogenic X-linked allele is hemizygous and has no second allele to mask it.
+6|Matters of Sex|No father-to-son X transmission|A father passes his X chromosome to all daughters and his Y chromosome to all sons, so X-linked traits do not pass directly from father to son.
+6|Matters of Sex|X-linked dominant inheritance|An affected father transmits an X-linked dominant allele to all daughters and no sons, whereas a heterozygous affected mother has a 50% transmission probability per child.
+6|Matters of Sex|Manifesting heterozygote|A heterozygous female may express an X-linked recessive phenotype if X-inactivation is sufficiently skewed or the variant has other modifying effects.
+6|Matters of Sex|X-inactivation|Early in development, most genes on one X chromosome are silenced in each typical XX cell, reducing X-linked dosage differences between XX and XY cells.
+6|Matters of Sex|XIST and Barr body|The long noncoding RNA XIST coats the X chromosome selected for inactivation and helps establish a largely silent chromatin state visible as a Barr body.
+6|Matters of Sex|Mosaicism and escape genes|Random X-inactivation creates cellular mosaicism, but some X-linked genes escape silencing and skewed inactivation can alter phenotype.
+6|Matters of Sex|Sex-limited and sex-influenced traits|A sex-limited trait is expressed only in one sex because of anatomy or physiology, whereas a sex-influenced allele has different dominance relationships between sexes.
+6|Matters of Sex|Genomic imprinting|Genomic imprinting is parent-of-origin-specific gene expression maintained by epigenetic marks such as DNA methylation rather than by a change in DNA sequence.
+6|Matters of Sex|Imprint resetting|Most parental imprints are erased and re-established during germ-cell development according to the sex of the individual producing the gametes.
+7|Complex Traits|Complex-trait architecture|Complex traits arise from the combined effects of many genetic variants, environmental exposures and gene-environment interactions rather than one necessary single-gene cause.
+7|Complex Traits|Polygenic effects|Most common polygenic traits involve many loci whose individual effects are small and may be additive, dominant or interactive.
+7|Complex Traits|Quantitative trait loci|Quantitative trait loci are genomic regions containing variants associated with measurable variation in a quantitative trait.
+7|Complex Traits|Continuous variation|When many genetic and environmental effects contribute, quantitative phenotypes often form an approximately bell-shaped distribution in a population.
+7|Complex Traits|Threshold traits|A threshold trait appears categorical clinically even though underlying liability is continuous; disease manifests when combined genetic and environmental liability crosses a threshold.
+7|Complex Traits|Heritability|Heritability estimates the proportion of phenotypic variation attributable to genetic differences in a specified population and environment, not the genetic percentage of one person's trait.
+7|Complex Traits|Population dependence|Heritability can change across populations, ages and environments because it depends on the genetic and environmental variation present in the group studied.
+7|Complex Traits|Twin concordance|Higher concordance in monozygotic than dizygotic twins supports genetic influence, but incomplete concordance demonstrates that genes are not the only determinants.
+7|Complex Traits|Adoption studies|Adoption studies compare resemblance to biological and adoptive relatives to help separate inherited influences from shared family environments.
+7|Complex Traits|Empiric recurrence risk|Empiric recurrence risk is estimated from observed family and population data and generally rises with closer relatedness, greater severity and more affected relatives.
+7|Complex Traits|Incidence and prevalence|Incidence counts new cases arising over a defined period, whereas prevalence measures the proportion of a population with the condition at a specified time or period.
+7|Complex Traits|GWAS|Genome-wide association studies test large numbers of markers across many individuals to identify statistical associations with traits or disease risk.
+7|Complex Traits|Association is not causation|A GWAS marker may be associated because it is in linkage disequilibrium with a causal variant, so association alone does not prove the marker is functional or causal.
+7|Complex Traits|Missing heritability|Missing heritability describes the gap between estimated heritability and the variation explained by identified variants, reflecting factors such as rare variants, structural variation and model limits.
+7|Complex Traits|Polygenic risk scores|A polygenic risk score combines weighted effects of many variants to estimate relative genetic susceptibility, but it is not a diagnosis and its accuracy may vary across ancestry groups.
+7|Complex Traits|Body-weight regulation|Leptin released by adipose tissue signals energy stores to hypothalamic pathways and generally suppresses appetite, while biology interacts with food environment and activity.
+7|Complex Traits|Population stratification|Differences in ancestry between study groups can create spurious genetic associations unless population structure is measured and controlled appropriately.
+8|Genetics of Behavior|Behavioral genetics|Behavioral traits reflect many genetic influences acting through brain development and function together with learning, experience and environmental context.
+8|Genetics of Behavior|Neural cell types|Neurons transmit and process information, while neuroglia support, protect and regulate the environment in which neural circuits function.
+8|Genetics of Behavior|Synaptic transmission|Neurotransmitters released from a presynaptic neuron bind receptors on a target cell, and signalling ends through reuptake, enzymatic breakdown or diffusion.
+8|Genetics of Behavior|Candidate genes|Variants affecting neurotransmitter synthesis, receptors, transporters and synaptic proteins can alter neural signalling, but most behavioral traits are highly polygenic.
+8|Genetics of Behavior|Sleep and circadian rhythm|Circadian clock genes such as PER2 help generate internal timing rhythms that are synchronized by environmental cues, especially the light-dark cycle.
+8|Genetics of Behavior|Intelligence|General intelligence or g summarizes shared variation across cognitive tests, but measured performance is influenced by development, education, health and social environment.
+8|Genetics of Behavior|Intellectual disability|Intellectual disability has many genetic and non-genetic causes, so chromosome analysis, exome sequencing and genome sequencing can identify different subsets of diagnoses.
+8|Genetics of Behavior|Addiction neurobiology|Repeated exposure to addictive substances can produce persistent adaptations in reward, motivation, learning, stress and executive-control circuits.
+8|Genetics of Behavior|Tolerance and dependence|Tolerance means a reduced response after repeated exposure, while physical dependence involves adaptation that can produce withdrawal when exposure stops; neither alone defines every addiction.
+8|Genetics of Behavior|Drug-response genes|Variants in dopamine receptors, nicotinic acetylcholine receptors and drug-metabolizing pathways can modify susceptibility or response without determining an individual's outcome.
+8|Genetics of Behavior|Mood disorders|Major depression and bipolar disorder are complex, polygenic conditions influenced by development and environment; bipolar disorder includes episodes of mania or hypomania as well as depression.
+8|Genetics of Behavior|Schizophrenia|Schizophrenia has substantial inherited liability but is not genetically predetermined, and risk reflects many variants plus developmental and environmental influences.
+8|Genetics of Behavior|Complement and synaptic pruning|Some C4A variants are associated with increased schizophrenia risk through complement-related effects on synaptic pruning during brain development.
+8|Genetics of Behavior|Autism spectrum|Autism is a heterogeneous neurodevelopmental spectrum involving differences or challenges in social communication and restricted or repetitive patterns of behavior or interests.
+8|Genetics of Behavior|Autism genetics|Autism risk can involve inherited and de novo variants across many genes, including synaptic genes such as NRXN and NLGN; no single gene explains most cases.
+8|Genetics of Behavior|Trio sequencing|Trio analysis compares a child’s genome with both biological parents to identify de novo variants and clarify whether a variant was inherited.
+8|Genetics of Behavior|Gene-environment interaction|A genetic predisposition changes probability rather than guaranteeing a behavioral outcome, because environmental exposures and protective factors modify expression.
+9|DNA Structure and Replication|DNA as hereditary material|Griffith demonstrated bacterial transformation, Avery-MacLeod-McCarty identified DNA as the transforming principle, and Hershey-Chase supported DNA rather than protein as viral hereditary material.
+9|DNA Structure and Replication|Chargaff's rules|In double-stranded DNA, Chargaff’s rules state that A approximately equals T and G approximately equals C because bases pair complementarily.
+9|DNA Structure and Replication|DNA discovery|Franklin’s X-ray diffraction data provided critical structural evidence, while Watson and Crick proposed the complementary antiparallel double-helix model.
+9|DNA Structure and Replication|Nucleotide structure|A DNA nucleotide contains deoxyribose, a phosphate group and one nitrogenous base; nucleotides are joined to form a polynucleotide chain.
+9|DNA Structure and Replication|Purines and pyrimidines|Adenine and guanine are two-ring purines, whereas cytosine and thymine are one-ring pyrimidines.
+9|DNA Structure and Replication|Complementary pairing|A pairs with T through two hydrogen bonds and G pairs with C through three, supporting accurate copying and complementary strand formation.
+9|DNA Structure and Replication|Antiparallel strands|The two DNA strands run in opposite chemical orientations, one 5-prime to 3-prime and the other 3-prime to 5-prime.
+9|DNA Structure and Replication|DNA bond types|Phosphodiester bonds form the covalent sugar-phosphate backbone, whereas hydrogen bonds connect complementary bases across the two strands.
+9|DNA Structure and Replication|Chromatin packaging|DNA wraps around histone octamers to form nucleosomes, and higher-order chromatin folding organizes long DNA molecules within the nucleus.
+9|DNA Structure and Replication|Semiconservative replication|Semiconservative replication produces daughter DNA molecules that each contain one parental strand and one newly synthesized strand.
+9|DNA Structure and Replication|Replication initiation|Replication begins at origins where helicase unwinds DNA, topoisomerases relieve torsional strain and single-strand-binding proteins stabilize exposed templates.
+9|DNA Structure and Replication|Primer requirement|Primase synthesizes short RNA primers because DNA polymerases cannot begin a new strand de novo and require an existing 3-prime hydroxyl group.
+9|DNA Structure and Replication|Polymerase direction|DNA polymerase adds nucleotides only to a 3-prime end, so new DNA is synthesized in the 5-prime to 3-prime direction while the template is read 3-prime to 5-prime.
+9|DNA Structure and Replication|Leading strand|The leading strand is synthesized continuously toward the replication fork because its template orientation permits ongoing 5-prime to 3-prime extension.
+9|DNA Structure and Replication|Lagging strand|The lagging strand is synthesized discontinuously away from the fork as short Okazaki fragments, each initiated by an RNA primer.
+9|DNA Structure and Replication|Primer removal and ligation|RNA primers are removed and replaced with DNA, then DNA ligase seals remaining nicks by forming phosphodiester bonds in the sugar-phosphate backbone.
+9|DNA Structure and Replication|Multiple origins|Human chromosomes use many replication origins and replication bubbles so large genomes can be copied within the time available for S phase.
+9|DNA Structure and Replication|Telomeres|Telomeres protect chromosome ends, and telomerase can extend telomeric repeats in selected cell types to counter end-replication shortening.
+9|DNA Structure and Replication|PCR|PCR selectively amplifies a target DNA region through repeated denaturation, primer annealing and extension using a thermostable DNA polymerase such as Taq.
+9|DNA Structure and Replication|Sanger sequencing|Sanger sequencing uses chain-terminating dideoxynucleotides to generate DNA fragments whose terminal bases reveal the sequence after size separation.
+9|DNA Structure and Replication|Next-generation sequencing|Next-generation sequencing reads millions of DNA fragments in parallel, greatly increasing sequencing throughput compared with traditional single-fragment methods.

@@ -37,7 +37,7 @@ The image path and dimensions are optional. The original page image is used when
 
 ## Search and navigation
 
-The app builds a local SQLite FTS5 index from the page records. A search result retains its source ID and page ID so it can open the exact original page. The built-in study companion has its own FTS5 index and does not depend on the page package. Each supplied chapter is maintained as an original text file under content/ and compiled into the application; Chapter 4 is pending its source.
+The app builds a local SQLite FTS5 index from the page records. A search result retains its source ID and page ID so it can open the exact original page. The built-in study companion has its own FTS5 index and does not depend on the page package. All nine built-in chapters are maintained as original text files under content/ and compiled into the application. Chapter 4 is independently authored single-gene inheritance material.
 
 ## Figures
 
@@ -75,3 +75,20 @@ Rules:
 - Add a blank line after the final table row.
 - Tables are rendered as native, stacked two-column rows; they are not inserted as screenshots.
 - The full original plain text, including table content, remains searchable.
+
+
+## Chapter-wise one-liners
+
+The built-in quick-revision layer is maintained in `content/one-liners.txt`. Each non-comment line uses four pipe-separated fields:
+
+```text
+chapter_number|chapter_title|topic|one-sentence high-yield statement
+```
+
+Rules:
+- Include all nine chapter numbers and use the exact chapter title from `src/content.rs`.
+- Keep one fact per record; use the topic field as a short retrieval cue.
+- State the mechanism, inheritance rule, quantitative relationship or limitation precisely.
+- Preserve important caveats; do not turn probabilities or associations into certainties.
+- Do not include a literal pipe in a field.
+- One-liners are compiled into the app, included in the built-in search documents and displayed in a chapter-filtered tab.

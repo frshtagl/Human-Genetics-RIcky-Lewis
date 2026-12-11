@@ -6,7 +6,7 @@ Human Genetics is a private, offline-first scientific reading app. The Android l
 
 ## App identity
 
-- Use a restrained double-helix launcher mark in teal with one warm-gold rung on a deep-navy field. The mark is the app icon only; do not repeat it as a large decorative image inside the reading UI.
+- Use the custom teal-and-gold double-helix mark on a deep-navy field for the launcher and desktop window, with a small 36px identity mark in the masthead; never use it as a large decorative reading image.
 - Keep the academic byline (Dr. Usman · UHS Lahore) small and secondary to the app name.
 
 ## Visual language
@@ -25,7 +25,7 @@ Human Genetics is a private, offline-first scientific reading app. The Android l
 - Respect Android status-bar and navigation-bar safe areas. The masthead must begin below the status bar; bottom navigation must sit above the system navigation area.
 - Keep a compact masthead with one app title, the supplied academic byline (Dr. Usman · UHS Lahore), an in-app Back action on secondary screens and a compact light/dark toggle.
 - Use a consistent button system: controls are 40 logical pixels high, restrained 10–12 px corner radii, and widths that fit the label rather than oversized pills.
-- Bottom navigation has four destinations only: Home, Search, Saved and Reader. Use readable text labels rather than unsupported font-glyph icons; do not show tofu boxes or decorative symbols.
+- Bottom navigation has five destinations: Home, 1-Liners, Search, Saved and Reader. Use readable text labels rather than unsupported font-glyph icons; keep all five touch targets equal and readable on narrow phones.
 - Keep navigation visible and reachable on small Android screens. Labels must be explicit; do not rely on icons alone.
 
 ## Home
@@ -46,6 +46,14 @@ Human Genetics is a private, offline-first scientific reading app. The Android l
 - Render paragraphs, bullets, numbered items and native two-column comparison tables as text, never as screenshots.
 - Tables must remain legible on phones: short first column, explanatory second column, wrapped cell text, subtle borders and no horizontal scrolling.
 - Do not wrap the whole chapter in a decorative card or repeat navigation actions already provided by Back.
+
+## One-liners revision tab
+
+- Provide a dedicated 1-Liners destination in bottom navigation, separate from the full chapter reader.
+- Group statements by chapter and provide one compact chapter filter; default to All chapters.
+- Keep each point as one mechanism-rich sentence with a short topic cue and sequence number.
+- Use restrained chapter grouping and clear text hierarchy; do not create a separate decorative card for every fact.
+- Preserve the user's current filter while navigating away and back.
 
 ## Search, saved items and original reader
 

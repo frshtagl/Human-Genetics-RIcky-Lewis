@@ -1,20 +1,23 @@
 # Human Genetics
 
-![Human Genetics launcher icon](assets/human-genetics-icon.svg)
+![Human Genetics launcher icon](assets/human-genetics-icon.png)
 
 Academic attribution shown in the app: Dr. Usman · UHS Lahore (as supplied by the project owner).
 
 An offline-first human genetics study companion and optional original-page reader, built with Rust and Slint for desktop and Android.
 
-The project has two independent content layers:
+The project has three independent content layers:
 
 1. **Built-in high-yield study guide.** Original, expanded explanations for Chapters 1–5 are compiled into the application. Chapter 1 is now a 13,448-word foundation covering DNA chemistry, genome architecture, gene expression, variation, reference genomes, pangenomes, clinical applications, metagenomics and bioethics. Chapter 4 is an independently authored 7,444-word module on single-gene inheritance; it does not reconstruct an unavailable textbook chapter. Chapters 6–9 now add original, high-yield modules on sex development, complex traits, behavioural genetics, and DNA structure, replication and sequencing. This layer works without images, PDFs, an account or an internet connection.
-2. **Optional private textbook package.** Run the local importer on your own PDFs to add the original page images and extracted page text. This package remains on your device and is not committed to this public repository.
+2. **Chapter-wise One-liners.** 179 mechanism-rich, exam-focused statements cover all nine chapters, including key mechanisms, inheritance patterns, chromosome biology, clinical distinctions and common exam traps. A chapter filter keeps revision focused.
+3. **Optional private textbook package.** Run the local importer on your own PDFs to add the original page images and extracted page text. This package remains on your device and is not committed to this public repository.
 
 ## What is included
 
 - Chapter library for Chapters 1–9, including an original Chapter 4 on single-gene inheritance.
 - Expanded text-first study notes for Chapters 1–9, available offline.
+- A dedicated, chapter-filtered One-liners tab with 179 high-yield revision points.
+- A unified teal-and-gold DNA-helix icon across the app masthead, desktop window and Android launcher.
 - Chapter 1 includes 12 worked applications, 25 explained MCQs, a glossary and current references on genome assemblies, pangenomes, sequencing, privacy and microbiome research.
 - Chapters 4–9 include original mechanisms, clinical/research applications, comparison tables, worked reasoning, active recall, glossaries and explained MCQs; Chapters 6–9 are aligned to the newly supplied source chapters.
 - SQLite FTS5 search across study notes and, when installed, imported textbook pages.
@@ -141,7 +144,21 @@ The \`-r\` flag reinstalls the app while preserving its local app data, includin
 │   ├── chapter-02.txt
 │   ├── chapter-03.txt
 │   ├── chapter-04.txt
-│   └── chapter-05.txt
+│   ├── chapter-05.txt
+│   ├── chapter-06.txt
+│   ├── chapter-07.txt
+│   ├── chapter-08.txt
+│   ├── chapter-09.txt
+│   └── one-liners.txt
+├── assets/
+│   ├── human-genetics-icon.svg
+│   └── human-genetics-icon.png
+├── android-res/
+│   ├── drawable/
+│   ├── mipmap-anydpi/
+│   ├── mipmap-anydpi-v26/
+│   ├── mipmap-xxxhdpi/
+│   └── values/
 ├── .github/
 │   └── workflows/
 │       ├── android-apk.yml

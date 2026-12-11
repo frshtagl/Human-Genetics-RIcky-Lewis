@@ -3,9 +3,10 @@ pub mod content;
 pub mod storage;
 
 use book::{BookManifest, BookPage};
-use content::{StudyChapter, chapters, format_study_body, search_documents};
+use content::{StudyChapter, chapters, format_study_body, one_liners, search_documents};
 use slint::{ComponentHandle, Image, ModelRc, VecModel};
 use std::cell::RefCell;
+use std::collections::BTreeMap;
 use std::path::PathBuf;
 use std::rc::Rc;
 use storage::{LocalStore, SearchHit, StudySearchHit};
@@ -50,6 +51,44 @@ fn chapter_rows(chapters: &[StudyChapter]) -> ModelRc<ChapterRow> {
                 title: chapter.title.into(),
                 subtitle: chapter.subtitle.into(),
                 index: index as i32,
+            })
+            .collect(),
+    )
+}
+
+fn one_liner_groups() -> ModelRc<OneLinerGroup> {
+    let mut grouped = BTreeMap::<u32, (String, Vec<content::OneLiner>)>::new();
+
+    for line in one_liners() {
+        grouped
+            .entry(line.chapter_number)
+            .or_insert_with(|| (line.chapter_title.clone(), Vec::new()))
+            .1
+            .push(line);
+    }
+
+    model(
+        grouped
+            .into_iter()
+            .map(|(chapter_number, (chapter_title, lines))| {
+                let count_label = format!("{} HIGH-YIELD POINTS", lines.len());
+                let rows = lines
+                    .into_iter()
+                    .enumerate()
+                    .map(|(index, line)| OneLinerRow {
+                        number: format!("{:02}", index + 1).into(),
+                        topic: line.topic.into(),
+                        text: line.text.into(),
+                    })
+                    .collect();
+
+                OneLinerGroup {
+                    chapter_number: chapter_number as i32,
+                    chapter_label: format!("CH {:02}", chapter_number).into(),
+                    chapter_title: chapter_title.into(),
+                    count_label: count_label.into(),
+                    lines: model(rows),
+                }
             })
             .collect(),
     )
@@ -463,6 +502,7 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     ui.set_reading_font_size(saved_font_size);
     let chapter_list = state.borrow().chapters.clone();
     ui.set_chapters(chapter_rows(&chapter_list));
+    ui.set_one_liner_groups(one_liner_groups());
     ui.set_app_status(status.into());
     ui.set_search_results(model(Vec::<SearchRow>::new()));
     ui.set_bookmark_items(model(Vec::<BookmarkRow>::new()));

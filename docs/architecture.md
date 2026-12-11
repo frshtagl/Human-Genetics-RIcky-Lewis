@@ -2,16 +2,18 @@
 
 ## Product direction
 
-The reader has two separate content layers:
+The reader has three separate content layers:
 
 - **Built-in study companion:** original, expanded high-yield notes for Chapters 1–5 are compiled into the Rust application. Chapter 4 is an original single-gene inheritance module and does not depend on a supplied textbook PDF. It is searchable and works offline without the source book files.
+- **Chapter-wise One-liners:** 179 original, mechanism-rich revision statements cover all nine chapters. The Slint tab groups them by chapter, provides a chapter filter and works offline.
 - **Optional original-page package:** the user's own PDFs are processed locally into page images, extracted text and navigation metadata. This package is not stored in the public repository.
 
 This separation keeps the public project lightweight and avoids uploading copyrighted source material.
 
 ## Components
 
-- **UI (Slint):** Android-first navy/teal interface with persistent touch navigation, chapter library, typography-led study view, search, bookmarks and optional original-page reader. See docs/ui-design.md for the visual system and layout rules.
+- **UI (Slint):** Android-first navy/teal interface with persistent touch navigation, chapter library, chapter-filtered One-liners tab, typography-led study view, search, bookmarks and optional original-page reader. See docs/ui-design.md for the visual system and layout rules.
+- **Branding:** one teal-and-gold DNA-helix icon is shared by the masthead, desktop window, README and Android launcher.
 - **Core (Rust):** embedded study content, manifest loading, chapter/page navigation and callback wiring.
 - **Search (SQLite FTS5):** separate full-text indexes for study notes and imported page text.
 - **Local state (SQLite):** bookmarks and last reading position.
@@ -25,7 +27,7 @@ Search queries are normalized into FTS5 prefix terms. Study-note hits and import
 - a study-note hit opens its chapter;
 - a page hit opens the corresponding original source page.
 
-The built-in study chapters (1–5) are indexed on app startup. The master curriculum and content-authoring standard define the planned expansion across 36 genetics modules. If a local manifest exists, its page text is indexed as well.
+The built-in study chapters (1–9) are indexed on app startup, with their chapter-wise one-liners appended to the corresponding search documents. The master curriculum and content-authoring standard define the planned expansion across 36 genetics modules. If a local manifest exists, its page text is indexed as well.
 
 ## Page rendering
 

@@ -4,7 +4,7 @@
   "last_updated": "2026-12-12",
   "last_verified_at": "2026-12-11T21:03:12Z",
   "last_verified_commit": "5e1d4ec45ae3a6442a33c58144e15d6fab726950",
-  "last_commit_summary": "Added original high-yield study guides for Chapters 6–9, Human Genetics Android branding and adaptive icon, and reader typography refinements; Rust checks and ARM64 APK build passed.",
+  "last_commit_summary": "Integrating a chapter-filtered One-liners tab with 179 high-yield facts and a unified Human Genetics DNA-helix icon; final CI verification pending.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -24,7 +24,7 @@
       "base": "main",
       "head": "genetics-depth-foundation",
       "status": "open",
-      "mergeable_at_verification": true
+      "mergeable_at_verification": null
     }
   },
   "vision": {
@@ -67,9 +67,13 @@
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7,
+      8,
+      9
     ],
-    "content_policy": "Original, expanded, text-first study notes. Chapter 4 is independently authored single-gene inheritance material, not a reconstruction of an unavailable source chapter.",
+    "content_policy": "Original, expanded, text-first study notes for all nine built-in chapters. Chapter 4 is independently authored single-gene inheritance material; it does not reconstruct an unavailable source chapter.",
     "private_book_package": {
       "description": "Optional user-generated page text, metadata, and images prepared from the user's own PDFs.",
       "default_directory": ".local-book/",
@@ -105,7 +109,7 @@
       "Verify live PR head, base, state, and mergeability before each work session.",
       "Require relevant CI checks to pass before recommending merge."
     ],
-    "handoff": "Update the manifest when verified project state, milestone, branch, PR, CI evidence, or approved constraints materially change. Prefer the same commit as the corresponding code change. Never create a meaningless end-of-session commit."
+    "handoff": "Update the manifest when verified project state, milestone, branch, PR, CI evidence, or approved constraints materially change. Prefer the same commit as the corresponding code change. Never create a meaningless end-of-session commit. The current session accidentally created commit 945dce839e93ca457b5e896bc3c7fb0c4bd66c7c directly on main before reading this policy; do not force-rewrite shared history. The same feature is being integrated on the approved active branch genetics-depth-foundation."
   },
   "ci_pipeline": {
     "provider": "GitHub Actions",
@@ -180,7 +184,9 @@
     "tools/import_pdf.py": "Optional local preparation tool for private source PDFs; never upload its private output.",
     "book-config.example.json": "Example configuration; private source paths stay in untracked local config.",
     ".github/workflows/": "Cloud CI, Android build, signing, and artifact delivery.",
-    "docs/": "Architecture, content standards, references, UI rules, and roadmap."
+    "docs/": "Architecture, content standards, references, UI rules, and roadmap.",
+    "content/one-liners.txt": "Chapter-indexed high-yield revision statements, one record per line: chapter number, chapter title, topic and statement.",
+    "assets/human-genetics-icon.png": "Shared icon asset used by the Slint masthead/window and Android raster launcher fallback."
   },
   "privacy_rules": [
     "Never commit source textbook PDFs, extracted source-book text, page images, private local book packages, or user-specific source documents.",
@@ -239,7 +245,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Added original high-yield study guides for Chapters 6–9, Human Genetics Android branding and adaptive icon, and reader typography refinements; Rust checks and ARM64 APK build passed.",
+    "last_commit_summary": "Integrating a chapter-filtered One-liners tab for all nine chapters and a unified Human Genetics DNA-helix icon; final CI verification pending.",
     "checklist": [
       {
         "step": 1,
@@ -274,7 +280,12 @@
       {
         "step": 7,
         "task": "Run schema validation, Rust checks, unit tests and the Android ARM64 APK build after final integration.",
-        "status": "completed"
+        "status": "in_progress"
+      },
+      {
+        "step": 8,
+        "task": "Add a chapter-filtered One-liners tab with high-yield statements for all nine chapters and unify the Human Genetics icon across the masthead, desktop window and Android launcher.",
+        "status": "in_progress"
       }
     ],
     "definition_of_done": [
@@ -282,13 +293,15 @@
       "All nine built-in chapters receive a documented scientific/editorial review without removing source-aligned coverage or adding filler.",
       "Worked examples, calculations and MCQ keys are checked against explanations and references.",
       "Android reader is inspected on a physical device at default and larger font sizes.",
-      "Rust checks, unit tests and the Android APK build pass after final M3 changes."
+      "Rust checks, unit tests and the Android APK build pass after final M3 changes.",
+      "A filterable One-liners tab covers all nine chapters, and the Human Genetics icon is consistent across the masthead, desktop window and Android launcher."
     ],
     "scope_limits": [
       "Chapters 6–9 were explicitly approved by the project owner on 2026-12-12 and are part of the current M3 scope.",
       "Do not add Chapter 10 or later until M3 is complete and the user approves the next phase.",
       "Do not add new study systems, simulations or AI features during M3.",
-      "Keep the reader text-first and uncluttered; do not add fake image placeholders or decorative dashboard elements."
+      "Keep the reader text-first and uncluttered; do not add fake image placeholders or decorative dashboard elements.",
+      "The chapter-wise One-liners tab and matching icon refinements were explicitly requested by the project owner on 2026-12-12 as part of M3."
     ]
   },
   "future_roadmap": [
