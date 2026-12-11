@@ -9,6 +9,8 @@ pub struct BookManifest {
     #[serde(default)]
     pub sources: Vec<BookSource>,
     #[serde(default)]
+    pub catalogue: Vec<CatalogueChapter>,
+    #[serde(default)]
     pub sections: Vec<BookSection>,
     #[serde(default)]
     pub figures: Vec<BookFigure>,
@@ -89,4 +91,22 @@ impl BookManifest {
     pub fn pages_for_source<'a>(&'a self, source_id: &'a str) -> impl Iterator<Item = &'a BookPage> {
         self.pages.iter().filter(move |page| page.source_id == source_id)
     }
+}
+
+#[derive(Debug, Clone, Deserialize)]
+pub struct CatalogueChapter {
+    pub number: u32,
+    pub part_number: u32,
+    pub part_title: String,
+    pub title: String,
+    pub printed_page_start: u32,
+    #[serde(default)]
+    pub sections: Vec<CatalogueSection>,
+}
+
+#[derive(Debug, Clone, Deserialize)]
+pub struct CatalogueSection {
+    pub number: String,
+    pub title: String,
+    pub printed_page: u32,
 }
