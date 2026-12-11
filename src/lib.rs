@@ -3,7 +3,7 @@ pub mod content;
 pub mod storage;
 
 use book::{BookManifest, BookPage};
-use content::{StudyChapter, chapters, search_documents};
+use content::{StudyChapter, chapters, format_study_body, search_documents};
 use slint::{ComponentHandle, Image, ModelRc, VecModel};
 use std::cell::RefCell;
 use std::path::PathBuf;
@@ -119,7 +119,14 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
         state.borrow_mut().selected_chapter = index;
         ui.set_study_title(chapter.title.into());
         ui.set_study_subtitle(chapter.subtitle.into());
-        ui.set_study_body(chapter.body.into());
+        let blocks = format_study_body(chapter.body)
+            .into_iter()
+            .map(|block| StudyBlock {
+                kind: block.kind,
+                text: block.text.into(),
+            })
+            .collect();
+        ui.set_study_blocks(model(blocks));
         navigate_to(ui, state, "study");
     }
 }

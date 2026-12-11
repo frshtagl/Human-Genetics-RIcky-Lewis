@@ -63,8 +63,161 @@ pub fn search_documents(chapters: &[StudyChapter]) -> Vec<StudyDocument> {
 }
 
 
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct ContentBlock {
+    /// 0 paragraph, 2 major heading, 3 section heading, 4 subsection heading,
+    /// 5 bullet, 6 numbered or lettered list item.
+    pub kind: i32,
+    pub text: String,
+}
+
+fn numbered_heading_depth(line: &str) -> Option<usize> {
+    let token = line.split_whitespace().next()?;
+    let parts: Vec<&str> = token.split('.').collect();
+    if parts.len() < 2
+        || parts.iter().any(|part| {
+            part.is_empty() || !part.chars().all(|character| character.is_ascii_digit())
+        })
+    {
+        return None;
+    }
+    Some(parts.len())
+}
+
+fn is_major_heading(line: &str) -> bool {
+    [
+        "CHAPTER PURPOSE",
+        "CHAPTER SNAPSHOT",
+        "LEARNING OUTCOMES",
+        "LEARNING OBJECTIVES",
+        "CHAPTER MAP",
+        "CHAPTER STRUCTURE",
+        "HIGH-YIELD FACTS",
+        "COMMON EXAM",
+        "SELF-TEST",
+        "SHORT-ANSWER QUESTIONS",
+        "MCQ SELF-TEST",
+        "ANSWER KEY",
+        "GLOSSARY",
+        "SELECTED REFERENCES",
+        "FURTHER READING",
+        "EDITORIAL",
+        "RESEARCH AND ACCURACY NOTES",
+        "WORKED APPLICATIONS",
+        "WORKED PROBLEMS",
+        "HOW TO USE THIS CHAPTER",
+    ]
+    .iter()
+    .any(|prefix| line.starts_with(prefix))
+}
+
+fn is_all_caps_heading(line: &str) -> bool {
+    let letters = line.chars().filter(|character| character.is_ascii_alphabetic()).count();
+    letters >= 4
+        && line.len() <= 110
+        && line == line.to_uppercase()
+        && !line.ends_with('.')
+        && !line.starts_with("A =")
+        && !line.starts_with("B =")
+}
+
+pub fn format_study_body(body: &str) -> Vec<ContentBlock> {
+    let chapter_number = body
+        .lines()
+        .find_map(|line| line.strip_prefix("CHAPTER "))
+        .and_then(|line| line.split_whitespace().next())
+        .and_then(|number| number.parse::<u32>().ok())
+        .unwrap_or(0);
+
+    let mut blocks = Vec::new();
+    for raw_line in body.lines() {
+        let line = raw_line.trim();
+        if line.is_empty()
+            || line == "HUMAN GENETICS READER"
+            || line.starts_with("CHAPTER ")
+            || line.contains("HIGH-YIELD STUDY NOTES")
+            || line.contains("ORIGINAL EXPLANATIONS |")
+        {
+            continue;
+        }
+
+        let kind = if line.starts_with("PART ") || is_major_heading(line) {
+            2
+        } else if let Some(depth) = numbered_heading_depth(line) {
+            if depth == 2 || (chapter_number == 1 && depth == 3) {
+                3
+            } else {
+                4
+            }
+        } else if line.starts_with("REVIEW ") || line.starts_with("PROBLEM ") {
+            3
+        } else if line.starts_with('•') || line.starts_with("- ") || line.starts_with("– ") {
+            5
+        } else if line
+            .split_once(". ")
+            .is_some_and(|(prefix, _)| {
+                !prefix.is_empty() && prefix.chars().all(|character| character.is_ascii_digit())
+            })
+            || line
+                .split_once(". ")
+                .is_some_and(|(prefix, _)| {
+                    prefix.len() == 1 && prefix.chars().all(|character| character.is_ascii_uppercase())
+                })
+        {
+            6
+        } else if is_all_caps_heading(line) {
+            4
+        } else {
+            0
+        };
+
+        let text = if kind == 5 {
+            line.trim_start_matches(['•', '-', '–']).trim().to_string()
+        } else {
+            line.to_string()
+        };
+        blocks.push(ContentBlock { kind, text });
+    }
+
+    blocks
+}
+
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn formatter_recognizes_sections_subsections_and_lists() {
+        let blocks = super::format_study_body(
+            "HUMAN GENETICS READER\\nCHAPTER 2 — CELLS\\nPART I — CELL BIOLOGY\\n2.1 CELL STRUCTURE\\n2.1.1 The plasma membrane\\nA selectively permeable barrier.\\n• Lipid bilayer\\n1. First item\\n",
+        );
+        let kinds: Vec<i32> = blocks.iter().map(|block| block.kind).collect();
+        assert_eq!(kinds, vec![2, 3, 4, 0, 5, 6]);
+        assert_eq!(blocks[2].text, "2.1.1 The plasma membrane");
+    }
+
+    #[test]
+    fn formatter_hides_duplicate_masthead_and_chapter_title() {
+        let blocks = super::format_study_body(
+            "HUMAN GENETICS READER\\nCHAPTER 3 — MEIOSIS\\nHIGH-YIELD STUDY NOTES | ORIGINAL EXPLANATIONS\\nCHAPTER SNAPSHOT\\nA concise overview.\\n",
+        );
+        assert_eq!(blocks.len(), 2);
+        assert_eq!(blocks[0].text, "CHAPTER SNAPSHOT");
+        assert_eq!(blocks[1].text, "A concise overview.");
+    }
+
+    #[test]
+    fn chapters_two_and_three_have_explicit_subsection_hierarchies() {
+        let chapters = super::chapters();
+        let chapter_two = chapters.iter().find(|chapter| chapter.number == 2).unwrap();
+        let chapter_three = chapters.iter().find(|chapter| chapter.number == 3).unwrap();
+        for heading in ["2.1.1", "2.4.5", "2.6.3", "2.9.3"] {
+            assert!(chapter_two.body.contains(heading), "Chapter 2 missing {heading}");
+        }
+        for heading in ["3.1.1", "3.2.2", "3.5.3", "3.8.4"] {
+            assert!(chapter_three.body.contains(heading), "Chapter 3 missing {heading}");
+        }
+    }
+
     use super::chapters;
 
     #[test]
