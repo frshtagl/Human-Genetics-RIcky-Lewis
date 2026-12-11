@@ -36,7 +36,9 @@
 - [x] Add native reader rendering for parts, sections, subsections, paragraphs and lists.
 - [ ] Cross-check definitions, mechanisms, clinical examples, worked calculations and MCQ answer keys across all five chapters.
 - [ ] Review repeated explanations, heading consistency, terminology and reference quality.
-- [ ] Run GitHub Actions, build a fresh APK and inspect the reader on a real Android device at small and large font sizes.
+- [x] Run GitHub Actions Rust checks and unit tests.
+- [x] Build, sign, verify and upload a fresh ARM64 Android APK artifact.
+- [ ] Install the APK on a real Android device and inspect the reader at small and large font sizes.
 
 ## Deferred — do not start until the existing material is polished
 
