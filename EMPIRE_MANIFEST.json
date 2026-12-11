@@ -4,7 +4,7 @@
   "last_updated": "2026-12-12",
   "last_verified_at": "2026-12-11T20:29:31.608Z",
   "last_verified_commit": "d99a52182c335941e9f04a38a53ca39256c50ad7",
-  "last_commit_summary": "Record successful Rust and Android CI for the polished reader, native comparison tables and expanded Chapter 2.",
+  "last_commit_summary": "Record completed reader/table/Chapter 2 refinement and verified ARM64 APK build.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -239,7 +239,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Record successful Rust and Android CI for the polished reader, native comparison tables and expanded Chapter 2.",
+    "last_commit_summary": "Record completed reader/table/Chapter 2 refinement and verified ARM64 APK build.",
     "checklist": [
       {
         "step": 1,
@@ -260,6 +260,11 @@
         "step": 4,
         "task": "Install APK on a physical Android device and inspect reading, navigation, dark mode, font sizes, touch targets, and saved state.",
         "status": "pending"
+      },
+      {
+        "step": 5,
+        "task": "Polish the Android-first reader, implement native two-column table rendering, and expand Chapter 2 stem-cell and chromosome modules with authoritative references.",
+        "status": "completed"
       }
     ],
     "definition_of_done": [
