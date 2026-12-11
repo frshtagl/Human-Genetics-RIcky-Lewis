@@ -2,9 +2,9 @@
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
   "last_updated": "2026-12-12",
-  "last_verified_at": "2026-12-12T00:32:00+05:00",
-  "last_verified_commit": "9bb0cf590a7571d38d4c3d78da0715c4300e6643",
-  "last_commit_summary": "Validate the project manifest in CI, add optional persistent development signing, and verify the latest Android APK artifact.",
+  "last_verified_at": "2026-12-12T00:50:53+05:00",
+  "last_verified_commit": "5c42326afc37d7b5f47b61b823d06d3c764a6195",
+  "last_commit_summary": "Finalize the operating manifest with the latest successful Rust, schema-validation, and Android APK evidence.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -126,8 +126,8 @@
         "example book-config JSON",
         "manifest JSON Schema validation"
       ],
-      "latest_verified_run_id": 48861863800,
-      "latest_verified_commit": "9bb0cf590a7571d38d4c3d78da0715c4300e6643"
+      "latest_verified_run_id": 48862511375,
+      "latest_verified_commit": "5c42326afc37d7b5f47b61b823d06d3c764a6195"
     },
     "android_apk": {
       "path": ".github/workflows/android-apk.yml",
@@ -149,11 +149,11 @@
         "name": "Human-Genetics-Reader-Android-APK",
         "filename": "human-genetics-reader-arm64.apk",
         "retention_days": 30,
-        "verified_run_id": 48861863851,
-        "verified_commit": "9bb0cf590a7571d38d4c3d78da0715c4300e6643",
-        "verified_artifact_id": 16563621137,
-        "verified_size_bytes": 11780296,
-        "expires_at": "2027-01-10T19:49:31Z"
+        "verified_run_id": 48862511439,
+        "verified_commit": "5c42326afc37d7b5f47b61b823d06d3c764a6195",
+        "verified_artifact_id": 16562802192,
+        "verified_size_bytes": 11780221,
+        "expires_at": "2027-01-10T19:53:29Z"
       },
       "signing": {
         "mode": "persistent_development_key_if_secrets_configured_else_ephemeral",
@@ -222,7 +222,9 @@
         "ARM64 native library and APK signature verification passed.",
         "Artifact 16560523060 was uploaded as Human-Genetics-Reader-Android-APK.",
         "Latest verification: Rust checks including Draft 2020-12 manifest validation passed (run 48861863800).",
-        "Latest Android APK Builder passed with signing fallback, ARM64 library and signature verification (run 48861863851); artifact 16563621137 uploaded."
+        "Latest Android APK Builder passed with signing fallback, ARM64 library and signature verification (run 48861863851); artifact 16563621137 uploaded.",
+        "Latest verified checkpoint: commit 5c42326afc37d7b5f47b61b823d06d3c764a6195; Rust checks and schema validation passed in run 48862511375.",
+        "Android APK Builder passed on the same commit in run 48862511439; artifact 16562802192 uploaded."
       ],
       "limitations": [
         "The APK uses a temporary development signing key.",
@@ -237,7 +239,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Validate the project manifest in CI, add optional persistent development signing, and verify the latest Android APK artifact.",
+    "last_commit_summary": "Finalize the operating manifest with the latest successful Rust, schema-validation, and Android APK evidence.",
     "checklist": [
       {
         "step": 1,
