@@ -18,7 +18,7 @@ The project has two independent content layers:
 - Local bookmarks for study chapters and original pages.
 - Original page reader with previous/next navigation when a local package is present.
 - Text-only package generation when you do not want page images.
-- Rust + Slint native UI; no HTML runtime is used by the application.
+- Android-first Rust + Slint native UI with a navy/teal scientific reading theme, touch-sized bottom navigation, a typography-led study reader and restrained chapter/search/bookmark surfaces; no HTML runtime is used by the application.
 
 ## Content and copyright
 

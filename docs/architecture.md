@@ -11,7 +11,7 @@ This separation keeps the public project lightweight and avoids uploading copyri
 
 ## Components
 
-- **UI (Slint):** overview, chapter study view, search, bookmarks and optional original-page reader.
+- **UI (Slint):** Android-first navy/teal interface with persistent touch navigation, chapter library, typography-led study view, search, bookmarks and optional original-page reader. See docs/ui-design.md for the visual system and layout rules.
 - **Core (Rust):** embedded study content, manifest loading, chapter/page navigation and callback wiring.
 - **Search (SQLite FTS5):** separate full-text indexes for study notes and imported page text.
 - **Local state (SQLite):** bookmarks and last reading position.
