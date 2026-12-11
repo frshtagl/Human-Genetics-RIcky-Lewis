@@ -40,3 +40,7 @@ Figure captions detected as standalone PDF text blocks are stored with the sourc
 ## Incremental chapter workflow
 
 Add a new source entry to the local JSON config for each uploaded chapter, then rerun the importer. Existing page images are reused unless `--force` is supplied. The manifest and search index are regenerated from all configured sources.
+
+## Whole-book catalogue
+
+The manifest can also carry the book's complete contents-page catalogue, even when only some chapters have been imported. Each catalogue chapter stores its part, title, printed starting page, and section titles/page numbers. The UI can show the full table of contents while distinguishing imported chapters from chapters still awaiting their PDF.
