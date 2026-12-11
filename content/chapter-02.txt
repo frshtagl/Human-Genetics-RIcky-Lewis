@@ -312,55 +312,246 @@ Microbes can help digest nutrients, produce useful metabolites, interact with th
 2.9.3 Factors shaping the microbiome and interpreting evidence
 Microbiome composition is influenced by birth, age, diet, geography, environment, illness, medication and antibiotic exposure. Antibiotics can disrupt microbial communities as well as target pathogens. Probiotics are live microorganisms that may provide a health benefit in specific contexts; effects depend on the strain and the evidence for the intended use. Microbiome research often identifies associations, but association alone does not prove that a microbial change caused a disease.
 
+2.10 CHROMOSOMES: ARCHITECTURE, REPLICATION AND CLINICAL CYTOGENETICS
+This section develops the cell-level view of chromosomes. Chapter 1 introduces chromosomes as carriers of genome information and chromatin packaging; Chapter 3 explains how homologous chromosomes behave during meiosis. Here the focus is chromosome structure, replication, mitotic segregation and the tests used to detect chromosome abnormalities.
+
+2.10.1 Chromosome, chromatin, chromatid and DNA molecule
+A chromosome is a DNA molecule packaged with proteins. In a typical human nucleated diploid somatic cell, the nuclear genome is organized into 46 chromosomes: 22 pairs of autosomes and one pair of sex chromosomes. Chromatin is the DNA-protein material from which chromosomes are made. During most of interphase, chromatin is distributed through the nucleus in less condensed, dynamically organized states; during mitosis it becomes highly compact so duplicated DNA can be moved accurately.
+
+A chromatid is one of the two DNA-containing copies of a replicated chromosome. After DNA replication, the two sister chromatids remain physically associated, especially around the centromere. Before replication, a chromosome consists of one chromatid; after replication, it consists of two sister chromatids. The chromosome count is based on centromeres, not on the number of DNA molecules.
+
+2.10.2 Chromosome morphology and landmarks
+A typical metaphase chromosome has a short arm called p and a long arm called q. The centromere is the primary constriction that separates the arms and provides the foundation for kinetochore assembly. The telomeres cap the chromosome ends. Some chromosomes also show secondary constrictions and satellite regions.
+
+Centromere position is used to describe chromosome morphology:
+• Metacentric chromosomes have a centromere near the middle and arms of broadly similar length.
+• Submetacentric chromosomes have an off-centre centromere and unequal arms.
+• Acrocentric chromosomes have a centromere close to one end, leaving a very short p arm.
+Human acrocentric chromosomes are 13, 14, 15, 21 and 22. Human chromosomes are not telocentric.
+
+Cytogenetic band labels identify positions along a chromosome. For example, 7q31.2 refers to chromosome 7, long arm q, region 3, band 1, sub-band 2. Band numbering begins near the centromere and proceeds outward toward the telomere. A band address is a map coordinate, not a gene name or a DNA sequence variant description.
+
+2.10.3 Chromatin packaging: from nucleosome to chromosome
+The DNA in a human cell is far longer than the diameter of its nucleus. Packaging makes this DNA physically manageable while preserving regulated access for replication, transcription, repair and recombination. The first major level of eukaryotic packaging is the nucleosome: approximately 147 base pairs of DNA wrap around a histone octamer containing two copies each of histones H2A, H2B, H3 and H4. Linker DNA connects neighboring nucleosomes, and histone H1 helps organize linker DNA and higher-order chromatin.
+
+Nucleosomes are not static beads on a string. Their positions and stability are influenced by DNA sequence, histone variants, histone modifications, ATP-dependent chromatin-remodeling complexes and DNA-binding proteins. Chromatin is folded into loops and larger domains, with proteins such as cohesin and CTCF contributing to selected forms of three-dimensional organization. The old idea of one universal, regular 30-nm chromatin fibre should not be treated as a complete description of chromatin inside living human cells.
+
+Euchromatin is generally more accessible and often enriched for active or potentially active genes. Heterochromatin is generally more compact and often transcriptionally repressed. Constitutive heterochromatin remains relatively compact in many cell types, whereas facultative heterochromatin can change state. The inactive X chromosome in many cells with two X chromosomes is a classic example of facultative heterochromatin. These categories describe tendencies, not absolute rules: chromatin state can vary across cell types, developmental stages and individual genomic regions.
+
+2.10.4 The centromere and kinetochore: how chromosomes attach to the spindle
+The centromere is a specialized chromosome region that helps ensure accurate segregation. In humans, centromeric regions contain repetitive alpha-satellite DNA and specialized chromatin. The histone H3 variant CENP-A is a key component of centromeric chromatin and helps specify the site where the kinetochore assembles.
+
+The kinetochore is a multiprotein structure built on centromeric chromatin. During mitosis, spindle microtubules attach to kinetochores. The attachment allows chromosomes to align and then move toward opposite poles. The centromere is the DNA/chromatin region; the kinetochore is the protein assembly that connects the chromosome to spindle microtubules. They are related but not interchangeable terms.
+
+The spindle-assembly checkpoint delays anaphase while kinetochores are not correctly attached or under appropriate tension. This surveillance reduces the risk of chromosome mis-segregation. Checkpoint failure or persistent attachment errors can generate aneuploid daughter cells, genomic instability and, in some contexts, contribute to tumor evolution.
+
+2.10.5 Sister-chromatid cohesion, condensin and chromosome movement
+Cohesin complexes hold sister chromatids together after DNA replication. Cohesion is especially important around centromeres, where sister kinetochores must attach in a coordinated way to opposite spindle poles. Condensin complexes help organize and compact chromosomes during mitosis. These systems have different jobs: cohesin maintains sister-chromatid association; condensin promotes chromosome architecture and compaction.
+
+At anaphase onset, separase cleaves a key cohesin subunit after the anaphase-promoting complex/cyclosome has triggered the appropriate cell-cycle transition. Sister chromatids can then separate and move toward opposite poles. In meiosis I, centromeric cohesion is protected so homologous chromosomes separate while sister chromatids remain joined; Chapter 3 explains this reductional division in detail.
+
+2.10.6 Telomeres and telomerase
+Telomeres are repetitive DNA-protein structures at the ends of linear chromosomes. In humans, telomeric DNA consists largely of tandem TTAGGG repeats bound by the shelterin protein complex. Telomeres protect chromosome ends from being mistaken for broken DNA and help prevent end-to-end chromosome fusion and inappropriate DNA-repair responses.
+
+The conventional DNA-replication machinery cannot fully copy the extreme ends of linear chromosomes after every round of replication. This end-replication problem contributes to telomere shortening in many somatic cell lineages. Telomerase is a ribonucleoprotein enzyme that can extend telomeric repeats; its catalytic reverse-transcriptase component is TERT and its RNA template component is TERC. Telomerase activity is present in germline cells, selected stem/progenitor populations and many cancers, but is low or tightly regulated in most somatic tissues.
+
+Telomere shortening is associated with replicative senescence in many cell systems, but telomere length is not a simple individual lifespan clock. Telomere dysfunction can activate DNA-damage responses, cell-cycle arrest, apoptosis or chromosome instability. Cancer cells that reactivate telomerase or alternative telomere-maintenance mechanisms can gain replicative capacity, which is one reason telomere biology links normal aging, tissue renewal and cancer.
+
+2.10.7 Chromosome number and DNA content through the cell cycle
+A common examination error is to say that DNA replication doubles the chromosome number. It doubles the amount of DNA and the number of chromatids, but the chromosome number remains based on centromeres until sister chromatids separate.
+
+TABLE 2.10-A — CHROMOSOME COUNT IN A TYPICAL DIPLOID HUMAN CELL
+| Cell-cycle point | Chromosomes, chromatids and DNA content |
+| --- | --- |
+| G1 before DNA replication | 46 chromosomes; 46 chromatids; approximately 2C nuclear DNA content. |
+| S phase | DNA content rises from 2C toward 4C as each chromosome is replicated; chromosome count remains 46. |
+| G2 and metaphase | 46 duplicated chromosomes; 92 sister chromatids; approximately 4C DNA content. |
+| Anaphase after sister separation | 92 individual daughter chromosomes are briefly present in the dividing cell, with 46 moving toward each pole; total DNA is still approximately 4C. |
+| Each daughter cell after cytokinesis | 46 chromosomes; 46 chromatids; approximately 2C DNA content. |
+
+C represents the DNA amount in one haploid genome. The table describes a typical diploid human somatic cell and excludes unusual cell types, polyploid cells, endoreduplication and chromosome abnormalities. During anaphase, the separated chromatids are counted as individual chromosomes because each now has its own centromere.
+
+2.10.8 Ploidy, euploidy and aneuploidy
+Ploidy describes the number of complete chromosome sets. A typical human somatic cell is diploid (2n = 46), while a mature gamete is haploid (n = 23). Euploid cells have complete chromosome sets; polyploidy means more than two complete sets, such as triploidy (3n) or tetraploidy (4n). Aneuploidy means gain or loss of one or more individual chromosomes rather than an entire set.
+
+Examples include monosomy, in which one chromosome from a pair is missing, and trisomy, in which one chromosome is present in three copies. Aneuploidy can arise through nondisjunction, when chromosomes or chromatids fail to separate properly, or through anaphase lag, when a chromosome is delayed and may be excluded from a daughter nucleus. Errors can occur in meiosis or mitosis and have different consequences depending on when they arise.
+
+2.10.9 Mosaicism and chromosome rescue
+Mosaicism means that an individual has two or more genetically distinct cell populations derived from one zygote. A post-zygotic mitotic error can create a mixture of cells with different chromosome complements. The proportion of each cell line may vary among tissues, so a result from blood does not necessarily represent every organ.
+
+Some mosaic states arise through rescue events. For example, a trisomic conceptus may lose one chromosome in a subset of cells, producing a disomic cell line. If both retained homologues came from one parent, uniparental disomy can result. The clinical consequence depends on the chromosome, the genes involved, imprinting, tissue distribution and the proportion of abnormal cells. Mosaicism is therefore not a single diagnosis with one predictable phenotype.
+
+2.10.10 Structural chromosome abnormalities
+Structural abnormalities arise when chromosome material is broken and rejoined, copied, deleted or rearranged. Their effect depends on whether DNA is lost or gained, which genes and regulatory regions are disrupted, the breakpoint position, and whether the rearrangement is balanced.
+
+TABLE 2.10-B — MAJOR STRUCTURAL CHROMOSOME CHANGES
+| Structural change | Mechanism and possible consequence |
+| --- | --- |
+| Deletion | A segment is lost; dosage of genes in the deleted region falls. Effects depend on size, gene content and breakpoint. |
+| Duplication | A segment is present in extra copy; increased gene dosage may alter development or physiology. |
+| Inversion | A segment is reversed within the chromosome; paracentric inversions do not include the centromere, while pericentric inversions do. |
+| Reciprocal translocation | Segments exchange between nonhomologous chromosomes; a balanced carrier may be unaffected but can produce unbalanced gametes. |
+| Robertsonian translocation | Long arms of two acrocentric chromosomes fuse; a balanced carrier may have 45 chromosomes but retain most essential genetic material. |
+| Insertion | A chromosome segment is inserted into another location; breakpoints can disrupt genes or create dosage imbalance. |
+| Ring chromosome | Chromosome ends are lost or rearranged and the remaining ends join to form a ring; instability and mosaicism may occur. |
+| Isochromosome | One arm is lost and the other is duplicated, producing a chromosome with two copies of the same arm. |
+
+A balanced rearrangement has no obvious net gain or loss of chromosome material at the resolution of the test, but it is not automatically harmless. Breakpoints may interrupt a gene or alter its regulatory environment. A carrier of a balanced reciprocal or Robertsonian translocation may produce gametes with unbalanced chromosome content, which can affect fertility, pregnancy outcome or the chromosome complement of offspring.
+
+An unbalanced rearrangement changes the amount of genetic material. A deletion or duplication may be too small to see on a conventional karyotype but detectable by chromosomal microarray. A balanced translocation may be visible by karyotype but not detected by a copy-number-only microarray. This is why method selection depends on the clinical question.
+
+2.10.11 Reading a basic human karyotype
+A karyotype is an arranged display of chromosomes, usually prepared from metaphase cells and ordered by size, centromere position and banding pattern. A typical karyotype is written as 46,XX or 46,XY. The first number gives the total chromosome count; the letters describe the sex-chromosome complement. These are common reference patterns, not a complete description of every possible sex-chromosome or developmental variation.
+
+Examples of simplified cytogenetic descriptions:
+• 47,XX,+21: a female karyotype with an extra chromosome 21.
+• 47,XY,+18: a male karyotype with an extra chromosome 18.
+• 45,X: monosomy X, the common cytogenetic pattern associated with Turner syndrome.
+• 47,XXY: an additional X chromosome in a person with a Y chromosome, commonly associated with Klinefelter syndrome.
+• 46,XX,t(9;22): a female karyotype with a reciprocal translocation involving chromosomes 9 and 22; a more complete clinical report includes band-level breakpoints.
+
+Cytogenetic descriptions use standardized international nomenclature. A complete report may include the number of cells examined, the number of cells with each cell line, chromosome bands and breakpoints. The examples above are teaching shorthand, not a substitute for a complete ISCN-formatted laboratory result.
+
+2.10.12 Laboratory methods: which chromosome test answers which question?
+No single chromosome test detects every class of genetic change. The test should be chosen according to the suspected abnormality, specimen, clinical context and resolution required.
+
+TABLE 2.10-C — COMPARING COMMON CYTOGENETIC TESTS
+| Method | What it detects well and its main limitation |
+| --- | --- |
+| Conventional karyotype with banding | Genome-wide chromosome number and large structural rearrangements, including balanced translocations; requires dividing cells and has limited resolution for small copy-number changes. |
+| Fluorescence in situ hybridization (FISH) | A fluorescent probe tests a selected DNA region or rearrangement; useful for targeted questions and interphase cells, but it does not survey the entire genome unless many probes are used. |
+| Chromosomal microarray (CMA) | Detects genome-wide gains and losses, including many submicroscopic copy-number variants; generally does not detect balanced translocations or inversions and does not identify the physical location of duplicated material. |
+| QF-PCR or targeted rapid aneuploidy assay | Rapidly evaluates selected chromosome dosage, commonly chromosomes 13, 18, 21, X and Y; it is targeted and does not replace comprehensive chromosome analysis. |
+| Exome or genome sequencing | Primarily evaluates DNA sequence variants; some platforms and pipelines detect selected copy-number or structural variants, but performance is assay-dependent and should not be assumed to replace cytogenetic testing. |
+
+Karyotype resolution depends on chromosome preparation and banding quality. FISH is only as informative as the probe design and the region selected. Microarray results may identify a copy-number change without showing whether the material is on the expected chromosome or inserted elsewhere. A negative result from one method excludes only the abnormalities that method can reliably detect.
+
+2.10.13 Clinical examples that connect mechanism to testing
+Down syndrome can result from a full extra chromosome 21, a Robertsonian translocation involving chromosome 21, or mosaicism. The clinical label alone does not identify the mechanism. Karyotyping can distinguish a free trisomy from a translocation-associated form and can therefore inform evaluation of parental chromosome rearrangements and recurrence counselling. A screening result, including cell-free DNA screening, is not the same as a diagnostic chromosome result.
+
+A 22q11.2 deletion is a copy-number loss that may be too small for conventional karyotyping. Chromosomal microarray can detect the deletion across the genome; a targeted FISH probe can detect the region when the clinical question is specific and the correct probe is used. The methods answer different questions and have different blind spots.
+
+The Philadelphia chromosome is a characteristic acquired rearrangement in many cases of chronic myeloid leukemia. It results from a translocation between chromosomes 9 and 22 that creates the BCR::ABL1 fusion gene. The fusion protein has abnormal tyrosine-kinase activity and drives leukemic cell growth. Karyotyping can show the chromosome rearrangement; FISH or molecular testing can detect the fusion in appropriate specimens. This is a somatic cancer-associated change, not usually an inherited constitutional chromosome abnormality.
+
+2.10.14 A practical framework for interpreting a chromosome result
+Before interpreting a report, ask:
+1. Is the finding numerical, structural or a copy-number change?
+2. Is it constitutional (present from early development) or acquired in a tissue such as a tumor?
+3. Is the result balanced or unbalanced at the resolution of the assay?
+4. Which genes or regulatory regions are involved?
+5. Does the assay detect the class and size of change being considered?
+6. Could mosaicism, tissue distribution or sample quality affect the result?
+7. Does the finding explain the phenotype, or is it uncertain or incidental?
+8. What additional parental, family or orthogonal testing is needed?
+
+A chromosome result must be interpreted with phenotype, family history, inheritance, laboratory method and technical limitations. A copy-number change is not automatically pathogenic, and a normal karyotype does not exclude single-gene variants or small copy-number changes.
+
+2.10.15 Common chromosome misconceptions
+• DNA replication doubles DNA content and chromatids, not the chromosome count before sister chromatids separate.
+• Homologous chromosomes are the maternal and paternal versions of the same chromosome type; sister chromatids are replicated copies of one chromosome.
+• A centromere is a chromosome region; a kinetochore is a protein complex assembled there.
+• Chromatin is present throughout interphase; a chromosome does not disappear when it is decondensed.
+• A balanced rearrangement may still disrupt a gene or create reproductive risk.
+• Karyotype, FISH, microarray and sequencing are complementary methods, not interchangeable tests.
+• A normal chromosome test does not rule out every genetic disorder.
+
 HIGH-YIELD FACTS TO MEMORIZE
 • The four major tissue classes are epithelial, connective, muscle and nervous.
-• Most nucleated somatic cells are diploid (46 chromosomes); mature gametes are haploid (23).
+• Most nucleated somatic cells are diploid (46 nuclear chromosomes); mature gametes are haploid (23).
 • Prokaryotes lack a membrane-bound nucleus; eukaryotes have one.
 • Ribosomes occur in both prokaryotic and eukaryotic cells.
-• Rough ER is associated with many proteins destined for secretion or membranes.
-• Smooth ER is important in lipid synthesis, detoxification and calcium storage.
-• Golgi modifies, sorts and packages cellular products.
-• Lysosomes digest; peroxisomes carry out oxidation reactions; mitochondria generate much ATP.
+• Rough ER supports synthesis and early processing of many secreted and membrane proteins.
+• Smooth ER supports lipid synthesis, detoxification and calcium storage in a tissue-dependent manner.
+• The Golgi apparatus modifies, sorts and packages cellular products.
+• Lysosomes digest cellular material; peroxisomes carry out oxidation reactions; mitochondria generate much ATP.
 • The plasma membrane is a selectively permeable phospholipid bilayer.
-• S phase is when DNA is replicated.
+• S phase is when DNA is replicated; chromosome number remains constant until sister chromatids separate.
 • Mitosis separates sister chromatids; cytokinesis divides the cytoplasm.
 • Apoptosis is regulated cell death; autophagy is cellular recycling.
-• Stem cells self-renew and produce differentiated descendants.
-• Totipotent > pluripotent > multipotent > unipotent in developmental potential.
-• Microbiome composition is influenced by both biology and environment.
+• Stem cells combine self-renewal with the ability to produce differentiated descendants.
+• Totipotent cells have broader developmental potential than pluripotent cells.
+• HSCs maintain blood production; the marrow niche regulates their quiescence, retention and differentiation.
+• OCT4, SOX2 and NANOG are central components of the pluripotency network; OSKM are the classic reprogramming factors.
+• iPSCs support patient-derived disease models but require genomic and differentiation quality control.
+• Chromatin is DNA plus associated proteins; the nucleosome is its basic repeating unit.
+• A replicated human somatic cell in G2 has 46 chromosomes and 92 sister chromatids.
+• Centromeres organize kinetochores; telomeres protect chromosome ends.
+• Telomerase can extend telomeres but is not a simple lifespan switch.
+• Aneuploidy is gain or loss of individual chromosomes; polyploidy is gain of complete chromosome sets.
+• Karyotype detects large-scale chromosome changes; CMA detects many smaller copy-number changes; FISH is targeted.
+• Chromosome-test interpretation must account for mosaicism, balanced rearrangements and assay limitations.
 
 COMMON EXAM CONFUSIONS
 Mitosis versus cytokinesis: mitosis separates chromosomes; cytokinesis divides the cytoplasm.
-Apoptosis versus autophagy: apoptosis removes a cell; autophagy recycles cellular components.
-Rough ER versus smooth ER: rough ER has ribosomes and is central to many protein pathways; smooth ER lacks ribosomes and supports lipid synthesis and other functions.
-Stem cell versus progenitor: stem cells self-renew more extensively; progenitors are usually more restricted.
-Totipotent versus pluripotent: totipotent cells can contribute to all tissues needed for a complete organism; pluripotent cells can make nearly all body cell types but not a complete organism alone.
-Microbiota versus microbiome: microbiota refers to organisms; microbiome often includes their genetic and functional context.
+Apoptosis versus autophagy: apoptosis removes a cell through regulated death; autophagy recycles cellular components.
+Rough ER versus smooth ER: rough ER has ribosomes and supports many secreted/membrane protein pathways; smooth ER lacks ribosomes and supports lipid synthesis and other functions.
+Stem cell versus progenitor: stem cells have durable self-renewal; progenitors are generally more restricted and have limited long-term self-renewal.
+Totipotent versus pluripotent: totipotent cells can generate embryonic and extraembryonic lineages; pluripotent cells generate the body's cell types from all three germ layers but not a complete organism alone.
+Microbiota versus microbiome: microbiota refers to the organisms; microbiome often includes their genetic and functional context.
+Homologous chromosomes versus sister chromatids: homologues are maternal and paternal versions of the same chromosome type; sister chromatids are replicated copies of one chromosome.
+Chromosome versus chromatid: chromosome number is counted by centromeres; after replication each chromosome contains two sister chromatids.
+Balanced versus unbalanced rearrangement: balanced describes no obvious net dosage change at test resolution, not guaranteed absence of clinical effect.
+Karyotype versus microarray: karyotype can show large balanced rearrangements; microarray detects many smaller gains and losses but usually cannot identify balanced rearrangements.
 
 SELF-TEST — ANSWER BEFORE READING THE EXPLANATION
 1. Why can a neuron and a liver cell have the same genome but different functions?
-Answer: They express different subsets of genes and therefore produce different proteins and cellular structures.
-Why it matters: Cell differentiation is largely a matter of regulated gene expression.
+Answer: They express different subsets of genes and maintain different regulatory, chromatin and protein states.
+Why it matters: Differentiation is largely a change in gene-expression programs, not wholesale replacement of the inherited genome.
 
 2. In which phase is DNA replicated?
 Answer: S phase of interphase.
-Why it matters: Replication occurs before mitosis so each daughter cell can receive a complete genome.
+Why it matters: Replication occurs before chromosome segregation so each daughter cell can receive a complete genome.
 
 3. Which organelle modifies, sorts and packages many proteins?
 Answer: The Golgi apparatus.
-Why it matters: Protein synthesis, processing and delivery are separate but connected stages.
+Why it matters: Protein synthesis, processing and delivery are connected but distinct stages.
 
 4. How does apoptosis differ from necrosis?
-Answer: Apoptosis is regulated cell death with organized dismantling and usually limited inflammation; necrosis is associated with injury and commonly causes inflammation.
-Why it matters: The two processes have different biological triggers and consequences.
+Answer: Apoptosis is regulated cell death with organized dismantling and usually limited inflammation; necrosis is associated with injury and commonly provokes inflammation.
+Why it matters: The triggers and tissue consequences differ.
 
 5. Which stem-cell category has the broadest developmental potential?
 Answer: Totipotent.
-Why it matters: Potency categories describe developmental range, not simply how quickly a cell divides.
+Why it matters: Potency describes developmental range, not simply how quickly a cell divides.
 
-6. Does an association between a microbiome pattern and a disease prove causation?
-Answer: No. The pattern may contribute to disease, result from disease, or be associated through another factor.
-Why it matters: Correlation must be tested with appropriate experimental and clinical evidence.
+6. Why is a progenitor not automatically equivalent to a stem cell?
+Answer: Progenitors are usually more lineage-restricted and have more limited long-term self-renewal.
+Why it matters: Stem-cell identity is defined by function, not by the label alone.
+
+7. Name the classic four Yamanaka reprogramming factors.
+Answer: OCT4, SOX2, KLF4 and c-MYC.
+Why it matters: The factors can reset a somatic-cell regulatory network toward pluripotency, but reprogramming requires quality control.
+
+8. What is a stem-cell niche?
+Answer: The local cellular, extracellular and biochemical microenvironment that regulates stem-cell behavior.
+Why it matters: Cell fate depends on both intrinsic programs and external signals.
+
+9. How many chromosomes and chromatids are present in a typical diploid human cell at metaphase?
+Answer: 46 duplicated chromosomes and 92 sister chromatids.
+Why it matters: Chromosome count is based on centromeres, not DNA molecule count.
+
+10. What is the difference between aneuploidy and polyploidy?
+Answer: Aneuploidy is gain or loss of individual chromosomes; polyploidy is gain of complete chromosome sets.
+Why it matters: The underlying mechanisms and biological consequences differ.
+
+11. Which chromosome test is best suited to identify a balanced reciprocal translocation at genome scale?
+Answer: Conventional karyotyping is a standard genome-wide cytogenetic method for large balanced rearrangements; targeted FISH can investigate a suspected rearrangement.
+Why it matters: Copy-number microarray usually cannot detect a balanced exchange when no DNA is gained or lost.
+
+12. Why can a normal karyotype not exclude all genetic disease?
+Answer: Karyotyping has limited resolution and does not detect most single-nucleotide variants or many small copy-number changes.
+Why it matters: A test result is informative only within the detection limits of the method used.
+
+SELECTED REFERENCES
+1. National Institutes of Health. Stem Cell Basics. Stem Cell Information. https://stemcells.nih.gov/info/basics/stc-basics/
+2. International Society for Stem Cell Research. Guidelines for Stem Cell Research and Clinical Translation, Version 1.2, August 2025. https://www.isscr.org/resources/guidelines-for-stem-cell-research
+3. Arai F, Suda T. Quiescent stem cells in the niche. StemBook. https://www.ncbi.nlm.nih.gov/books/NBK27036/
+4. Takahashi K, Yamanaka S. Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. Cell. 2006. doi:10.1016/j.cell.2006.07.024.
+5. Alberts B, et al. Molecular Biology of the Cell: Chromosomal DNA and Its Packaging in the Chromatin Fiber. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK26834/
+6. Cooper GM. The Cell: A Molecular Approach: Chromosomes and Chromatin. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK9863/
+7. Chauhan PR, Tanaka J. Genetics, Chromosome Abnormalities. StatPearls. Updated April 2026. https://www.ncbi.nlm.nih.gov/books/NBK557691/
+8. MedlinePlus Genetics. Can changes in the structure of chromosomes affect health and development? https://medlineplus.gov/genetics/understanding/mutationsanddisorders/structuralchanges/
+9. Society for Maternal-Fetal Medicine. Consult Series #41: The use of chromosomal microarray for prenatal diagnosis. Reaffirmed 2024. https://publications.smfm.org/publications/584-society-for-maternal-fetal-medicine-consult-series-41/
 
 FURTHER READING
-NCBI Bookshelf — Cell Biology; NCBI Bookshelf — Cell Membranes; NHGRI Genetics Glossary; MedlinePlus Genetics. Full source list: docs/research-sources.md.
+For cell structure and membrane biology, see NCBI Bookshelf, Cell Biology and Cell Membranes. For stem-cell definitions, laboratory evaluation and translation, see NIH Stem Cell Basics and the ISSCR Guidelines (Version 1.2, August 2025). For chromosome architecture and cytogenetic methods, see Molecular Biology of the Cell, StatPearls Genetics: Chromosome Abnormalities, MedlinePlus Genetics and SMFM Consult Series #41. Full source list and editorial notes: docs/research-sources.md.
