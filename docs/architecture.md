@@ -4,14 +4,16 @@
 
 The reader has two separate content layers:
 
-- **Built-in study companion:** original, concise and expanded high-yield notes for supplied Chapters 1–3 and 5 are compiled into the Rust application. Chapter 4 remains pending its source PDF. It is searchable and works offline without the source book files.
+- **Built-in study companion:** original, expanded high-yield notes for supplied Chapters 1–3 and 5 are compiled into the Rust application. Chapter 4 remains pending its source PDF.
+- **One-liner revision layer:** 144 mechanism-rich, chapter-grouped facts cover supplied Chapters 1–3 and 5–9; Chapter 4 is explicitly marked as awaiting its source. Facts for Chapters 1–3 and 5 are also included in their study-note search documents; all chapter groups remain available offline in the One-liners tab.
 - **Optional original-page package:** the user's own PDFs are processed locally into page images, extracted text and navigation metadata. This package is not stored in the public repository.
 
 This separation keeps the public project lightweight and avoids uploading copyrighted source material.
 
 ## Components
 
-- **UI (Slint):** overview, chapter study view, search, bookmarks and optional original-page reader.
+- **UI (Slint):** overview, chapter study view, chapter-filtered One-liners tab, search, bookmarks and optional original-page reader.
+- **Branding:** one original DNA-helix asset is used for the Slint window/header and the Android launcher resource.
 - **Core (Rust):** embedded study content, manifest loading, chapter/page navigation and callback wiring.
 - **Search (SQLite FTS5):** separate full-text indexes for study notes and imported page text.
 - **Local state (SQLite):** bookmarks and last reading position.

@@ -17,9 +17,13 @@ slint-build = "1.19.0"
 
 [package.metadata.android]
 package = "com.frst.humangeneticsreader"
-label = "Human Genetics Reader"
+resources = "android-res"
 min_sdk_version = 26
 target_sdk_version = 35
+
+[package.metadata.android.application]
+label = "Human Genetics"
+icon = "@mipmap/ic_launcher"
 
 [[package.metadata.android.application.activity]]
 name = "android.app.NativeActivity"

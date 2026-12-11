@@ -1,4 +1,4 @@
-import { Button, LineEdit, ScrollView, VerticalBox, HorizontalBox } from "std-widgets.slint";
+import { Button, LineEdit, ScrollView, VerticalBox, HorizontalBox, ComboBox } from "std-widgets.slint";
 
 export struct ChapterRow {
     number: string,
@@ -20,8 +20,23 @@ export struct BookmarkRow {
     index: int,
 }
 
+export struct OneLinerRow {
+    number: string,
+    topic: string,
+    text: string,
+}
+
+export struct OneLinerGroup {
+    chapter_number: int,
+    chapter_label: string,
+    chapter_title: string,
+    count_label: string,
+    lines: [OneLinerRow],
+}
+
 export component AppWindow inherits Window {
-    title: "Human Genetics Reader";
+    title: "Human Genetics";
+    icon: @image-url("../assets/human-genetics-icon.png");
     preferred-width: 980px;
     preferred-height: 820px;
     min-width: 360px;
@@ -36,6 +51,8 @@ export component AppWindow inherits Window {
     in-out property<string> study-body: "";
     in-out property<[SearchRow]> search-results: [];
     in-out property<[BookmarkRow]> bookmark-items: [];
+    in-out property<[OneLinerGroup]> one-liner-groups: [];
+    in-out property<int> one-liner-filter: 0;
     in-out property<string> page-label: "Original textbook reader";
     in-out property<string> page-text: "";
     in-out property<image> page-image;
@@ -62,22 +79,23 @@ export component AppWindow inherits Window {
             HorizontalBox {
                 padding: 10px;
                 spacing: 10px;
-                Text {
-                    text: "⌬";
-                    font-size: 25px;
-                    color: #60743b;
-                    vertical-alignment: center;
+                Image {
+                    source: @image-url("../assets/human-genetics-icon.png");
+                    image-fit: contain;
+                    width: 40px;
+                    height: 40px;
+                    accessible-label: "Human Genetics DNA icon";
                 }
                 VerticalBox {
                     spacing: 1px;
                     Text {
-                        text: "Human Genetics Reader";
+                        text: "Human Genetics";
                         color: #20251f;
                         font-size: 18px;
                         font-weight: 700;
                     }
                     Text {
-                        text: "PERSONAL OFFLINE STUDY LIBRARY";
+                        text: "OFFLINE GENETICS STUDY LIBRARY";
                         color: #777e72;
                         font-size: 9px;
                         font-weight: 700;
@@ -98,11 +116,12 @@ export component AppWindow inherits Window {
 
         HorizontalBox {
             height: 42px;
-            spacing: 6px;
-            Button { text: "Home"; clicked => { root.navigate("home"); } }
-            Button { text: "Study"; clicked => { root.navigate("study"); } }
-            Button { text: "Search"; clicked => { root.navigate("search"); } }
-            Button { text: "Saved"; clicked => { root.navigate("bookmarks"); } }
+            spacing: 2px;
+            Button { width: 19.2%; text: "Home"; clicked => { root.navigate("home"); } }
+            Button { width: 19.2%; text: "Study"; clicked => { root.navigate("study"); } }
+            Button { width: 19.2%; text: "1-Liners"; clicked => { root.navigate("one-liners"); } }
+            Button { width: 19.2%; text: "Search"; clicked => { root.navigate("search"); } }
+            Button { width: 19.2%; text: "Saved"; clicked => { root.navigate("bookmarks"); } }
         }
 
         if root.active-view == "home" : ScrollView {
@@ -266,6 +285,127 @@ export component AppWindow inherits Window {
                             font-size: 13px;
                             wrap: word-wrap;
                             width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+
+        if root.active-view == "one-liners" : ScrollView {
+            VerticalBox {
+                spacing: 10px;
+                Text {
+                    text: "EXAM REVISION";
+                    color: #747b70;
+                    font-size: 10px;
+                    font-weight: 700;
+                }
+                Text {
+                    text: "One-liners";
+                    color: #20251f;
+                    font-size: 24px;
+                    font-weight: 700;
+                }
+                Text {
+                    text: "Mechanism-rich facts, distinctions and exam traps — organized chapter by chapter.";
+                    color: #697260;
+                    font-size: 12px;
+                    wrap: word-wrap;
+                    width: 100%;
+                }
+                ComboBox {
+                    width: 100%;
+                    height: 36px;
+                    model: [
+                        "All chapters",
+                        "Chapter 1",
+                        "Chapter 2",
+                        "Chapter 3",
+                        "Chapter 4 · Pending",
+                        "Chapter 5",
+                        "Chapter 6",
+                        "Chapter 7",
+                        "Chapter 8",
+                        "Chapter 9"
+                    ];
+                    current-index <=> root.one-liner-filter;
+                }
+                for group in root.one-liner-groups : Rectangle {
+                    visible: root.one-liner-filter == 0 || root.one-liner-filter == group.chapter_number;
+                    background: #ffffff;
+                    border-radius: 12px;
+                    VerticalBox {
+                        padding: 14px;
+                        spacing: 10px;
+                        HorizontalBox {
+                            spacing: 10px;
+                            Rectangle {
+                                width: 44px;
+                                height: 32px;
+                                background: #eef1e8;
+                                border-radius: 9px;
+                                Text {
+                                    text: group.chapter_label;
+                                    color: #627442;
+                                    font-size: 9px;
+                                    font-weight: 700;
+                                    horizontal-alignment: center;
+                                    vertical-alignment: center;
+                                }
+                            }
+                            VerticalBox {
+                                spacing: 2px;
+                                Text {
+                                    text: group.chapter_title;
+                                    color: #252a23;
+                                    font-size: 15px;
+                                    font-weight: 700;
+                                    wrap: word-wrap;
+                                    width: 100%;
+                                }
+                                Text {
+                                    text: group.count_label;
+                                    color: #7a806f;
+                                    font-size: 9px;
+                                    font-weight: 700;
+                                }
+                            }
+                        }
+                        if group.lines.length == 0 : Text {
+                            text: "Chapter 4 source material has not been supplied yet. Its one-liners will be added from the actual chapter rather than guessed.";
+                            color: #697260;
+                            font-size: 12px;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        for line in group.lines : HorizontalBox {
+                            spacing: 9px;
+                            Text {
+                                text: line.number;
+                                width: 25px;
+                                color: #82906d;
+                                font-size: 11px;
+                                font-weight: 700;
+                                vertical-alignment: top;
+                            }
+                            VerticalBox {
+                                spacing: 3px;
+                                Text {
+                                    text: line.topic;
+                                    color: #758064;
+                                    font-size: 9px;
+                                    font-weight: 700;
+                                    wrap: word-wrap;
+                                    width: 100%;
+                                }
+                                Text {
+                                    text: line.text;
+                                    color: #30372d;
+                                    font-size: 12px;
+                                    wrap: word-wrap;
+                                    width: 100%;
+                                }
+                            }
                         }
                     }
                 }

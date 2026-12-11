@@ -1,16 +1,19 @@
-# Human Genetics Reader
+# Human Genetics
 
 An offline-first human genetics study companion and optional original-page reader, built with Rust and Slint for desktop and Android.
 
 The project has two independent content layers:
 
 1. **Built-in high-yield study guide.** Original, expanded explanations for Chapters 1–3 and 5 are compiled into the application. Chapter 4 is awaiting its source PDF rather than being invented. They include core concepts, memory points, common exam confusions and self-test questions. This layer works without images, PDFs, an account or an internet connection.
-2. **Optional private textbook package.** Run the local importer on your own PDFs to add the original page images and extracted page text. This package remains on your device and is not committed to this public repository.
+2. **Chapter-wise one-liners.** 144 mechanism-rich, exam-focused statements cover supplied Chapters 1–3 and 5–9. Chapter 4 is visibly marked as awaiting its source PDF.
+3. **Optional private textbook package.** Run the local importer on your own PDFs to add the original page images and extracted page text. This package remains on your device and is not committed to this public repository.
 
 ## What is included
 
 - Chapter library for supplied Chapters 1–3 and 5, with Chapter 4 awaiting its source.
 - Expanded text-first study notes for Chapters 1–3 and 5, available offline.
+- A dedicated One-liners tab with chapter filters, topic labels and 144 high-yield revision points.
+- A custom DNA-helix application icon and the display name Human Genetics.
 - Chapter 5 includes deeper molecular explanations, clinical examples, worked inheritance and linkage problems, comparison tables, a glossary and 20 explained MCQs.
 - SQLite FTS5 search across study notes and, when installed, imported textbook pages.
 - Search results that open the matching study chapter or original page.
@@ -84,7 +87,13 @@ The built-in study guide is included in the app. The current Android build looks
 │   ├── chapter-01.txt
 │   ├── chapter-02.txt
 │   ├── chapter-03.txt
-│   └── chapter-05.txt
+│   ├── chapter-05.txt
+│   └── one-liners.txt
+├── assets/
+│   └── human-genetics-icon.png
+├── android-res/
+│   └── mipmap-xxxhdpi/
+│       └── ic_launcher.png
 ├── docs/
 │   ├── architecture.md
 │   ├── content-format.md
