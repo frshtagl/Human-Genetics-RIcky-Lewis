@@ -159,6 +159,8 @@ pub fn format_study_body(body: &str) -> Vec<ContentBlock> {
             }
         } else if line.starts_with("REVIEW ") || line.starts_with("PROBLEM ") {
             3
+        } else if is_all_caps_heading(line) {
+            4
         } else if line.starts_with('•') || line.starts_with("- ") || line.starts_with("– ") {
             5
         } else if line
@@ -173,8 +175,6 @@ pub fn format_study_body(body: &str) -> Vec<ContentBlock> {
                 })
         {
             6
-        } else if is_all_caps_heading(line) {
-            4
         } else {
             0
         };

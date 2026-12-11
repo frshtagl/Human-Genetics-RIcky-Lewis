@@ -13,7 +13,6 @@ The built-in study notes were written as original explanations based on the supp
 
 - NCBI Bookshelf, [Cell Biology](https://www.ncbi.nlm.nih.gov/books/NBK518839/) — National Library of Medicine overview updated September 25, 2025; covers organelles, cell cycle, cell death, differentiation, stem cells, membrane transport and signalling.
 - NCBI Bookshelf, [Cell Membranes](https://www.ncbi.nlm.nih.gov/books/NBK9928/) — phospholipid bilayers, membrane proteins, transport and signalling.
-- NCBI Bookshelf, [Cell Membranes](https://www.ncbi.nlm.nih.gov/books/NBK9928/) — phospholipid bilayers, membrane proteins, transport and signaling.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — chromosome, chromatin, nucleotide, ribosome and related terms.
 
 ## Chapter 3 — Meiosis, development and aging
