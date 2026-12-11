@@ -33,6 +33,7 @@ struct AppState {
     resume_page_id: Option<String>,
     search_targets: Vec<SearchTarget>,
     bookmark_targets: Vec<SearchTarget>,
+    view_history: Vec<String>,
 }
 
 fn model<T: Clone + 'static>(items: Vec<T>) -> ModelRc<T> {
@@ -80,6 +81,34 @@ fn page_label(manifest: &BookManifest, page: &BookPage) -> String {
     format!("{} · {printed}", source_label(manifest, &page.source_id))
 }
 
+fn navigate_to(ui: &AppWindow, state: &Rc<RefCell<AppState>>, view: &str) {
+    let current = ui.get_active_view().to_string();
+    if current == view {
+        return;
+    }
+
+    let mut state_ref = state.borrow_mut();
+    if view == "home" {
+        state_ref.view_history.clear();
+    } else {
+        state_ref.view_history.push(current);
+        if state_ref.view_history.len() > 32 {
+            state_ref.view_history.remove(0);
+        }
+    }
+    drop(state_ref);
+    ui.set_active_view(view.into());
+}
+
+fn navigate_back(ui: &AppWindow, state: &Rc<RefCell<AppState>>) {
+    let previous = state
+        .borrow_mut()
+        .view_history
+        .pop()
+        .unwrap_or_else(|| "home".to_string());
+    ui.set_active_view(previous.into());
+}
+
 fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
     let chapter = {
         let state = state.borrow();
@@ -91,7 +120,7 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
         ui.set_study_title(chapter.title.into());
         ui.set_study_subtitle(chapter.subtitle.into());
         ui.set_study_body(chapter.body.into());
-        ui.set_active_view("study".into());
+        navigate_to(ui, state, "study");
     }
 }
 
@@ -102,7 +131,7 @@ fn open_page(ui: &AppWindow, state: &Rc<RefCell<AppState>>, page_id: &str) {
             ui.set_page_label("No original page package is loaded".into());
             ui.set_page_text("The built-in high-yield study guide is available offline. To read original textbook pages, import your private .local-book package.".into());
             ui.set_has_page_image(false);
-            ui.set_active_view("reader".into());
+            navigate_to(ui, state, "reader");
             return;
         };
 
@@ -135,7 +164,7 @@ fn open_page(ui: &AppWindow, state: &Rc<RefCell<AppState>>, page_id: &str) {
     ui.set_page_text(page.text.clone().into());
     ui.set_has_page_image(image.is_some());
     ui.set_page_image(image.unwrap_or_default());
-    ui.set_active_view("reader".into());
+    navigate_to(ui, state, "reader");
 
     {
         let mut state_ref = state.borrow_mut();
@@ -404,9 +433,22 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
         resume_page_id,
         search_targets: Vec::new(),
         bookmark_targets: Vec::new(),
+        view_history: Vec::new(),
     }));
 
     let ui = AppWindow::new()?;
+    let (saved_dark_mode, saved_font_size) = {
+        let state_ref = state.borrow();
+        let dark_mode = state_ref.store.preference("dark_mode").ok().flatten()
+            .as_deref() == Some("true");
+        let font_size = state_ref.store.preference("reading_font_size").ok().flatten()
+            .and_then(|value| value.parse::<i32>().ok())
+            .filter(|value| (12..=24).contains(value))
+            .unwrap_or(16);
+        (dark_mode, font_size)
+    };
+    ui.set_dark_mode(saved_dark_mode);
+    ui.set_reading_font_size(saved_font_size);
     let chapter_list = state.borrow().chapters.clone();
     ui.set_chapters(chapter_rows(&chapter_list));
     ui.set_app_status(status.into());
@@ -421,13 +463,37 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     let state_for_nav = state.clone();
     ui.on_navigate(move |view| {
         if let Some(ui) = weak.upgrade() {
-            ui.set_active_view(view.clone());
+            navigate_to(&ui, &state_for_nav, view.as_str());
             if view.as_str() == "reader" && state_for_nav.borrow().manifest.is_none() {
                 ui.set_page_label("Original page package not installed".into());
                 ui.set_page_text("Your high-yield study notes are built into this app and work offline. To browse the original textbook pages, run the PDF importer on your own files and place the generated .local-book package in the app's private book-package directory.".into());
                 ui.set_has_page_image(false);
             }
         }
+    });
+
+    let weak = ui.as_weak();
+    let state_for_back = state.clone();
+    ui.on_navigate_back(move || {
+        if let Some(ui) = weak.upgrade() {
+            navigate_back(&ui, &state_for_back);
+        }
+    });
+
+    let state_for_theme = state.clone();
+    ui.on_dark_mode_changed(move |enabled| {
+        let _ = state_for_theme.borrow().store.set_preference(
+            "dark_mode",
+            if enabled { "true" } else { "false" },
+        );
+    });
+
+    let state_for_font = state.clone();
+    ui.on_font_size_changed(move |size| {
+        let _ = state_for_font.borrow().store.set_preference(
+            "reading_font_size",
+            &size.to_string(),
+        );
     });
 
     let weak = ui.as_weak();
