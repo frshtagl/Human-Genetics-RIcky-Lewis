@@ -125,16 +125,20 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
 }
 
 fn open_page(ui: &AppWindow, state: &Rc<RefCell<AppState>>, page_id: &str) {
+    if state.borrow().manifest.is_none() {
+        ui.set_page_label("No original page package is loaded".into());
+        ui.set_page_text("The built-in high-yield study guide is available offline. To read original textbook pages, import your private .local-book package.".into());
+        ui.set_has_page_image(false);
+        navigate_to(ui, state, "reader");
+        return;
+    }
+
     let page_context = {
         let state_ref = state.borrow();
-        let Some(manifest) = state_ref.manifest.as_ref() else {
-            ui.set_page_label("No original page package is loaded".into());
-            ui.set_page_text("The built-in high-yield study guide is available offline. To read original textbook pages, import your private .local-book package.".into());
-            ui.set_has_page_image(false);
-            navigate_to(ui, state, "reader");
-            return;
-        };
-
+        let manifest = state_ref
+            .manifest
+            .as_ref()
+            .expect("manifest presence checked before opening a page");
         let Some(page) = manifest.page(page_id).cloned() else {
             return;
         };
@@ -457,6 +461,7 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
 
     select_chapter(&ui, &state, 0);
     ui.set_active_view("home".into());
+    state.borrow_mut().view_history.clear();
     refresh_bookmarks(&ui, &state);
 
     let weak = ui.as_weak();
