@@ -401,13 +401,11 @@ export component AppWindow inherits Window {
                 HorizontalBox {
                     spacing: 8px;
                     ActionButton {
-
                         dark-mode: root.dark-mode;
                         label: "SAVE CHAPTER";
                         width: 118px;
                         clicked => { root.bookmark-current(); }
                     }
-
                 }
                 FontSizeControl {
                     font-size: root.reading-font-size;

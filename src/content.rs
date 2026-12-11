@@ -133,11 +133,18 @@ pub fn format_study_body(body: &str) -> Vec<ContentBlock> {
     let mut blocks = Vec::new();
     for raw_line in body.lines() {
         let line = raw_line.trim();
+        let is_chapter_title = line
+            .strip_prefix("CHAPTER ")
+            .and_then(|remainder| remainder.chars().next())
+            .is_some_and(|first| first.is_ascii_digit())
+            && line.contains('—');
+        let is_metadata = line.to_uppercase().contains("ORIGINAL EXPLANATIONS") && line.contains('|');
+
         if line.is_empty()
             || line == "HUMAN GENETICS READER"
-            || line.starts_with("CHAPTER ")
+            || is_chapter_title
             || line.contains("HIGH-YIELD STUDY NOTES")
-            || line.contains("ORIGINAL EXPLANATIONS |")
+            || is_metadata
         {
             continue;
         }
@@ -173,7 +180,7 @@ pub fn format_study_body(body: &str) -> Vec<ContentBlock> {
         };
 
         let text = if kind == 5 {
-            line.trim_start_matches(['•', '-', '–']).trim().to_string()
+            line.trim_start_matches(|character| matches!(character, '•' | '-' | '–')).trim().to_string()
         } else {
             line.to_string()
         };
@@ -203,6 +210,11 @@ mod tests {
         assert_eq!(blocks.len(), 2);
         assert_eq!(blocks[0].text, "CHAPTER SNAPSHOT");
         assert_eq!(blocks[1].text, "A concise overview.");
+
+        let chapter_map = super::format_study_body(
+            "CHAPTER 1 — GENOME\\nCHAPTER MAP — THE CENTRAL IDEA\\nThe chapter map remains visible.\\n",
+        );
+        assert_eq!(chapter_map[0].text, "CHAPTER MAP — THE CENTRAL IDEA");
     }
 
     #[test]
