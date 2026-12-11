@@ -6,6 +6,8 @@ The built-in study notes were written as original explanations based on the supp
 
 - National Human Genome Research Institute (NHGRI), [DNA Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet) — DNA, chromosomes, nuclear and mitochondrial DNA, and genome organization.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — alleles, chromosomes, exome, genome, genotype, phenotype, gene regulation and related terminology.
+- Nurk et al., [The Complete Sequence of a Human Genome](https://doi.org/10.1126/science.abj6987), *Science* (2022) — T2T-CHM13, the approximately 200 Mbp of previously unresolved sequence and the distinction between added and corrected sequence.
+
 - Human Pangenome Reference Consortium, [HPRC Data Release 2](https://humanpangenome.org/hprc-data-release-2/) and [Release Timeline](https://humanpangenome.org/release-timeline/) — expanded phased assemblies beyond the 2023 first draft.
 - Human Pangenome Reference Consortium, [HPRC2: A human pangenome reference with near-complete coverage of common genetic variation](https://pmc.ncbi.nlm.nih.gov/articles/PMC13419748/) (2026) — 460 haplotypes in the expanded resource.
 - Centers for Disease Control and Prevention (CDC), [Genetics Basics](https://www.cdc.gov/genomics-and-health/about/) — DNA, genes, chromosomes and the relationship between genetics and health.
