@@ -3,7 +3,19 @@ CHAPTER 2 — CELLS
 HIGH-YIELD STUDY NOTES | ORIGINAL EXPLANATIONS
 
 CHAPTER SNAPSHOT
-Cells are the basic structural and functional units of the human body. Nearly all nucleated body cells contain essentially the same inherited genome, yet they look and behave differently because they express different sets of genes. Cell structure, organelles, membranes, cell division, programmed cell death, stem cells and the microbiome all help explain normal development and disease.
+Cells are living, self-regulating systems in which genome, organelles, membranes, signaling networks and the extracellular environment work together. Most nucleated somatic cells carry essentially the same inherited nuclear genome, but differentiation gives them distinct identities. This chapter connects cell structure and chromosome behavior to tissue renewal, stem-cell biology, disease mechanisms and the human microbiome.
+
+LEARNING OBJECTIVES
+By the end of this chapter, you should be able to:
+• Explain how a shared genome can produce highly specialized cell types.
+• Relate organelle structure to protein synthesis, energy production, transport and cellular quality control.
+• Distinguish diffusion, facilitated diffusion and active transport, and explain how receptors convert signals into cell responses.
+• Follow chromosome and DNA-content changes through the cell cycle without confusing chromosome number with chromatid number.
+• Explain how stem cells self-renew, become lineage-restricted and respond to their niches.
+• Compare embryonic, adult and induced pluripotent stem cells, including their research uses and limitations.
+• Interpret basic chromosome terminology, common numerical and structural abnormalities, and the capabilities of major cytogenetic tests.
+
+
 
 2.1 CELLS, TISSUES AND GENETIC INFORMATION
 2.1.1 The cell as the basic unit of life
@@ -111,18 +123,184 @@ Autophagy is a cellular recycling process. The cell encloses damaged components 
 Cancer can develop when the balance between cell proliferation, DNA repair and cell death becomes disrupted. Uncontrolled cell-cycle progression, failed checkpoints, resistance to apoptosis and accumulated genetic changes can all contribute.
 
 2.8 STEM CELLS AND CELL POTENCY
-2.8.1 Defining stem cells
-A stem cell is defined by two central properties: self-renewal (the ability to produce more stem cells) and the capacity to generate differentiated descendants. A progenitor cell is usually more developmentally restricted and has a more limited capacity for self-renewal.
+2.8.1 What makes a cell a stem cell?
+A stem cell is a cell that can both maintain a stem-cell population through self-renewal and generate differentiated descendants. These are functional properties, not simply a shape seen under a microscope or the presence of one marker protein. A cell may divide rapidly without being a stem cell, and a stem cell may remain quiescent for long periods. Evidence used to identify a stem cell depends on the tissue: investigators may combine marker profiles, lineage tracing, clonal growth, serial transplantation where appropriate, and demonstration of durable tissue contribution.
 
-2.8.2 Developmental potency
-Potency describes the range of cell types a cell can produce:
-• Totipotent cells can generate embryonic and extraembryonic tissues needed for a complete organism.
-• Pluripotent cells can generate nearly all body cell types, but not a complete organism on their own.
-• Multipotent cells can generate several related cell types within a tissue or lineage.
-• Unipotent cells generate one main differentiated cell type while retaining some self-renewal capacity.
+Self-renewal means that a division produces at least one daughter cell that retains stem-cell identity. Differentiation means that a descendant acquires a more specialized molecular program and function. The two processes must be balanced. If stem cells differentiate without adequate replacement, the pool can become depleted; if self-renewal and proliferation escape normal control, tissue overgrowth and cancer may result.
 
-2.8.3 Stem-cell sources and limitations
-Major stem-cell sources include embryonic stem cells derived from early embryos, adult or tissue stem cells found in particular tissues, and induced pluripotent stem (iPS) cells made by reprogramming mature cells. These sources differ in potency, practical use, ethical questions and biological risks. A stem cell does not simply turn into any cell type under all conditions; its potential depends on its developmental state and the signals it receives.
+2.8.2 Stem cells, progenitors and mature cells
+A stem cell usually has durable self-renewal and broad developmental potential within its lineage. A progenitor cell is a downstream descendant that is generally more restricted and has a more limited capacity for long-term self-renewal. A transit-amplifying cell may divide rapidly for a limited number of cycles before terminal differentiation. A mature cell performs a specialized function and may divide rarely or not at all under normal conditions.
+
+These categories are functional rather than absolute labels. Some tissues contain intermediate populations, and injury can alter cell behavior. Mature or partially differentiated cells can sometimes regain plasticity in experimental or pathological settings. Do not assume that every tissue follows one identical stem-cell hierarchy.
+
+2.8.3 Symmetric and asymmetric division
+Stem-cell divisions can have different outcomes:
+• Symmetric self-renewal produces two stem cells and can expand the stem-cell pool during growth or repair.
+• Asymmetric division produces one stem cell and one differentiating daughter, helping maintain the pool while supplying new cells.
+• Symmetric commitment produces two daughters that leave the stem-cell state and can contribute to tissue production.
+• Population-level balance can also emerge from different stem cells making different choices over time; an individual stem cell does not have to divide asymmetrically at every division.
+
+The outcome is influenced by intrinsic polarity, the orientation of the mitotic spindle, cell-cell contacts, and signals from the niche. The classical three-outcome model is useful for learning, but real tissues can regulate stem-cell fate through both single-cell decisions and population-level behavior.
+
+TABLE 2.8-A — OUTCOMES OF STEM-CELL DIVISION
+| Division outcome | Daughter cells and biological consequence |
+| --- | --- |
+| Symmetric self-renewal | Two stem cells; expands the stem-cell pool. |
+| Asymmetric division | One stem cell plus one differentiating or progenitor cell; maintains the pool while producing descendants. |
+| Symmetric commitment | Two differentiating descendants; increases tissue output but reduces the stem-cell pool if not balanced. |
+
+2.8.4 Developmental potency: how many fates are possible?
+Potency describes the range of cell types a cell can generate under appropriate developmental conditions. It is not a measure of how quickly a cell divides, how mature it looks, or how useful it is clinically.
+
+TABLE 2.8-B — STEM-CELL POTENCY
+| Potency class | Developmental capacity and typical example |
+| --- | --- |
+| Totipotent | Can generate embryonic and extraembryonic lineages required for development of a complete organism; the zygote and very early blastomeres are standard examples. |
+| Pluripotent | Can generate cell types from ectoderm, mesoderm and endoderm; embryonic stem cells and iPSCs are pluripotent but do not normally form a complete organism alone. |
+| Multipotent | Can generate several related cell types within a tissue or lineage; hematopoietic stem cells generate blood lineages. |
+| Oligopotent | Can generate a small number of related cell types; some lineage-restricted progenitors show this range. |
+| Unipotent | Produces one principal differentiated cell type while retaining self-renewal; some tissue stem-cell populations are highly restricted. |
+
+The potency hierarchy is a useful teaching model, not a claim that every cell moves through a perfectly linear ladder. Development is controlled by transcription factors, signaling, chromatin state and cell history. Potency can narrow during normal differentiation, while experimental reprogramming can restore a pluripotent state to some somatic cells.
+
+2.8.5 Embryonic development and the origin of pluripotent stem cells
+After fertilization, cleavage divisions produce an early embryo. At the blastocyst stage, cells are organized into distinct populations. The inner cell mass gives rise to the embryonic lineage; the trophectoderm contributes to trophoblast and major placental components. Human embryonic stem-cell lines are derived from cells of the inner cell mass of preimplantation blastocysts and can be maintained in culture while retaining pluripotency.
+
+The epiblast, which develops from the inner cell mass, gives rise to the three primary germ layers:
+• Ectoderm contributes to the nervous system and epidermal structures.
+• Mesoderm contributes to muscle, bone, connective tissues, blood and much of the cardiovascular system.
+• Endoderm contributes to the epithelial lining of the gastrointestinal and respiratory tracts and associated organs such as the liver and pancreas.
+
+A pluripotent cell can generate derivatives of all three germ layers. It should not be described as totipotent: pluripotency does not mean that the cell alone can normally organize all embryonic and extraembryonic tissues into a complete organism.
+
+2.8.6 Embryonic stem cells: properties and research value
+Embryonic stem cells (ESCs) are pluripotent cells maintained as laboratory cell lines. Under suitable culture conditions they can proliferate for extended periods while retaining the capacity to differentiate into many specialized cell types. This makes them valuable for studying early human development, gene regulation, cell-fate decisions and disease mechanisms.
+
+Their value depends on careful quality control. A culture that appears undifferentiated is not automatically genetically normal or functionally pluripotent. Researchers assess identity, pluripotency-associated gene and protein expression, differentiation potential, genomic stability, contamination and reproducibility. Pluripotency is supported by a panel of evidence rather than a single marker.
+
+2.8.7 The molecular network that maintains pluripotency
+Pluripotency is maintained by interacting transcription factors and epigenetic systems rather than one master switch. OCT4 (encoded by POU5F1), SOX2 and NANOG are central components of a regulatory network in human pluripotent stem cells. They bind regulatory DNA, influence one another's expression and help maintain a gene-expression state compatible with self-renewal and developmental potential.
+
+The network is dosage-sensitive and context-dependent. Too little or too much activity of a key factor can destabilize cell identity. Chromatin accessibility, DNA methylation, histone modifications, signaling pathways and culture conditions all influence whether a pluripotent cell remains undifferentiated or begins lineage commitment. The same transcription factor can have different effects in different cellular contexts because accessible regulatory regions and partner proteins differ.
+
+2.8.8 Adult or tissue-specific stem cells
+Adult stem cells, also called somatic or tissue stem cells, reside in particular tissues and support maintenance, repair and replacement. They are usually multipotent or more restricted, not pluripotent. Many remain relatively quiescent and divide when tissue maintenance or injury creates demand.
+
+Important examples include:
+• Hematopoietic stem cells in bone marrow, which maintain red blood cells, white blood cells and platelets through a hierarchy of progenitors.
+• Intestinal stem cells near the base of intestinal crypts, which continually replenish absorptive and secretory epithelial lineages.
+• Epidermal and hair-follicle stem cells, which contribute to skin renewal and hair-cycle regeneration.
+• Skeletal-muscle satellite cells, which lie adjacent to muscle fibres and participate in repair after injury.
+• Limbal epithelial stem cells at the corneal edge, which help maintain the corneal surface.
+• Neural stem or progenitor populations in selected regions of the nervous system; their distribution and contribution in adult humans are more limited and context-dependent than in many experimental models.
+
+Adult stem cells are not interchangeable. Each population is adapted to its tissue, niche, turnover rate and repair demands. A stem cell from one tissue does not automatically become a functional cell of every other tissue.
+
+2.8.9 Hematopoietic stem cells: a clinically important model
+Hematopoietic stem cells (HSCs) are multipotent cells that maintain blood production throughout life. They are rare within bone marrow and are identified by a combination of phenotype and functional behavior. Their defining biological capacity is durable production of multiple blood lineages while preserving a self-renewing stem-cell pool.
+
+A simplified hematopoietic framework divides downstream progenitors into myeloid and lymphoid branches. Myeloid differentiation contributes to erythrocytes, megakaryocytes and platelets, granulocytes and monocyte/macrophage lineages. Lymphoid differentiation contributes to B lymphocytes, T lymphocytes and natural killer cells. Modern single-cell studies show that lineage commitment is more continuous and heterogeneous than a rigid tree suggests, but the branching model remains useful for understanding blood-cell families.
+
+HSCs arise during embryonic development at specialized sites, expand in fetal organs and ultimately establish long-term hematopoiesis in bone marrow. In adults, marrow provides the principal environment for lifelong blood-cell production. HSCs can also enter peripheral blood; mobilizing agents such as granulocyte colony-stimulating factor are used in selected transplant settings to increase circulating stem/progenitor cells for collection by apheresis.
+
+2.8.10 The stem-cell niche: why location matters
+A stem-cell niche is the local microenvironment that helps regulate stem-cell survival, quiescence, self-renewal, proliferation and differentiation. It is not simply a physical address. The niche is a dynamic system involving neighboring support cells, extracellular matrix, blood vessels, nerves, immune cells, oxygen tension, metabolites, adhesion molecules, growth factors and cytokines.
+
+In bone marrow, perivascular stromal and endothelial populations provide important HSC-supporting signals. CXCL12 interacting with CXCR4 helps regulate HSC retention and trafficking; stem-cell factor (SCF, also called KIT ligand) signals through the KIT receptor; thrombopoietin and other cytokines contribute to HSC maintenance and lineage output. These signals act together rather than as isolated switches. The historical distinction between endosteal and vascular niches is useful, but modern evidence emphasizes multiple interacting and changing microenvironments.
+
+The intestinal crypt is another instructive niche. Stem cells near the crypt base receive local Wnt-rich signals that support proliferation and maintenance. BMP signaling is generally higher toward differentiating regions and helps restrict stem-cell behavior. Notch signaling influences lineage choices, including absorptive versus secretory differentiation. These are context-dependent tissue programs, not universal instructions that operate identically in every organ.
+
+2.8.11 Signaling pathways that regulate stem-cell fate
+• Wnt/β-catenin signaling often supports proliferation and maintenance of selected stem-cell populations; its role depends on tissue and developmental stage.
+• Notch signaling mediates cell-cell communication and can maintain progenitor states or influence lineage choice, including intestinal secretory versus absorptive fate.
+• BMP and TGF-β family signals often constrain proliferation or promote differentiation in particular niches, although effects vary by cell type.
+• Hedgehog signaling contributes to developmental patterning and maintenance of selected tissue progenitors.
+• FGF and EGF signals can support survival and proliferation in defined culture or tissue contexts.
+• JAK/STAT pathways transmit cytokine signals and regulate survival, proliferation and lineage decisions in several stem/progenitor systems.
+
+No pathway is universally a “stemness switch.” The same pathway may promote self-renewal in one tissue and differentiation, migration or growth restraint in another. The outcome depends on receptor expression, signal strength, duration, neighboring cells and the transcriptional state of the responding cell.
+
+TABLE 2.8-C — SELECTED STEM-CELL SIGNALING SYSTEMS
+| Signaling system | Typical role and important qualification |
+| --- | --- |
+| Wnt/β-catenin | Supports crypt stem-cell maintenance and proliferation in the intestine; persistent activation can contribute to colorectal tumorigenesis. |
+| Notch | Controls cell-fate decisions and neighboring-cell communication; helps regulate intestinal absorptive and secretory lineages. |
+| BMP/TGF-β | Often limits stem-cell expansion or promotes differentiation in selected niches; context determines the response. |
+| Hedgehog | Participates in developmental patterning and selected tissue-renewal programs; inappropriate activation can contribute to tumors. |
+| FGF/EGF | Supports survival, proliferation or lineage-specific expansion in defined tissues and culture systems. |
+| CXCL12/CXCR4 and SCF/KIT | Important components of hematopoietic stem-cell retention, survival and niche interaction. |
+
+2.8.12 Induced pluripotent stem cells: resetting cell identity
+Induced pluripotent stem cells (iPSCs) are generated by reprogramming differentiated somatic cells into a pluripotent-like state. The landmark 2006 mouse study by Takahashi and Yamanaka showed that defined transcription factors could reprogram fibroblasts. The original four-factor combination was OCT4, SOX2, KLF4 and c-MYC, often abbreviated OSKM or the Yamanaka factors. Human iPSC methods followed in 2007 using defined factors.
+
+Reprogramming is not a literal rewind of every developmental event. It is a coordinated change in gene expression and epigenetic state. Somatic-cell programs are suppressed, pluripotency-associated networks are activated, and chromatin and DNA-methylation patterns are extensively remodeled. Reprogramming efficiency is incomplete and varies with cell source, delivery method, donor background and culture conditions.
+
+2.8.13 Why iPSCs changed biomedical research
+Patient-derived iPSCs allow researchers to create living cellular models carrying an individual's genetic background. These cells can be differentiated into selected cell types, allowing study of disease mechanisms in neurons, cardiomyocytes, retinal cells, hepatocyte-like cells and other lineages. Researchers can compare affected and unaffected cell lines, introduce or correct selected variants in controlled experiments, and test candidate drugs in relevant cellular models.
+
+iPSCs can also be used to generate organoids: three-dimensional, self-organizing cell models that reproduce selected structural and functional features of organs. Organoids are powerful but incomplete models. They may lack mature vascular networks, full immune components, systemic hormonal inputs, normal innervation or the complete architecture of an intact organ. A result in an organoid is not automatically proof of clinical benefit.
+
+2.8.14 Reprogramming methods and biological limitations
+Reprogramming factors can be delivered through integrating viral vectors, non-integrating viral systems, episomal plasmids, synthetic RNA or other approaches. The method affects efficiency, genomic safety, residual vector sequences and suitability for downstream use. Integrating methods can introduce insertional changes; non-integrating approaches reduce that specific risk but do not remove all sources of genomic or epigenetic abnormality.
+
+Potential limitations include:
+• Residual epigenetic memory from the original somatic cell, which may bias differentiation.
+• Incomplete reprogramming or heterogeneous cell populations.
+• Acquired mutations, copy-number changes or chromosomal abnormalities during reprogramming and prolonged culture.
+• Variable differentiation efficiency and unwanted cell types.
+• Tumor formation risk if residual undifferentiated pluripotent cells remain in a transplanted product.
+• Immune responses, even with patient-derived cells, because reprogramming, culture or differentiation can alter antigen expression.
+
+Autologous does not mean risk-free or automatically immune-invisible. Each candidate cell product requires product-specific testing and a defined clinical rationale.
+
+2.8.15 Clinical translation: what is established and what remains experimental?
+Hematopoietic stem-cell transplantation is an established cell-based treatment for selected malignant and non-malignant disorders of blood formation and immunity. The cells may be obtained from bone marrow, mobilized peripheral blood or umbilical-cord blood. In autologous transplantation, the patient's own cells are collected and returned after conditioning; in allogeneic transplantation, cells come from a donor and immune compatibility matters.
+
+Allogeneic transplantation can cause graft-versus-host disease, in which donor immune cells attack recipient tissues. Other risks include infection during immune suppression, graft failure, organ toxicity, relapse of the original disease and complications of conditioning. The balance of benefit and risk depends on diagnosis, disease status, donor, cell source and patient factors.
+
+Gene-modified HSC approaches are an important translational area. A patient's own blood-forming stem/progenitor cells may be collected, genetically modified or edited, quality-tested and reinfused after conditioning. This is a specialized, regulated medical pathway, not a general-purpose stem-cell injection. Other regenerative approaches are at different stages of research and clinical evaluation.
+
+2.8.16 Cancer stem-cell models and tumor plasticity
+The cancer stem-cell model proposes that some tumor cells have enhanced capacity to self-renew and regenerate heterogeneous tumor populations. In selected cancers, tumor-initiating activity has been associated with particular cell states or marker-defined populations. These cells may contribute to recurrence if they survive treatment and regenerate tumor growth.
+
+The model is not a universal rule that every cancer contains one fixed, rare stem-cell population at the top of a rigid hierarchy. Tumors are heterogeneous, and non-stem-like cells may acquire stem-like properties through genetic, epigenetic and microenvironmental changes. This plasticity means that cell state can change under therapy, hypoxia, inflammation or altered signaling. Research therefore considers both stable stem-like populations and reversible transitions between cell states.
+
+2.8.17 Safety, quality control and responsible interpretation
+A proposed stem-cell product must be evaluated as a defined biological product, not simply advertised by its source. Important quality questions include:
+• Identity: are the intended cells present and correctly characterized?
+• Purity: what proportion of the product consists of the desired cell population?
+• Viability and potency: do the cells survive and perform the intended biological function?
+• Genomic integrity: are there acquired chromosomal or sequence abnormalities?
+• Differentiation control: are unwanted lineages or residual pluripotent cells present?
+• Safety: is there unacceptable tumorigenicity, immune reaction, infection, thrombosis or ectopic tissue formation?
+• Manufacturing consistency: can the product be reproduced under controlled conditions?
+
+Stem-cell interventions marketed for many unrelated diseases may lack credible evidence of efficacy and safety. A biological rationale or a laboratory result does not establish that a treatment works in people. The ISSCR advises that stem-cell-based interventions should undergo appropriate scientific review, regulated clinical evaluation and transparent communication. Patients should be cautious about commercial claims that promise broad cures without robust evidence or appropriate regulatory oversight.
+
+2.8.18 Ethical and governance considerations
+Stem-cell research raises questions about embryo donation and consent, donor privacy, genetic data, equitable access, ownership and commercialization, animal models, chimeric research, and the translation of experimental products into clinical use. Ethical review is not a substitute for scientific rigor, and scientific promise does not remove the need for consent and oversight. Requirements differ across jurisdictions; a study must follow applicable national law, institutional review and professional standards.
+
+2.8.19 How stem cells are identified in the laboratory
+No single marker establishes stem-cell identity. Investigators use combinations of surface markers, transcriptional profiles, functional assays and evidence of lineage output. For pluripotent cells, tests may include expression of OCT4, SOX2 and NANOG-associated programs, demonstration of differentiation into derivatives of all three germ layers, and assessment of genomic stability. For adult stem cells, assays are tissue-specific and may include colony formation, lineage output, long-term maintenance or transplantation-based function where ethically and scientifically appropriate.
+
+A normal-looking karyotype does not prove that a culture is free of every pathogenic variant, and a normal sequence result does not prove functional potency. Quality assessment combines complementary methods and is repeated during culture and manufacturing.
+
+TABLE 2.8-D — COMPARING MAJOR STEM-CELL SOURCES
+| Cell source | Potency, main advantage and key limitation |
+| --- | --- |
+| Embryonic stem cells | Pluripotent and capable of extensive expansion; raise embryo-related ethical and governance questions and require strict control of differentiation. |
+| Adult or tissue stem cells | Usually tissue-restricted and physiologically relevant; often rare, difficult to expand and limited in developmental range. |
+| Induced pluripotent stem cells | Pluripotent and can be made from somatic cells for patient-specific disease models; reprogramming and culture can introduce genomic or epigenetic variation. |
+| Hematopoietic stem cells | Multipotent blood-forming cells with established transplant applications for selected disorders; transplantation has substantial immunological and conditioning-related risks. |
+
+2.8.20 Stem-cell concepts that must not be confused
+• Self-renewal is the maintenance of stem-cell identity; proliferation merely means an increase in cell number.
+• Potency is developmental range; it is not a measure of clinical usefulness or growth speed.
+• Pluripotent cells can form derivatives of the three embryonic germ layers; totipotent cells have broader embryonic and extraembryonic developmental potential.
+• A progenitor is generally more restricted than a stem cell, but the boundary is defined by function and experimental context.
+• An iPSC is reprogrammed from a somatic cell; it is not an embryonic stem cell and is not genetically identical to a reference ESC line.
+• A stem-cell niche is an active microenvironment, not just a location.
+• A stem-cell-based intervention is not automatically safe, approved or effective because the cells are human-derived.
 
 2.9 THE HUMAN MICROBIOME
 2.9.1 Microbial communities and terminology
