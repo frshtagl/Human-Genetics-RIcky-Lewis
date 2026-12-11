@@ -129,7 +129,9 @@ Major stem-cell sources include embryonic stem cells derived from early embryos,
 The human body supports communities of microorganisms, including bacteria, archaea, fungi and viruses. The term microbiota usually refers to the organisms themselves; microbiome is often used for the microbial community together with its genes and functional context. Different body sites support different communities because their conditions differ.
 
 2.9.2 Functions of the human microbiota
-Microbes can help digest nutrients, produce useful metabolites, interact with the immune system and resist colonization by pathogens. 2.9.3 Factors shaping the microbiome and interpreting evidence
+Microbes can help digest nutrients, produce useful metabolites, interact with the immune system and resist colonization by pathogens.
+
+2.9.3 Factors shaping the microbiome and interpreting evidence
 Microbiome composition is influenced by birth, age, diet, geography, environment, illness, medication and antibiotic exposure. Antibiotics can disrupt microbial communities as well as target pathogens. Probiotics are live microorganisms that may provide a health benefit in specific contexts; effects depend on the strain and the evidence for the intended use. Microbiome research often identifies associations, but association alone does not prove that a microbial change caused a disease.
 
 HIGH-YIELD FACTS TO MEMORIZE

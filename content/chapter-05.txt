@@ -388,7 +388,7 @@ A mother may have a low mutant proportion in the tissues most important for her 
 
 HIGH-YIELD DISTINCTIONS
 Heteroplasmy = mixture of mtDNA variants within a cell or tissue.
-Homoplasmy = all or nearly all mtDNA molecules carry the same sequence at the site being considered.
+Homoplasmy = all mtDNA molecules carry the same sequence at the site being considered.
 Bottleneck = a restricted sample of mtDNA contributes to the next generation.
 Replicative segregation = mutant and normal mtDNA proportions can shift as cells divide.
 Threshold effect = clinical dysfunction appears when mutant load exceeds a tissue-specific functional threshold.
@@ -631,7 +631,7 @@ TABLE 4. MITOCHONDRIAL TERMS
 mtDNA — DNA genome located in mitochondria.
 Maternal inheritance — usual transmission of mtDNA through the oocyte.
 Heteroplasmy — mixture of different mtDNA variants within a cell or tissue.
-Homoplasmy — all or nearly all mtDNA molecules carry the same sequence at the site being considered.
+Homoplasmy — all mtDNA molecules carry the same sequence at the site being considered.
 Bottleneck — restricted sampling of mtDNA during oocyte development and transmission.
 Replicative segregation — changing distribution of mtDNA variants during cell division.
 Threshold effect — dysfunction becomes apparent when mutant mtDNA exceeds a functional threshold in a tissue.
@@ -921,7 +921,7 @@ Genetic linkage — tendency of loci on the same chromosome to be inherited toge
 Genetic marker — a polymorphic DNA sequence used to track a chromosomal region.
 Haplotype — a combination of alleles or variants on one chromosome.
 Heteroplasmy — coexistence of different mtDNA sequences within a cell or tissue.
-Homoplasmy — all or nearly all mtDNA molecules carry the same sequence at the site being considered in a cell or tissue.
+Homoplasmy — all mtDNA molecules carry the same sequence at the site being considered in a cell or tissue.
 Incomplete dominance — a heterozygote has an intermediate phenotype.
 Incomplete penetrance — not all individuals with a genotype express the associated phenotype.
 Locus heterogeneity — pathogenic variants in different genes cause a similar phenotype.
@@ -961,6 +961,7 @@ SELECTED RESEARCH REFERENCES
 [R13] Guidance for estimating penetrance of monogenic disease-causing variants in population cohorts. Nature Genetics. 2024. https://www.nature.com/articles/s41588-024-01842-3
 [R14] NCBI Bookshelf. The Hh Blood Group and Bombay Phenotype. https://www.ncbi.nlm.nih.gov/books/NBK2268/
 [R15] National Lipid Association. Update on familial hypercholesterolemia: expert clinical consensus. Journal of Clinical Lipidology. 2026. https://www.lipidjournal.com/article/S1933-2874(26)00010-3/fulltext
+[R16] GeneReviews. Glossary: Homoplasmy and heteroplasmy. https://www.ncbi.nlm.nih.gov/books/NBK5191/
 
 EDITORIAL NOTE
 This resource is for education and examination preparation. It is not a substitute for a genetics professional's assessment, laboratory interpretation or medical care.

@@ -27,6 +27,7 @@ The built-in study notes were written as original explanations based on the supp
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — haploid, diploid, chromosome and genetic variation.
 
 ## Chapter 4–5 — Inheritance and clinical interpretation
+- GeneReviews, [Glossary: Homoplasmy and Heteroplasmy](https://www.ncbi.nlm.nih.gov/books/NBK5191/) — definitions of mitochondrial DNA homoplasmy and heteroplasmy.
 
 - ClinGen, [Variant Classification Guidance](https://www.clinicalgenome.org/tools/clingen-variant-classification-guidance) — expert recommendations for applying ACMG/AMP variant interpretation criteria; page updated July 2025.
 - Richards et al., [ACMG/AMP Standards and Guidelines for the Interpretation of Sequence Variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/) — five-tier classification framework and the principle that a VUS should not be used as a clinical decision-making result.
