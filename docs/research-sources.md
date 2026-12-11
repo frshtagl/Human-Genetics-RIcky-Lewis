@@ -100,3 +100,35 @@ The built-in study notes were written as original explanations based on the supp
 - Distinguish mitochondrial DNA disorders from disorders caused by nuclear genes encoding mitochondrial proteins.
 - A VUS is not a positive molecular diagnosis; variant classification and patient-level diagnosis are distinct.
 - A negative test only addresses variant classes within that assay's validated technical and interpretive scope.
+
+
+## Expanded Chapter 1 — genome architecture, sequencing and global genomics
+
+- NHGRI, [DNA Sequencing Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet) — sequencing principles, technology development and the scale of the human genome.
+- NHGRI, [Human Genome Project Fact Sheet](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project) — HGP milestones, the limitations of early assemblies and the 2022 T2T completion milestone.
+- NHGRI, [Human Genome Reference Sequence](https://www.genome.gov/genetics-glossary/Human-Genome-Reference-Sequence) — reference sequence as a comparison framework rather than the genome of one person.
+- NHGRI, [ENCODE Project](https://www.genome.gov/Funded-Programs-Projects/ENCODE-Project-ENCyclopedia-Of-DNA-Elements) — candidate cis-regulatory elements and functional genome annotations.
+- GENCODE, [Human Release 50 Statistics](https://www.gencodegenes.org/human/stats.html) — current gene and transcript annotation counts; counts depend on release and annotation rules.
+- Nurk S, et al. [The complete sequence of a human genome](https://doi.org/10.1126/science.abj6987). *Science*. 2022;376(6588):44–53 — T2T-CHM13 and previously unresolved complex genomic regions.
+- Liao WW, et al. [A draft human pangenome reference](https://doi.org/10.1038/s41586-023-05896-x). *Nature*. 2023;617:312–324 — 47 phased diploid assemblies, structural diversity and the pangenome approach.
+- NIST, [A Draft Human Pangenome Reference](https://www.nist.gov/publications/draft-human-pangenome-reference) — technical summary of the draft human pangenome and its impact on variant discovery.
+- NCBI Bookshelf, [The Human Genome](https://www.ncbi.nlm.nih.gov/books/NBK21134/) — genome organization, genes, transcripts, repeats, pseudogenes and mitochondrial DNA.
+- NCBI Bookshelf, [Chromosomal DNA and Its Packaging in the Chromatin Fiber](https://www.ncbi.nlm.nih.gov/books/NBK26834/) — nucleosomes, histones, chromatin organization and regulatory DNA.
+- NHGRI, [Privacy in Genomics](https://www.genome.gov/about-genomics/policy-issues/Privacy) — privacy risks, identifiable populations and genomic data governance.
+- NHGRI, [Informed Consent](https://www.genome.gov/about-genomics/policy-issues/Informed-Consent) — consent considerations for long-term storage, data sharing, unexpected findings and familial implications.
+- NIH Human Microbiome Project, [HMP resources](https://www.hmpdacc.org/hmp/hmp/) and [About the Human Microbiome](https://www.hmpdacc.org/ihmp/overview/) — marker-gene and shotgun metagenomic approaches to microbial communities.
+
+## Chapter 1 editorial checks
+
+- State genome size as an approximate haploid nuclear genome length; do not confuse it with the diploid DNA content of a typical somatic cell.
+- Distinguish the exome from the whole genome and specify that clinical exome capture and coverage vary by assay.
+- Do not equate exons with coding sequence; exons can contain untranslated regions.
+- Explain that noncoding DNA includes known functional regions, but do not claim that every noncoding base has a proven function.
+- State that GENCODE gene counts are annotation-release dependent.
+- Explain that a reference genome is a coordinate framework, not an ideal or universal human sequence.
+- Describe T2T-CHM13 and the human pangenome as important but distinct resources; neither removes all reference or representation limitations.
+- Distinguish sequence variant, pathogenic variant, VUS and clinical diagnosis.
+- Describe heritability as a population-level statistic, not an individual-level percentage.
+- Distinguish genetic ancestry from ethnicity, nationality and race.
+- Explain that metagenomic associations do not by themselves prove causation.
+- Preserve informed consent, privacy, family implications, group-level risks and equitable representation as core genomics ethics topics.

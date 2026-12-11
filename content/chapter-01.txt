@@ -1,112 +1,1155 @@
 HUMAN GENETICS READER
 CHAPTER 1 — THE INFORMATION IN A HUMAN GENOME
-HIGH-YIELD STUDY NOTES | ORIGINAL EXPLANATIONS
+Expanded high-yield reference | Original explanations | Source-aligned and research-enriched
 
-CHAPTER SNAPSHOT
-Human genetics studies how DNA variation is inherited and how it contributes to human traits, health, disease, ancestry and identity. The central idea is that DNA stores biological information, but a person's phenotype is shaped by gene activity, development and the environment together. A genome is not a fixed prediction of a person's future: it is a source of biological information that must be interpreted in context.
+CHAPTER PURPOSE
+This chapter establishes the language and conceptual framework used throughout human genetics. It begins with DNA, genes and genomes; follows genetic information through cells, tissues, families and populations; and then examines how genomic information is used in medicine, research, forensics, agriculture and public health. It also introduces the ethical responsibilities that accompany the ability to read, compare and alter genomes.
 
-1. GENES, DNA AND GENOMES
-DNA (deoxyribonucleic acid) is a double-stranded molecule built from nucleotides. Each nucleotide contains deoxyribose sugar, phosphate and one nitrogenous base. The four DNA bases are adenine (A), thymine (T), cytosine (C) and guanine (G). Complementary base pairing is specific: A pairs with T, while C pairs with G. The order of bases stores information.
+The original textbook's four-part structure is retained:
+1.1 Introducing Genes and Genomes
+1.2 Levels of Genetics and Genomics
+1.3 Applications of Genetics and Genomics
+1.4 A Global Perspective on Genomes
 
-A gene is a region of DNA that contributes to a functional product. Many genes provide instructions for proteins, while others produce functional RNA molecules. A gene is not the same thing as a trait: a trait may depend on several genes, regulation, development and environmental influences. Many genes contain coding regions (exons) and intervening regions (introns), together with regulatory sequences that influence when and where the gene is used.
+The explanations below expand these themes with modern genome annotation, reference assemblies, pangenomes, sequencing technologies, variant interpretation and genomic data ethics. More detailed treatment of meiosis, Mendelian inheritance, chromosome abnormalities, molecular pathways, clinical testing and bioinformatics is provided in later chapters.
 
-A chromosome is one long DNA molecule packaged with proteins, especially histones. Packaging allows DNA to fit inside the nucleus and helps regulate access to genetic information. Most human somatic cells contain 46 nuclear chromosomes arranged in 23 pairs: 22 pairs of autosomes and one pair of sex chromosomes. Mature sperm and egg cells are haploid and contain 23 nuclear chromosomes. Mitochondria also contain a small, separate genome.
+LEARNING OUTCOMES
+After studying this chapter, you should be able to:
+1. Distinguish genetics, heredity, genomics, genetic genealogy and bioethics.
+2. Define DNA, nucleotide, gene, allele, locus, chromosome, genome, exome, transcript, genotype and phenotype.
+3. Explain the chemical structure of DNA and the information stored in its base sequence.
+4. Distinguish the nuclear genome from the mitochondrial genome.
+5. Explain what a reference genome is, why it is not one universal person's genome, and why pangenome references are being developed.
+6. Describe the basic organization of a gene, including promoter, exons, introns, untranslated regions and regulatory elements.
+7. Trace DNA replication, transcription, RNA processing, translation and protein maturation.
+8. Explain why the same genome can support hundreds of different cell types.
+9. Distinguish sequence variants from pathogenic variants and identify major classes of genetic variation.
+10. Explain how genotype, gene regulation, development and environment combine to shape phenotype.
+11. Distinguish Mendelian traits from complex traits and explain the limits of genetic prediction.
+12. Describe the genetic levels from molecule to cell, individual, family, population and evolution.
+13. Explain how genomics supports diagnosis, pharmacogenetics, forensic identification, ancestry research, biotechnology and environmental studies.
+14. Distinguish metagenomics from sequencing the genome of a single organism.
+15. Identify major ethical issues involving consent, privacy, family implications, equity and genomic data sharing.
 
-The genome is the complete set of DNA instructions in a cell or organism. The human nuclear genome contains roughly 3 billion base pairs in one haploid set. The exome is the collection of exons; it represents only a small fraction of the genome, roughly 1–2 percent. Whole-genome analysis examines coding and noncoding regions, whereas exome sequencing focuses on protein-coding exons. Neither approach automatically explains every trait or disease.
+CHAPTER MAP — THE CENTRAL IDEA
+DNA sequence is inherited biological information, but DNA is not a complete script that dictates every detail of a person's life. A phenotype emerges through interactions among:
+• The DNA sequence and chromosome structure inherited by the individual.
+• Which genes are expressed, in which cells, at what time and at what level.
+• RNA processing, protein abundance, protein activity and cellular pathways.
+• Developmental history, age, nutrition, exposures, lifestyle and other environmental conditions.
+• Interactions among genes, epigenetic regulation, stochastic events and biological context.
 
-2. FROM DNA TO A FUNCTIONAL PRODUCT
-DNA replication copies the genetic information before a cell divides. Each original DNA strand serves as a template for a new complementary strand. Accurate replication helps preserve genetic continuity, although errors can occasionally occur.
+A genome can indicate susceptibility, explain a diagnosis, identify biological relationships or guide selected treatment decisions. It cannot reliably predict every disease, behaviour, talent, personality feature or future event.
 
-Gene expression converts stored information into a functional product:
-• Transcription: RNA polymerase uses a DNA template to produce RNA. In protein-coding genes, the initial RNA is processed; introns are removed and exons are joined to form mature messenger RNA (mRNA).
-• Translation: ribosomes read mRNA in three-base units called codons. Transfer RNA (tRNA) brings amino acids, which are joined into a polypeptide.
-• Protein processing and targeting: the polypeptide folds and may be modified or transported to the location where it performs its function.
+PART I — 1.1 INTRODUCING GENES AND GENOMES
 
-The useful memory sequence is DNA → RNA → protein. This is a simplified model: not every gene makes a protein, and some RNA molecules perform functions directly. Gene regulation determines which genes are active, in which cells, at what time and at what level.
+1. WHAT IS GENETICS?
+Genetics is the study of heredity and biological variation: how genetic information is transmitted, how it differs among individuals and how those differences contribute to traits and disease. Classical genetics often began with a trait or family and asked how it was inherited. Molecular genetics asks how DNA sequence and gene function produce a biological effect. Human genetics applies these principles to human health, development, ancestry and variation.
 
-3. VARIATION, GENOTYPE AND PHENOTYPE
-An allele is an alternative version of a DNA sequence at a particular gene or genomic location. People usually inherit one allele from each parent at an autosomal locus. The combination of alleles is part of the genotype. The phenotype is the observable or measurable characteristic produced through the interaction of genotype, gene regulation, development and environment.
+Genomics studies the genome on a broad scale. It examines many genes and other genomic regions together, including their organization, interactions, expression and variation. The distinction is useful but not absolute:
+• Genetics may focus on one gene, one variant, one family or a defined inheritance question.
+• Genomics often examines the whole genome, many loci, large datasets or interactions across biological systems.
+• Functional genomics investigates what genomic regions do and how their activity changes across tissues, developmental stages or conditions.
+• Comparative genomics compares genomes among individuals, populations or species.
+• Population genomics studies genome-wide variation within and between populations.
 
-A DNA variant is a sequence difference. A variant may be benign, harmful, or of uncertain significance; the word variant does not itself mean disease. Mutation describes a change in DNA sequence and can also refer to the process that creates such a change. A mutation can alter a protein, change gene expression, have no detectable effect, or sometimes provide an advantage in a particular environment.
+Heredity is the transmission of biological information from parents to offspring. It is not the same as every similarity between relatives. Family members share both genetic material and environments. A shared habit, preference, personality feature or disease may reflect inherited biology, shared exposures, social learning, chance or a combination. An association between a genetic marker and a trait does not by itself prove that the marker causes the trait.
 
-Dominant and recessive describe relationships between alleles for a particular trait, not whether an allele is common, strong or better. A dominant disease-associated allele may affect a person when one copy is present. A recessive condition usually requires disease-causing variants in both copies of a gene. Real inheritance can be more complicated because of incomplete dominance, codominance, variable expressivity, reduced penetrance, new mutations and interactions among genes.
+Genetic genealogy uses DNA comparisons to investigate biological relationships and ancestry. Traditional genealogy uses records, family histories and documents. The strongest family-history conclusions combine genetic evidence with reliable documentary information and careful interpretation.
 
-Mendelian traits are strongly influenced by variation in one gene and may follow recognizable family patterns. Complex or multifactorial traits reflect contributions from multiple genes and environmental factors. Height, blood pressure and many common diseases are examples of traits that cannot be predicted accurately from one gene alone.
+2. BIOETHICS AND GENETIC INFORMATION
+Bioethics examines the moral, social and policy questions that arise when biological and medical knowledge is applied to people and communities. Genetics raises distinctive issues because a result can be relevant not only to the person tested but also to biological relatives and future children. The same information can be beneficial in diagnosis or prevention and sensitive in matters of privacy, identity, discrimination and family relationships.
 
-4. LEVELS OF GENETIC ORGANIZATION
-Think from small to large:
-• Nucleotide: one DNA building block.
-• Gene: a functional DNA region.
-• Chromosome: a packaged DNA molecule containing many genes and other sequences.
-• Genome: the complete genetic information.
-• Genotype: the allele combination carried by an individual at relevant loci.
-• Phenotype: the resulting observable or measurable characteristics.
-A gene pool is different: it means all alleles present in a population, not the DNA of one individual. A pedigree is a family diagram used to track the inheritance of a trait. A karyotype is an arranged image of chromosomes used to examine chromosome number and large structural changes.
+Core principles include:
+• Autonomy: people should be supported in making informed, voluntary choices.
+• Informed consent: a person should understand the purpose, scope, possible outcomes, storage and sharing of data, and relevant risks before agreeing.
+• Privacy and confidentiality: genetic and health information should be protected against inappropriate access or disclosure.
+• Beneficence and non-maleficence: seek meaningful benefit while minimizing avoidable harm.
+• Justice: distribute the benefits and burdens of research and healthcare fairly.
+• Respect for communities: research should account for local values, group-level risks, data sovereignty and appropriate community engagement.
+• The right not to know: some people may reasonably choose not to receive certain predictive or incidental information.
 
-5. APPLICATIONS OF HUMAN GENETICS
-Clinical genetics can help diagnose inherited conditions, estimate risk, guide screening and inform treatment. A genetic test may examine a single gene, a panel of genes, chromosomes, proteins or a much larger portion of the genome. A negative result does not always exclude a genetic condition: the relevant variant may be outside the regions tested, technically difficult to detect, or not yet understood.
+A DNA test is not ethically neutral merely because it is technically accurate. Before testing, consider what question the test is intended to answer, who will see the result, whether it can reveal unexpected family relationships, and what support will be available if the result is difficult to interpret.
 
-Pharmacogenetics studies how genetic differences influence responses to medicines. A variant can affect drug metabolism, transport, target binding or the risk of adverse effects. Precision medicine combines genetic information with clinical history, environment, lifestyle and other data; it does not mean that treatment is determined by DNA alone.
+3. DNA: THE CHEMICAL BASIS OF GENETIC INFORMATION
+DNA stands for deoxyribonucleic acid. It is a polymer: a long chain built from repeating nucleotide units. Each DNA nucleotide contains three components:
+1. A deoxyribose sugar.
+2. A phosphate group.
+3. One nitrogenous base: adenine (A), thymine (T), cytosine (C) or guanine (G).
 
-DNA profiling compares selected DNA markers to assess identity or biological relationships. It is used in forensic investigations, missing-person identification and family relationship testing. A match is statistical evidence, not a complete story: sample quality, contamination, close relatives, population frequencies, laboratory methods and chain of custody all matter.
+The sugar and phosphate form the structural backbone. Adjacent nucleotides are joined by phosphodiester bonds, connecting the 3-prime hydroxyl group of one sugar to the 5-prime phosphate of the next. This gives each DNA strand directionality, described as 5-prime to 3-prime. The base sequence is read and written using this orientation.
 
-Genetic engineering and genome editing change DNA for a defined purpose. Recombinant DNA methods can place a useful gene into a cell or organism. Genome editing tools can make targeted changes, but accuracy, unintended effects, delivery, consent and long-term consequences must be considered. A genetically modified organism has had its genetic material altered using biotechnology; this term does not by itself establish whether the change is safe or unsafe.
+The four bases fall into two chemical families:
+• Purines: adenine and guanine. Each has a two-ring structure.
+• Pyrimidines: cytosine and thymine. Each has a one-ring structure.
 
-6. GENOMICS, POPULATIONS AND ETHICS
-Genomics studies the full genome and how its parts interact. Comparing genomes can reveal shared ancestry, population history and biological relationships. Population genetics examines how allele frequencies vary and change across generations. Metagenomics sequences genetic material from a mixed sample, such as soil, water or a microbial community, rather than studying only one isolated organism.
+In the usual Watson–Crick pairing:
+• A pairs with T through two hydrogen bonds.
+• G pairs with C through three hydrogen bonds.
 
-Human genetic diversity is continuous and complex. A person's ancestry cannot be reduced to a single label, and population averages should not be used to make unsupported assumptions about an individual. Reference databases have historically represented some populations better than others; underrepresentation can reduce the accuracy and fairness of genetic interpretation.
+The two DNA strands are complementary and antiparallel: one runs 5-prime to 3-prime, while the partner runs 3-prime to 5-prime. The double helix is stabilized by hydrogen bonding between paired bases and by base-stacking interactions. Complementarity allows each strand to serve as a template during replication and provides a way to copy and repair genetic information.
 
-Genetic information can reveal facts about relatives as well as the person tested. Important bioethical principles include informed consent, privacy, confidentiality, autonomy, justice, equitable access and the right not to know. Consumer DNA tests may provide useful ancestry or health clues, but their limitations, data-sharing policies, possible unexpected family findings and commercial uses should be understood before testing.
+A useful example:
+5-prime — A T G C C A — 3-prime
+3-prime — T A C G G T — 5-prime
 
-HIGH-YIELD FACTS TO MEMORIZE
-• DNA bases: A pairs with T; C pairs with G.
-• RNA uses uracil (U) instead of thymine (T).
-• A nucleotide contains sugar, phosphate and a nitrogenous base.
-• Most human somatic cells have 46 chromosomes; mature gametes have 23.
-• The 22 autosome pairs are separate from the sex-chromosome pair.
-• A gene is a DNA region; an allele is a version of that region.
-• Genome means all genetic information; exome means all exons.
-• Transcription makes RNA; translation makes a polypeptide.
-• Genotype is genetic constitution; phenotype is the expressed characteristic.
-• A variant is not automatically pathogenic.
-• Complex traits reflect multiple genetic and environmental influences.
-• Pharmacogenetics concerns gene-related differences in drug response.
-• Metagenomics studies genetic material from mixed environmental or microbial samples.
-• Genetic privacy can affect biological relatives, not only the person tested.
+The second strand is complementary to the first. It is not identical to it. If the sequence of one strand is known, the complementary sequence can be predicted by applying the base-pairing rules and maintaining the antiparallel orientation.
 
-COMMON EXAM CONFUSIONS
-Gene versus allele: a gene is a functional DNA region; alleles are alternative versions.
-Genome versus exome: the genome includes coding and noncoding DNA; the exome is the collection of exons.
-Genotype versus phenotype: genotype refers to genetic constitution; phenotype refers to observable or measurable outcomes.
-Mutation versus disease: a DNA change does not always cause disease.
-Genetics versus genomics: genetics often focuses on inheritance and particular genes; genomics studies the genome and interactions among its parts.
-Dominant versus common: dominance describes expression in a particular inheritance context, not how frequent an allele is in a population.
+DNA is chemically stable enough to preserve information over long periods, but it is not unchangeable. Chemical damage, replication errors, radiation, reactive molecules and other processes can alter DNA. Cells have repair systems that detect and correct many forms of damage. DNA repair and mutation mechanisms are explored in Chapter 7.
 
-SELF-TEST — ANSWER BEFORE READING THE EXPLANATION
-1. What is the difference between a gene and an allele?
-Answer: A gene is a functional DNA region; an allele is one version of the DNA sequence at that locus.
-Why it matters: Inheritance patterns concern which alleles are passed on, not the transfer of an entire trait as a single object.
+4. DNA VERSUS RNA
+DNA and RNA are both nucleic acids made of nucleotide chains, but they differ in important ways.
 
-2. Why do mature gametes contain 23 chromosomes?
-Answer: They are haploid products of meiosis. Fertilization combines two haploid sets and restores the diploid number.
-Why it matters: Without reduction during meiosis, chromosome number would double in each generation.
+DNA:
+• Contains deoxyribose sugar.
+• Uses A, T, C and G.
+• Usually occurs as a double-stranded helix in human cells.
+• Is the long-term storage form of nuclear and mitochondrial genetic information.
 
-3. Distinguish transcription from translation.
-Answer: Transcription produces RNA from a DNA template; translation uses mRNA codons to assemble an amino-acid chain.
-Why it matters: These are different stages of gene expression and occur in different cellular locations in eukaryotic cells.
+RNA:
+• Contains ribose sugar, which has an additional oxygen compared with deoxyribose.
+• Uses A, U, C and G; uracil (U) replaces thymine (T).
+• Is often single-stranded, although it can fold into complex structures and form paired regions.
+• Performs information-transfer, regulatory, structural and catalytic roles.
 
-4. Does finding a DNA variant prove that it caused a disease?
-Answer: No. The variant may be benign, uncertain, or associated with risk rather than directly causal. Interpretation requires evidence and clinical context.
-Why it matters: Genetic association, biological mechanism and clinical diagnosis are not interchangeable.
+Major RNA types include:
+• Messenger RNA (mRNA): carries a protein-coding message from a gene to ribosomes.
+• Transfer RNA (tRNA): delivers amino acids during translation and matches anticodons to mRNA codons.
+• Ribosomal RNA (rRNA): forms the structural and catalytic core of ribosomes.
+• Small nuclear RNA (snRNA): participates in pre-mRNA splicing.
+• MicroRNA (miRNA): helps regulate gene expression, often by reducing translation or promoting target RNA degradation.
+• Long non-coding RNA (lncRNA): a broad group of longer RNAs with diverse regulatory and structural roles; the function of many individual lncRNAs remains under investigation.
 
-5. What is the difference between a genome and an exome?
-Answer: The genome includes all DNA; the exome is the collection of exons and represents only a small portion of the genome.
-Why it matters: Exome sequencing can miss relevant changes in noncoding regions.
+Not every RNA is a temporary copy of a protein-coding gene. Some RNA molecules are functional end products in their own right.
 
-6. Give two ethical issues raised by consumer DNA testing.
-Answer: Privacy and data sharing; unexpected family relationships; informed consent; possible discrimination; unequal access; and the right not to know are all valid examples.
-Why it matters: Genetic information may have consequences beyond the individual who submits a sample.
+5. GENES: FUNCTIONAL UNITS WITH MORE THAN ONE DESIGN
+A gene is a genomic region whose sequence contributes to a functional product. That product may be a protein or a functional RNA. A gene is therefore not simply a stretch of DNA that always becomes a protein. It is a functional unit embedded in a wider regulatory and chromosomal context.
 
-FURTHER READING
-NHGRI DNA Fact Sheet and Genetics Glossary; CDC Genetics Basics; MedlinePlus Genetics — DNA, inheritance and genetic testing. Full source list: docs/research-sources.md.
+A typical protein-coding gene may include:
+• Regulatory sequences that influence when, where and how strongly the gene is expressed.
+• A promoter near the transcription start site, where transcription machinery is assembled.
+• A 5-prime untranslated region (5-prime UTR), which is transcribed but not translated into the main protein sequence.
+• Exons, which remain in the mature RNA after splicing. Some exon sequence is protein-coding and some may be untranslated.
+• Introns, which are transcribed into the initial RNA but are usually removed during RNA splicing.
+• A coding sequence (CDS), which is translated into the amino-acid sequence.
+• A 3-prime UTR, which can influence RNA stability, localization and translation.
+• A termination and processing region that helps produce the mature RNA, including polyadenylation for many mRNAs.
+
+The structure varies. Some genes have one exon; others have many. Genes can be very large, spread across long genomic intervals, or produce multiple RNA transcripts. Regulatory elements may lie upstream, downstream, within introns or at a considerable distance from the gene they regulate. A simple drawing of one promoter followed by a short coding region is therefore only a teaching model.
+
+Exons and coding sequence are not synonyms. An exon is a sequence retained in mature RNA; the coding portion is the part translated into protein. An exon can contain untranslated sequence. Conversely, an intron can contain regulatory elements or sequences that influence RNA processing.
+
+6. ALTERNATIVE SPLICING AND TRANSCRIPT DIVERSITY
+In many protein-coding genes, transcription first produces a precursor messenger RNA (pre-mRNA) containing exons and introns. The spliceosome removes introns and joins selected exons. This process is called RNA splicing.
+
+Alternative splicing allows different combinations of exons to be included in mature transcripts. A single gene can therefore produce multiple transcript isoforms, which may:
+• Encode proteins with different amino-acid sequences or domains.
+• Differ in their stability, location or translation efficiency.
+• Be expressed in different tissues or developmental stages.
+• Be subject to nonsense-mediated decay if they contain certain premature termination signals.
+
+This is one reason why the number of protein-coding genes is not the same as the number of protein products. A gene can produce several transcripts, and a transcript may produce more than one biologically relevant isoform depending on context.
+
+Alternative splicing also has clinical importance. A variant near a splice site or within a regulatory sequence may cause an exon to be skipped, retained or joined incorrectly. The resulting RNA may encode an abnormal protein or be degraded. A DNA variant can therefore cause disease without directly changing a codon in the protein-coding sequence.
+
+7. THE GENOME: MORE THAN A LIST OF GENES
+A genome is the complete set of genetic information in a cell or organism. In humans, it has two major DNA compartments:
+1. The nuclear genome, organized into chromosomes in the nucleus.
+2. The mitochondrial genome, a small circular DNA molecule present in multiple copies within mitochondria.
+
+The haploid human nuclear genome contains approximately 3.1 billion base pairs. A typical diploid nucleated somatic cell has two nuclear chromosome sets, one inherited from each biological parent. Mature gametes are haploid and carry one set. The mitochondrial genome is separate from the 23 nuclear chromosome pairs and is present in multiple copies per cell; the number varies greatly among cell types and energy demands.
+
+The nuclear genome includes:
+• Protein-coding genes.
+• Genes that produce functional non-coding RNAs.
+• Introns and untranslated regions.
+• Promoters, enhancers, silencers, insulators and other regulatory sequences.
+• Repetitive DNA, including transposable-element-derived sequences and tandem repeats.
+• Structural regions such as centromeres and telomeres.
+• Sequences whose functions are known, proposed or not yet established.
+
+Only a small fraction of the human genome directly encodes amino-acid sequences in proteins. Protein-coding sequence is commonly estimated at around 1–2 percent, depending on the definition and annotation used. This does not mean that all remaining DNA is useless. Noncoding DNA includes regulatory elements, RNA genes, introns, structural regions and repetitive sequences with important biological histories and, in some cases, current functions. However, it would also be incorrect to claim that every noncoding base has a proven function. Functional interpretation requires evidence, and many regions remain incompletely understood.
+
+8. THE EXOME AND THE WHOLE GENOME
+The exome is the collection of exons, especially the protein-coding exons of genes. Clinical exome tests generally target coding exons and may include nearby splice-junction regions. Exact coverage depends on the assay.
+
+Exome sequencing (WES):
+• Concentrates sequencing effort on protein-coding regions.
+• Can be useful when a disorder is suspected to result from a coding variant in one of many genes.
+• Often produces a smaller data set than whole-genome sequencing.
+• May miss deep intronic variants, many regulatory variants, repeat expansions, some copy-number or structural changes, mitochondrial variants if not specifically validated, and poorly covered exons.
+
+Whole-genome sequencing (WGS):
+• Surveys nuclear DNA across coding and noncoding regions and may include mitochondrial DNA depending on the protocol and analysis.
+• Can detect a broader range of variant classes, but performance depends on sequencing technology, depth, library preparation, bioinformatics and interpretation.
+• Does not automatically identify the cause of every condition. Some regions remain difficult to sequence or interpret, and many variants have uncertain significance.
+
+A targeted gene panel examines a selected set of genes relevant to a clinical question. It can provide high coverage of chosen regions and may reduce unrelated findings, but it can miss a diagnosis if the causal gene is not included or if the variant class is outside the test's scope.
+
+No single test is universally best. Test selection depends on the phenotype, suspected mechanism, urgency, available technology, cost, family information and the type of variation being investigated. The detailed testing chapter compares these methods.
+
+9. HOW MANY GENES DOES A HUMAN HAVE?
+The answer depends on what is counted and which annotation release is used. Current reference annotations identify roughly 19,000–20,000 protein-coding genes, alongside many thousands of non-coding RNA genes and pseudogenes. GENCODE release 50, for example, lists 19,442 protein-coding genes in its main-chromosome statistics. Counts change as transcripts are discovered, gene boundaries are revised and annotation rules are updated.
+
+Do not confuse:
+• A gene: a genomic locus with a functional product.
+• A transcript: an RNA molecule produced from a gene.
+• An isoform: one of several transcript or protein forms associated with a gene.
+• A coding sequence: the part of a transcript translated into protein.
+• A protein: the molecule produced after translation and processing.
+• A variant: a difference in DNA sequence at a locus.
+
+The number of genes does not directly measure organismal complexity. Gene regulation, transcript diversity, protein interactions, cell types, development and genome organization are also important.
+
+10. REPETITIVE DNA, TRANSPOSABLE ELEMENTS AND PSEUDOGENES
+A substantial fraction of the human genome consists of repeated sequences. Repeats may occur next to one another (tandem repeats) or be dispersed throughout the genome (interspersed repeats).
+
+Tandem repeats include:
+• Short tandem repeats (STRs), in which a short DNA motif is repeated a variable number of times.
+• Microsatellites, a common term for short tandem repeats.
+• Variable number tandem repeats (VNTRs), which contain longer repeat units.
+• Satellite DNA, which is abundant in certain chromosome regions, including centromeric regions.
+
+Interspersed repeats include sequences derived from transposable elements:
+• LINEs: long interspersed nuclear elements.
+• SINEs: short interspersed nuclear elements, including Alu elements.
+• LTR retrotransposon-derived sequences.
+• DNA transposon-derived sequences.
+
+Some transposable elements can copy themselves through an RNA intermediate; others move through DNA intermediates. Most copies in the modern human genome are no longer capable of autonomous movement, but they remain as genomic fossils. A minority of active elements can still generate insertions and contribute to variation or disease.
+
+Repeats matter because they can:
+• Influence genome architecture and chromosome structure.
+• Provide regulatory sequences or affect nearby gene expression.
+• Promote recombination between similar but non-identical genomic regions.
+• Cause instability when repeat lengths change.
+• Complicate sequencing and genome assembly because many short reads cannot be uniquely placed.
+• Serve as useful markers in identity testing and population studies.
+
+A pseudogene is a sequence resembling a gene that has lost some or all of its original protein-coding function. Pseudogenes may arise through duplication followed by disabling mutations, or through reverse transcription and reinsertion of an RNA copy. Some pseudogenes are transcribed and may have regulatory effects, so the label does not prove that a sequence has no biological activity.
+
+11. THE HUMAN MITOCHONDRIAL GENOME
+Mitochondria are cellular organelles involved in energy metabolism and other processes. They contain their own small, usually circular DNA molecule, approximately 16,569 base pairs in the standard human mitochondrial reference sequence. The mitochondrial genome encodes 37 genes: 13 protein subunits involved in oxidative phosphorylation, 22 transfer RNAs and two ribosomal RNAs.
+
+Mitochondrial DNA differs from nuclear DNA in several ways:
+• It is present in multiple copies per cell.
+• It is compact and has a high gene density.
+• It is replicated and expressed using mitochondrial machinery.
+• It is usually transmitted through the maternal line, although the details of mitochondrial inheritance are more complex than a simple nuclear pedigree.
+• Cells can contain mixtures of mitochondrial DNA molecules with different sequences, a condition called heteroplasmy.
+
+The proportion of altered mitochondrial DNA can vary between tissues and over time. This helps explain why mitochondrial disorders may affect some organs more severely than others. Nuclear genes also encode many proteins required for mitochondrial function. Therefore, a disease involving mitochondria is not automatically inherited through mitochondrial DNA; many mitochondrial disorders follow Mendelian nuclear inheritance. Detailed mechanisms are covered in Chapter 5 and the mitochondrial disease module.
+
+12. CHROMOSOMES: PACKAGING THE NUCLEAR GENOME
+A chromosome is a long DNA molecule associated with proteins. Histones are major packaging proteins. DNA wraps around histone protein complexes to form nucleosomes, the basic repeating units of chromatin. Chromatin is further organized into loops and larger structures that help fit DNA into the nucleus and influence which regions are accessible to molecular machinery.
+
+Chromatin is not merely packaging. It helps regulate gene activity:
+• Euchromatin is generally more accessible and often associated with active or potentially active genes.
+• Heterochromatin is generally more compact and often associated with reduced transcription, although the relationship is not absolute.
+• Histone modifications and DNA methylation can influence chromatin state and gene expression.
+• Chromatin structure changes during development, cell differentiation and cell division.
+
+A typical human nucleated diploid somatic cell has 46 nuclear chromosomes arranged as 23 pairs:
+• 22 pairs of autosomes, numbered 1–22.
+• One pair of sex chromosomes, commonly XX or XY.
+
+A typical gamete contains 23 nuclear chromosomes: one copy of each autosome and one sex chromosome. Fertilization combines two haploid sets and restores the diploid number.
+
+Important qualifications:
+• Mature red blood cells in humans lose their nuclei and do not contain nuclear chromosomes.
+• Some cell types are multinucleated or have unusual chromosome content.
+• Chromosome number can differ because of aneuploidy, polyploidy or mosaicism.
+• Sex chromosome complements and sex development show natural variation; XX and XY are common patterns, not a complete description of every individual.
+• Mitochondrial DNA is not included in the conventional nuclear chromosome count.
+
+A karyotype is an arranged display of chromosomes, usually organized by size, centromere position and banding pattern. It is useful for detecting changes in chromosome number and large structural rearrangements, but it does not reveal every small DNA variant.
+
+13. THE REFERENCE GENOME: A MAP, NOT A PERSON
+A reference genome is a standardized sequence used as a coordinate framework for describing and comparing DNA reads and variants. It is not the genome of one ideal or representative human. It is an assembled reference intended to provide a consistent coordinate system, and it has historically been built from sequence data from multiple donors or special reference cell lines.
+
+Why use a reference?
+• It gives researchers a shared coordinate system.
+• It helps align sequencing reads to genomic locations.
+• It supports variant description, annotation and comparison.
+• It allows databases and laboratories to communicate about the same genomic positions.
+
+Why is a reference not perfect?
+• Every individual carries variants absent from the reference.
+• Some regions are difficult to assemble because they contain long repeats, segmental duplications or highly similar sequences.
+• A linear reference can represent one sequence path at a time and may make some alternate alleles harder to represent.
+• Reference versions and coordinate systems can differ, so a genomic coordinate is incomplete unless the assembly build is specified.
+
+The Human Genome Project (HGP) was an international effort conducted from 1990 to 2003. It produced a landmark reference sequence and accelerated DNA sequencing, mapping, bioinformatics and open data-sharing practices. The 2003 reference was an essentially complete sequence for its time, but repetitive and structurally complex regions remained unresolved.
+
+In 2022, the Telomere-to-Telomere Consortium published the T2T-CHM13 assembly, which filled major gaps in previously incomplete regions and added more than 250 million bases relative to GRCh38. It resolved difficult regions including centromeric satellite arrays and segmental duplications. The assembly was derived from a nearly homozygous cell line and is a major technical achievement, not a universal representation of all human diversity.
+
+The Human Pangenome Reference Consortium has developed a broader approach. Its 2023 draft included 47 phased diploid genome assemblies, representing 94 haplotypes from genetically diverse individuals. A pangenome aims to represent multiple sequence paths and structural differences rather than forcing all human variation onto a single linear sequence. This can improve variant discovery in regions where a single reference is incomplete or less representative.
+
+Practical rule for genetics and bioinformatics: always record the reference assembly or genome build, chromosome, coordinate, reference allele, alternate allele and transcript when describing a variant. A coordinate without its reference system can be ambiguous.
+
+14. GENOME SEQUENCING AND THE HUMAN GENOME PROJECT
+DNA sequencing determines the order of nucleotides in a DNA molecule. The first human genome project required international coordination, mapping, sequencing, assembly and substantial computational analysis. Since then, automation, chemistry, imaging, microfluidics and computational methods have made sequencing much faster and less expensive.
+
+Major sequencing approaches include:
+• Sanger sequencing: a chain-termination method historically central to gene sequencing and still useful for selected targeted applications.
+• Short-read next-generation sequencing (NGS): sequences millions of relatively short DNA fragments in parallel. It is widely used for panels, exomes and genomes.
+• Long-read sequencing: generates much longer reads that can span repetitive regions, structural variants and complex haplotypes. Performance depends on platform and application.
+• Targeted sequencing: concentrates reads on chosen genes or regions.
+• Whole-exome sequencing: targets coding exons and nearby regions.
+• Whole-genome sequencing: surveys a broader portion of the genome.
+
+A sequencing result is not automatically a diagnosis. The workflow involves sample collection, DNA extraction, library preparation, sequencing, quality control, read alignment or assembly, variant calling, annotation, filtering, interpretation and clinical correlation. Each stage can introduce technical limitations or uncertainty.
+
+Sequencing cost also needs careful interpretation. The price of generating raw sequence is not the same as the total cost of a clinical test. Clinical costs may include sample handling, laboratory validation, analysis, interpretation, counselling, confirmatory testing and follow-up. Price varies by country, provider, platform, coverage and test type.
+
+PART II — 1.2 LEVELS OF GENETICS AND GENOMICS
+
+15. GENETICS FROM MOLECULE TO POPULATION
+Genetics can be studied at several connected levels:
+1. Molecular: DNA sequence, RNA, proteins and molecular interactions.
+2. Cellular: gene expression, cell division, signalling and cell function.
+3. Tissue: interactions among specialized cells and extracellular material.
+4. Organ and system: coordinated tissue functions and physiological outcomes.
+5. Individual: the phenotype and health of a person.
+6. Family: inheritance and shared genetic information across relatives.
+7. Population: allele frequencies, genetic structure and variation.
+8. Evolutionary: changes in genetic variation over generations and divergence among lineages.
+
+A molecular change may have effects at several levels. A variant in a gene may alter RNA splicing, which changes a protein, which affects a cell pathway, which changes tissue function and ultimately contributes to a clinical phenotype. This chain is a central way to reason through human genetics.
+
+16. DNA REPLICATION: PRESERVING INFORMATION
+Before most cell divisions, the DNA must be copied so that daughter cells receive genetic information. DNA replication is semiconservative: each new double helix contains one parental strand and one newly synthesized strand.
+
+At a simplified level:
+• Helicase separates the parental DNA strands.
+• Primase synthesizes short RNA primers.
+• DNA polymerases extend new DNA in the 5-prime to 3-prime direction.
+• One new strand is synthesized continuously toward the replication fork (leading strand).
+• The other is synthesized discontinuously as Okazaki fragments (lagging strand).
+• Primers are removed and replaced with DNA, and DNA ligase joins fragments.
+• Proofreading and repair systems correct many errors.
+
+Replication is highly accurate but not perfect. A small number of errors escape correction and may become permanent sequence variants after another round of replication. DNA damage can also arise from environmental exposures and normal cellular chemistry. Chapter 7 explains replication, proofreading and repair in detail.
+
+17. FROM DNA TO RNA: TRANSCRIPTION
+Transcription is the synthesis of an RNA molecule using one DNA strand as a template. For a protein-coding gene, RNA polymerase produces a precursor RNA that is processed into mature mRNA. The RNA sequence is complementary to the DNA template strand and resembles the coding DNA strand, except that RNA uses U instead of T.
+
+Transcription is controlled by regulatory proteins and DNA elements:
+• Promoters help position transcription machinery near the transcription start site.
+• Transcription factors bind particular DNA sequences and influence transcription.
+• Enhancers can increase transcription, often from a distance and in a cell-type-specific manner.
+• Silencers and other regulatory elements can reduce or restrict expression.
+• Chromatin accessibility affects whether regulatory proteins can reach DNA.
+
+A gene is not simply switched on or off in every cell. Expression can vary quantitatively, temporally and spatially. Some genes are expressed broadly; others are active only in specific tissues, developmental stages or environmental conditions.
+
+18. RNA PROCESSING AND SPLICING
+In eukaryotic cells, pre-mRNA commonly undergoes several processing steps:
+• A modified 5-prime cap is added, supporting RNA stability, export and translation.
+• Introns are removed and exons joined through splicing.
+• A 3-prime end is cleaved and a poly-A tail is added to many mRNAs.
+• Mature RNA is quality-checked and transported from the nucleus to the cytoplasm.
+
+The sequence of a gene therefore does not always map directly to the final RNA or protein. Alternative splicing, RNA editing, alternative transcription start sites and alternative polyadenylation can create distinct RNA products. RNA processing variants may cause disease by altering transcript structure, abundance or stability.
+
+19. FROM RNA TO PROTEIN: TRANSLATION
+Translation occurs on ribosomes. The ribosome reads mRNA in groups of three bases called codons. Each codon specifies an amino acid or a stop signal under the standard genetic code.
+
+Key facts:
+• The standard genetic code has 64 codons.
+• 61 codons specify amino acids.
+• Three codons — UAA, UAG and UGA — signal termination.
+• AUG commonly serves as the start codon and encodes methionine.
+• tRNA molecules carry amino acids and use anticodons to recognize mRNA codons.
+• The ribosome catalyzes peptide-bond formation, building a polypeptide from its amino terminus toward its carboxyl terminus.
+
+The genetic code is degenerate: more than one codon can specify the same amino acid. It is also nearly universal, but there are exceptions, including differences in mitochondrial genetic codes and some microorganisms.
+
+Translation does not finish the story. A polypeptide must fold into an appropriate three-dimensional structure and may undergo cleavage, chemical modification, assembly with other subunits or transport to a particular cell compartment. Protein quality-control systems remove many defective or misfolded products.
+
+20. THE CENTRAL DOGMA — USEFUL BUT NOT THE WHOLE STORY
+The introductory pathway is often written:
+DNA → RNA → protein.
+
+This is a useful model for the flow of sequence information in protein-coding genes. It is not a complete description of molecular biology:
+• Some genes produce functional RNA rather than protein.
+• RNA can be copied into DNA by reverse transcriptase in processes such as retroviral replication and retrotransposition.
+• RNA molecules can regulate other RNAs and proteins.
+• Protein activity can be regulated after translation without changing DNA sequence.
+• Epigenetic and chromatin states influence gene expression.
+• In ordinary biological information flow, the amino-acid sequence of a protein is not copied back into a DNA sequence.
+
+The important distinction is between information stored in DNA and the many processes that control how that information is used.
+
+21. FROM GENE TO PHENOTYPE: THE CFTR EXAMPLE
+The CFTR gene provides a useful example of the path from DNA to a human trait. It is located on chromosome 7 and encodes the cystic fibrosis transmembrane conductance regulator protein. CFTR functions as an ion channel and regulator at epithelial cell surfaces, including cells in the airways and other organs.
+
+When certain pathogenic CFTR variants reduce or disrupt protein function, ion and water movement across epithelial surfaces is altered. This can produce abnormally thick secretions and affect multiple organs. Clinical manifestations can include chronic respiratory infection and inflammation, pancreatic insufficiency, digestive problems, salty sweat and reproductive tract effects. The exact presentation varies with genotype, residual function, modifiers and care.
+
+The example demonstrates several levels:
+1. DNA sequence variation occurs in the CFTR gene.
+2. The variant may alter protein sequence, processing, trafficking or channel function.
+3. Epithelial ion and fluid transport changes.
+4. Mucus and other secretions become abnormal.
+5. Multiple organs may be affected, producing a multisystem phenotype.
+
+Not every CFTR variant causes classic cystic fibrosis. Some variants have variable clinical consequences or are associated with other CFTR-related disorders. A variant's interpretation requires the exact sequence change, evidence and clinical context.
+
+22. MUTATION, VARIANT AND GENETIC DIVERSITY
+A sequence variant is a difference in DNA sequence compared with a specified reference or other comparison sequence. Variant is a neutral term: it does not mean harmful. Mutation historically refers to a change in DNA sequence and is still used widely, but a mutation is not necessarily disease-causing.
+
+A variant can be:
+• Benign or likely benign.
+• Pathogenic or likely pathogenic for a defined condition.
+• Of uncertain significance when available evidence is insufficient for confident classification.
+• Relevant to disease risk without being fully deterministic.
+• Neutral in one context but consequential in another because of gene, tissue, environment or genetic background.
+
+The same variant may have different implications depending on the gene, inheritance mechanism, transcript, zygosity, age and phenotype. A variant classification is not automatically a diagnosis for an individual.
+
+23. MAJOR CLASSES OF GENETIC VARIATION
+Single-nucleotide variant (SNV): a change affecting one DNA base pair. A substitution may occur within a coding region, splice region, promoter, enhancer or another genomic location.
+
+Small insertion or deletion (indel): one or more bases are inserted or deleted. In a protein-coding region, an insertion or deletion not divisible by three can shift the reading frame, potentially changing many downstream codons and creating a premature stop. A multiple of three may preserve the reading frame but add or remove amino acids.
+
+Copy-number variant (CNV): a deletion or duplication that changes the number of copies of a DNA segment. A CNV may affect one gene, several genes or regulatory regions. Its consequence depends on size, location, dosage sensitivity and gene content.
+
+Structural variant: a larger genomic rearrangement such as deletion, duplication, inversion, insertion or translocation. Structural changes can disrupt genes, alter dosage, reposition regulatory elements or create fusion genes.
+
+Repeat expansion: an increase in the number of repeated DNA motifs beyond a disease-relevant range. Some repeat expansions show instability during transmission and can cause disorders through toxic RNA, abnormal protein or altered gene expression.
+
+Mitochondrial variant: a sequence change in mitochondrial DNA. Its effect can depend on the proportion of altered mitochondrial genomes (heteroplasmy), tissue distribution and threshold effects.
+
+Regulatory variant: a sequence change that alters promoter, enhancer, silencer, splice-regulatory or other control sequences. Such a variant may change when, where or how strongly a gene is expressed without changing the protein's amino-acid sequence.
+
+Epigenetic alteration: a change in chromatin state or gene regulation, such as altered DNA methylation, without changing the underlying DNA base sequence. Epigenetic changes are not the same as DNA sequence variants, although genetic variants can influence epigenetic regulation.
+
+24. VARIANT EFFECTS ON PROTEINS AND RNA
+The effect of a variant depends on its position and molecular mechanism.
+
+Synonymous variant: changes a codon without changing the encoded amino acid under the relevant genetic code. It may still affect splicing, RNA stability or translation, so synonymous does not always mean functionally irrelevant.
+
+Missense variant: changes one amino acid to another. The effect ranges from negligible to severe depending on the amino acid, protein domain, structure and function.
+
+Nonsense variant: converts an amino-acid codon into a premature stop codon. The transcript may be degraded by nonsense-mediated decay or may produce a shortened protein.
+
+Frameshift variant: an insertion or deletion changes the codon reading frame, usually altering downstream amino acids and often introducing a premature stop.
+
+Splice-altering variant: changes the normal processing of pre-mRNA, potentially causing exon skipping, intron retention or use of an abnormal splice site.
+
+Start-loss or stop-loss variant: alters the usual translation initiation or termination signal, potentially changing the protein's length or abundance.
+
+Regulatory variant: changes the expression level, timing or tissue distribution of a gene product.
+
+Do not predict pathogenicity from variant labels alone. A missense variant is not automatically harmful, and a synonymous variant is not automatically harmless. Interpretation requires gene-specific knowledge and evidence.
+
+25. GERMLINE, SOMATIC, DE NOVO AND MOSAIC VARIATION
+Germline variants are present in the reproductive cell lineage and may be transmitted to offspring. A variant inherited from a parent is present in the fertilized egg and can therefore be found in many or most cells of the individual, subject to mosaicism and technical detection.
+
+Somatic variants arise after fertilization in body cells. They may be limited to a tissue or cell lineage and are generally not transmitted to offspring unless the affected lineage contributes to the germ cells. Somatic variation is important in cancer, aging and normal tissue development.
+
+A de novo variant is newly detected in an individual and is not identified in the tested biological parents using the methods and tissues examined. This does not always mean that the variant arose in the child after fertilization; it may have arisen in a parental germ cell or be present as low-level parental mosaicism.
+
+Mosaicism occurs when an individual has two or more genetically distinct cell populations derived from one fertilized egg. The proportion and tissue distribution of variant-bearing cells can influence the phenotype and whether a variant is detectable in blood. A negative blood test does not rule out mosaicism in another tissue or germline.
+
+26. GENOTYPE AND PHENOTYPE
+Genotype refers to the genetic constitution at one or more loci. Phenotype refers to observable or measurable characteristics, including morphology, physiology, behaviour, biochemical values, cellular properties or disease features.
+
+A simple model is:
+Phenotype = f(genotype, gene regulation, development, environment, age, stochastic effects and interactions).
+
+This is not a literal equation for calculating every trait. It emphasizes that DNA is one important contributor among several.
+
+Two people with the same variant may differ because of:
+• Incomplete penetrance: not everyone with a genotype develops the associated phenotype.
+• Variable expressivity: affected people show different features or severity.
+• Modifier genes and polygenic background.
+• Differences in environment, nutrition, medication or exposure.
+• Developmental timing and age.
+• Epigenetic regulation and tissue-specific gene expression.
+• Mosaicism and the proportion of cells carrying the variant.
+
+A phenotype may also result from different variants in the same gene, variants in different genes or non-genetic causes. Similar appearances do not always imply the same molecular diagnosis.
+
+27. MENDELIAN AND COMPLEX TRAITS
+A Mendelian trait is strongly influenced by variation at one gene and can often be described using recognizable inheritance patterns. Examples include selected forms of cystic fibrosis, sickle cell disease, Huntington disease and achondroplasia. Their inheritance mechanisms differ and are explained in Chapter 4.
+
+A complex or multifactorial trait reflects contributions from multiple genetic variants and environmental influences. Examples include height, blood pressure, type 2 diabetes risk, many common cancers and cardiovascular disease susceptibility.
+
+Complex traits may involve:
+• Many common variants, each with a small average effect.
+• Less common variants with larger effects in some individuals.
+• Gene–gene interactions.
+• Gene–environment interactions.
+• Developmental and age-related effects.
+• Behavioural, social and structural determinants of health.
+
+A polygenic risk score combines information from many variants to estimate relative genetic susceptibility for a defined outcome. It is not a diagnosis or a deterministic forecast. Performance depends on the discovery data, ancestry composition, phenotype definition, age, environment and calibration in the population where it is used.
+
+Heritability is a population-level statistical measure describing the proportion of variation in a trait, in a specified population and environment, associated with genetic differences under a particular model. It does not mean that a fixed percentage of an individual's trait is caused by genes. Heritability can change when environments and populations change.
+
+28. CELL DIFFERENTIATION: HOW THE SAME GENOME MAKES DIFFERENT CELLS
+Most nucleated somatic cells in one individual contain nearly the same nuclear DNA sequence, but they do not all use the same genes. A neuron, muscle cell, liver cell and skin cell have different structures and functions because they express different sets of genes and maintain different regulatory states.
+
+Cell differentiation involves:
+• Selective activation and repression of genes.
+• Transcription-factor networks that establish cell identity.
+• Chromatin accessibility and epigenetic regulation.
+• RNA processing and transcript stability.
+• Protein production, localization and degradation.
+• Signals from neighbouring cells and the environment.
+
+A stem cell can self-renew and produce one or more differentiated cell types. Potency describes the range of cell types a stem cell can generate. Stem-cell biology is important in development, tissue maintenance, repair and regenerative medicine.
+
+The statement that all cells have the same genome is a useful starting model, not an absolute rule. Mature red blood cells lose their nuclei; immune cells undergo programmed DNA rearrangements at selected loci; cancer cells accumulate somatic variants; and some tissues contain mosaic cell populations. Mitochondrial DNA can also vary among cells.
+
+PART III — FROM INDIVIDUALS TO FAMILIES, POPULATIONS AND EVOLUTION
+
+29. RELATIONSHIPS AND PEDIGREES
+Family members share portions of their genetic material because of common ancestors. A child inherits one nuclear chromosome set from each biological parent. Full siblings receive different combinations of parental chromosomes and therefore are not genetically identical, apart from identical twins and rare exceptions.
+
+A pedigree is a diagram of family relationships and selected phenotypes. It can help identify possible inheritance patterns, affected relatives, age of onset and family structure. A pedigree is not a DNA test and does not prove a specific variant. Chapter 4 explains pedigree conventions and risk calculations in detail.
+
+A karyotype is different from a pedigree. It displays an individual's chromosomes, usually in matched pairs, to examine chromosome number and large structural features. Pedigrees show relationships and trait distribution; karyotypes show chromosome complements.
+
+30. POPULATION GENETICS AND THE GENE POOL
+A population is a group of individuals connected by reproduction and shared ancestry in a particular biological and geographic context. In population genetics, the gene pool refers to the collection of alleles in that population. An individual has a genotype; a population has allele frequencies.
+
+Allele frequency is the proportion of copies of a particular allele among all copies of that locus in the defined population. Frequencies can differ among populations because of shared history, migration, mutation, genetic drift, selection, founder effects and population bottlenecks.
+
+Population genetic analysis is useful in:
+• Understanding how genetic diversity is distributed.
+• Studying ancestry and demographic history.
+• Estimating allele frequencies relevant to variant interpretation.
+• Investigating natural selection and adaptation.
+• Planning carrier screening and public-health research.
+• Evaluating whether a genetic association is likely to be generalizable.
+
+A population frequency is not a diagnosis. A rare variant is not automatically pathogenic, and a common variant is not necessarily irrelevant to every trait. Frequency must be interpreted in the context of disease prevalence, inheritance, penetrance, ancestry, technical quality and the gene's biology.
+
+31. HUMAN GENETIC DIVERSITY AND ANCESTRY
+Human genetic variation is distributed across populations in complex, overlapping patterns shaped by migration, admixture, geography, drift and selection. Genetic ancestry estimates compare a person's DNA with reference samples and statistical models. The results depend on which populations are included, how they are sampled and how categories are defined.
+
+Keep these terms distinct:
+• Genetic ancestry: inference about biological lineage and shared ancestry based on DNA.
+• Ethnicity: a social and cultural identity that may include language, history, community and tradition.
+• Nationality: a legal or political relationship with a country.
+• Race: a social classification whose categories vary across societies and history.
+
+These concepts are not interchangeable. A consumer ancestry percentage is an estimate relative to a company's reference database, not a definitive measure of identity or a complete map of a person's ancestors. Many people have ancestry from multiple regions, and reference panels may not represent all communities equally.
+
+Genetic diversity is not a hierarchy of human worth or ability. Avoid using population averages to predict the characteristics of an individual. Research design should account for population structure and avoid turning statistical group differences into unsupported biological stereotypes.
+
+32. EVOLUTION AND GENOME COMPARISON
+Evolution is change in heritable variation in populations across generations. At the genetic level, evolution is often described as changes in allele frequencies over time.
+
+Major mechanisms include:
+• Mutation: creates new sequence variants.
+• Recombination: reshuffles existing alleles into new combinations.
+• Natural selection: variants associated with reproductive success can become more or less frequent in a given environment.
+• Genetic drift: random changes in allele frequency, especially influential in small populations.
+• Gene flow: movement of alleles between populations through migration and reproduction.
+• Founder effects and bottlenecks: changes in diversity when a population is established by a small group or reduced sharply in size.
+
+Comparative genomics examines similarities and differences among genomes. Orthologous genes descend from a gene in a common ancestor, often retaining related functions across species. Paralogous genes arise through gene duplication and may evolve new or specialized functions. Sequence similarity can support evolutionary inference, but analyses must consider gene duplication, gene loss, recombination, selection and genome rearrangement.
+
+Humans share substantial DNA sequence similarity with other primates, reflecting common ancestry. Differences in genome organization, regulatory elements, gene copy number, developmental timing and expression patterns can contribute to biological differences between species. A percentage of sequence identity is meaningful only when the compared regions and method are specified.
+
+PART IV — 1.3 APPLICATIONS OF GENETICS AND GENOMICS
+
+33. CLINICAL DIAGNOSIS AND PRECISION MEDICINE
+Genetic testing can help diagnose inherited disorders, clarify an uncertain clinical picture, identify carriers, estimate risk in relatives and guide selected treatment or surveillance decisions. It may examine one variant, one gene, a panel of genes, chromosome structure, exome or genome sequence.
+
+The choice of test depends on the clinical question:
+• A known familial variant may be assessed with a targeted test.
+• A recognizable single-gene disorder may justify gene-specific testing.
+• A group of conditions with overlapping symptoms may be investigated with a multigene panel.
+• A complex or unexplained phenotype may lead to exome or genome sequencing.
+• Suspected chromosome imbalance may require karyotyping or chromosomal microarray.
+• Repeat expansion, methylation or structural changes may require specialized methods.
+
+A negative result must be interpreted carefully. It means that the test did not identify a reportable finding within its technical and interpretive scope. It does not prove that a condition is non-genetic. The causal change may lie outside covered regions, involve a variant class the assay does not detect well, be mosaic at a low level, or remain unknown.
+
+Precision medicine integrates genetic data with clinical findings, family history, age, environment, lifestyle, biomarkers and patient preferences. It aims to improve prevention, diagnosis or treatment by accounting for relevant differences between people. It does not mean that a genome alone can prescribe the correct treatment.
+
+34. PHARMACOGENETICS AND PHARMACOGENOMICS
+Pharmacogenetics studies how variation in one or a small number of genes influences drug response. Pharmacogenomics often refers to broader genomic influences on drug response, although usage varies.
+
+Genetic variants may influence:
+• Drug-metabolizing enzymes.
+• Drug transporters.
+• Drug targets and receptors.
+• Immune-mediated adverse reactions.
+• Activation or inactivation of prodrugs.
+• The balance between efficacy and toxicity.
+
+A person's genotype may help predict whether a medicine is metabolized unusually quickly or slowly, whether a standard dose may be unsuitable, or whether a particular adverse reaction is more likely. The result must be interpreted using validated gene–drug evidence and current prescribing guidance. Kidney and liver function, age, co-medications, disease state and other clinical factors still matter.
+
+A pharmacogenetic result should not be treated as a universal instruction to start, stop or change a medicine without appropriate clinical assessment.
+
+35. DNA PROFILING, FORENSICS AND FAMILY IDENTIFICATION
+DNA profiling compares selected genetic markers between samples. Forensic laboratories commonly use short tandem repeat (STR) loci because repeat lengths vary among individuals and can be measured reliably with validated methods.
+
+Applications include:
+• Comparing crime-scene samples with reference samples.
+• Excluding individuals who cannot be the source of a biological sample.
+• Identifying missing persons and disaster victims.
+• Investigating biological relationships.
+• Supporting genetic genealogy investigations where legally and ethically permitted.
+
+A DNA profile is interpreted statistically. A match at a set of loci is not simply a statement that two people have identical genomes. The evidential strength depends on allele frequencies, the number and quality of loci, population assumptions, relatedness, mixture interpretation and laboratory procedures.
+
+Important limitations include contamination, sample degradation, mixed DNA from multiple people, close biological relatives, identical twins, database errors and breaks in chain of custody. A DNA match should be evaluated alongside other evidence and the legal standards that apply.
+
+Genetic genealogy databases can help identify distant biological relatives, but they may reveal family relationships that people did not expect to discover. A person's decision to upload DNA can have implications for relatives who never submitted a sample.
+
+36. CONSUMER GENETICS AND GENETIC GENEALOGY
+Direct-to-consumer genetic tests may estimate ancestry, identify selected traits, report selected health-related variants or connect users with potential relatives. The scope and accuracy vary substantially by company and product.
+
+Before using a service, consider:
+• Which variants and regions are actually tested?
+• Is the test clinically validated for the intended use?
+• Are results health-risk estimates, carrier findings or diagnoses?
+• Can raw data be downloaded, shared or uploaded elsewhere?
+• How long will the company retain the sample and data?
+• Can data be used for research or commercial development?
+• Can data be deleted, and what are the limits of deletion?
+• Could results reveal unexpected parentage or previously unknown relatives?
+• Is confirmatory clinical testing recommended before making a medical decision?
+
+An ancestry estimate is not a substitute for a documented family history or a clinical diagnosis. A health-related result from a consumer service should be interpreted within the limits of the assay and, when medically important, confirmed by an appropriately accredited clinical laboratory.
+
+37. GENETIC MODIFICATION AND RECOMBINANT DNA
+Genetic modification refers broadly to deliberate alteration of genetic material using biotechnology. Recombinant DNA technology can combine DNA sequences from different sources and introduce them into a cell or organism. This has enabled production of medically useful proteins, research models and selected agricultural traits.
+
+Traditional selective breeding also changes the genetic composition of populations, but it generally selects among existing variation through reproduction over generations. Modern genetic engineering can introduce, remove or alter defined sequences more directly. Regulatory definitions of genetically modified organisms differ across jurisdictions and technologies; the label alone does not establish the safety or risk of a product.
+
+Examples of biotechnology applications include:
+• Bacteria engineered to produce human insulin or other therapeutic proteins.
+• Crops modified for selected pest resistance, disease resistance or agronomic traits.
+• Laboratory cell lines engineered to study gene function.
+• Model organisms used to investigate biological pathways.
+• Gene-based tools used in diagnostics and research.
+
+Risk assessment should consider the particular organism, inserted or edited sequence, intended use, environmental context, food or medical exposure and available evidence. Broad claims that all genetically modified products are either dangerous or risk-free are scientifically inadequate.
+
+38. GENOME EDITING
+Genome editing uses molecular tools to make targeted changes to DNA. CRISPR-Cas systems are widely used because a guide RNA can direct a Cas enzyme to a selected DNA sequence. Depending on the system and design, editing may disrupt a gene, replace a sequence, insert DNA or alter a base without creating a conventional double-strand break.
+
+Potential applications include:
+• Studying gene function.
+• Creating disease models.
+• Engineering cells for research or therapy.
+• Developing selected crop traits.
+• Correcting or modifying disease-associated variants in specific somatic tissues.
+
+Important limitations include off-target changes, unintended on-target rearrangements, mosaic editing, delivery into the correct tissue, immune responses, durability and uncertainty about long-term effects. A successful edit in cultured cells does not automatically translate into a safe and effective treatment in a person.
+
+Somatic genome editing changes cells in the treated individual and is not intended to be inherited by future generations. Germline editing would alter eggs, sperm or embryos in ways that could be passed to descendants. Heritable human genome editing raises especially serious safety, consent, justice and societal questions because future generations cannot consent to the intervention.
+
+39. EXOME AND GENOME SEQUENCING IN DIAGNOSIS
+Exome and genome sequencing can be valuable when conventional tests do not explain a patient's symptoms. They are particularly useful when the clinical presentation is unusual, multiple genes are plausible or the phenotype does not match a familiar syndrome.
+
+A diagnostic workflow may include:
+1. Define the phenotype carefully and document age of onset.
+2. Construct a family history and pedigree.
+3. Choose a test based on suspected inheritance and variant class.
+4. Generate sequence data and apply quality control.
+5. Align reads to a named reference assembly or assemble the genome.
+6. Call and annotate candidate variants.
+7. Filter by quality, population frequency, inheritance and predicted consequence.
+8. Evaluate gene–disease validity and phenotype match.
+9. Review segregation or perform family-based testing when useful.
+10. Interpret the result, communicate uncertainty and arrange follow-up.
+
+The result can be negative, uncertain or diagnostic. A variant of uncertain significance (VUS) should not be treated as a confirmed pathogenic result. A variant classified as pathogenic in a database still requires assessment of whether it explains the patient's phenotype and fits the known disease mechanism.
+
+40. CASE STUDY — A DIAGNOSTIC ODYSSEY AND A NEW GENE–DISEASE LINK
+The textbook's clinical case describes a child with progressive developmental difficulties, loss of previously acquired abilities and distinctive clinical features. Several conventional investigations did not provide a diagnosis. Genome sequencing identified a two-base deletion in ASXL3, a gene that had not yet been firmly linked to the child's syndrome at the time. The deletion altered the reading frame and was expected to produce an abnormal shortened product. Later reports of other children with related ASXL3 variants and overlapping features established the connection with Bainbridge–Ropers syndrome.
+
+The educational lessons are more important than memorizing the child's details:
+• A genome-wide test can identify a plausible candidate when a phenotype is not recognized.
+• A variant can be detected before its disease association is established.
+• Gene–disease validity develops as independent cases, segregation, functional evidence and clinical observations accumulate.
+• A sequence result must be interpreted with the phenotype, family data and current literature.
+• A molecular diagnosis may provide an explanation and connect families with information and support even when a curative treatment is not available.
+• Reanalysis may be valuable because gene-disease knowledge and variant interpretation change over time.
+
+This is an educational illustration, not a recommendation that every child receive genome sequencing. Testing decisions require clinical assessment, consent and consideration of the likely benefits and limitations.
+
+PART V — 1.4 A GLOBAL PERSPECTIVE ON GENOMES
+
+41. METAGENOMICS: SEQUENCING A COMMUNITY
+Metagenomics analyzes genetic material recovered from a mixed sample containing organisms or cells from a community. Instead of first isolating and growing one organism, researchers sequence DNA directly from a sample such as soil, water, ocean sediment, air filters, food or the human body.
+
+Why is this useful? Many microorganisms are difficult or impossible to culture under routine laboratory conditions. Metagenomic sequencing can reveal organisms and genes that would otherwise be missed by culture-based methods.
+
+Two common approaches are:
+• Marker-gene sequencing, such as 16S rRNA gene amplicon sequencing for bacterial and archaeal community profiling. It targets a selected marker and is useful for comparing community composition, but it does not provide a complete genome for every organism.
+• Shotgun metagenomic sequencing, which sequences DNA fragments from across the mixed sample. It can provide information about community members, genes and potential metabolic pathways, depending on sequencing depth and reference resources.
+
+Metagenomics differs from:
+• Metatranscriptomics: studies RNA transcripts from a community and therefore provides information about gene expression at the sampling time.
+• Metaproteomics: studies proteins produced by members of a community.
+• Metabolomics: measures small molecules and metabolic products in a sample.
+• A single-isolate genome: sequences one organism grown or separated from the community.
+
+A sequence read from a mixed sample may come from a bacterium, virus, fungus, host cell or contaminant. Quality control and careful bioinformatic classification are essential.
+
+42. THE HUMAN MICROBIOTA AND MICROBIOME
+The microbiota refers to the microorganisms present in a particular environment, such as the gut, skin, mouth or nasal passages. The microbiome is often used for the community plus its genes and functional potential, although definitions vary across research fields.
+
+The human body hosts complex microbial communities. Their composition differs by body site, age, diet, medication, environment and health status. Microbes can contribute to digestion, metabolism, immune development and protection against colonization by some pathogens. They may also be associated with disease, but an association does not automatically establish causation.
+
+Important cautions:
+• A microbiome profile is not a universal health score.
+• There is no single ideal microbial composition shared by every healthy person.
+• Relative abundance is not the same as absolute microbial quantity.
+• Sampling, storage, DNA extraction, primer choice, sequencing depth and reference databases can influence results.
+• Stool samples do not fully represent microbes in every intestinal region or other body sites.
+• Microbiome studies can identify associations and hypotheses; clinical claims require stronger validation.
+
+The Human Microbiome Project helped establish large reference datasets by characterizing microbial communities across body sites and combining marker-gene and shotgun metagenomic methods. These resources support research into how microbial communities interact with human physiology.
+
+43. GLOBAL GENOME DIVERSITY AND EQUITY
+Human genomic resources have historically overrepresented some populations, especially people with European ancestry. This can bias variant databases, risk prediction, reference sequences and clinical interpretation. A variant may appear rare simply because the relevant population is poorly represented in the database.
+
+Improving genomic equity requires:
+• Recruiting diverse populations through respectful and ethically sound research.
+• Providing informed consent in accessible languages and formats.
+• Building community partnerships and explaining possible group-level risks.
+• Protecting data and biological samples.
+• Sharing benefits, not only extracting data.
+• Developing reference resources that better capture structural and sequence diversity.
+• Validating clinical tools in the populations where they will be used.
+• Avoiding the use of broad social categories as substitutes for precise genetic or environmental information.
+
+A pangenome is one important technical step toward more representative references, but it does not solve every issue of access, consent, interpretation or equity. Diversity in data must be accompanied by fairness in research governance and healthcare delivery.
+
+44. GENETIC RESOURCES AND BIOLOGICAL PROSPECTING
+Genetic information from plants, animals and microorganisms can be valuable for medicine, agriculture, food science, conservation and industrial biotechnology. Collecting biological material or genomic data from a country or community without fair recognition or benefit-sharing can create ethical and political concerns.
+
+The Nagoya Protocol is an international framework related to access to genetic resources and the fair and equitable sharing of benefits arising from their utilization, subject to national implementation and scope. Researchers should understand applicable laws, permits, community expectations and data-sharing agreements before collecting or using biological resources.
+
+The broader principle is that genomic research should respect the people and communities who contribute samples, knowledge, land and resources.
+
+PART VI — INTERPRETATION, COMPARISON AND EXAMINATION SKILLS
+
+45. GENETICS TERMS THAT MUST NOT BE CONFUSED
+Genetics versus heredity:
+Genetics is the scientific study of inherited variation and its biological effects. Heredity is the transmission of biological information between generations.
+
+Gene versus allele:
+A gene is a functional genomic region. An allele is one version of a sequence at a locus.
+
+Gene versus trait:
+A gene contributes to a functional product. A trait is a phenotype and may depend on many genes and environmental factors.
+
+Genome versus exome:
+The genome includes nuclear and mitochondrial genetic information. The exome refers mainly to protein-coding exons and represents only a small part of the nuclear genome.
+
+Exon versus coding sequence:
+An exon is retained in mature RNA. Only the coding part of a protein-coding transcript is translated.
+
+Genotype versus phenotype:
+Genotype is genetic constitution. Phenotype is an observable or measurable outcome.
+
+Variant versus pathogenic variant:
+Variant means a sequence difference. Pathogenic means there is sufficient evidence that the variant contributes to a disease in a defined context.
+
+Genetics versus genomics:
+Genetics often focuses on inheritance and particular genes or loci. Genomics examines genome-wide organization, variation and function.
+
+Microbiota versus microbiome:
+Microbiota usually refers to the microorganisms in a habitat. Microbiome often includes their genes and functional potential, although usage varies.
+
+Karyotype versus pedigree:
+A karyotype displays chromosomes. A pedigree displays family relationships and trait distribution.
+
+46. HIGH-YIELD COMPARISON TABLES
+
+DNA and RNA
+DNA: deoxyribose; A, T, C, G; usually double-stranded; long-term genetic storage.
+RNA: ribose; A, U, C, G; often single-stranded; information transfer, regulation, structure and catalysis.
+
+Genome, exome and targeted panel
+Genome: broad survey of DNA across coding and noncoding regions; wider variant scope but still technical and interpretive limits.
+Exome: targets coding exons and nearby regions; useful for many coding disorders but misses many noncoding and some structural or repeat variants.
+Panel: targets selected genes; focused and often high coverage but limited to genes and variant classes included.
+
+Nuclear and mitochondrial genomes
+Nuclear: linear chromosomes; inherited from both parents; most human genetic information; usually two copies of autosomes in diploid cells.
+Mitochondrial: small circular DNA; many copies per cell; usually maternal transmission; encodes selected oxidative-phosphorylation proteins and mitochondrial RNAs.
+
+Mendelian and complex traits
+Mendelian: often dominated by one gene; recognizable inheritance model; examples include selected single-gene disorders.
+Complex: many genetic and environmental influences; risk is probabilistic; examples include height and many common diseases.
+
+Reference genome and pangenome
+Reference genome: standardized sequence framework for mapping and variant description; may not represent every allele or structural configuration.
+Pangenome: multiple genome assemblies or sequence paths intended to capture a broader range of human variation; still developing and not a complete solution to representation bias.
+
+DNA sequencing and interpretation
+Sequencing: determines the order of bases.
+Variant calling: identifies differences relative to a reference or comparison.
+Annotation: links a variant to genomic features and predicted consequences.
+Interpretation: evaluates evidence about biological and clinical significance.
+Diagnosis: integrates the interpreted result with phenotype, family history and clinical evidence.
+
+47. COMMON EXAM TRAPS AND SCIENTIFIC MISCONCEPTIONS
+• A gene does not always encode a protein; some genes encode functional RNA.
+• A gene is not the same thing as a trait.
+• The exome is not the entire genome.
+• Noncoding DNA is not automatically junk, but not every noncoding base has a proven function.
+• Exons are not always entirely protein-coding.
+• One gene can produce multiple transcripts and protein isoforms.
+• The standard central dogma is a useful model, but reverse transcription and functional RNA exist.
+• A DNA variant is not automatically pathogenic.
+• A rare variant is not automatically disease-causing.
+• A common variant can still influence risk or drug response.
+• A reference genome is not the DNA sequence of one ideal human.
+• A pangenome does not mean every human genome has been fully sequenced.
+• A negative exome does not exclude all genetic disease.
+• Most nucleated somatic cells have a similar nuclear genome, but cell types differ in gene expression.
+• Not every human cell has 46 nuclear chromosomes; mature red blood cells lack nuclei and some cells have unusual chromosome content.
+• A mitochondrial disorder is not always caused by a mitochondrial DNA variant; nuclear genes also encode mitochondrial proteins.
+• Heritability is a population statistic, not the percentage of an individual's trait caused by genes.
+• Genetic ancestry is not equivalent to ethnicity, nationality or race.
+• A microbiome association does not prove that a microorganism caused a disease.
+• Genome editing has technical, clinical and ethical limitations; a targeted intention does not guarantee a perfectly targeted outcome.
+
+48. WORKED APPLICATIONS
+
+PROBLEM 1 — DNA COMPLEMENTARITY
+A DNA strand is written 5-prime-ATGCCAT-3-prime. Write its complementary strand.
+Solution: 3-prime-TACGGTA-5-prime. Pair A with T and C with G, and preserve the antiparallel direction.
+
+PROBLEM 2 — DNA VERSUS RNA
+A coding DNA strand contains 5-prime-ATG GAA TTT TGA-3-prime. What is the corresponding mRNA sequence?
+Solution: 5-prime-AUG GAA UUU UGA-3-prime, assuming the coding strand is shown in the 5-prime to 3-prime direction. The mRNA matches the coding strand except that U replaces T.
+
+PROBLEM 3 — CODON COUNT
+How many codons are present in a coding sequence of 900 nucleotides, ignoring untranslated regions and assuming the sequence is divisible by three?
+Solution: 900 / 3 = 300 codons. The number of amino acids depends on whether the sequence includes a stop codon; a terminal stop codon does not encode an amino acid.
+
+PROBLEM 4 — FRAMESHIFT
+A single nucleotide is deleted from the middle of a protein-coding sequence. What is the likely consequence?
+Solution: The reading frame is shifted downstream of the deletion. Multiple codons may change and a premature stop codon may arise. The final effect depends on the location, transcript and protein.
+
+PROBLEM 5 — EXOME OR GENOME?
+A patient has a suspected disorder caused by a deep intronic variant that disrupts splicing. Which test may be more appropriate: exome or genome sequencing?
+Solution: Whole-genome sequencing is more likely to survey the deep intronic region. However, detection and interpretation depend on coverage, assay design and analysis; RNA studies or targeted testing may also be required.
+
+PROBLEM 6 — VARIANT DOES NOT EQUAL DIAGNOSIS
+A sequencing report identifies a rare missense variant classified as a VUS in a gene associated with the patient's symptoms. Is the diagnosis established?
+Solution: No. A VUS means evidence is insufficient for confident classification. The phenotype, gene-disease validity, segregation, functional data and other evidence must be reviewed. A VUS should not be treated as a confirmed pathogenic result.
+
+PROBLEM 7 — SAME GENOME, DIFFERENT CELLS
+Why does a neuron differ from a liver cell even though both usually contain the same nuclear genome?
+Solution: They express different subsets of genes and maintain different regulatory, chromatin, RNA and protein states. Their developmental histories and local signals help establish distinct cell identities.
+
+PROBLEM 8 — REFERENCE GENOME
+A variant is reported at chromosome 7, position 117,199,644. Is that coordinate sufficient for another laboratory to reproduce the finding?
+Solution: No. The reference assembly/build, chromosome convention, reference and alternate alleles, and relevant transcript or variant description are needed. The same coordinate can refer to different sequence contexts in different assemblies.
+
+PROBLEM 9 — POPULATION FREQUENCY
+A variant is rare in a database dominated by samples from one ancestry group. Can it automatically be called pathogenic in a patient from a poorly represented ancestry group?
+Solution: No. The frequency estimate may be imprecise or biased by underrepresentation. Rarity is only one part of variant interpretation and must be combined with gene, phenotype, inheritance and other evidence.
+
+PROBLEM 10 — METAGENOMICS
+A researcher sequences DNA extracted from soil without culturing individual organisms. What is this approach called?
+Solution: Metagenomics. It profiles genetic material from a mixed microbial and environmental sample. The results depend on sample quality, extraction, sequencing and reference databases.
+
+PROBLEM 11 — HERITABILITY
+A study estimates that the heritability of height in a population is 0.7. Does this mean that 70% of one person's height is genetic?
+Solution: No. Heritability describes the proportion of variation among individuals in a specified population and environment associated with genetic differences under a statistical model. It is not an individual-level percentage.
+
+PROBLEM 12 — SOMATIC VERSUS GERMLINE
+A DNA variant is detected in a tumour but not in the patient's blood sample. What is one possible interpretation?
+Solution: It may be a somatic variant restricted to the tumour. Further testing and assay sensitivity are needed before drawing conclusions. Tumour-only detection does not establish whether a variant is absent from every normal tissue or the germline.
+
+PART VII — ACTIVE RECALL AND SELF-TEST
+
+SHORT-ANSWER QUESTIONS
+1. Define genetics, heredity and genomics.
+2. What three chemical components make up a DNA nucleotide?
+3. Explain why DNA strands are described as complementary and antiparallel.
+4. Distinguish purines from pyrimidines.
+5. What is the difference between a gene, an allele and a locus?
+6. Why is the exome only a small part of the genome?
+7. Explain why noncoding DNA should not automatically be called junk.
+8. Distinguish an exon from a coding sequence.
+9. How can one gene produce several protein isoforms?
+10. What is the difference between a nuclear genome and a mitochondrial genome?
+11. Why is a reference genome not the genome of one ideal person?
+12. What problem is a pangenome designed to address?
+13. Explain the sequence DNA replication, transcription, RNA processing and translation.
+14. Why do a neuron and a liver cell have different functions if they usually contain the same nuclear genome?
+15. Distinguish a DNA variant from a pathogenic variant.
+16. Give four major classes of genetic variation.
+17. Distinguish germline, somatic, de novo and mosaic variation.
+18. Why is a negative exome result not proof that a disorder is non-genetic?
+19. Distinguish Mendelian from complex traits.
+20. Explain why heritability is not an individual-level percentage.
+21. Define gene pool and allele frequency.
+22. Distinguish genetic ancestry from ethnicity and nationality.
+23. What is the difference between marker-gene sequencing and shotgun metagenomics?
+24. List four ethical considerations before genomic data are shared.
+25. Explain why a VUS should not be treated as a confirmed diagnosis.
+
+MCQ SELF-TEST
+
+1. The monomeric building block of DNA is:
+A. Amino acid
+B. Nucleotide
+C. Fatty acid
+D. Monosaccharide
+Answer: B. A DNA nucleotide contains deoxyribose, phosphate and a nitrogenous base.
+
+2. Which base pairs with guanine in standard Watson–Crick DNA pairing?
+A. Adenine
+B. Thymine
+C. Cytosine
+D. Uracil
+Answer: C. Guanine pairs with cytosine.
+
+3. Which statement about DNA strands is correct?
+A. Both strands run in the same direction.
+B. They are antiparallel and complementary.
+C. They contain identical base sequences.
+D. They are joined by peptide bonds.
+Answer: B. The strands run in opposite directions and pair through complementary bases.
+
+4. Which of the following is a purine?
+A. Cytosine
+B. Thymine
+C. Uracil
+D. Adenine
+Answer: D. Adenine and guanine are purines.
+
+5. The exome primarily refers to:
+A. All mitochondrial DNA
+B. All introns
+C. The collection of exons, especially protein-coding exons
+D. All repetitive DNA
+Answer: C. Exome sequencing concentrates on exons and often nearby splice regions.
+
+6. Which statement about genes is most accurate?
+A. Every gene encodes a protein.
+B. Every gene is one short uninterrupted DNA segment.
+C. A gene can produce a protein or a functional RNA.
+D. A gene is identical to a phenotype.
+Answer: C. Some genes encode functional non-coding RNAs.
+
+7. An exon is best defined as:
+A. A DNA region always translated into protein
+B. A sequence retained in mature RNA after splicing
+C. A chromosome end
+D. A DNA repair enzyme
+Answer: B. Exons are retained in mature RNA, but some exon sequence may be untranslated.
+
+8. Alternative splicing can:
+A. Create different transcripts from one gene
+B. Convert all RNA into DNA
+C. Remove all regulatory sequences from a chromosome
+D. Change the chromosome number
+Answer: A. Different exon combinations can produce distinct transcript isoforms.
+
+9. In human cells, the mitochondrial genome is generally:
+A. A large linear chromosome in the nucleus
+B. A small circular DNA molecule in mitochondria
+C. Identical to chromosome 1
+D. Absent from all cells
+Answer: B. Mitochondria contain multiple copies of a small circular genome.
+
+10. The standard human diploid nuclear chromosome number in most nucleated somatic cells is:
+A. 23
+B. 44
+C. 46
+D. 92
+Answer: C. Most nucleated diploid somatic cells have 46 nuclear chromosomes; there are important cell-type and biological exceptions.
+
+11. Which statement about a reference genome is correct?
+A. It is the genome of one ideal human.
+B. It is a standardized sequence framework for comparison.
+C. It contains every variant present in all populations.
+D. It never changes.
+Answer: B. A reference sequence provides coordinates but does not represent all human variation.
+
+12. A pangenome reference is designed to:
+A. Remove all structural variants
+B. Represent a broader range of genomic sequences and haplotypes
+C. Replace all clinical testing
+D. Contain only mitochondrial DNA
+Answer: B. Multiple assemblies or sequence paths can capture diversity not represented by one linear reference.
+
+13. Which process synthesizes RNA from a DNA template?
+A. Translation
+B. Transcription
+C. Replication
+D. Splicing
+Answer: B. RNA polymerase synthesizes RNA during transcription.
+
+14. Which process assembles an amino-acid chain using mRNA codons?
+A. Replication
+B. Transcription
+C. Translation
+D. DNA repair
+Answer: C. Ribosomes translate mRNA into a polypeptide.
+
+15. Which of the following is a functional RNA?
+A. tRNA
+B. Glycogen
+C. Cholesterol
+D. Collagen
+Answer: A. Transfer RNA delivers amino acids during translation.
+
+16. A one-base deletion in a protein-coding region will often:
+A. Shift the reading frame
+B. Always leave the protein unchanged
+C. Duplicate the entire chromosome
+D. Convert DNA directly into lipid
+Answer: A. A one-base deletion usually shifts the codon reading frame downstream of the deletion.
+
+17. A DNA variant is:
+A. Always pathogenic
+B. Always inherited
+C. A sequence difference that requires interpretation
+D. Always a protein change
+Answer: C. A variant may be benign, pathogenic or uncertain and may or may not alter a protein.
+
+18. A variant detected in a tumour but not in sampled blood may be:
+A. Somatic
+B. Always inherited
+C. A mitochondrial haplogroup
+D. An allele frequency
+Answer: A. Tumour-acquired somatic variants may be absent from blood, although testing limitations matter.
+
+19. Which statement about heritability is correct?
+A. It is the percentage of one person's trait caused by genes.
+B. It is a population-level estimate under defined conditions.
+C. It never changes between populations.
+D. It proves that the environment is unimportant.
+Answer: B. Heritability describes variation within a specified population and environment.
+
+20. Which statement about genetic ancestry is most accurate?
+A. It is identical to nationality.
+B. It is identical to ethnicity.
+C. It is a probabilistic inference relative to reference data and models.
+D. It determines an individual's abilities.
+Answer: C. Estimates depend on the reference populations and analytical methods.
+
+21. A gene pool is:
+A. All genes in one cell
+B. All alleles in a defined population
+C. All proteins in one tissue
+D. All chromosomes in one karyotype
+Answer: B. The gene pool describes the alleles present in a population.
+
+22. Which approach sequences DNA from a mixed environmental sample?
+A. Karyotyping
+B. Metagenomics
+C. Sanger sequencing of one gene
+D. Western blotting
+Answer: B. Metagenomics analyzes genetic material from mixed communities.
+
+23. A VUS means:
+A. The variant is proven pathogenic.
+B. The variant is proven benign.
+C. Current evidence is insufficient for confident classification.
+D. The patient definitely has the disease.
+Answer: C. A VUS is an uncertain classification, not a confirmed molecular diagnosis.
+
+24. Which is a core element of informed consent in genomic research?
+A. Hiding future data use
+B. Explaining storage, sharing, possible findings and risks
+C. Guaranteeing that no unexpected result can occur
+D. Promising that data can never be re-identified
+Answer: B. Participants should understand the possible uses, benefits and limitations of genomic data.
+
+25. Which statement about cell differentiation is correct?
+A. Every cell type has a completely different set of genes.
+B. Cell types often differ because they express different subsets of genes.
+C. Differentiation removes all DNA from the cell.
+D. Only neurons contain a genome.
+Answer: B. Selective gene expression and regulatory states help establish cell identity.
+
+ANSWER KEY QUICK LIST
+1 B | 2 C | 3 B | 4 D | 5 C | 6 C | 7 B | 8 A | 9 B | 10 C
+11 B | 12 B | 13 B | 14 C | 15 A | 16 A | 17 C | 18 A | 19 B | 20 C
+21 B | 22 B | 23 C | 24 B | 25 B
+
+GLOSSARY
+Allele — one version of a DNA sequence at a locus.
+Allele frequency — proportion of copies of an allele among all copies of that locus in a defined population.
+Alternative splicing — production of different mature RNA transcripts by joining different combinations of exons.
+Autosome — a chromosome other than a sex chromosome.
+Bioethics — study of moral, social and policy questions arising in biology and medicine.
+Chromatin — DNA associated with proteins, including histones, organized within the nucleus.
+Chromosome — a DNA molecule packaged with proteins.
+Coding sequence (CDS) — the part of a transcript translated into an amino-acid sequence.
+Codon — a three-nucleotide sequence in mRNA specifying an amino acid or stop signal.
+Comparative genomics — comparison of genome sequences and organization among organisms.
+Copy-number variant — deletion or duplication changing the copy number of a genomic segment.
+De novo variant — a variant identified in an individual but not detected in tested biological parents using the methods and tissues examined.
+DNA profiling — comparison of selected DNA markers to assess identity or biological relationships.
+DNA replication — synthesis of new DNA using existing strands as templates.
+Enhancer — a regulatory DNA element that can increase transcription in an appropriate cellular context.
+Epigenetic alteration — a change in gene regulation or chromatin state without changing the underlying DNA sequence.
+Exome — collection of exons, particularly protein-coding exons.
+Exon — a sequence retained in mature RNA after splicing.
+Gene — a genomic region that contributes to a functional product, such as a protein or RNA.
+Gene expression — processes through which information in a gene is used to produce RNA and, where applicable, protein.
+Gene pool — all alleles present in a defined population.
+Genetic ancestry — inference of biological lineage from genetic similarities and reference data.
+Genetic genealogy — use of DNA comparisons to investigate biological relationships and ancestry.
+Genetics — study of heredity and biological variation.
+Genome — the complete set of genetic information in a cell or organism.
+Genomics — genome-wide study of genetic information, its organization, variation and function.
+Genotype — genetic constitution at one or more loci.
+Haploid — having one set of nuclear chromosomes.
+Heteroplasmy — coexistence of mitochondrial DNA molecules with different sequences in a cell or individual.
+Heritability — population-level estimate of the proportion of trait variation associated with genetic variation under a specified model and environment.
+Heredity — transmission of biological information from one generation to the next.
+Intron — a sequence transcribed into precursor RNA and usually removed during splicing.
+Karyotype — arranged display of chromosomes used to examine chromosome number and large structural features.
+Locus — physical position of a gene or sequence in the genome.
+Metagenomics — sequencing and analysis of genetic material from a mixed community or environmental sample.
+Microbiome — term often used for a microbial community and its genetic or functional potential; definitions vary.
+Mitochondrial genome — small DNA genome located in mitochondria.
+Mutation — a change in DNA sequence; not every mutation causes disease.
+Nucleotide — DNA or RNA building block containing sugar, phosphate and a nitrogenous base.
+Pangenome — a reference framework representing multiple genome assemblies or sequence paths to capture broader genetic diversity.
+Pathogenic variant — a variant supported by evidence as disease-causing in a defined gene-disease context.
+Phenotype — observable or measurable characteristics of an organism.
+Pharmacogenetics — study of how genetic variation influences drug response.
+Polygenic risk score — a model combining effects of many genetic variants to estimate relative susceptibility to a defined outcome.
+Promoter — DNA region near a transcription start site that helps initiate transcription.
+Reference genome — standardized sequence framework used for alignment, comparison and variant description.
+Regulatory element — DNA sequence that influences gene expression.
+Somatic variant — a DNA variant acquired in body cells after fertilization.
+Transcript — an RNA molecule produced from a genomic region.
+Transcription — synthesis of RNA from a DNA template.
+Translation — synthesis of a polypeptide using the codon sequence of mRNA.
+Variant — a DNA sequence difference relative to a comparison sequence.
+Variant of uncertain significance (VUS) — a variant for which current evidence is insufficient for confident benign or pathogenic classification.
+
+SELECTED REFERENCES AND FURTHER READING
+1. National Human Genome Research Institute (NHGRI). DNA Sequencing Fact Sheet. https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet
+2. NHGRI. Human Genome Project Fact Sheet. https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project
+3. NHGRI. Human Genome Reference Sequence — Talking Glossary. https://www.genome.gov/genetics-glossary/Human-Genome-Reference-Sequence
+4. NHGRI. The Encyclopedia of DNA Elements (ENCODE). https://www.genome.gov/Funded-Programs-Projects/ENCODE-Project-ENCyclopedia-Of-DNA-Elements
+5. GENCODE. Human Release 50 Statistics. https://www.gencodegenes.org/human/stats.html
+6. Nurk S, et al. The complete sequence of a human genome. Science. 2022;376(6588):44–53. https://doi.org/10.1126/science.abj6987
+7. Liao WW, et al. A draft human pangenome reference. Nature. 2023;617:312–324. https://doi.org/10.1038/s41586-023-05896-x
+8. National Institute of Standards and Technology (NIST). A Draft Human Pangenome Reference. https://www.nist.gov/publications/draft-human-pangenome-reference
+9. NCBI Bookshelf. The Human Genome. https://www.ncbi.nlm.nih.gov/books/NBK21134/
+10. Alberts B, et al. Molecular Biology of the Cell. NCBI Bookshelf: Chromosomal DNA and Its Packaging in the Chromatin Fiber. https://www.ncbi.nlm.nih.gov/books/NBK26834/
+11. NHGRI. Privacy in Genomics. https://www.genome.gov/about-genomics/policy-issues/Privacy
+12. NHGRI. Informed Consent in Genomics. https://www.genome.gov/about-genomics/policy-issues/Informed-Consent
+13. NIH Human Microbiome Project. https://www.hmpdacc.org/hmp/hmp/
+14. NIH Human Microbiome Project. About the Human Microbiome. https://www.hmpdacc.org/ihmp/overview/
+15. NIH. Data Sharing Policies and Expectations. https://research.nih.gov/about-nhgri/Policies-Guidance/Data-Sharing-Policies-and-Expectations
+
+EDITORIAL AND CLINICAL SAFETY NOTE
+This chapter provides general educational information. It does not diagnose a person, interpret an individual's genetic test or replace clinical genetics advice. Clinical interpretation requires the exact variant, reference assembly, transcript, gene-disease validity, phenotype, family history, assay limitations and current professional guidance. Genetic risk is not always deterministic. A VUS is not a confirmed diagnosis, and a negative test does not exclude variant classes outside the validated scope of that test.

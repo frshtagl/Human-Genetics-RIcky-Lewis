@@ -15,7 +15,7 @@ pub fn chapters() -> Vec<StudyChapter> {
             id: "study-ch01",
             number: 1,
             title: "The Information in a Human Genome",
-            subtitle: "DNA, genes, variation, genomics and the uses of genetic information",
+            subtitle: "DNA chemistry, genome architecture, gene expression, variation, applications and genomics",
             body: include_str!("../content/chapter-01.txt"),
         },
         StudyChapter {
@@ -72,6 +72,28 @@ mod tests {
         let chapters = chapters();
         let numbers: Vec<u32> = chapters.iter().map(|chapter| chapter.number).collect();
         assert_eq!(numbers, vec![1, 2, 3, 4, 5]);
+    }
+
+    #[test]
+    fn chapter_one_covers_genome_architecture_and_modern_genomics() {
+        let chapter = chapters()
+            .into_iter()
+            .find(|chapter| chapter.number == 1)
+            .expect("Chapter 1 is embedded");
+
+        for topic in [
+            "1.1 INTRODUCING GENES AND GENOMES",
+            "1.2 LEVELS OF GENETICS AND GENOMICS",
+            "1.3 APPLICATIONS OF GENETICS AND GENOMICS",
+            "1.4 A GLOBAL PERSPECTIVE ON GENOMES",
+            "PANGENOME",
+            "METAGENOMICS",
+            "MCQ SELF-TEST",
+            "ANSWER KEY QUICK LIST",
+            "PROBLEM 12",
+        ] {
+            assert!(chapter.body.contains(topic), "Chapter 1 is missing: {topic}");
+        }
     }
 
     #[test]

@@ -10,6 +10,7 @@
 - [x] Confirm the first three chapter PDFs contain 70 chapter pages, plus 24 front-matter pages.
 - [x] Inspect the 20-page Chapter 5 PDF; the current supplied source set totals 114 pages including front matter.
 - [x] Create original high-yield text notes for Chapters 1–3.
+- [x] Deepen Chapter 1 into a 13,448-word reference while preserving the supplied chapter's 1.1–1.4 structure; add 12 worked applications, 25 MCQs and current genomic references.
 - [x] Add an expanded, research-checked Chapter 5 study text with worked problems, comparison tables, glossary and MCQ self-test.
 - [x] Integrate Chapter 5 into the offline chapter library and search index.
 - [x] Add Chapter 5 to the optional private-PDF import configuration.
@@ -34,7 +35,7 @@
 - [ ] Add a safe in-app import flow for the private page package on Android.
 - [ ] Test the reader with the user's private 114-page package.
 - [ ] Review imported page numbering, headings, tables and figure references.
-- [ ] Deepen Chapters 1–3 to match the mechanistic and applied depth of Chapters 4–5.
+- [ ] Deepen Chapters 2–3 to match the mechanistic and applied depth of Chapters 1, 4 and 5.
 - [ ] Add Chapter 6 — Chromosome Genetics and Cytogenomics.
 - [ ] Add Modules 7–11 covering DNA replication/repair, gene expression, regulation, epigenetics and variant consequences.
 - [ ] Add structured glossary, cross-chapter references, section-aware search and topic tags.

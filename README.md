@@ -4,13 +4,14 @@ An offline-first human genetics study companion and optional original-page reade
 
 The project has two independent content layers:
 
-1. **Built-in high-yield study guide.** Original, expanded explanations for Chapters 1–5 are compiled into the application. Chapter 4 is an independently authored 7,400-word module on single-gene inheritance; it does not reconstruct an unavailable textbook chapter. The library is being expanded into a broader genetics reference across molecular, clinical, population, laboratory and computational genetics. This layer works without images, PDFs, an account or an internet connection.
+1. **Built-in high-yield study guide.** Original, expanded explanations for Chapters 1–5 are compiled into the application. Chapter 1 is now a 13,448-word foundation covering DNA chemistry, genome architecture, gene expression, variation, reference genomes, pangenomes, clinical applications, metagenomics and bioethics. Chapter 4 is an independently authored 7,444-word module on single-gene inheritance; it does not reconstruct an unavailable textbook chapter. The library is being expanded into a broader genetics reference across molecular, clinical, population, laboratory and computational genetics. This layer works without images, PDFs, an account or an internet connection.
 2. **Optional private textbook package.** Run the local importer on your own PDFs to add the original page images and extracted page text. This package remains on your device and is not committed to this public repository.
 
 ## What is included
 
 - Chapter library for Chapters 1–5, including an original Chapter 4 on single-gene inheritance.
 - Expanded text-first study notes for Chapters 1–5, available offline.
+- Chapter 1 includes 12 worked applications, 25 explained MCQs, a glossary and current references on genome assemblies, pangenomes, sequencing, privacy and microbiome research.
 - Chapter 4 includes 10 worked problems, pedigree and recurrence-risk reasoning, molecular disease mechanisms and 20 explained MCQs. Chapter 5 includes deeper gene-interaction, mitochondrial and linkage material, worked problems, comparison tables, a glossary and 20 explained MCQs.
 - SQLite FTS5 search across study notes and, when installed, imported textbook pages.
 - Search results that open the matching study chapter or original page.
