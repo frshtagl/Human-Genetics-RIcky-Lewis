@@ -631,7 +631,7 @@ TABLE 4. MITOCHONDRIAL TERMS
 mtDNA — DNA genome located in mitochondria.
 Maternal inheritance — usual transmission of mtDNA through the oocyte.
 Heteroplasmy — mixture of different mtDNA variants within a cell or tissue.
-Homoplasmy — one mtDNA sequence predominates at the locus being considered.
+Homoplasmy — all or nearly all mtDNA molecules carry the same sequence at the site being considered.
 Bottleneck — restricted sampling of mtDNA during oocyte development and transmission.
 Replicative segregation — changing distribution of mtDNA variants during cell division.
 Threshold effect — dysfunction becomes apparent when mutant mtDNA exceeds a functional threshold in a tissue.

@@ -195,7 +195,7 @@ mod tests {
     #[test]
     fn formatter_recognizes_sections_subsections_and_lists() {
         let blocks = super::format_study_body(
-            "HUMAN GENETICS READER\\nCHAPTER 2 — CELLS\\nPART I — CELL BIOLOGY\\n2.1 CELL STRUCTURE\\n2.1.1 The plasma membrane\\nA selectively permeable barrier.\\n• Lipid bilayer\\n1. First item\\n",
+            "HUMAN GENETICS READER\nCHAPTER 2 — CELLS\nPART I — CELL BIOLOGY\n2.1 CELL STRUCTURE\n2.1.1 The plasma membrane\nA selectively permeable barrier.\n• Lipid bilayer\n1. First item\n",
         );
         let kinds: Vec<i32> = blocks.iter().map(|block| block.kind).collect();
         assert_eq!(kinds, vec![2, 3, 4, 0, 5, 6]);
@@ -205,14 +205,14 @@ mod tests {
     #[test]
     fn formatter_hides_duplicate_masthead_and_chapter_title() {
         let blocks = super::format_study_body(
-            "HUMAN GENETICS READER\\nCHAPTER 3 — MEIOSIS\\nHIGH-YIELD STUDY NOTES | ORIGINAL EXPLANATIONS\\nCHAPTER SNAPSHOT\\nA concise overview.\\n",
+            "HUMAN GENETICS READER\nCHAPTER 3 — MEIOSIS\nHIGH-YIELD STUDY NOTES | ORIGINAL EXPLANATIONS\nCHAPTER SNAPSHOT\nA concise overview.\n",
         );
         assert_eq!(blocks.len(), 2);
         assert_eq!(blocks[0].text, "CHAPTER SNAPSHOT");
         assert_eq!(blocks[1].text, "A concise overview.");
 
         let chapter_map = super::format_study_body(
-            "CHAPTER 1 — GENOME\\nCHAPTER MAP — THE CENTRAL IDEA\\nThe chapter map remains visible.\\n",
+            "CHAPTER 1 — GENOME\nCHAPTER MAP — THE CENTRAL IDEA\nThe chapter map remains visible.\n",
         );
         assert_eq!(chapter_map[0].text, "CHAPTER MAP — THE CENTRAL IDEA");
     }
