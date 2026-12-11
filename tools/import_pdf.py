@@ -198,6 +198,8 @@ def main():
         "section_count": len(all_sections),
         "figure_count": len(all_figures),
         "image_count": len(all_pages),
+        "catalogue_chapter_count": len(config.get("catalogue", [])),
+        "catalogue_section_count": sum(len(chapter.get("sections", [])) for chapter in config.get("catalogue", [])),
     }
     (output / "import-report.json").write_text(
         json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
