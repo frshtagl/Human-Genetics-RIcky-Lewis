@@ -1,0 +1,392 @@
+CHAPTER 7 — COMPLEX TRAITS
+
+CHAPTER SNAPSHOT
+
+Most human characteristics are not controlled by a single gene acting alone. Complex traits arise through combinations of genetic variants, environmental exposures, development and chance. Polygenic traits show continuous variation because many loci contribute small or unequal effects. Researchers estimate genetic contributions using family, adoption and twin studies, and locate associated variants through genome-wide association studies (GWAS). Heritability describes variation within a defined population; it is not a percentage of an individual's trait and does not mean that a phenotype is fixed or inevitable.
+
+LEARNING OBJECTIVES
+
+By the end of this chapter, you should be able to:
+• Distinguish monogenic, polygenic and complex traits.
+• Explain how multiple loci produce quantitative variation and why population distributions often approximate a bell-shaped curve.
+• Calculate and interpret empiric recurrence risk, relatedness and simple twin-based heritability estimates.
+• Explain the logic and limitations of adoption, twin and GWAS designs.
+• Distinguish association, correlation and causation.
+• Explain how genetic and environmental factors interact in body-weight and cardiovascular phenotypes.
+• Interpret a polygenic risk score without treating it as a deterministic diagnosis.
+
+PART I — THE GENETIC AND ENVIRONMENTAL ARCHITECTURE OF TRAITS
+
+7.1 GENES AND THE ENVIRONMENT MOLD TRAITS
+
+7.1.1 Monogenic, polygenic and complex are different labels
+
+A monogenic trait is primarily influenced by variation at one gene. A polygenic trait is influenced by variants at multiple genes. A complex or multifactorial trait is influenced by genetic factors together with environmental or developmental factors. Therefore, a trait can be both polygenic and complex.
+
+| Term | Meaning | Typical pattern |
+| --- | --- | --- |
+| Monogenic | One gene has a major causal role | Often discrete inheritance patterns, although expression may vary. |
+| Polygenic | Many loci contribute to the phenotype | Often continuous variation across a population. |
+| Complex / multifactorial | Genetic and non-genetic influences both contribute | Risk reflects several inputs and may not follow a simple Mendelian ratio. |
+| Quantitative | The phenotype is measured numerically | Height, blood pressure, BMI or total fingerprint ridge count. |
+
+A complex trait is not genetically mysterious because its genes violate Mendel's laws. Alleles at individual loci still segregate according to Mendelian principles. The difficulty is that many loci contribute, each may have a small effect, and environmental factors alter the phenotype. A family may therefore show resemblance without a clear dominant or recessive pedigree.
+
+7.1.2 Additive effects, dominance, epistasis and gene–environment interaction
+
+The genetic contribution to a complex phenotype can include several forms of action.
+
+• Additive effects: the effects of alleles at different loci combine. Each allele may add a small amount to a measurable phenotype.
+• Dominance: the effect of one allele depends on the allele paired with it at the same locus.
+• Epistasis: an allele at one locus modifies or masks the effect of a different locus.
+• Gene–environment interaction: the effect of a genetic variant differs across environments, or the effect of an exposure differs by genotype.
+• Gene–environment correlation: genetic differences can influence the environments people encounter or select, making the two sources of variation statistically related.
+
+Example: inherited variants may alter susceptibility to lung cancer, but smoking and air pollution influence whether that susceptibility is expressed. A person with a risk allele is not certain to develop disease, and a person without that allele is not guaranteed protection. The phenotype emerges from interacting causes.
+
+7.1.3 Liability-threshold model
+
+Some complex conditions are recorded as present or absent even though their underlying liability is continuous. The liability-threshold model proposes that many genetic and environmental influences add to an underlying risk score. A clinical phenotype appears when liability crosses a threshold. This explains how a condition can show discrete diagnostic categories while having a multifactorial basis.
+
+Risk can be higher in a family with several affected relatives, more severe cases or a closer biological relationship. Yet a simple Punnett square usually cannot calculate the recurrence risk for a polygenic condition. Population observations and clinical context are needed.
+
+7.2 POLYGENIC TRAITS ARE CONTINUOUSLY VARYING
+
+7.2.1 Quantitative trait loci and continuous variation
+
+A quantitative trait locus (QTL) is a genomic region containing one or more variants that contribute to variation in a quantitative trait. The QTL may contain a causal variant or may be statistically linked to it. The size of the effect varies: some alleles have a relatively large effect, while many common alleles have very small effects.
+
+When many partly independent effects combine, individuals can occupy a broad range of phenotypic values. If numerous small influences contribute and no single factor dominates, the distribution may approximate a bell-shaped or normal curve. The bell curve is a population-level pattern, not a requirement for every complex trait. Real distributions can be skewed, multi-modal or altered by age, sex, environment and ascertainment.
+
+7.2.2 Why the bell curve appears
+
+Imagine several loci, each contributing a small increment to height. A person who inherits more height-increasing alleles may, on average, be taller, but nutrition, illness, sleep, hormones and other developmental factors also matter. Many possible allele combinations produce intermediate values; fewer combinations produce the extremes. The combined distribution often clusters around a mean.
+
+Fingerprint ridge count is another quantitative phenotype. Genes influence ridge number, while prenatal conditions during formation of the fingertip ridges also contribute. Even identical twins can have non-identical fingerprints because their prenatal microenvironments are not perfectly identical.
+
+7.2.3 Height and skin pigmentation: useful models, not single-gene traits
+
+Height is influenced by many loci and environmental conditions, including childhood nutrition and health. A population's average height can change across generations when nutrition, disease burden or living conditions change; this is too rapid to be explained solely by large shifts in allele frequencies.
+
+Human pigmentation is also highly polygenic. Melanin amount, type, distribution and packaging in melanosomes contribute to visible pigmentation. Sun exposure can alter melanin production. Skin colour is not a reliable single-marker measure of genetic ancestry, and socially defined racial categories do not divide human genetic variation into discrete biological boxes. Ancestry is better assessed from many genetic markers and population context, while clinical decisions should use relevant genotypes and exposures rather than visual appearance alone.
+
+PART II — MEASURING RISK AND HERITABILITY
+
+7.3 METHODS TO INVESTIGATE COMPLEX TRAITS
+
+7.3.1 Incidence, prevalence and empiric risk
+
+Incidence is the number or rate of new cases arising in a defined population over a specified time. Prevalence is the proportion or number of people who have a condition in a defined population at a specified time or period. The denominator and time window must always be stated.
+
+Empiric risk is an observed recurrence probability derived from population or family data. It is especially useful when a trait has a complex inheritance pattern and a Mendelian calculation is not appropriate. Empiric risk often rises when:
+• A person has more than one affected close relative.
+• The affected relative has a more severe phenotype.
+• The relative is biologically closer.
+• The condition is more common in the relevant population or subgroup.
+
+Empiric risk is not a molecular diagnosis and does not identify the responsible gene. It is an estimate based on observed frequencies in a defined group. A risk table from one population should not automatically be applied to another population with different ancestry, environment, diagnostic criteria or ascertainment.
+
+7.3.2 Coefficient of relatedness
+
+The coefficient of relatedness is the expected proportion of alleles shared by descent between two biological relatives at an autosomal locus, under ordinary assumptions.
+
+| Relationship | Expected coefficient of relatedness |
+| --- | ---: |
+| Parent and child | 1/2 |
+| Full siblings | 1/2 |
+| Grandparent and grandchild | 1/4 |
+| Aunt/uncle and niece/nephew | 1/4 |
+| First cousins | 1/8 |
+| Identical twins | Approximately 1 |
+
+These are expectations, not a guarantee that every pair shares exactly that proportion across every genomic region. Recombination and chance make the realised sharing vary.
+
+7.3.3 Heritability: a population statistic
+
+Heritability estimates how much of the observed variation in a trait, within a specified population and environment, is statistically attributable to genetic differences. It is often written as H-squared or h-squared depending on the model.
+
+Broad-sense heritability includes all genetic variance:
+H² = V(G) / V(P)
+
+Narrow-sense heritability focuses on additive genetic variance:
+h² = V(A) / V(P)
+
+Here, V(P) is total phenotypic variance, V(G) is total genetic variance, and V(A) is additive genetic variance. The exact model and assumptions matter. Heritability is not the percentage of an individual's height, intelligence or body weight that came from genes. It is not a measure of how immutable a trait is. A highly heritable trait can still respond to environmental change.
+
+Heritability can differ between populations or across time because the range of genetic and environmental variation differs. If nutrition becomes more uniform, the relative proportion of variation attributable to genetic differences may rise even though genes have not changed. Conversely, a large environmental disparity can increase environmental variance and lower the heritability estimate.
+
+7.3.4 Twin studies
+
+Monozygotic (MZ) twins arise from one fertilized egg and share nearly all inherited sequence variants. Dizygotic (DZ) twins arise from two eggs and share, on average, about half of their segregating autosomal variants, like ordinary full siblings.
+
+Concordance is the proportion of twin pairs in which both twins express a trait among pairs in which at least one twin has it. If MZ concordance is higher than DZ concordance, genetic influence is supported. If MZ twins are not perfectly concordant, non-shared environment, epigenetic differences, stochastic development and measurement error may also matter.
+
+A rough teaching estimate sometimes used in twin exercises is:
+h² ≈ 2 × (rMZ − rDZ)
+
+This approximation is not a universal clinical estimator. It relies on assumptions about comparable environments, representative sampling, and the absence of important shared-environment or assortative-mating effects. It can produce values outside the plausible 0–1 range when assumptions or data are poor.
+
+7.3.5 Adoption studies
+
+Adoption studies compare similarities between adoptees and their biological relatives with similarities between adoptees and their adoptive relatives. Similarity with biological relatives can indicate inherited influences; similarity with adoptive relatives can indicate shared environmental influences. Adoption studies are not perfect natural experiments: prenatal environment, selective placement, contact with biological relatives and socioeconomic differences can complicate interpretation.
+
+7.3.6 GWAS: locating statistical associations across the genome
+
+A genome-wide association study compares genetic markers across many people with a trait or disease (cases) and people without it (controls), or analyses a measured quantitative phenotype across a cohort. It asks whether particular variants occur more often with the phenotype than expected by chance.
+
+Common marker types include:
+• Single-nucleotide polymorphisms (SNPs): positions where a DNA base varies among individuals.
+• Copy-number variants (CNVs): deletions or duplications that change the number of copies of a DNA segment.
+• Haplotypes: combinations of nearby variants that tend to be inherited together because of linkage disequilibrium.
+• Gene-expression and epigenetic measurements: additional data layers that can help investigate biological mechanisms, although they are not the same thing as a DNA-sequence GWAS.
+
+A GWAS signal often identifies a genomic region rather than the exact causal variant. The associated SNP may simply be correlated with a nearby causal variant through linkage disequilibrium. Functional studies, fine-mapping, replication and independent evidence are needed to move from association toward mechanism.
+
+7.3.7 Common GWAS designs
+
+| Design | Basic logic | Strength and limitation |
+| --- | --- | --- |
+| Cohort | Follow a defined group over time and measure outcomes | Establishes temporal information, but can be expensive and affected by loss to follow-up. |
+| Case-control | Compare people with a condition to matched controls | Efficient for many diseases, but matching and control selection are critical. |
+| Affected sibling pair | Find regions shared by siblings with the same condition | Useful for inherited contributions, but requires informative families. |
+| Homozygosity mapping | Search for long homozygous regions in related families | Useful for recessive disease discovery, especially with consanguinity; not a general-purpose screen for all complex traits. |
+
+7.3.8 Association is not causation
+
+An association means that a marker and a phenotype occur together more often than expected in the sampled data. Correlation describes a statistical relationship between variables. Causation requires evidence that changing or disrupting the biological factor can produce a change in the outcome through a plausible mechanism.
+
+Potential GWAS limitations include:
+• Population stratification: ancestry differences can create spurious associations if cases and controls are not comparable.
+• Multiple testing: millions of variants are tested, so stringent statistical thresholds and replication are required.
+• Linkage disequilibrium: the associated marker may not be causal.
+• Small effects: a statistically significant variant may have little predictive value for an individual.
+• Environmental confounding: cases and controls may differ in exposures as well as genotypes.
+• Limited ancestry representation: a score developed mainly in one ancestry group may perform less accurately in another.
+• Phenotype heterogeneity: different biological causes may be grouped under one diagnosis.
+
+7.3.9 Polygenic risk scores
+
+A polygenic risk score (PRS) combines information from many variants associated with a trait. Each variant contributes a weighted amount to the score. A PRS usually estimates relative genetic risk compared with a reference population; it does not by itself provide an individual's absolute lifetime probability, age of onset or diagnosis.
+
+A PRS should be interpreted alongside age, sex, family history, ancestry, environment, clinical measurements and the population in which the score was validated. Performance may fall when the tested person comes from an ancestry group poorly represented in the discovery GWAS. A high PRS is not a diagnosis, and a low PRS does not rule out disease.
+
+PART III — BODY WEIGHT AND OTHER CLINICAL EXAMPLES
+
+7.4 A CLOSER LOOK: BODY WEIGHT
+
+7.4.1 Body weight is a regulated, multifactorial phenotype
+
+Body weight reflects long-term energy balance, but energy balance is regulated by neural, hormonal, metabolic, behavioural and environmental systems. It is not simply a matter of willpower. Genetic variation can influence appetite, satiety, energy expenditure, fat storage, food preference and response to the environment. Sleep, medicines, stress, food availability, activity, socioeconomic conditions and the gut microbiome can also contribute.
+
+Body mass index (BMI) is calculated as:
+BMI = weight in kilograms / (height in metres)²
+
+BMI is a screening measure, not a direct measurement of body fat distribution, metabolic health or an individual's genetic risk. Interpretation depends on age and clinical context; adult BMI categories should not be applied to children in the same way.
+
+7.4.2 Leptin and ghrelin: opposing appetite signals
+
+Leptin is produced mainly by adipose tissue. It provides the brain, particularly hypothalamic circuits, with information about energy stores. In a simplified model, leptin signalling supports satiety and influences energy expenditure. A true congenital leptin deficiency is rare and can produce severe early-onset obesity. Many people with common obesity have normal or high leptin levels but reduced responsiveness to leptin, often described as leptin resistance.
+
+Ghrelin is produced mainly by the stomach and tends to rise before meals. It signals hunger and can promote food intake. Leptin and ghrelin are not the only appetite regulators: hypothalamic pathways involving POMC, AgRP, neuropeptide Y and melanocortin receptors integrate multiple signals from the gut, adipose tissue and brain.
+
+| Signal | Main source | Simplified effect |
+| --- | --- | --- |
+| Leptin | Adipocytes | Signals energy stores and supports satiety pathways. |
+| Ghrelin | Stomach | Signals hunger and can stimulate appetite. |
+| PYY | Intestine | Contributes to post-meal satiety. |
+| MC4R pathway | Hypothalamic neurons | Important in appetite and energy-balance regulation. |
+
+7.4.3 Why environment still matters
+
+A population with inherited susceptibility to weight gain can experience a rapid increase in obesity when food environments, physical activity, sleep patterns and social conditions change. A shift in population weight over a short period cannot be explained by genetic evolution alone. The environment changes the expression and consequences of inherited susceptibility.
+
+The gut microbiome can influence nutrient metabolism and signalling, but associations between microbiome composition and obesity do not automatically establish that a particular microbial pattern causes weight gain. Diet itself changes the microbiome, making cause and effect difficult to separate.
+
+7.4.4 Cardiovascular disease as a complex trait
+
+Cardiovascular risk reflects multiple interacting systems: lipid transport, blood pressure, blood clotting, inflammation, glucose metabolism, smoking, diet, physical activity and age. LDL cholesterol, HDL cholesterol, triglycerides and lipoprotein metabolism are influenced by multiple genes. Rare high-impact variants, such as pathogenic LDLR variants, can cause familial hypercholesterolaemia, while common cardiovascular risk reflects many small genetic and environmental contributions.
+
+A genetic risk result should lead to a clinically appropriate interpretation, not fatalism. Modifiable factors such as smoking, blood pressure, diabetes, diet and physical activity remain important even when inherited risk is elevated.
+
+HIGH-YIELD FACTS
+
+• Complex traits combine genetic and environmental influences; polygenic means more than one gene contributes.
+• QTLs are genomic regions associated with variation in a quantitative phenotype.
+• Many small genetic effects can create a continuous distribution that approximates a bell curve.
+• Empiric risk is observed recurrence risk, not a Mendelian calculation.
+• Incidence counts new cases over time; prevalence counts existing cases in a defined population or period.
+• Heritability is a population-specific proportion of phenotypic variance, not a percentage of an individual's trait.
+• MZ and DZ twin concordance differences can support genetic influence, but study assumptions matter.
+• GWAS identifies statistical associations; the associated marker is not necessarily causal.
+• PRS estimates relative genetic risk and requires ancestry-appropriate validation.
+• Leptin generally signals energy stores and satiety; ghrelin generally signals hunger.
+• Environmental changes can alter the population distribution of a trait even when gene frequencies remain similar.
+
+COMMON EXAM TRAPS
+
+• Do not use "polygenic" and "complex" as synonyms: a polygenic trait can be studied without every environmental influence being included, while complex explicitly includes environmental contributions.
+• Do not interpret high heritability as immutability.
+• Do not say that a trait is 70% genetic in one individual because its heritability is 0.70.
+• Do not confuse incidence with prevalence.
+• Do not treat a GWAS association as proof that the marker causes disease.
+• Do not interpret a PRS as an absolute lifetime risk without a validated model and baseline risk.
+• Do not assume that MZ twins have identical environments or that adoption studies perfectly separate nature and nurture.
+• Do not attribute rapid population changes in weight or height to rapid changes in gene frequencies.
+
+WORKED PROBLEMS
+
+Problem 1 — A rough twin-based heritability estimate
+
+Suppose a teaching exercise reports MZ concordance of 0.60 and DZ concordance of 0.30. Use the simplified formula h² ≈ 2 × (rMZ − rDZ).
+
+Solution:
+h² ≈ 2 × (0.60 − 0.30)
+h² ≈ 2 × 0.30
+h² ≈ 0.60
+
+Interpretation: under the assumptions of this simplified model, about 60% of the observed variation in this sampled population is attributed to genetic differences. This does not mean that 60% of an individual's trait is genetic, and it is not a universal value for other populations.
+
+Problem 2 — Relative risk versus absolute risk
+
+A hypothetical PRS places a person in a group with twice the relative risk of a reference group. If the baseline absolute risk over a defined period is 2%, a simple illustration gives a risk near 4%, not 100%. Real PRS interpretation requires calibrated models and may not be a simple multiplication. The key point is that relative risk cannot be interpreted without baseline risk and a defined time horizon.
+
+Problem 3 — BMI
+
+An adult weighs 80 kg and is 1.75 m tall.
+
+BMI = 80 / (1.75 × 1.75)
+BMI = 80 / 3.0625
+BMI ≈ 26.1 kg/m²
+
+Interpretation: BMI is a screening index. It does not reveal body-fat distribution, muscle mass, metabolic status or genetic cause.
+
+Problem 4 — Relatedness
+
+A person has a first cousin with a complex condition. The expected coefficient of relatedness between first cousins is 1/8. This indicates an expected average sharing of 12.5% of alleles identical by descent, not a 12.5% disease recurrence risk. Disease risk must be estimated from the condition's empirical data and family structure.
+
+CASE-BASED REASONING
+
+A GWAS finds that a SNP is more frequent in cases than controls. What can be concluded? The SNP or a linked genomic region is associated with the phenotype in the sampled population. It does not prove that the SNP is causal. Replication, fine-mapping, functional experiments and assessment of population structure are needed.
+
+Two populations have different average heights. Is this proof of genetic difference? No. Differences in childhood nutrition, infection burden, healthcare, socioeconomic conditions and other environmental factors can shift average height. Genetic contributions may also differ, but the observation alone cannot separate them.
+
+A person has a high PRS for a common disease but normal clinical measurements. Is the person diseased? No. A PRS is a risk modifier, not a diagnosis. It should be interpreted with baseline risk, age, family history and relevant clinical measurements.
+
+ACTIVE RECALL
+
+1. Define monogenic, polygenic and complex traits.
+2. What is a QTL?
+3. Why can many small allele effects create a bell-shaped distribution?
+4. Distinguish incidence, prevalence and empiric risk.
+5. What does heritability measure?
+6. Why can heritability change when the environment changes?
+7. What is concordance in a twin study?
+8. How does an adoption study contribute to nature–nurture analysis?
+9. What is a SNP and what is a CNV?
+10. Why does GWAS identify associations rather than prove causation?
+11. What does a polygenic risk score estimate?
+12. How do leptin and ghrelin differ?
+
+MCQ SELF-TEST
+
+1. A trait influenced by several genes and environmental exposures is best described as:
+A. strictly Y-linked
+B. complex or multifactorial
+C. necessarily mitochondrial
+D. always autosomal recessive
+
+2. A QTL is:
+A. a genomic region contributing to quantitative variation
+B. a complete chromosome
+C. a protein that causes obesity
+D. a measure of disease prevalence
+
+3. Which statement about heritability is correct?
+A. It is the percentage of one person's trait caused by genes.
+B. It is fixed for all populations.
+C. It estimates the genetic contribution to phenotypic variance in a specified population and environment.
+D. A high value proves the environment is irrelevant.
+
+4. Incidence refers to:
+A. all existing cases at a point in time
+B. new cases arising in a defined population over a specified period
+C. the percentage of genes shared by cousins
+D. the proportion of MZ twins who are concordant
+
+5. If MZ twin concordance is higher than DZ concordance, this supports:
+A. no genetic contribution
+B. a possible inherited contribution, subject to study assumptions
+C. proof of one causal gene
+D. complete penetrance
+
+6. A GWAS identifies a SNP associated with a disease. The best conclusion is:
+A. the SNP must be the causal variant
+B. the SNP or a linked region is statistically associated with disease in the study population
+C. the disease is inherited in a Mendelian ratio
+D. the disease is inevitable in carriers
+
+7. A PRS is most appropriately interpreted as:
+A. a definitive diagnosis
+B. a relative genetic-risk estimate that requires calibration and population context
+C. a direct measurement of disease severity
+D. a substitute for clinical examination
+
+8. Which hormone is produced mainly by adipose tissue and signals energy stores?
+A. Ghrelin
+B. Leptin
+C. Insulin-like growth factor only
+D. Melatonin
+
+9. Which design compares people with a condition to matched people without it?
+A. Case-control study
+B. Affected-sibling study only
+C. Single-family pedigree only
+D. Randomised drug trial
+
+10. A rapid rise in obesity prevalence over one generation most strongly indicates:
+A. a rapid change in the human genome
+B. environmental and social changes interacting with inherited susceptibility
+C. that genes do not influence weight
+D. that BMI directly measures genotype
+
+ANSWER KEY WITH EXPLANATIONS
+
+1. B. A complex trait includes both genetic and environmental influences. It need not follow a simple Mendelian ratio.
+2. A. QTLs are genomic regions associated with quantitative variation.
+3. C. Heritability is population- and environment-specific variance attribution, not individual determinism.
+4. B. Incidence counts new cases over a specified time; prevalence counts existing cases.
+5. B. Higher MZ than DZ concordance supports genetic influence, but shared and non-shared environments and study design must be considered.
+6. B. GWAS signals are associations; linkage disequilibrium may mean the marker is not causal.
+7. B. A PRS is a relative-risk estimate and must be validated in an appropriate population.
+8. B. Leptin is secreted mainly by adipocytes and provides information about energy stores.
+9. A. Case-control studies compare cases and controls, often matched on relevant characteristics.
+10. B. Gene frequencies do not usually change enough in one generation to explain a large population shift; environmental changes can alter expression of inherited susceptibility.
+
+GLOSSARY
+
+Additive genetic variance — Variation attributable to the summed average effects of alleles.
+Coefficient of relatedness — Expected proportion of alleles shared identical by descent between relatives.
+Complex trait — A phenotype influenced by genetic and environmental factors.
+Concordance — The proportion of relevant twin pairs in which both members express a trait.
+Copy-number variant (CNV) — A deletion or duplication that changes the copy number of a DNA segment.
+Empiric risk — Recurrence risk estimated from observed population or family data.
+Genome-wide association study (GWAS) — A study that compares genomic variants across many people to identify statistical associations with a trait.
+Heritability — The proportion of phenotypic variance attributable to genetic differences in a specified population and environment.
+Incidence — The number or rate of new cases over a defined time.
+Linkage disequilibrium — Non-random association of alleles at nearby loci in a population.
+Polygenic risk score — A weighted combination of genetic variants used to estimate relative risk.
+Prevalence — The number or proportion of existing cases in a defined population or period.
+Quantitative trait locus (QTL) — A genomic region associated with variation in a quantitative phenotype.
+Single-nucleotide polymorphism (SNP) — A position in DNA at which alternative bases occur among individuals.
+
+SELECTED REFERENCES
+
+• Lewis, R. Human Genetics: Concepts and Applications, 13th edition. McGraw Hill, 2021. Chapter 7, Complex Traits, pp. 130–147. User-provided source chapter; these notes are original explanations aligned to its learning outcomes and section order.
+• National Human Genome Research Institute. Genome-Wide Association Studies (GWAS). https://www.genome.gov/genetics-glossary/Genome-Wide-Association-Studies-GWAS
+• National Human Genome Research Institute. Polygenic Risk Scores. https://www.genome.gov/Health/Genomics-and-Medicine/Polygenic-risk-scores
+• National Institute of Mental Health. Genetic Basis of Mental Disorders Program. https://www.nimh.nih.gov/about/organization/dnbbs/genomics-research-branch/genetic-basis-of-mental-disorders-program
+• NCBI Bookshelf. Human Genetics: Heredity, Genes, and DNA. https://www.ncbi.nlm.nih.gov/books/NBK9944/
+
+EDITORIAL / LIMITATION NOTE
+
+The chapter follows the supplied source's sequence while adding distinctions needed for accurate interpretation of complex-trait research. Numerical heritability estimates and empiric risks are population- and method-dependent. The simplified twin formula is included for educational calculations only. GWAS and PRS results require replication, ancestry-aware validation and clinical context; neither is a stand-alone diagnosis.

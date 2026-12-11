@@ -1,0 +1,387 @@
+CHAPTER 8 — GENETICS OF BEHAVIOR
+
+CHAPTER SNAPSHOT
+
+Behaviour emerges from the activity of the nervous system in interaction with experience and environment. Genes influence the proteins that build neurons, form synapses, produce and respond to neurotransmitters, regulate circadian rhythms and shape neural development. Most behavioural traits and psychiatric conditions are complex: many genetic variants contribute small or context-dependent effects, while developmental and environmental influences also matter. Genetics can clarify biological pathways and improve research, but a genetic association is not a diagnosis and does not determine a person's behaviour or future.
+
+LEARNING OBJECTIVES
+
+By the end of this chapter, you should be able to:
+• Explain how genes influence neurotransmission, neural plasticity and behaviour.
+• Describe inherited influences on sleep, circadian rhythms and narcolepsy.
+• Explain the strengths and limitations of IQ, general intelligence and heritability estimates.
+• Distinguish tolerance, dependence and addiction.
+• Describe the genetic and neural contributions to mood disorders, schizophrenia and autism.
+• Explain how gene discovery uses family studies, GWAS and exome or genome sequencing.
+• Interpret gene–environment findings without confusing association with causation.
+
+PART I — GENES, NEURONS AND BEHAVIOUR
+
+8.1 GENES AND BEHAVIOUR
+
+8.1.1 Behaviour is a nervous-system phenotype
+
+Behaviour includes a broad range of processes: sleep, learning, memory, attention, motivation, emotional responses, social communication and movement. These processes depend on networks of neurons and supporting cells, not on one isolated brain region or one gene.
+
+Neurons receive, integrate and transmit information. Neuroglia support neurons, maintain the extracellular environment, contribute to immune defence and help regulate neuronal function. Oligodendrocytes in the central nervous system and Schwann cells in the peripheral nervous system produce myelin, which insulates axons and increases the speed and reliability of electrical signalling.
+
+A synapse is a specialised junction through which one neuron communicates with another cell. At a chemical synapse, an electrical signal in the presynaptic neuron triggers release of neurotransmitter molecules. The neurotransmitter crosses the synaptic cleft and binds receptors on the postsynaptic cell, changing its activity.
+
+8.1.2 Where genes act in neurotransmission
+
+Genes can influence behaviour by encoding proteins at several points in neural signalling.
+
+| Point of action | Example of gene-controlled protein | Possible effect of variation |
+| --- | --- | --- |
+| Neurotransmitter synthesis | Enzymes that make dopamine, serotonin or other transmitters | Changes transmitter availability. |
+| Vesicle loading and release | Transporters and vesicle proteins | Alters the amount and timing of transmitter release. |
+| Reuptake | Presynaptic transporter proteins | Changes how long a transmitter remains in the synapse. |
+| Receptors | Postsynaptic or presynaptic receptor subunits | Changes sensitivity to a chemical signal. |
+| Signal transduction | Intracellular signalling proteins | Changes how the receiving cell responds. |
+| Myelin and synaptic structure | Myelin proteins and adhesion molecules | Changes conduction speed or network connectivity. |
+
+The causal chain is: DNA variant → altered RNA or protein quantity/function → changed cellular signalling → altered activity in a neural circuit → possible change in a behaviour or susceptibility to a disorder. Each step can be modified by other genes, development and experience.
+
+8.1.3 Neural plasticity and gene–environment interaction
+
+Neural plasticity is the capacity of nervous-system structure and function to change with development, learning, injury and experience. Genes influence the machinery that enables plasticity, but experience helps determine which connections are strengthened, weakened or eliminated.
+
+A genetic variant may increase susceptibility without being sufficient to cause a condition. The same variant can have different effects in different environments, developmental periods or genetic backgrounds. Behavioural genetics therefore studies distributions of risk and biological mechanisms, not simple one-gene explanations for complex human actions.
+
+8.1.4 Stress, trauma and epigenetic regulation
+
+The supplied chapter discusses FKBP5 as an example of a gene–environment interaction. FKBP5 participates in regulation of glucocorticoid-receptor signalling, which is part of the body's response to stress. Research has associated certain FKBP5 variants and childhood trauma with altered DNA methylation and differences in stress-response regulation.
+
+This example illustrates an important principle: an environmental exposure during a sensitive developmental period may be associated with a persistent epigenetic change in a susceptible genetic background. It does not mean that every person exposed to trauma will develop PTSD, that a single methylation result can diagnose PTSD, or that a particular genotype determines how a person will respond to trauma. Findings must be replicated and interpreted in the relevant tissue and developmental context.
+
+PART II — SLEEP, INTELLIGENCE AND ADDICTION
+
+8.2 SLEEP AND CIRCADIAN RHYTHMS
+
+8.2.1 Sleep is regulated by interacting systems
+
+Sleep is not simply the absence of wakefulness. It is an active, regulated state involving brain networks, hormones, metabolism and environmental timing. Sleep duration, timing and quality show inherited influences in family and twin studies, but daily routines, light exposure, work schedules, illness, medicines and stress also matter.
+
+Circadian rhythms are approximately 24-hour biological cycles. The suprachiasmatic nucleus (SCN) in the hypothalamus acts as a central pacemaker and receives information about environmental light. Clock genes participate in feedback loops that regulate their own expression and coordinate daily rhythms in sleep, body temperature and hormone secretion.
+
+8.2.2 PER2 and familial advanced sleep phase
+
+The PER2 gene is part of the molecular clockwork. Certain rare variants can alter circadian timing and cause familial advanced sleep phase: affected people become sleepy unusually early in the evening and wake very early in the morning. This is a useful example of how a single gene can have a strong effect on one specific sleep phenotype.
+
+Do not generalise this rare condition to all people who are morning types. Common variation in sleep timing is influenced by multiple genes and environmental cues.
+
+8.2.3 Orexin/hypocretin and narcolepsy
+
+Orexin, also called hypocretin, is a neuropeptide produced by neurons in the hypothalamus. It helps stabilise wakefulness and interacts with feeding and arousal pathways. Disruption of this system can produce narcolepsy.
+
+Narcolepsy can include:
+• Excessive daytime sleepiness and sudden sleep episodes.
+• Cataplexy: brief loss of muscle tone, often triggered by strong emotion, in narcolepsy type 1.
+• Sleep paralysis and vivid dream-like experiences around sleep onset or awakening.
+• Fragmented night-time sleep.
+
+The chapter describes discovery of narcolepsy-associated mutations in dogs, including variants affecting the hypocretin/orexin receptor. Human narcolepsy type 1 is commonly associated with loss of orexin-producing neurons and has a strong association with HLA-DQB1*06:02, supporting an immune-mediated contribution in many cases. The dog model was valuable, but the precise genetic mechanism in dogs should not be assumed to be identical to the human mechanism.
+
+8.2.4 Sleep genetics: high-yield comparison
+
+| Example | Mechanism | Phenotype |
+| --- | --- | --- |
+| PER2 variant | Alters circadian clock timing | Familial advanced sleep phase. |
+| Orexin-system disruption | Weakens stabilisation of wakefulness | Narcolepsy-related sleepiness and, in type 1, cataplexy. |
+| Environmental light | Resets circadian timing through retinal input to the SCN | Shifts sleep timing and daily rhythms. |
+
+PART III — INTELLIGENCE AND INTELLECTUAL DISABILITY
+
+8.3 INTELLIGENCE AND INTELLECTUAL DISABILITY
+
+8.3.1 Intelligence is multidimensional
+
+Intelligence is often described as the capacity to learn, reason, remember, solve problems and adapt. Psychometric testing attempts to measure selected cognitive abilities. General intelligence, often denoted g, is a statistical construct summarising the positive correlations among different cognitive tasks. Tests may sample verbal reasoning, working memory, processing, mathematical reasoning and spatial skills.
+
+An IQ score is a standardised measure relative to a reference group. It is not a complete measure of creativity, practical judgement, emotional understanding, motivation, opportunity or human worth. Test results are influenced by language, education, health, culture, socioeconomic context, test design and measurement error.
+
+8.3.2 Genetic and environmental contributions
+
+Twin and family studies show that genetic differences contribute to variation in many measured cognitive traits. Heritability estimates can change with age and environment. A population in which educational and nutritional opportunities are more equal may show a different heritability estimate from a population with wide environmental disparities.
+
+A heritability estimate does not mean that intelligence is fixed, nor does it predict an individual's potential. Education, health, nutrition, sleep, stress, social conditions and access to learning all affect cognitive development and test performance.
+
+8.3.3 Intellectual disability has many causes
+
+Intellectual disability is a developmental condition involving limitations in intellectual functioning and adaptive functioning, with onset during the developmental period. Causes include:
+• Chromosomal conditions, such as trisomy 21 (Down syndrome).
+• Single-gene conditions, including fragile X syndrome.
+• Copy-number variants and other structural genomic changes.
+• Metabolic or mitochondrial disorders.
+• Prenatal exposures, infections, nutritional deficiencies or complications.
+• Perinatal and early-life brain injury.
+• Cases in which a cause remains unidentified after evaluation.
+
+Exome and genome sequencing can identify some genetic causes, especially when clinical features suggest a rare disorder. A negative sequencing result does not exclude a genetic cause: repeat expansions, methylation abnormalities, mosaicism, non-coding variants, structural variants and poorly covered regions may require different tests.
+
+PART IV — ADDICTION AND MOOD DISORDERS
+
+8.4 DRUG ADDICTION
+
+8.4.1 Define addiction accurately
+
+Substance use disorder is a clinical pattern in which repeated use of a substance causes significant impairment or distress. Addiction is commonly characterised by compulsive seeking or use despite harmful consequences. Tolerance and physical dependence can occur, but they are not identical to addiction and are not present in every substance use disorder.
+
+• Tolerance means that repeated exposure reduces the effect of a given dose, so a larger amount may be needed to produce the same effect.
+• Physical dependence means that the body has adapted to repeated exposure and withdrawal symptoms may occur when use is reduced or stopped.
+• Craving is a strong urge to use the substance.
+• Addiction involves impaired control and continued use despite harm; it is a complex health condition, not a moral failing.
+
+8.4.2 The reward circuit
+
+Several connected brain regions contribute to reinforcement and addiction. Dopamine signalling from the ventral tegmental area (VTA) to the nucleus accumbens is involved in reward learning and motivational salience. The prefrontal cortex contributes to planning, decision-making and inhibitory control. Repeated substance exposure can alter synaptic strength, receptor abundance, stress pathways and learned responses to drug-associated cues.
+
+Genes may influence the enzymes that synthesise neurotransmitters, transporters that remove them from synapses, receptor subunits and intracellular signalling proteins. Many variants have small effects and interact with exposure, stress, development and social context. There is no single universal addiction gene.
+
+8.4.3 Examples of drug–receptor interactions
+
+| Substance class | Main biological interaction | Teaching point |
+| --- | --- | --- |
+| Opioids | Bind opioid receptors that normally respond to endogenous peptides such as endorphins | Repeated exposure can alter endogenous signalling and produce tolerance and withdrawal. |
+| Nicotine | Activates nicotinic acetylcholine receptors | Can stimulate dopamine release in reward pathways and reinforce repeated use. |
+| Cannabis THC | Acts mainly through cannabinoid receptors, especially CB1 in the nervous system | Interacts with an endogenous cannabinoid signalling system. |
+| Amphetamines | Increase monoamine signalling, including dopamine, through release and transporter effects | High exposure can disrupt reward and other neural circuits. |
+
+A plant-derived molecule can affect humans because the body has receptors and signalling systems that evolved for endogenous molecules with similar binding properties. The fact that a substance binds a receptor does not mean the body naturally produces that exact plant chemical.
+
+8.4.4 Nicotine and the nicotinic receptor
+
+Nicotinic acetylcholine receptors are ligand-gated ion channels assembled from protein subunits. Nicotine can bind these receptors and alter neuronal firing. In reward pathways, this can increase dopamine signalling and reinforce repeated exposure. Genetic variation in receptor subunits and other pathway proteins may influence dependence risk, but exposure, age of initiation, social environment and availability also matter.
+
+8.5 MOOD DISORDERS
+
+8.5.1 Major depressive disorder
+
+Major depressive disorder is more than ordinary sadness. It involves a sustained pattern of symptoms that can include depressed mood or loss of interest, changes in sleep or appetite, low energy, impaired concentration, feelings of worthlessness or guilt, psychomotor changes and thoughts of death. Diagnosis depends on duration, symptom pattern, impairment and clinical assessment.
+
+Genetic studies support a heritable contribution, but common depression is polygenic and influenced by environmental exposures such as chronic stress, trauma, illness, sleep disruption and social adversity. No single gene or neurotransmitter deficiency explains all cases.
+
+Serotonin and norepinephrine signalling are among the pathways targeted by antidepressants. Selective serotonin reuptake inhibitors (SSRIs) reduce serotonin reuptake through the serotonin transporter, increasing serotonin availability in the synapse. However, the clinical response is not explained by a simple model in which every depressed person has a low serotonin level. Drug response varies, and full benefit may take several weeks.
+
+8.5.2 Bipolar disorder
+
+Bipolar disorder involves episodes of depression and episodes of mania or hypomania. Mania is a distinct period of abnormally elevated, expansive or irritable mood and increased energy, with changes such as reduced need for sleep, rapid speech, racing thoughts, increased goal-directed activity or risky behaviour. Hypomania is less severe than full mania but is still a meaningful change from baseline.
+
+Bipolar disorder is genetically complex. Many variants contribute small effects, and environmental and developmental factors influence whether and how episodes occur. Family history raises risk but does not determine the outcome. Distinguishing bipolar depression from unipolar major depression matters because the treatment approach may differ.
+
+PART V — SCHIZOPHRENIA AND AUTISM
+
+8.6 SCHIZOPHRENIA
+
+8.6.1 Clinical concept
+
+Schizophrenia is a serious psychiatric disorder that can affect perception, thought organisation, motivation, emotion and social functioning. It does not mean that a person has multiple personalities. Symptoms are often grouped into:
+• Positive symptoms: experiences added to ordinary function, such as hallucinations and delusions.
+• Negative symptoms: reductions in typical function, such as diminished motivation, reduced emotional expression or social withdrawal.
+• Cognitive symptoms: difficulties involving attention, working memory, processing speed and executive function.
+
+Psychosis is a symptom domain that can occur in schizophrenia and in other psychiatric, neurological or medical conditions. It is not synonymous with schizophrenia.
+
+8.6.2 Genetic and environmental contributions
+
+Family and twin studies indicate substantial inherited susceptibility, but concordance in identical twins is not 100%. This is evidence that genes are important but not sufficient on their own. Risk is influenced by many variants, developmental processes and environmental exposures.
+
+Potential environmental contributors studied include prenatal infection and maternal immune activation, obstetric complications, early adversity, substance exposure and other developmental stressors. Association does not mean that any one exposure inevitably causes schizophrenia.
+
+8.6.3 C4A and synaptic pruning
+
+The complement system is part of immune defence and also participates in normal brain development. Complement component C4A has been implicated in schizophrenia risk through genetic studies. A leading mechanistic model proposes that certain C4A-related differences may increase tagging of synapses for elimination during developmental pruning.
+
+Microglia are immune-related cells in the brain that help remove cellular debris and participate in synaptic remodelling. If synaptic pruning is excessive or mistimed in vulnerable circuits, connectivity may be altered. This provides a plausible bridge between immune-related genetic variation and neural-circuit development. It is a risk mechanism under active study, not a complete explanation for every person with schizophrenia.
+
+8.7 AUTISM SPECTRUM DISORDER
+
+8.7.1 A neurodevelopmental spectrum
+
+Autism spectrum disorder (ASD) is a neurodevelopmental condition characterised by differences in social communication and interaction together with restricted or repetitive patterns of behaviour, interests or sensory responses. Characteristics vary widely. Some autistic people require substantial daily support; others need less support and may have specific strengths. Language, intellectual ability, sensory experience and adaptive skills vary among individuals.
+
+Autism is not one uniform phenotype with one cause. It is genetically heterogeneous: different genetic variants and developmental pathways can contribute to overlapping behavioural features.
+
+8.7.2 Genetic and environmental architecture
+
+Genetic contributions to autism are substantial at the population level. Some cases occur as part of recognised genetic syndromes or chromosomal conditions; other cases involve rare de novo variants, inherited variants, copy-number changes or many common variants of small effect. Environmental and developmental factors can also contribute to risk. No single genetic test diagnoses autism, and a genetic finding does not describe the full range of an individual's strengths or support needs.
+
+A clinical evaluation relies on developmental history and behaviour. Genetic testing may help identify an associated syndrome or explain a subset of cases, but a negative result does not rule out autism.
+
+8.7.3 Three sequencing strategies for gene discovery
+
+| Strategy | How it works | What it can reveal |
+| --- | --- | --- |
+| Multiple unrelated affected individuals | Compare exomes or genomes from unrelated people who share a phenotype | Rare variants or genes enriched among affected individuals. |
+| Trio analysis | Sequence an affected child and both biological parents | De novo variants and inherited variants; helps determine whether a variant arose newly or was transmitted. |
+| Recessive analysis | Compare affected siblings and parents, often in families with shared ancestry | Recessive variants inherited in two copies by affected children. |
+
+These strategies generate candidate genes, not automatic proof of causation. Researchers assess variant frequency, predicted consequence, inheritance pattern, gene function, phenotype fit, replication and functional evidence.
+
+8.7.4 Neurexins and neuroligins
+
+Neurexins and neuroligins are cell-adhesion proteins at synapses. Neurexins are found on the presynaptic side and neuroligins on the postsynaptic side. Their interaction helps organise synaptic structure and signalling. Variants that alter their function can disrupt synapse formation or communication in some neurodevelopmental conditions, including a subset of autism-related presentations.
+
+This is one example of a mechanistic pathway; it does not mean that all autism is caused by neurexin or neuroligin variants. Many other genes and pathways are implicated.
+
+HIGH-YIELD FACTS
+
+• Neurons transmit information; neuroglia support and regulate the neural environment.
+• A synapse is the junction across which one neuron communicates with another cell.
+• Genes affect neurotransmitter synthesis, release, reuptake, receptors, signal transduction, myelination and synaptic organisation.
+• Neural plasticity is the capacity of neural structure and function to change.
+• PER2 variants can alter circadian timing; orexin-system disruption is central to narcolepsy type 1 biology.
+• Intelligence tests measure selected cognitive abilities, not a person's total potential or worth.
+• Intellectual disability has genetic, chromosomal, metabolic, prenatal, perinatal and environmental causes.
+• Tolerance, physical dependence and addiction are distinct concepts.
+• Dopamine reward pathways contribute to reinforcement, but addiction is not explained by dopamine alone.
+• Depression and bipolar disorder are complex, polygenic conditions; no single neurotransmitter or gene explains all cases.
+• Schizophrenia is not multiple personality disorder.
+• C4A-related complement activity is a leading model linking immune pathways with synaptic pruning in schizophrenia.
+• Autism is a heterogeneous neurodevelopmental spectrum; no single gene or blood test diagnoses all cases.
+• Trio analysis is useful for identifying de novo variants; recessive analysis looks for two pathogenic alleles in affected siblings.
+
+COMMON EXAM TRAPS
+
+• Do not say that genes directly encode a behaviour; genes encode products that influence neural structure and function.
+• Do not confuse a synapse with a neuron or a neurotransmitter.
+• Do not assume all narcolepsy is caused by the same mutation found in narcoleptic dogs.
+• Do not interpret IQ as a complete measure of intelligence or human value.
+• Do not equate tolerance or withdrawal alone with addiction.
+• Do not reduce depression to a universal serotonin deficiency.
+• Do not confuse bipolar disorder with ordinary mood changes.
+• Do not describe schizophrenia as split or multiple personality.
+• Do not claim that C4A pruning explains every case of schizophrenia.
+• Do not treat autism as a single-gene disorder or imply that every autistic person has the same abilities or needs.
+
+CASE-BASED REASONING
+
+A person has sudden daytime sleep episodes and brief loss of muscle tone during laughter. Which pathway is especially relevant? The orexin/hypocretin wake-stabilising system. Cataplexy is a high-yield feature of narcolepsy type 1.
+
+A study finds that MZ twins are more concordant for a psychiatric condition than DZ twins, but MZ concordance is well below 100%. What does this mean? Genetic variation contributes to susceptibility, while non-shared environment, developmental differences and stochastic factors also matter. It does not mean that a gene determines the outcome.
+
+A child with developmental differences undergoes trio sequencing and a rare variant is found only in the child. What is the next step? Assess whether the variant is technically real, rare, biologically plausible, consistent with the phenotype and supported by other evidence. A de novo result is a clue, not automatic proof of causation.
+
+A GWAS identifies a variant near a gene involved in synaptic function in people with schizophrenia. What can be concluded? The region is statistically associated in that study. Further work is needed to identify the causal variant, the relevant cell type and the mechanism.
+
+ACTIVE RECALL
+
+1. What are the major roles of neurons and neuroglia?
+2. Define synapse, neurotransmitter and neural plasticity.
+3. Name five points at which genes can alter neurotransmission.
+4. What is the role of the SCN?
+5. How can PER2 variation alter sleep timing?
+6. What is the function of orexin/hypocretin?
+7. Distinguish tolerance, physical dependence and addiction.
+8. Why is heritability not a prediction of an individual's intelligence?
+9. What is the difference between positive, negative and cognitive symptoms of schizophrenia?
+10. How might C4A and microglia contribute to synaptic pruning?
+11. What are the three major sequencing strategies used to investigate autism-related genes?
+12. How do neurexins and neuroligins contribute to synaptic organisation?
+
+MCQ SELF-TEST
+
+1. A synapse is:
+A. a type of chromosome
+B. a junction through which one neuron communicates with another cell
+C. a hormone-producing gland
+D. a DNA replication fork
+
+2. Which structure acts as a central circadian pacemaker?
+A. Cerebellum
+B. Suprachiasmatic nucleus
+C. Hippocampus only
+D. Spinal cord
+
+3. PER2 is associated with:
+A. familial advanced sleep phase in some families
+B. X inactivation
+C. mitochondrial inheritance
+D. DNA ligation
+
+4. Cataplexy is:
+A. permanent paralysis
+B. brief loss of muscle tone, often triggered by emotion
+C. a type of hallucination
+D. a form of intellectual disability
+
+5. Tolerance means:
+A. withdrawal after stopping a drug
+B. needing a larger amount to achieve a similar effect after repeated exposure
+C. compulsive use despite harm
+D. a genetic test result
+
+6. Which statement about heritability of intelligence is correct?
+A. It proves intelligence cannot change.
+B. It is a population-level estimate that depends on population and environment.
+C. It is the percentage of IQ caused by one gene.
+D. It measures only school performance.
+
+7. Which statement best describes bipolar disorder?
+A. It consists only of short mood changes during a day.
+B. It can include episodes of depression and mania or hypomania.
+C. It is identical to schizophrenia.
+D. It is always caused by one dominant gene.
+
+8. Which protein is implicated in a model of excessive synaptic pruning in schizophrenia?
+A. C4A
+B. Haemoglobin
+C. Collagen I
+D. Insulin
+
+9. Trio sequencing compares:
+A. three unrelated affected adults
+B. an affected child and both biological parents
+C. three chromosomes from one cell
+D. only mitochondrial DNA
+
+10. Neurexins and neuroligins are involved in:
+A. synaptic adhesion and organisation
+B. nucleotide synthesis
+C. haemoglobin production
+D. steroid conversion
+
+ANSWER KEY WITH EXPLANATIONS
+
+1. B. A synapse is the specialised junction through which a neuron communicates with another cell.
+2. B. The suprachiasmatic nucleus in the hypothalamus coordinates central circadian timing using environmental light information.
+3. A. Certain PER2 variants alter circadian timing and can cause familial advanced sleep phase.
+4. B. Cataplexy is a brief loss of muscle tone, often triggered by strong emotion, and is characteristic of narcolepsy type 1.
+5. B. Tolerance is a reduced response after repeated exposure; dependence and addiction are different concepts.
+6. B. Heritability estimates the genetic contribution to variation in a specified population and environment; it does not establish immutability.
+7. B. Bipolar disorder includes episodes of depression and mania or hypomania.
+8. A. C4A is a complement component implicated in a leading synaptic-pruning model.
+9. B. Trio analysis sequences the affected child and both biological parents, helping identify de novo and inherited variants.
+10. A. Neurexins and neuroligins are synaptic adhesion proteins that help organise communication between neurons.
+
+GLOSSARY
+
+Addiction — Compulsive substance seeking or use despite harmful consequences.
+Cataplexy — Brief loss of muscle tone, often triggered by emotion, associated with narcolepsy type 1.
+Circadian rhythm — An approximately 24-hour biological cycle.
+Concordance — The proportion of relevant twin pairs in which both express a trait.
+De novo variant — A genetic variant present in an individual but not detected in either biological parent.
+Dependence — Physiological adaptation to repeated substance exposure, sometimes producing withdrawal when use stops.
+General intelligence (g) — A statistical construct summarising shared variance among different cognitive tasks.
+Microglia — Immune-related cells in the central nervous system that participate in surveillance and synaptic remodelling.
+Neurexin — Presynaptic cell-adhesion protein involved in synaptic organisation.
+Neuroligin — Postsynaptic cell-adhesion protein that interacts with neurexins.
+Neuroglia — Supporting and regulatory cells of the nervous system.
+Neurotransmitter — A chemical signal released by a neuron to communicate across a synapse.
+Orexin / hypocretin — A hypothalamic neuropeptide system that helps stabilise wakefulness.
+Plasticity — Capacity of neural structure and function to change with experience and development.
+Synapse — Specialised junction through which a neuron communicates with another cell.
+Tolerance — Reduced response to a substance after repeated exposure.
+
+SELECTED REFERENCES
+
+• Lewis, R. Human Genetics: Concepts and Applications, 13th edition. McGraw Hill, 2021. Chapter 8, Genetics of Behavior, pp. 148–164. User-provided source chapter; these notes are original explanations aligned to its learning outcomes and section order.
+• National Institute of Mental Health. Looking at My Genes: What Can They Tell Me About My Mental Health? https://www.nimh.nih.gov/health/publications/looking-at-my-genes
+• National Institute of Mental Health. Genetic Basis of Mental Disorders Program. https://www.nimh.nih.gov/about/organization/dnbbs/genomics-research-branch/genetic-basis-of-mental-disorders-program
+• Centers for Disease Control and Prevention. About Autism Spectrum Disorder. Updated April 13, 2026. https://www.cdc.gov/autism/about/
+• Centers for Disease Control and Prevention. Screening for Autism Spectrum Disorder. https://www.cdc.gov/autism/diagnosis/
+• NCBI Bookshelf. Biochemistry: DNA Replication and Molecular Biology background for neural gene-expression concepts. https://www.ncbi.nlm.nih.gov/books/
+
+EDITORIAL / LIMITATION NOTE
+
+The supplied textbook chapter is the primary source map. Terminology and explanations have been updated to avoid deterministic or stigmatising interpretations. Behavioural and psychiatric phenotypes are heterogeneous and influenced by many factors. Genetic associations are not diagnoses, do not predict an individual's conduct with certainty and should not be used to assign moral or legal responsibility.

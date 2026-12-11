@@ -1,0 +1,488 @@
+CHAPTER 9 — DNA STRUCTURE AND REPLICATION
+
+CHAPTER SNAPSHOT
+
+DNA stores hereditary information because its nucleotide sequence can encode biological instructions and complementary strands provide a mechanism for accurate copying. The double helix has two antiparallel polynucleotide strands joined by complementary base pairing. During replication, each parental strand serves as a template for a new strand, producing semiconservative daughter molecules. Laboratory methods such as PCR amplify selected DNA regions, while Sanger and next-generation sequencing determine nucleotide order at different scales.
+
+LEARNING OBJECTIVES
+
+By the end of this chapter, you should be able to:
+• Explain the experiments that established DNA as hereditary material.
+• Describe the nucleotide components, base classes, antiparallel strands and complementary base pairing of DNA.
+• Explain how DNA is packaged into chromatin and chromosomes.
+• Describe semiconservative replication and the roles of the main replication enzymes.
+• Distinguish leading- and lagging-strand synthesis.
+• Explain PCR and calculate idealised amplification.
+• Compare Sanger sequencing with next-generation sequencing and interpret sequence coverage.
+
+PART I — HOW DNA WAS IDENTIFIED AS THE GENETIC MATERIAL
+
+9.1 EXPERIMENTS IDENTIFY AND DESCRIBE THE GENETIC MATERIAL
+
+9.1.1 What must hereditary material do?
+
+A hereditary material must store biological information, be copied with sufficient accuracy so that information passes to daughter cells and offspring, and permit variation over generations. DNA meets these requirements through its base sequence, complementary structure and capacity for replication and mutation.
+
+9.1.2 The key experiments
+
+| Investigator or experiment | Essential observation | Conclusion |
+| --- | --- | --- |
+| Friedrich Miescher | Isolated a phosphorus- and nitrogen-containing substance from cell nuclei | Identified nuclein, later recognised as nucleic acid. |
+| Frederick Griffith | Heat-killed virulent bacteria could transform living non-virulent bacteria when mixed together | A heritable transforming principle was transferred. |
+| Avery, MacLeod and McCarty | Protease did not stop transformation, but DNase did | DNA was the transforming principle in the bacterial system. |
+| Hershey–Chase | Radioactive phosphorus labelled viral DNA; radioactive sulfur labelled viral protein. DNA label entered bacteria and directed new virus production | DNA, not the protein coat, carried the viral hereditary information. |
+| Chargaff | Amounts of A and T were approximately equal; amounts of G and C were approximately equal | Revealed base-composition relationships that fit complementary pairing. |
+| Rosalind Franklin and Maurice Wilkins | X-ray diffraction patterns revealed helical symmetry and structural dimensions | Provided crucial physical evidence for the double helix. |
+| James Watson and Francis Crick | Built a model consistent with base pairing and X-ray evidence | Proposed the double-helical structure in 1953. |
+
+9.1.3 Griffith's transformation experiment
+
+Griffith studied Streptococcus pneumoniae. Smooth (S) bacteria had a polysaccharide capsule and were virulent in the mouse model; rough (R) bacteria lacked the capsule and were non-virulent. Heat-killed S bacteria alone did not kill mice. Live R bacteria alone did not kill mice. However, a mixture of live R bacteria and heat-killed S bacteria killed mice, and live S bacteria could be recovered.
+
+The result showed that a factor from the dead S cells had changed the hereditary properties of living R cells. Griffith called the process transformation. The experiment did not identify the chemical nature of the transforming principle.
+
+9.1.4 Avery, MacLeod and McCarty identified DNA
+
+The researchers prepared material from S bacteria and treated separate samples with enzymes that destroyed proteins, RNA or DNA. Transformation continued when protein was destroyed, but it was lost when DNA was destroyed by DNase. This was strong evidence that DNA was required for transformation. The conclusion was based on controlled comparison of what remained after each enzyme treatment.
+
+9.1.5 Hershey and Chase separated viral DNA from protein
+
+Bacteriophages contain DNA surrounded by a protein coat. Hershey and Chase used radioactive isotopes to label the two components separately. Sulfur-35 labelled protein because proteins contain sulfur-containing amino acids, while phosphorus-32 labelled DNA because DNA contains phosphate.
+
+After viruses infected bacteria, the researchers used a blender to detach the empty protein coats and centrifuged the mixture. Bacterial cells formed the pellet; detached coats remained mainly in the supernatant. Radioactive phosphorus was found with the bacteria, whereas radioactive sulfur remained mainly with the protein coats. The result supported DNA as the hereditary material transferred into the bacterial cell.
+
+IMPORTANT DISTINCTION
+
+Griffith demonstrated transformation but did not identify DNA. Avery, MacLeod and McCarty identified DNA as the transforming principle. Hershey and Chase independently supported DNA as the viral hereditary material. Do not attribute all three conclusions to one experiment.
+
+9.1.6 From chemical composition to the double helix
+
+A nucleotide contains a sugar, phosphate and nitrogenous base. Levene described these components and distinguished ribose in RNA from deoxyribose in DNA. Chargaff's rules showed that A pairs in a consistent relationship with T and G with C. Franklin's X-ray diffraction work, including the famous B-DNA diffraction image, provided crucial evidence of a helix and its dimensions. Watson and Crick used the available chemical and physical evidence to construct a model with complementary base pairs inside a sugar-phosphate backbone.
+
+The historical account should recognise that Franklin's experimental contribution was essential. The story of the double helix is also a reminder that scientific credit, access to data and collaboration have ethical dimensions.
+
+PART II — DNA STRUCTURE AND PACKAGING
+
+9.2 DNA STRUCTURE
+
+9.2.1 Nucleotides: the building blocks
+
+A DNA nucleotide consists of:
+• A five-carbon sugar, deoxyribose.
+• A phosphate group.
+• One nitrogenous base: adenine (A), thymine (T), guanine (G) or cytosine (C).
+
+Adenine and guanine are purines, each with a two-ring structure. Cytosine and thymine are pyrimidines, each with a one-ring structure. In RNA, uracil (U) replaces thymine and the sugar is ribose rather than deoxyribose.
+
+The base sequence carries the information. The sugar and phosphate form the structural backbone.
+
+9.2.2 Two kinds of bonds have different jobs
+
+Within each DNA strand, adjacent nucleotides are joined by covalent phosphodiester bonds between the sugar of one nucleotide and the phosphate of the next. These strong bonds form the sugar-phosphate backbone.
+
+Between the two strands, complementary bases are held together by hydrogen bonds. Adenine pairs with thymine through two hydrogen bonds; guanine pairs with cytosine through three hydrogen bonds. Hydrogen bonds are individually weaker than covalent bonds, allowing the strands to separate when DNA must be copied or transcribed.
+
+| Feature | Phosphodiester bond | Hydrogen bond |
+| --- | --- | --- |
+| Location | Within one strand's sugar-phosphate backbone | Between complementary bases on opposite strands |
+| Main role | Covalently links nucleotides into a strand | Holds the two complementary strands together |
+| Relative strength | Strong covalent bond | Weaker non-covalent interaction |
+| Replication relevance | Must be built into the new strand | Must be disrupted locally to expose templates |
+
+9.2.3 Complementary base pairing and Chargaff's rules
+
+A pairs with T; G pairs with C. A purine always pairs with a pyrimidine, maintaining a relatively uniform width of the double helix. If one strand has the sequence:
+
+5′-A T G C C A T-3′
+
+the complementary strand is:
+
+3′-T A C G G T A-5′
+
+If the complementary strand is written in the conventional 5′ to 3′ direction, reverse the order:
+
+5′-A T G G C A T-3′
+
+The two strands are complementary, not identical. Knowing one strand allows the sequence of the other to be predicted.
+
+For double-stranded DNA:
+• Number of A bases = number of T bases.
+• Number of G bases = number of C bases.
+• Total purines = total pyrimidines.
+• A + G = T + C.
+
+If a double-stranded DNA sample contains 30% adenine, it also contains 30% thymine. The remaining 40% is divided equally between guanine and cytosine, so G = 20% and C = 20%.
+
+9.2.4 Antiparallel directionality
+
+Each deoxyribose sugar has numbered carbon atoms. The 5′ end of a strand has a free phosphate associated with the 5′ carbon; the 3′ end has a free hydroxyl group on the 3′ carbon. The two strands of DNA run in opposite directions: one 5′→3′ and the other 3′→5′. This is called antiparallel orientation.
+
+DNA polymerases add a nucleotide to the free 3′-OH of the growing strand. Therefore, new DNA is synthesised in the 5′→3′ direction while the template is read in the 3′→5′ direction. This chemical constraint explains why one replication strand is made continuously and the other discontinuously.
+
+9.2.5 The double helix and grooves
+
+The sugar-phosphate backbones lie on the outside of the double helix, while base pairs stack inside. The helical arrangement creates major and minor grooves. Proteins that bind DNA can recognise chemical patterns exposed in these grooves without completely separating the strands. This is important for transcription factors, DNA-binding enzymes and regulatory proteins.
+
+9.2.6 DNA packaging: from double helix to chromatin
+
+Human DNA is far too long to fit in the nucleus as an extended molecule. It is compacted in an organised way with proteins.
+
+A nucleosome is the basic repeating unit of chromatin. Approximately 147 base pairs of DNA wrap around a histone octamer containing two copies each of H2A, H2B, H3 and H4. Linker DNA connects neighbouring nucleosomes; histone H1 helps organise the linker region and higher-order structure. Chromatin loops and domains bring distant DNA segments into physical proximity and influence gene regulation.
+
+| Level | Structure |
+| --- | --- |
+| DNA double helix | Two antiparallel nucleotide strands |
+| Nucleosome | DNA wrapped around a histone octamer |
+| Chromatin fibre and domains | Nucleosomes and associated proteins organised into higher-order structures |
+| Chromosome | Highly organised chromatin; visible as distinct structures during cell division |
+
+Chromatin is not merely packaging. Its chemical modifications and three-dimensional organisation influence which DNA regions are accessible to transcription, replication and repair proteins. Euchromatin is generally more accessible; heterochromatin is generally more condensed, although the relationship is dynamic and context-dependent.
+
+PART III — COPYING DNA
+
+9.3 DNA REPLICATION — MAINTAINING GENETIC INFORMATION
+
+9.3.1 Semiconservative replication
+
+In semiconservative replication, the two parental DNA strands separate and each serves as a template for a new complementary strand. Each daughter double helix therefore contains one parental strand and one newly synthesised strand.
+
+Meselson and Stahl tested this model using bacteria grown with heavy nitrogen-15 and then transferred to light nitrogen-14. After one generation, DNA had an intermediate density, consistent with each molecule containing one heavy parental strand and one light new strand. After another generation, both intermediate-density and light-density DNA appeared. This pattern supported semiconservative replication and distinguished it from conservative and dispersive models.
+
+9.3.2 Origins, forks and bubbles
+
+Replication begins at specific DNA sequences called origins of replication. Proteins assemble at an origin and open the double helix. A replication fork is the Y-shaped region where parental strands separate and new strands are synthesised. In eukaryotic chromosomes, many origins are activated so that very long DNA molecules can be copied within the available time. A replication bubble forms around an origin and expands in both directions until neighbouring bubbles merge.
+
+9.3.3 The main enzymes and proteins
+
+| Protein or enzyme | Main job |
+| --- | --- |
+| Origin-recognition proteins | Identify and help activate replication origins. |
+| Helicase | Separates the parental DNA strands by disrupting hydrogen bonds. |
+| Single-strand binding proteins | Stabilise exposed strands and prevent them from re-pairing or forming secondary structures. |
+| Topoisomerase | Relieves torsional strain and supercoiling ahead of the replication fork. |
+| Primase | Synthesises a short RNA primer. |
+| DNA polymerase | Extends a new DNA strand from the primer and proofreads many errors. |
+| Primer-removal enzymes | Remove RNA primers and help replace them with DNA. |
+| DNA ligase | Seals remaining nicks in the sugar-phosphate backbone. |
+| Telomerase | Extends telomeric DNA in cells that express sufficient enzyme. |
+
+The exact polymerases and primer-removal proteins differ between bacteria and eukaryotes. For an introductory human-genetics model, remember the job performed by each activity rather than assuming every organism uses the same enzyme name.
+
+9.3.4 Why an RNA primer is required
+
+DNA polymerase cannot start a new DNA strand from nothing. It can only add nucleotides to an existing 3′-OH group. Primase solves this problem by making a short RNA primer complementary to the DNA template. DNA polymerase then extends from the primer. Later, the RNA primer is removed and the gap is filled with DNA; ligase seals the remaining nick.
+
+9.3.5 Leading and lagging strands
+
+Because the two parental strands are antiparallel and DNA polymerase synthesises only 5′→3′, the two new strands are made differently.
+
+• Leading strand: synthesised continuously in the direction of replication-fork movement, from a primer near the origin.
+• Lagging strand: synthesised discontinuously as short Okazaki fragments, each extended 5′→3′ away from the moving fork. Each fragment requires a new primer. Primers are removed, gaps are filled and ligase joins the fragments.
+
+| Feature | Leading strand | Lagging strand |
+| --- | --- | --- |
+| Synthesis | Continuous | Discontinuous |
+| Primer use | Usually one primer per replication segment | Multiple primers |
+| DNA fragments | No repeated Okazaki fragments | Okazaki fragments |
+| Direction of synthesis | Always 5′→3′ | Always 5′→3′ |
+| Relationship to fork | Synthesised toward the advancing fork | Synthesised in short segments away from the fork |
+
+9.3.6 Proofreading and replication accuracy
+
+Many DNA polymerases have proofreading activity. If an incorrect nucleotide is incorporated, the polymerase can remove it and replace it with the correct nucleotide. Additional mismatch-repair and DNA-repair systems correct errors that escape proofreading. Replication is highly accurate, but not perfect; rare errors that persist can become mutations after subsequent rounds of replication.
+
+9.3.7 Telomeres and the end-replication problem
+
+Linear chromosomes have ends called telomeres, consisting of repetitive DNA and associated proteins. Conventional DNA polymerases cannot fully replicate the very end of the lagging strand after the terminal RNA primer is removed. Telomerase can extend telomeric repeats in cells that express it, including many germline, stem and cancer cells. Telomere length and telomerase activity are linked to cell division and genome stability, but telomere shortening is only one component of cellular ageing.
+
+PART IV — DNA AMPLIFICATION AND SEQUENCING
+
+9.3.8 Polymerase chain reaction (PCR)
+
+PCR is an in-vitro method for amplifying a selected DNA region. It uses a DNA template, two primers, free nucleotides and a heat-stable DNA polymerase such as Taq polymerase. The primers define the boundaries of the region to be amplified.
+
+A typical PCR cycle contains three stages:
+1. Denaturation: heat separates the two DNA strands.
+2. Annealing: cooling allows primers to bind complementary sequences at the target boundaries.
+3. Extension: the polymerase extends from each primer, synthesising new DNA.
+
+The cycle repeats. In an idealised reaction with 100% efficiency, each cycle doubles the number of target molecules:
+Copies after n cycles = starting copies × 2ⁿ
+
+Starting with one target molecule, 10 ideal cycles yield 1,024 copies; 20 cycles yield 1,048,576; 30 cycles yield about 1.07 billion. Real reactions do not maintain perfect doubling indefinitely because reagents become limiting, products re-anneal and enzyme activity declines. Amplification eventually reaches a plateau.
+
+9.3.9 PCR variants and applications
+
+• Conventional PCR amplifies a target sequence for later analysis.
+• Reverse-transcription PCR (RT-PCR) first converts RNA into complementary DNA (cDNA), then amplifies the cDNA. It is useful when the original target is RNA.
+• Quantitative PCR (qPCR) measures product accumulation during amplification using fluorescence.
+• RT-qPCR combines reverse transcription with real-time quantitative PCR to measure RNA-derived targets.
+
+PCR is used in pathogen detection, forensic analysis, genotyping, cloning, research and conservation genetics. Primer design matters: the target sequence must be known well enough to design primers, and contamination can produce false-positive results.
+
+9.4 SEQUENCING DNA
+
+9.4.1 What sequencing measures
+
+DNA sequencing determines the order of nucleotide bases in a DNA molecule. The sequence can identify variants, distinguish individuals, reveal genes and help diagnose genetic conditions. A sequence result must still be interpreted: detecting a variant is not the same as proving that it causes a disease.
+
+9.4.2 Sanger sequencing
+
+Sanger sequencing is based on chain termination. DNA polymerase extends a primer on a template strand using normal deoxynucleotides and a small proportion of labelled dideoxynucleotides (ddNTPs). A ddNTP lacks the 3′-OH group needed to add another nucleotide. When it is incorporated, extension stops.
+
+Because termination can occur at different positions, the reaction produces DNA fragments of different lengths, each ending at a labelled base. In modern dye-terminator Sanger sequencing, fragments are separated by capillary electrophoresis and a detector reads the fluorescent label at the end of each fragment. The order of fragment lengths reveals the sequence of the newly synthesised strand, which is complementary to the template.
+
+Sanger sequencing is useful for checking a specific region, confirming selected variants and sequencing individual genes or amplicons. It is not the most efficient way to sequence an entire large genome.
+
+9.4.3 Next-generation sequencing
+
+Next-generation sequencing (NGS) uses massively parallel methods to sequence many DNA fragments at the same time. A typical short-read workflow includes:
+1. Extract DNA and prepare a sequencing library.
+2. Fragment DNA or use naturally short fragments.
+3. Attach adapters so fragments can bind to a sequencing platform.
+4. Amplify or otherwise prepare clusters of related fragments.
+5. Read bases through repeated cycles of sequencing chemistry.
+6. Align or assemble reads computationally.
+7. Call variants and assess quality, coverage and interpretation.
+
+NGS can analyse many genes, exomes or whole genomes more efficiently than sequencing one region at a time. It produces large datasets that require bioinformatics and careful clinical interpretation.
+
+9.4.4 Coverage and read quality
+
+A read is one sequence fragment produced by a sequencing instrument. Coverage or depth describes how many reads overlap a particular base or region. Higher depth can improve confidence that a base call is supported by multiple observations, but high depth does not correct every problem. Mapping errors, repetitive DNA, allele dropout, sequencing chemistry, contamination and sample mix-ups can still produce errors.
+
+A 30× average genome coverage means that, on average, each position is represented by about 30 reads. Coverage is not uniform: some regions have far more reads and some have too few. A clinical report should consider coverage at the specific variant site, not only the average coverage of the whole test.
+
+9.4.5 Sanger versus NGS
+
+| Feature | Sanger sequencing | Next-generation sequencing |
+| --- | --- | --- |
+| Basic principle | Chain termination with labelled ddNTPs | Massively parallel sequencing of many fragments |
+| Scale | One or a few targeted regions | Many genes, exomes or genomes |
+| Throughput | Low to moderate | High |
+| Typical use | Confirm a variant or sequence a selected region | Broad genetic testing and research |
+| Data analysis | Relatively direct for a short target | Requires alignment, variant calling and bioinformatics |
+| Important limitation | Not efficient for large-scale sequencing | Coverage gaps, complex regions and interpretation challenges |
+
+9.4.6 Short-read and long-read sequencing: an advanced distinction
+
+Many NGS platforms generate short reads, which are highly useful but can be difficult to map uniquely in repetitive regions or across complex structural variants. Long-read technologies produce much longer DNA reads and can help resolve repeats, structural rearrangements, haplotypes and difficult genomic regions. Each platform has its own accuracy, cost, sample and computational trade-offs. No single sequencing method detects every possible type of genetic variation.
+
+HIGH-YIELD FACTS
+
+• DNA stores hereditary information in its nucleotide sequence.
+• Griffith demonstrated bacterial transformation; Avery, MacLeod and McCarty identified DNA as the transforming principle; Hershey and Chase supported DNA as the viral hereditary material.
+• A nucleotide contains deoxyribose, phosphate and a nitrogenous base.
+• A and G are purines; C and T are pyrimidines.
+• A pairs with T using two hydrogen bonds; G pairs with C using three.
+• DNA strands are antiparallel: one runs 5′→3′ and the other 3′→5′.
+• Phosphodiester bonds join nucleotides within a strand; hydrogen bonds join complementary bases between strands.
+• DNA wraps around histone proteins to form nucleosomes and chromatin.
+• Replication is semiconservative: each daughter molecule contains one old strand and one new strand.
+• DNA polymerase synthesises DNA only 5′→3′ and requires a primer.
+• The leading strand is continuous; the lagging strand forms Okazaki fragments.
+• Helicase separates strands; primase makes RNA primers; polymerase extends; primer-removal enzymes replace RNA; ligase seals nicks; topoisomerase relieves torsional strain.
+• PCR has denaturation, annealing and extension stages; ideal amplification is 2ⁿ.
+• Sanger sequencing uses chain-terminating ddNTPs; NGS sequences many fragments in parallel.
+• Coverage is the number of reads supporting a region, not a guarantee that every region is accurately read.
+
+COMMON EXAM TRAPS
+
+• Do not say Griffith proved DNA was the transforming principle; he demonstrated transformation.
+• Do not confuse the DNA sugar with RNA sugar.
+• Do not confuse purines with pyrimidines.
+• Do not place hydrogen bonds in the sugar-phosphate backbone; they connect complementary bases.
+• Do not write both DNA strands in the same direction when showing antiparallel pairing.
+• Do not say DNA polymerase synthesises 3′→5′; new DNA is synthesised 5′→3′.
+• Do not forget that DNA polymerase requires a primer.
+• Do not say both strands are synthesised continuously.
+• Do not confuse PCR amplification with DNA sequencing.
+• Do not confuse reverse-transcription PCR with real-time quantitative PCR.
+• Do not assume NGS reads an intact chromosome in one piece; many platforms sequence fragments and reconstruct the sequence computationally.
+• Do not treat a variant call as proof of pathogenicity.
+
+WORKED PROBLEMS
+
+Problem 1 — Complementary DNA strand
+
+Template strand:
+5′-A T G C C A T G-3′
+
+Complementary strand aligned antiparallel:
+3′-T A C G G T A C-5′
+
+Written 5′→3′:
+5′-C A T G G C A T-3′
+
+Problem 2 — Chargaff's rule
+
+A double-stranded DNA sample contains 18% guanine. What are the percentages of cytosine, adenine and thymine?
+
+Solution:
+G = 18%, so C = 18%.
+G + C = 36%.
+A + T = 64%.
+A = T = 32%.
+
+Problem 3 — PCR amplification
+
+One double-stranded target molecule undergoes 8 ideal PCR cycles.
+
+Copies = 1 × 2⁸ = 256 copies.
+
+This is an idealised calculation. Actual PCR efficiency varies and reactions reach a plateau.
+
+Problem 4 — Enzyme order at a replication fork
+
+A simplified order is: helicase opens the DNA; single-strand binding proteins stabilise the templates; primase makes primers; DNA polymerase extends new strands; primer-removal and gap-filling activities replace RNA primers with DNA; ligase seals nicks. Topoisomerase acts ahead of the fork to relieve torsional strain.
+
+Problem 5 — Sequencing method choice
+
+A laboratory wants to confirm one known single-nucleotide variant in a PCR-amplified gene region. Sanger sequencing may be a suitable targeted method. A laboratory investigating thousands of genes across many patients would generally use a high-throughput NGS approach, followed by computational analysis and confirmation as appropriate.
+
+CASE-BASED REASONING
+
+A patient has a suspected inherited disorder and a pathogenic variant is already known in one gene. Why might Sanger sequencing be appropriate? It can efficiently examine a selected region and confirm a known sequence change. If the phenotype is broad and no candidate gene is known, a multigene panel, exome or genome approach may be more appropriate.
+
+A sequencing report gives an average coverage of 100×, but the variant site has only 3 reads. Is the average enough to establish the variant? No. The specific locus has low supporting coverage and may require additional testing.
+
+A PCR assay produces no amplification. What possibilities should be considered? Poor DNA quality, inhibitors, incorrect primer design, a variant at a primer-binding site, wrong reaction conditions, missing reagent or a target sequence that is absent. A negative PCR result does not automatically prove that the target is biologically absent.
+
+ACTIVE RECALL
+
+1. What two properties make DNA suitable as hereditary material?
+2. What did Griffith demonstrate?
+3. Why did DNase abolish transformation in the Avery–MacLeod–McCarty experiment?
+4. Why did Hershey and Chase use radioactive sulfur and phosphorus?
+5. What are the three components of a DNA nucleotide?
+6. Which bases are purines and which are pyrimidines?
+7. Distinguish phosphodiester bonds from hydrogen bonds.
+8. Why are DNA strands antiparallel?
+9. What is a nucleosome?
+10. What does semiconservative replication mean?
+11. Why is an RNA primer required?
+12. Why are Okazaki fragments formed?
+13. What are the three stages of PCR?
+14. Why does Sanger sequencing stop DNA-chain extension?
+15. What does 30× sequencing coverage mean?
+
+MCQ SELF-TEST
+
+1. Griffith's experiment demonstrated:
+A. the exact structure of DNA
+B. bacterial transformation by a heritable factor
+C. semiconservative replication
+D. the sequence of a human chromosome
+
+2. In the Avery–MacLeod–McCarty experiment, transformation was abolished by:
+A. protease
+B. DNase
+C. ligase
+D. helicase
+
+3. Which bases are purines?
+A. A and G
+B. C and T
+C. A and T
+D. G and C
+
+4. How many hydrogen bonds join G and C?
+A. One
+B. Two
+C. Three
+D. Four
+
+5. DNA strands are antiparallel because:
+A. both run 5′→3′
+B. one runs 5′→3′ and the other 3′→5′
+C. they contain different sugars
+D. one strand contains RNA
+
+6. DNA polymerase adds nucleotides to:
+A. the 5′ phosphate end
+B. the 3′-OH end of a growing strand
+C. any base without a primer
+D. the middle of the parental strand
+
+7. Okazaki fragments are produced on the:
+A. leading strand
+B. lagging strand
+C. RNA strand only
+D. parental strand before replication
+
+8. Which enzyme separates the parental DNA strands at the replication fork?
+A. Ligase
+B. Helicase
+C. Primase
+D. Telomerase
+
+9. Which sequence gives the correct order of a typical PCR cycle?
+A. Extension, denaturation, annealing
+B. Denaturation, annealing, extension
+C. Annealing, extension, denaturation
+D. Replication, translation, transcription
+
+10. Sanger sequencing depends on:
+A. ddNTP chain termination
+B. protein digestion
+C. radioactive sulfur incorporation
+D. methylation of histones
+
+11. Next-generation sequencing is characterised by:
+A. sequencing one DNA molecule only
+B. massively parallel sequencing of many fragments
+C. no computational analysis
+D. reading only RNA
+
+12. A 30× coverage value means:
+A. each chromosome has exactly 30 genes
+B. each base is always read exactly 30 times
+C. average representation is about 30 reads per position, although coverage varies
+D. the DNA has 30% GC content
+
+ANSWER KEY WITH EXPLANATIONS
+
+1. B. Griffith showed that a heritable transforming principle could convert live non-virulent bacteria into virulent bacteria.
+2. B. DNase destroys DNA; loss of transformation after DNase treatment implicated DNA as the transforming principle.
+3. A. Adenine and guanine are two-ring purines. Cytosine and thymine are one-ring pyrimidines.
+4. C. G–C base pairs have three hydrogen bonds; A–T pairs have two.
+5. B. The strands have opposite chemical polarity.
+6. B. DNA polymerase adds the incoming nucleotide to the free 3′-OH group.
+7. B. The lagging strand is synthesised discontinuously as Okazaki fragments.
+8. B. Helicase unwinds the double helix and separates the parental strands.
+9. B. PCR cycles through denaturation, annealing and extension.
+10. A. A ddNTP lacks the 3′-OH required for further extension, terminating the chain.
+11. B. NGS reads many DNA fragments in parallel and uses computational reconstruction.
+12. C. Coverage is an average; some regions have higher or lower depth.
+
+GLOSSARY
+
+Antiparallel — Opposite orientation of the two DNA strands.
+Chromatin — DNA together with associated proteins.
+Complementary base pairing — Specific pairing of A with T and G with C in DNA.
+DNA polymerase — Enzyme that synthesises DNA using a template and primer.
+Helicase — Enzyme that separates DNA strands.
+Histone — Protein around which DNA is wrapped.
+Nucleosome — DNA wrapped around a histone octamer.
+Okazaki fragment — Short DNA segment formed discontinuously on the lagging strand.
+Polymerase chain reaction (PCR) — In-vitro amplification of a selected DNA region.
+Primer — Short nucleic-acid sequence that provides a 3′-OH for polymerase extension.
+Purine — Two-ring nitrogenous base; adenine or guanine.
+Pyrimidine — One-ring nitrogenous base; cytosine or thymine in DNA.
+Replication fork — Y-shaped region where parental DNA is unwound and copied.
+Semiconservative replication — Replication in which each daughter DNA molecule contains one parental and one newly synthesised strand.
+Sequencing coverage — Number of reads representing a genomic position or region.
+Sanger sequencing — Chain-termination sequencing using dideoxynucleotides.
+
+SELECTED REFERENCES
+
+• Lewis, R. Human Genetics: Concepts and Applications, 13th edition. McGraw Hill, 2021. Chapter 9, DNA Structure and Replication, pp. 165–181. User-provided source chapter; these notes are original explanations aligned to its learning outcomes and section order.
+• Chaudhry, R. and Khaddour, K. Biochemistry: DNA Replication. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK482125/
+• National Human Genome Research Institute. DNA Sequencing. Updated December 10, 2026. https://www.genome.gov/genetics-glossary/DNA-Sequencing
+• National Human Genome Research Institute. Human Genome Project Fact Sheet. https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project
+• Alberts, B. et al. Molecular Biology of the Cell. Garland Science. Chapters on DNA structure, chromatin and DNA replication.
+• Meselson, M. and Stahl, F. W. The replication of DNA in Escherichia coli. Proceedings of the National Academy of Sciences, 1958.
+
+EDITORIAL / LIMITATION NOTE
+
+The supplied chapter is the primary source map. These notes add mechanistic detail and current sequencing terminology while keeping the explanations suitable for a mobile study guide. Replication proteins differ between organisms; the chapter presents a shared conceptual model and identifies the main activities. Sequencing technology changes rapidly, and clinical interpretation requires validated methods, appropriate reference sequences and variant-classification standards.
