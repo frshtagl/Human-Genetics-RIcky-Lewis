@@ -4,7 +4,7 @@
   "last_updated": "2026-12-12",
   "last_verified_at": "2026-12-12T00:50:53+05:00",
   "last_verified_commit": "5c42326afc37d7b5f47b61b823d06d3c764a6195",
-  "last_commit_summary": "Finalize the operating manifest with the latest successful Rust, schema-validation, and Android APK evidence.",
+  "last_commit_summary": "Polish Android safe areas and controls, add native two-column tables, and expand Chapter 2 stem-cell and chromosome content.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -239,7 +239,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Finalize the operating manifest with the latest successful Rust, schema-validation, and Android APK evidence.",
+    "last_commit_summary": "Polish Android safe areas and controls, add native two-column tables, and expand Chapter 2 stem-cell and chromosome content.",
     "checklist": [
       {
         "step": 1,
@@ -254,7 +254,7 @@
       {
         "step": 3,
         "task": "Complete scientific/editorial audit of all five chapters: definitions, mechanisms, examples, calculations, MCQ explanations and keys, terminology, and references.",
-        "status": "pending"
+        "status": "in_progress"
       },
       {
         "step": 4,

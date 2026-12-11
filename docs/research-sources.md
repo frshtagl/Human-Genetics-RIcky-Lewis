@@ -145,3 +145,32 @@ The built-in study notes were written as original explanations based on the supp
 - Distinguish genetic ancestry from ethnicity, nationality and race.
 - Explain that metagenomic associations do not by themselves prove causation.
 - Preserve informed consent, privacy, family implications, group-level risks and equitable representation as core genomics ethics topics.
+
+
+## Chapter 2 — Stem-cell biology and chromosome architecture
+
+- National Institutes of Health, [Stem Cell Basics](https://stemcells.nih.gov/info/basics/stc-basics/) — self-renewal, potency, embryonic and adult stem cells, iPSC reprogramming, laboratory characterization, disease modelling and translational limitations.
+- International Society for Stem Cell Research, [Guidelines for Stem Cell Research and Clinical Translation, Version 1.2 (August 2025)](https://www.isscr.org/resources/guidelines-for-stem-cell-research) — scientific and ethical principles for stem-cell research and clinical translation, including the 2025 update concerning stem-cell-based embryo models.
+- International Society for Stem Cell Research, [The ISSCR Guide to Stem Cell Treatments](https://www.isscr.org/resources/patient-guide) — patient-facing explanation of evidence standards and risks of unproven interventions.
+- Arai F, Suda T. [Quiescent stem cells in the niche](https://www.ncbi.nlm.nih.gov/books/NBK27036/). StemBook — stem-cell quiescence, bone-marrow niches and microenvironmental regulation.
+- Calvi LM, Link DC. [The hematopoietic stem cell niche in homeostasis and disease](https://pubmed.ncbi.nlm.nih.gov/26468230/). Blood (2015) — stromal heterogeneity and regulation of HSC self-renewal, quiescence and differentiation.
+- Takahashi K, Yamanaka S. [Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors](https://pubmed.ncbi.nlm.nih.gov/16904174/). Cell (2006) — original OSKM reprogramming study in mouse cells; human iPSC methods followed in 2007.
+- [Intestinal Stem Cells](https://www.ncbi.nlm.nih.gov/books/NBK54089/) — Wnt, BMP, Notch and other pathways involved in intestinal stem-cell renewal and lineage decisions.
+- Alberts B, et al. [Chromosomal DNA and Its Packaging in the Chromatin Fiber](https://www.ncbi.nlm.nih.gov/books/NBK26834/). Molecular Biology of the Cell — nucleosomes, histones, replication origins, centromeres and telomeres.
+- Cooper GM. [Chromosomes and Chromatin](https://www.ncbi.nlm.nih.gov/books/NBK9863/). The Cell: A Molecular Approach — centromeres, kinetochores and chromosome segregation.
+- Chauhan PR, Tanaka J. [Genetics, Chromosome Abnormalities](https://www.ncbi.nlm.nih.gov/books/NBK557691/). StatPearls; updated April 11, 2026 — numerical and structural chromosome abnormalities and clinical mechanisms.
+- MedlinePlus Genetics, [Can changes in the structure of chromosomes affect health and development?](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/structuralchanges/) — deletions, duplications, inversions, translocations and other structural changes.
+- Society for Maternal-Fetal Medicine, [Consult Series #41: The use of chromosomal microarray for prenatal diagnosis](https://publications.smfm.org/publications/584-society-for-maternal-fetal-medicine-consult-series-41/) — CMA strengths, limitations and clinical interpretation; reaffirmed 2024.
+- [How to choose a test for prenatal genetic diagnosis: a practical overview](https://pmc.ncbi.nlm.nih.gov/articles/PMC9877133/) — comparison of karyotype, FISH, microarray and sequencing, including assay-specific blind spots.
+
+### Chapter 2 editorial notes
+
+- Potency is developmental range, not a synonym for proliferation or clinical usefulness.
+- Describe the classic hematopoietic lineage tree as a simplified framework; avoid implying every lineage decision is a rigid binary sequence.
+- Use “mesenchymal stromal cells” where appropriate and do not assume every marketed MSC product has proven stem-cell function.
+- Distinguish pluripotent from totipotent cells and explain that pluripotency does not imply autonomous formation of a complete organism.
+- Do not present every marketed stem-cell intervention as established treatment; evidence, regulatory status and indication must be evaluated separately.
+- Count chromosomes by centromeres. After S phase, a typical diploid human cell has 46 duplicated chromosomes and 92 chromatids.
+- Distinguish the centromere from the kinetochore, and sister chromatids from homologous chromosomes.
+- Do not describe a balanced chromosome rearrangement as automatically harmless.
+- Explain that karyotype, FISH, chromosomal microarray and sequencing are complementary methods with different detection limits.

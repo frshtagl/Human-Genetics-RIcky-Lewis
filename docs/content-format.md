@@ -50,3 +50,28 @@ Add each supplied PDF to the local JSON config and rerun the importer. Existing 
 ## Text-only mode
 
 Use the text-only option to retain extracted page text, section metadata and search capability without rendering images. The built-in high-yield chapter notes are separate and are always available, even when no local package is installed.
+
+
+## Built-in study-note tables
+
+Built-in chapters under \`content/\` may include simple two-column tables. They are plain UTF-8 text and are parsed by the Rust content formatter; no Markdown or web runtime is required.
+
+Use this structure:
+
+\`\`\`text
+TABLE — EXAMPLE COMPARISON
+| Feature | Explanation and significance |
+| --- | --- |
+| First item | A concise explanation that may wrap across several lines in the mobile reader. |
+| Second item | Another explanation. |
+\`\`\`
+
+Rules:
+- Keep tables to two columns so they remain readable on narrow Android screens.
+- Use the first column for a short term, category, stage or test name.
+- Use the second column for the definition, mechanism, example or limitation.
+- Do not put a literal vertical bar inside a cell.
+- Use a separator row after the header.
+- Add a blank line after the final table row.
+- Tables are rendered as native, stacked two-column rows; they are not inserted as screenshots.
+- The full original plain text, including table content, remains searchable.

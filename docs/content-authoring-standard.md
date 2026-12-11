@@ -133,3 +133,8 @@ Write original explanations and examples. Do not copy textbook passages, figures
 - [ ] Chapter is readable on a phone without images.
 - [ ] Searchable headings and stable terminology are present.
 - [ ] No private textbook material or personal data has been committed.
+
+
+## Mobile-first comparison tables
+
+Use native two-column text tables when the learner must compare categories, mechanisms, laboratory methods, stages or clinical consequences. Keep the first column short and the second column explanatory. Avoid wide multi-column tables, pasted spreadsheet layouts and image-only tables. A table should resolve a real comparison; do not add one merely for decoration. Each table must be understandable without color and remain legible at the smallest supported phone width.

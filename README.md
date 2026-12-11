@@ -1,5 +1,7 @@
 # Human Genetics Reader
 
+Academic attribution shown in the app: Dr. Usman · UHS Lahore (as supplied by the project owner).
+
 An offline-first human genetics study companion and optional original-page reader, built with Rust and Slint for desktop and Android.
 
 The project has two independent content layers:

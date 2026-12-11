@@ -12,19 +12,42 @@ Human Genetics is a private, offline-first scientific reading app. The interface
 - Highlight: pale cyan #E3F3F5; brighter cyan #67D3D5 is reserved for the dark masthead.
 - Text: deep blue-black #142638; secondary text #647589.
 - Surfaces: white #FFFFFF with restrained blue-grey borders #E0E8EF.
-- Avoid the previous cream-and-olive palette, excessive decorative graphics, gradients, fake statistics and redundant cards.
+- Dark mode uses the existing deep navy/blue-grey palette.
+- Avoid decorative graphics, gradients, fake statistics, redundant title blocks and placeholder images.
 
-## Layout rules
+## Android-first layout
 
-- Android-first layout with a compact masthead, persistent bottom navigation, an in-app back control and a persistent light/dark theme toggle.
-- Four destinations only: Home, Search, Saved and Reader. Chapters are opened from the home study library; no separate empty destination is added.
-- Home has one clear next action, then the chapter list and a compact link to original textbook pages.
-- Study content gets the largest visual area. The reader renders parts, numbered sections, subsections, internal headings, paragraphs and lists as distinct text levels. Body text is serif and high contrast; headings remain sans-serif. A−/A+ controls (12–24 px) remain available. Do not wrap the whole chapter in a decorative card or repeat navigation actions already provided by Back.
-- On wider windows, center the reading column and cap it at approximately 760 logical pixels; on phones, use the available width without horizontal scrolling.
+- Respect Android status-bar and navigation-bar safe areas. The masthead must begin below the status bar; bottom navigation must sit above the system navigation area.
+- Keep a compact masthead with one app title, the supplied academic byline (Dr. Usman · UHS Lahore), an in-app Back action on secondary screens and a compact light/dark toggle.
+- Use a consistent button system: approximately 36–44 logical pixels high, restrained 10–12 px corner radii, and widths that fit the label rather than oversized pills.
+- Bottom navigation has four destinations only: Home, Search, Saved and Reader. Use readable text labels rather than unsupported font-glyph icons; do not show tofu boxes or decorative symbols.
+- Keep navigation visible and reachable on small Android screens. Labels must be explicit; do not rely on icons alone.
+
+## Home
+
+- Remove the repeated large “Human Genetics” hero title and generic promotional sentence.
+- Show one compact start/continue card, then the study-chapter list.
+- Chapter cards use consistent padding, a short title, a concise subtitle and one compact Open action.
+- Keep the original textbook reader entry as a secondary action, not a second hero.
+- Do not display fake progress or a chapter-completion percentage.
+
+## Study reader
+
+- The study content gets the largest visual area.
+- Do not repeat a “Study Chapter” kicker when the title already identifies the screen.
+- Keep the chapter title and subtitle compact. Place Save and text-size controls on one aligned action row.
+- Body text remains serif, high-contrast and adjustable from 12–24 px; headings remain sans-serif with clear section/subsection hierarchy.
+- Center the reading column and cap it at approximately 760 logical pixels on wider windows; on phones use available width without horizontal scrolling.
+- Render paragraphs, bullets, numbered items and native two-column comparison tables as text, never as screenshots.
+- Tables must remain legible on phones: short first column, explanatory second column, wrapped cell text, subtle borders and no horizontal scrolling.
+- Do not wrap the whole chapter in a decorative card or repeat navigation actions already provided by Back.
+
+## Search, saved items and original reader
+
 - Search results show the matching chapter/page, a short excerpt and one clear open action.
 - Empty states explain what is missing and what the user can do next.
-- Use touch targets around 40–54 px high. Keep borders subtle and radii consistent.
-- No fake progress, page counts, statistics, decorative image placeholders or unsupported feature claims. Show source-page imagery only when a real local page image exists.
+- Preserve original page image and extracted-text reading only when a real local image exists; otherwise show extracted text without a fake image placeholder.
+- Preserve previous/next page navigation, resume-reading and local bookmarks.
 
 ## Existing functionality to preserve
 
@@ -34,11 +57,12 @@ Human Genetics is a private, offline-first scientific reading app. The interface
 - Original page image and extracted-text reader.
 - Previous/next page navigation and resume-reading callback.
 - Private local .local-book package remains on device; do not upload textbook PDFs, extracted source text or page images to the public repository.
+- Theme and reading-size preferences persist locally.
 
 ## Accessibility and readability
 
-- Maintain high contrast for all body and secondary text.
-- Keep labels explicit; do not rely on icons alone.
-- Use larger reading text than navigation metadata.
-- Preserve wrapping for long scientific terms and chapter titles.
-- Keep navigation visible and reachable on small Android screens. The back control returns to the actual previous screen, including search/bookmark result origins. Theme and reading-size preferences persist locally.
+- Maintain high contrast for body and secondary text in both themes.
+- Use touch targets around 40–54 px high where possible.
+- Keep labels explicit and text wrapped for long scientific terms and chapter titles.
+- Do not depend on unsupported icon-font glyphs.
+- Ensure system status and navigation bars never obscure app controls.
