@@ -114,7 +114,7 @@ fn is_major_heading(line: &str) -> bool {
 
 fn is_all_caps_heading(line: &str) -> bool {
     let letters = line.chars().filter(|character| character.is_ascii_alphabetic()).count();
-    letters >= 4
+    letters >= 3
         && line.len() <= 110
         && line == line.to_uppercase()
         && !line.ends_with('.')
@@ -130,9 +130,20 @@ pub fn format_study_body(body: &str) -> Vec<ContentBlock> {
         .and_then(|number| number.parse::<u32>().ok())
         .unwrap_or(0);
 
-    let mut blocks = Vec::new();
+    let mut blocks: Vec<ContentBlock> = Vec::new();
+    let mut paragraph = String::new();
+    let mut paragraph_break = false;
+    let mut last_list_kind: Option<i32> = None;
+
     for raw_line in body.lines() {
         let line = raw_line.trim();
+        if line.is_empty() {
+            if !paragraph.is_empty() {
+                paragraph_break = true;
+            }
+            continue;
+        }
+
         let is_chapter_title = line
             .strip_prefix("CHAPTER ")
             .and_then(|remainder| remainder.chars().next())
@@ -140,8 +151,7 @@ pub fn format_study_body(body: &str) -> Vec<ContentBlock> {
             && line.contains('—');
         let is_metadata = line.to_uppercase().contains("ORIGINAL EXPLANATIONS") && line.contains('|');
 
-        if line.is_empty()
-            || line == "HUMAN GENETICS READER"
+        if line == "HUMAN GENETICS READER"
             || is_chapter_title
             || line.contains("HIGH-YIELD STUDY NOTES")
             || is_metadata
@@ -180,11 +190,59 @@ pub fn format_study_body(body: &str) -> Vec<ContentBlock> {
         };
 
         let text = if kind == 5 {
-            line.trim_start_matches(|character| matches!(character, '•' | '-' | '–')).trim().to_string()
+            line.trim_start_matches(|character| matches!(character, '•' | '-' | '–'))
+                .trim()
+                .to_string()
         } else {
             line.to_string()
         };
-        blocks.push(ContentBlock { kind, text });
+
+        if kind == 0 {
+            last_list_kind = None;
+            if !paragraph.is_empty() {
+                if paragraph_break {
+                    paragraph.push_str("\n\n");
+                } else {
+                    paragraph.push(' ');
+                }
+            }
+            paragraph.push_str(&text);
+            paragraph_break = false;
+            continue;
+        }
+
+        if !paragraph.is_empty() {
+            blocks.push(ContentBlock {
+                kind: 0,
+                text: std::mem::take(&mut paragraph),
+            });
+        }
+        paragraph_break = false;
+
+        if kind == 5 || kind == 6 {
+            if last_list_kind == Some(kind) {
+                if let Some(previous) = blocks.last_mut() {
+                    previous.text.push('\n');
+                    if kind == 5 {
+                        previous.text.push_str("• ");
+                    }
+                    previous.text.push_str(&text);
+                }
+            } else {
+                blocks.push(ContentBlock { kind, text });
+                last_list_kind = Some(kind);
+            }
+        } else {
+            blocks.push(ContentBlock { kind, text });
+            last_list_kind = None;
+        }
+    }
+
+    if !paragraph.is_empty() {
+        blocks.push(ContentBlock {
+            kind: 0,
+            text: paragraph,
+        });
     }
 
     blocks
@@ -200,6 +258,16 @@ mod tests {
         let kinds: Vec<i32> = blocks.iter().map(|block| block.kind).collect();
         assert_eq!(kinds, vec![2, 3, 4, 0, 5, 6]);
         assert_eq!(blocks[2].text, "2.1.1 The plasma membrane");
+    }
+
+    #[test]
+    fn formatter_groups_paragraphs_and_list_items_to_keep_the_reader_lightweight() {
+        let blocks = super::format_study_body(
+            "CHAPTER 2 — CELLS\\n2.1 CELL STRUCTURE\\nFirst paragraph.\\n\\nSecond paragraph.\\n• First item\\n• Second item\\n",
+        );
+        assert_eq!(blocks.len(), 3);
+        assert_eq!(blocks[1].text, "First paragraph.\\n\\nSecond paragraph.");
+        assert_eq!(blocks[2].text, "First item\\n• Second item");
     }
 
     #[test]
