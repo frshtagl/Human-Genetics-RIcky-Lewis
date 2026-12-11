@@ -148,7 +148,7 @@ EXAMPLE 2: LABRADOR COAT COLOUR
 In the simplified Labrador example, the B locus influences black versus brown pigment, while the E locus is needed for pigment deposition in the hair. A dog with ee is yellow regardless of whether its B-locus genotype is BB, Bb or bb. The ee genotype masks the B-locus effect. This is a classic illustration of recessive epistasis.
 
 EXAMPLE 3: HAIR PIGMENTATION
-MC1R is a major gene involved in red hair colour. However, red hair is not determined by MC1R alone. Other loci influence pigment production and distribution, and the combined genetic background changes whether MC1R variants produce a visible red-hair phenotype. A large UK Biobank study of nearly 350,000 participants identified additional loci that modify hair colour and showed that many people with two MC1R variants do not have red hair. This is a useful real-world example of gene interaction and incomplete penetrance [R3].
+MC1R encodes the melanocortin 1 receptor on melanocytes, the pigment-producing cells of the skin and hair follicle. Signalling through this receptor helps regulate the balance between eumelanin (brown-black pigment) and pheomelanin (red-yellow pigment). Reduced MC1R signalling tends to favour pheomelanin production and can contribute to red hair. However, red hair is not determined by MC1R alone. Other loci influence receptor signalling, pigment synthesis, melanosome biology and the transfer of pigment to neighbouring hair-shaft cells. The combined genetic background changes whether MC1R variants produce a visible red-hair phenotype. A large UK Biobank study of nearly 350,000 participants identified additional loci that modify hair colour and showed that many people with two MC1R variants do not have red hair. This is a useful real-world example of gene interaction and incomplete penetrance [R3].
 
 SCIENTIFIC CORRECTION
 The correct gene symbol is MC1R, not MC7R or MCIR. Those forms can appear in OCR text because the number 1 and capital letter I are easily confused.
@@ -329,6 +329,7 @@ MITOCHONDRIAL DNA
 • Normally transmitted maternally.
 • Does not have the same histone-based chromatin organization as nuclear DNA; mtDNA is packaged into protein-associated nucleoids.
 • Has distinctive replication, repair and mutation dynamics.
+• Is treated as non-recombining in standard human mitochondrial inheritance problems, unlike homologous nuclear chromosomes during meiosis.
 
 MUTATION RATE: A NECESSARY NUANCE
 Many introductory texts describe mtDNA as having a higher mutation rate than nuclear DNA. This is a useful historical generalization, but it should not be treated as a single fixed rule for every sequence, tissue, age or method of measurement. Mitochondrial DNA experiences a distinct environment and has different replication and repair systems. Reactive oxygen species, DNA maintenance pathways and selection all influence which mtDNA variants accumulate. The important exam point is that mtDNA has distinctive mutation and inheritance patterns, not that every mtDNA base changes at one universal faster rate.
