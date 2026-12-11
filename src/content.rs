@@ -263,11 +263,11 @@ mod tests {
     #[test]
     fn formatter_groups_paragraphs_and_list_items_to_keep_the_reader_lightweight() {
         let blocks = super::format_study_body(
-            "CHAPTER 2 — CELLS\\n2.1 CELL STRUCTURE\\nFirst paragraph.\\n\\nSecond paragraph.\\n• First item\\n• Second item\\n",
+            "CHAPTER 2 — CELLS\n2.1 CELL STRUCTURE\nFirst paragraph.\n\nSecond paragraph.\n• First item\n• Second item\n",
         );
         assert_eq!(blocks.len(), 3);
-        assert_eq!(blocks[1].text, "First paragraph.\\n\\nSecond paragraph.");
-        assert_eq!(blocks[2].text, "First item\\n• Second item");
+        assert_eq!(blocks[1].text, "First paragraph.\n\nSecond paragraph.");
+        assert_eq!(blocks[2].text, "First item\n• Second item");
     }
 
     #[test]
