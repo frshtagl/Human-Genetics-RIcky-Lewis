@@ -2,22 +2,33 @@
 
 ## Principles
 
-1. Offline-first: textbook content and reader state stay on the device.
-2. Preserve the source: retain figures, tables, equations, and printed page references.
-3. Keep the interface quiet: catalogue, search, reader, and bookmarks only.
-4. Keep the import pipeline separate from the reader UI.
+1. Offline-first: the textbook and reader state stay on the device.
+2. Preserve the printed source: keep every page, illustration, table, caption, equation, and printed page number.
+3. Keep the interface quiet: contents, search, reader, and bookmarks.
+4. Keep source-PDF preparation separate from the Android reader.
 
-## Planned components
+## Components
 
-- **UI (Slint):** catalogue, search results, reader, bookmark list.
-- **Core (Rust):** navigation, search queries, progress and bookmark operations.
-- **Storage (SQLite):** imported book metadata, chapter/section structure, FTS5 index, bookmarks, and last position.
-- **Book package:** locally imported content plus original page/figure assets.
+- **UI (Slint):** chapter/section catalogue, search results, page reader, bookmarks.
+- **Core (Rust):** manifest loading, page navigation, search, bookmarks, and reading progress.
+- **Storage (SQLite FTS5):** page text index, bookmarks, and last reading position.
+- **Local book package:** high-resolution page images plus the extracted page text and section/figure metadata.
+- **Import tool (Python, developer-side only):** PyMuPDF and Pillow convert each supplied PDF into the local package. The Android application remains Rust.
 
-## Import decision
+## Reading and search strategy
 
-Inspect the actual textbook PDF before choosing the canonical reading representation. A reflowable text extraction alone can damage scientific notation, multi-column layouts, tables, and figure placement. The import pipeline should preserve page-level fallback access even if searchable text is extracted.
+The original page image is the canonical reading surface. This avoids losing two-column order, scientific notation, diagrams, tables, captions, and page layout during text reflow.
+
+Each page also stores its extracted text. SQLite FTS5 indexes that text and returns the source ID and page number, so a search result opens the exact original page. Section entries point to their first source page. Figure captions are indexed with their source page; the complete figure remains in the page image.
+
+The importer retains both:
+- `text`: extracted page text, without rewriting;
+- `search_text`: normalized text used only for search (line-break hyphenation and whitespace are normalized).
+
+## Android
+
+Slint's Android activity backend is used through a Rust `cdylib` and `cargo-apk2`. The minimum supported Android API level is 26.
 
 ## Privacy
 
-Do not place the copyrighted source textbook in this public GitHub repository. Import it locally into the app's private storage.
+The GitHub repository is public. Do not commit source textbook PDFs, page images, or extracted book text to it. Generated content is stored in the ignored local `.local-book/` directory. If the user later wants the book package stored in GitHub, the repository must first be made private with their approval.
