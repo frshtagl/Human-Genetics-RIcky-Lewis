@@ -35,6 +35,21 @@ When an imported page has an image path and the image exists, Slint displays the
 
 The Android build uses Slint's Android activity backend. Built-in study notes are compiled into the application. An optional local page package is searched for in the application's private data directory at book-package/. The current UI does not yet include a document-picker import flow.
 
+## Android build pipeline
+
+The Android build is reproducible through \`.github/workflows/android-apk.yml\` and the local \`scripts/run-android-build.sh\` helper.
+
+- **Target:** \`aarch64-linux-android\` / \`arm64-v8a\`, Android API 26 minimum and API 35 target.
+- **Toolchain:** Java 17, Rust stable, Android platform 35, build tools 35.0.0, NDK 30.0.16248370 and cargo-apk2 1.5.0.
+- **Build checks:** \`cargo check --all-targets\`, \`cargo test\`, Python importer syntax and example book-config validation.
+- **Packaging:** \`cargo apk2 build --target aarch64-linux-android --lib --release\`. Android package metadata in Cargo.toml declares the app ID, activity, target, and shared C++ runtime packaging required by the Slint Android renderer.
+- **Verification:** the workflow checks for the ARM64 native library and verifies the APK signature with Android build-tools \`apksigner\`.
+- **Artifact:** \`human-genetics-reader-arm64.apk\` is uploaded as \`Human-Genetics-Reader-Android-APK\` and retained for 30 days.
+
+The workflow supports manual \`workflow_dispatch\` builds. It also runs on pushes to main, the Android-builder branches and the active \`genetics-depth-foundation\` development branch, plus pull requests targeting main. The local script can build directly to \`dist/\`, or push the current branch, wait for Actions and download the artifact when requested.
+
+A fresh ephemeral development keystore is generated for each build. It is not committed and is not a persistent Play Store signing key. Source PDFs, extracted textbook text and page images remain outside the APK build pipeline and are not uploaded as workflow artifacts.
+
 ## Privacy and copyright
 
 The public repository must not contain source textbook PDFs, extracted textbook page text or page images. Those files remain in the ignored local .local-book/ directory or another private location selected through HGR_BOOK_DIR.

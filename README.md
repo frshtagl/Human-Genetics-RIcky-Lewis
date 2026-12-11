@@ -65,17 +65,60 @@ The app still searches the extracted page text. The built-in high-yield study gu
 
 ## Android
 
-Slint's Android backend requires Android SDK/NDK tooling and Android API 26 or newer.
+The native Android app targets 64-bit ARM devices (\`arm64-v8a\`) running Android 8.0 (API 26) or newer. The built-in genetics study guide is packaged in the APK and works offline. An optional original-page package is read from the app's private \`book-package/\` directory; the app does not yet provide an in-app document picker.
 
-~~~~sh
-rustup target add aarch64-linux-android
-cargo install cargo-apk2
-cargo apk2 build --target aarch64-linux-android --lib --release
-~~~~
+### Build an APK on GitHub (recommended)
 
-Set ANDROID_HOME, ANDROID_NDK_ROOT and, if needed, JAVA_HOME. See the [official Slint Android guide](https://docs.slint.dev/latest/docs/slint/guide/platforms/mobile/android/).
+The **Android APK Builder** workflow at \`.github/workflows/android-apk.yml\` installs the pinned Java, Rust, Android SDK and NDK toolchains, runs checks and tests, builds the release APK, verifies its ARM64 libraries and signature, then uploads an artifact retained for 30 days.
 
-The built-in study guide is included in the app. The current Android build looks for an optional page package in its private data directory under book-package/. It does not yet include an in-app file picker for installing that package; without it, the app remains fully usable in text-first mode.
+After this workflow has been merged into the repository's default \`main\` branch, you can request a build whenever you want:
+
+1. Open the repository's **Actions** tab.
+2. Select **Android APK Builder**.
+3. Select **Run workflow**.
+4. Choose the branch to build (for example, \`genetics-depth-foundation\`).
+5. Start the workflow and wait for it to complete successfully.
+6. Download **Human-Genetics-Reader-Android-APK** from the run's **Artifacts** section.
+7. Extract the ZIP to get \`human-genetics-reader-arm64.apk\`.
+
+The workflow also runs automatically on pushes to \`main\`, \`agent/**\` and \`genetics-depth-foundation\`, and on pull requests targeting \`main\`. A manual run always uses the branch selected in the Actions form.
+
+Each build creates a temporary development signing key on the runner. No keystore or signing password is stored in the repository. These development builds are suitable for testing and sideloading, not as a permanent Play Store signing identity.
+
+### Build locally with one command
+
+On a Linux machine with internet access, run:
+
+\`\`\`sh
+chmod +x scripts/run-android-build.sh
+./scripts/run-android-build.sh
+\`\`\`
+
+The script installs missing Rust/Android tooling when possible, runs the project checks, cross-compiles, signs and verifies the APK, then writes:
+
+\`dist/human-genetics-reader-arm64.apk\`
+
+Useful options:
+
+\`\`\`sh
+./scripts/run-android-build.sh --refresh            # fast-forward from origin/main first
+./scripts/run-android-build.sh --push               # push this branch and create a PR with gh
+./scripts/run-android-build.sh --wait               # push, wait for Actions, download the APK artifact
+./scripts/run-android-build.sh --skip-system-deps   # skip apt package installation
+./scripts/run-android-build.sh --skip-tests         # skip cargo check/test and Python validation
+\`\`\`
+
+The \`--wait\` option requires the GitHub CLI (`gh`) to be installed and authenticated. It also requires the workflow to exist on the default branch and the selected branch to have an enabled push trigger.
+
+### Install or update the APK
+
+Transfer the APK to your Android phone and open it, allowing installation from your file manager if prompted. Alternatively, with USB debugging enabled:
+
+\`\`\`sh
+adb install -r dist/human-genetics-reader-arm64.apk
+\`\`\`
+
+The \`-r\` flag reinstalls the app while preserving its local app data, including bookmarks, reading position and saved preferences.
 
 ## Repository layout
 
@@ -87,6 +130,13 @@ The built-in study guide is included in the app. The current Android build looks
 │   ├── chapter-03.txt
 │   ├── chapter-04.txt
 │   └── chapter-05.txt
+├── .github/
+│   └── workflows/
+│       ├── android-apk.yml
+│       └── rust-checks.yml
+├── scripts/
+│   └── run-android-build.sh
+├── Cargo.lock
 ├── docs/
 │   ├── architecture.md
 │   ├── content-format.md
@@ -116,7 +166,7 @@ cargo check --all-targets
 cargo test
 ~~~~
 
-GitHub Actions runs the Rust checks on pushes and pull requests.
+GitHub Actions runs the Rust checks on pushes and pull requests. The separate Android APK Builder workflow builds and publishes a testable arm64 APK artifact on demand and for configured branch updates.
 
 ## Privacy
 
