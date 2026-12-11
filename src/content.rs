@@ -288,13 +288,26 @@ mod tests {
     #[test]
     fn chapters_two_and_three_have_explicit_subsection_hierarchies() {
         let chapters = super::chapters();
+        let chapter_one = chapters.iter().find(|chapter| chapter.number == 1).unwrap();
         let chapter_two = chapters.iter().find(|chapter| chapter.number == 2).unwrap();
         let chapter_three = chapters.iter().find(|chapter| chapter.number == 3).unwrap();
+        let chapter_four = chapters.iter().find(|chapter| chapter.number == 4).unwrap();
+        let chapter_five = chapters.iter().find(|chapter| chapter.number == 5).unwrap();
+
+        for heading in ["1.1.1", "1.4.4"] {
+            assert!(chapter_one.body.contains(heading), "Chapter 1 missing {heading}");
+        }
         for heading in ["2.1.1", "2.4.5", "2.6.3", "2.9.3"] {
             assert!(chapter_two.body.contains(heading), "Chapter 2 missing {heading}");
         }
-        for heading in ["3.1.1", "3.2.2", "3.5.3", "3.8.4"] {
+        for heading in ["3.1.1", "3.2.2", "3.5.3", "3.6.4", "3.8.4"] {
             assert!(chapter_three.body.contains(heading), "Chapter 3 missing {heading}");
+        }
+        for heading in ["4.1", "4.34"] {
+            assert!(chapter_four.body.contains(heading), "Chapter 4 missing {heading}");
+        }
+        for heading in ["5.1", "5.26"] {
+            assert!(chapter_five.body.contains(heading), "Chapter 5 missing {heading}");
         }
     }
 
