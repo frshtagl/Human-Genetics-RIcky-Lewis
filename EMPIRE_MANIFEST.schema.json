@@ -26,7 +26,8 @@
     "verified_milestones",
     "active_milestone",
     "future_roadmap",
-    "agent_bootstrap_instructions"
+    "agent_bootstrap_instructions",
+    "owner_setup_required"
   ],
   "properties": {
     "manifest_version": {
@@ -487,7 +488,9 @@
                   "type": "object",
                   "required": [
                     "mode",
-                    "persistent_keystore_configured",
+                    "persistent_keystore_supported",
+                    "persistent_keystore_status",
+                    "secret_names",
                     "production_signing_configured",
                     "never_commit_secrets",
                     "upgrade_note"
@@ -496,12 +499,26 @@
                     "mode": {
                       "enum": [
                         "ephemeral_development_keystore_per_run",
+                        "persistent_development_key_if_secrets_configured_else_ephemeral",
                         "persistent_development_keystore",
                         "production_keystore"
                       ]
                     },
-                    "persistent_keystore_configured": {
+                    "persistent_keystore_supported": {
                       "type": "boolean"
+                    },
+                    "persistent_keystore_status": {
+                      "enum": [
+                        "configured",
+                        "not_configured",
+                        "not_verified"
+                      ]
+                    },
+                    "secret_names": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
                     },
                     "production_signing_configured": {
                       "type": "boolean"
@@ -706,6 +723,13 @@
       }
     },
     "agent_bootstrap_instructions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "owner_setup_required": {
       "type": "array",
       "minItems": 1,
       "items": {

@@ -3,8 +3,8 @@
   "schema_version": "1.0.0",
   "last_updated": "2026-12-12",
   "last_verified_at": "2026-12-12T00:32:00+05:00",
-  "last_verified_commit": "31a10cc906a666769461e754a1cba32b9c942961",
-  "last_commit_summary": "Add the project manifest, Draft 2020-12 schema, and CI validation; reconcile the active branch and verified APK pipeline.",
+  "last_verified_commit": "aef62ec2df701167ffe1e708103adb3409ba63dd",
+  "last_commit_summary": "Add optional secret-backed persistent development signing with an ephemeral fallback; document the owner setup.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -154,11 +154,16 @@
         "expires_at": "2027-01-10T19:30:04Z"
       },
       "signing": {
-        "mode": "ephemeral_development_keystore_per_run",
-        "persistent_keystore_configured": false,
+        "mode": "persistent_development_key_if_secrets_configured_else_ephemeral",
+        "persistent_keystore_supported": true,
+        "persistent_keystore_status": "not_verified",
+        "secret_names": [
+          "ANDROID_RELEASE_KEYSTORE_BASE64",
+          "ANDROID_RELEASE_KEYSTORE_PASSWORD"
+        ],
         "production_signing_configured": false,
         "never_commit_secrets": true,
-        "upgrade_note": "Different ephemeral keys may prevent in-place APK upgrades. Configure a persistent development key in GitHub Secrets only after explicit user approval."
+        "upgrade_note": "If both repository secrets are configured, the workflow reuses that development key. If neither is configured, each build uses a temporary key and may not upgrade an earlier install. If only one secret is set, the build fails. Switching from an old ephemeral-signed install to a new persistent key requires one uninstall/reinstall."
       }
     }
   },
@@ -293,5 +298,9 @@
     "Run relevant Rust tests and CI validation; Android-facing changes require the Android APK workflow to pass.",
     "Update the manifest and roadmap in the same commit when milestone status or verified state changes.",
     "Report branch, commit, CI result, artifact link, and remaining device-only checks. Never claim physical-device QA without evidence."
+  ],
+  "owner_setup_required": [
+    "If in-place test APK upgrades are wanted, configure both GitHub Actions repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD with a single-key development keystore. Do not send the keystore or password in chat.",
+    "Enable a GitHub branch protection rule or ruleset for main: require pull requests, block force pushes and deletion, and require the Rust checks and Android APK Builder checks. Current integration access could not verify legacy protection settings; no repository rulesets were returned."
   ]
 }

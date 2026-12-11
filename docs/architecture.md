@@ -56,7 +56,7 @@ The Android build is reproducible through \`.github/workflows/android-apk.yml\` 
 
 The workflow supports manual \`workflow_dispatch\` builds. It also runs on pushes to main, the Android-builder branches and the active \`genetics-depth-foundation\` development branch, plus pull requests targeting main. The local script can build directly to \`dist/\`, or push the current branch, wait for Actions and download the artifact when requested.
 
-A fresh ephemeral development keystore is generated for each build. It is not committed and is not a persistent Play Store signing key. Source PDFs, extracted textbook text and page images remain outside the APK build pipeline and are not uploaded as workflow artifacts.
+By default, the workflow generates an ephemeral development keystore. If both `ANDROID_RELEASE_KEYSTORE_BASE64` and `ANDROID_RELEASE_KEYSTORE_PASSWORD` are configured as GitHub Actions repository secrets, it validates and reuses that development keystore; if neither is configured, it falls back to an ephemeral key, and if only one is configured, the build fails. Never commit the keystore or password. This is not a Play Store release-signing setup. Source PDFs, extracted textbook text and page images remain outside the APK build pipeline and are not uploaded as workflow artifacts.
 
 ## Privacy and copyright
 

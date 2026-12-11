@@ -83,7 +83,7 @@ After this workflow has been merged into the repository's default \`main\` branc
 
 The workflow also runs automatically on pushes to \`main\`, \`agent/**\` and \`genetics-depth-foundation\`, and on pull requests targeting \`main\`. A manual run always uses the branch selected in the Actions form.
 
-Each build creates a temporary development signing key on the runner. No keystore or signing password is stored in the repository. These development builds are suitable for testing and sideloading, not as a permanent Play Store signing identity.
+By default, each build creates a temporary development signing key on the runner. For repeat test installs that must upgrade in place, you may optionally add the GitHub Actions repository secrets `ANDROID_RELEASE_KEYSTORE_BASE64` and `ANDROID_RELEASE_KEYSTORE_PASSWORD`. Store a base64-encoded, single-key Java keystore and its password in those secrets; use the same password for the keystore and private key. The workflow validates the keystore before building. If both secrets are present, the same development key is reused; if neither is present, an ephemeral key is generated; if only one is present, the build fails rather than silently changing signing identity. Never commit or paste the keystore or password into source files or chat. This remains development signing, not a permanent Play Store signing identity. When switching from an earlier ephemeral-signed install to a persistent key for the first time, uninstall the old app before installing the new one.
 
 ### Build locally with one command
 

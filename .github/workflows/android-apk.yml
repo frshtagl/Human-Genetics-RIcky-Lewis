@@ -105,19 +105,34 @@ jobs:
           python -m py_compile tools/import_pdf.py
           python -m json.tool book-config.example.json > /dev/null
 
-      - name: Create ephemeral development signing key
+      - name: Configure APK signing key
+        env:
+          ANDROID_RELEASE_KEYSTORE_BASE64: ${{ secrets.ANDROID_RELEASE_KEYSTORE_BASE64 }}
+          ANDROID_RELEASE_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_RELEASE_KEYSTORE_PASSWORD }}
         run: |
-          keytool -genkeypair -v \
-            -keystore "$RUNNER_TEMP/release.keystore" \
-            -storepass android \
-            -keypass android \
-            -alias androiddebugkey \
-            -keyalg RSA \
-            -keysize 2048 \
-            -validity 10000 \
-            -dname "CN=Android Debug,O=Android,C=US"
-          echo "CARGO_APK_RELEASE_KEYSTORE=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
-          echo "CARGO_APK_RELEASE_KEYSTORE_PASSWORD=android" >> "$GITHUB_ENV"
+          if [[ -n "$ANDROID_RELEASE_KEYSTORE_BASE64" && -n "$ANDROID_RELEASE_KEYSTORE_PASSWORD" ]]; then
+            printf '%s' "$ANDROID_RELEASE_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/release.keystore"
+            keytool -list -keystore "$RUNNER_TEMP/release.keystore" -storepass "$ANDROID_RELEASE_KEYSTORE_PASSWORD" >/dev/null
+            echo "CARGO_APK_RELEASE_KEYSTORE=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
+            echo "CARGO_APK_RELEASE_KEYSTORE_PASSWORD=$ANDROID_RELEASE_KEYSTORE_PASSWORD" >> "$GITHUB_ENV"
+            echo "Using the repository's persistent development signing key." >> "$GITHUB_STEP_SUMMARY"
+          elif [[ -z "$ANDROID_RELEASE_KEYSTORE_BASE64" && -z "$ANDROID_RELEASE_KEYSTORE_PASSWORD" ]]; then
+            keytool -genkeypair -v \
+              -keystore "$RUNNER_TEMP/release.keystore" \
+              -storepass android \
+              -keypass android \
+              -alias androiddebugkey \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+            echo "CARGO_APK_RELEASE_KEYSTORE=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
+            echo "CARGO_APK_RELEASE_KEYSTORE_PASSWORD=android" >> "$GITHUB_ENV"
+            echo "Using a temporary development signing key; future APKs may require reinstalling." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Configure both ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD, or neither." >&2
+            exit 1
+          fi
 
       - name: Build Android APK
         run: cargo apk2 build --target "${RUST_TARGET}" --lib --release
