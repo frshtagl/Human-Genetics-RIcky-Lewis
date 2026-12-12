@@ -1,0 +1,35 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* GENE ACTION: DNA TO PROTEIN
+left side
+** Protein building blocks
+*** 20 amino acids
+*** R group determines properties
+*** Peptide bonds form polypeptides
+*** Sequence influences conformation
+** Transcription
+*** Promoter and transcription factors
+*** RNA polymerase reads template strand
+*** RNA synthesized 5′ to 3′
+*** mRNA, rRNA and tRNA
+right side
+** RNA processing
+*** 5′ cap and 3′ poly-A tail
+*** Introns removed; exons joined
+*** Alternative splicing creates isoforms
+** Translation
+*** Codons are triplets
+*** AUG start; UAA UAG UGA stop
+*** tRNA anticodon matches codon
+*** Ribosome A and P sites
+** Protein processing
+*** Primary to quaternary structure
+*** Chaperones assist folding
+*** Ubiquitin directs selected proteins
+*** Proteasomes dismantle proteins
+@endmindmap

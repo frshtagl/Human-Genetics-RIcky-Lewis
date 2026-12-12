@@ -1,0 +1,35 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* TRANSLATION AND PROTEIN FOLDING
+left side
+** Genetic code
+*** 64 codons
+*** Triplet and nonoverlapping
+*** Degenerate and nearly universal
+*** Reading frame controls codon grouping
+** Translation initiation
+*** mRNA and small subunit assemble
+*** Initiator tRNA carries methionine
+*** Large subunit joins
+right side
+** Elongation
+*** tRNA anticodon pairs with codon
+*** A site accepts next tRNA
+*** P site holds growing chain
+*** Peptide bonds extend chain
+** Termination
+*** Stop codon enters ribosome
+*** Polypeptide is released
+*** Ribosomal subunits separate
+** Folding and quality control
+*** Primary sequence shapes conformation
+*** Chaperones assist folding
+*** Ubiquitin tags selected proteins
+*** Proteasome dismantles proteins
+*** Prions are infectious conformations
+@endmindmap

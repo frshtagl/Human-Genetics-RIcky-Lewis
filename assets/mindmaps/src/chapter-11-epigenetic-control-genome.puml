@@ -1,0 +1,31 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* EPIGENETIC CONTROL AND GENOME INFORMATION
+left side
+** Chromatin control
+*** Promoter and transcription factors
+*** Histone acetylation
+*** Histone phosphorylation
+*** Histone methylation
+*** DNA accessibility changes
+** RNA and protein regulation
+*** MicroRNA binds selected mRNA
+*** Translation can be blocked
+*** Microproteins alter larger proteins
+right side
+** More products per gene
+*** Alternative splicing
+*** Exons joined in different combinations
+*** Introns can contain other genes
+*** Precursor proteins can be cleaved
+** Noncoding genome
+*** About 1.5 percent protein coding
+*** ncRNAs, pseudogenes and viral DNA
+*** Repeats and transposons
+*** Alu, telomeres and centromeres
+@endmindmap

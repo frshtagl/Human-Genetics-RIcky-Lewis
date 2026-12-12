@@ -1,0 +1,29 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* GENE EXPRESSION THROUGH TIME AND TISSUE
+left side
+** Cell identity
+*** Same genome in most nucleated cells
+*** Different transcriptomes
+*** Housekeeping genes
+*** Tissue-specific gene programs
+** Measuring expression
+*** Transcriptome = cellular mRNA
+*** Single-cell transcriptomics
+*** Proteomics = proteins
+right side
+** Development
+*** Placental cell populations
+*** Globin-chain switching
+*** Fetal gamma to adult beta
+*** Organ and pancreas specialization
+** Epigenetic context
+*** Gene activity changes over time
+*** DNA sequence can remain unchanged
+*** Cell signals alter expression programs
+@endmindmap
