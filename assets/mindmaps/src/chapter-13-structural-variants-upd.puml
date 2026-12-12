@@ -1,0 +1,30 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* CHROMOSOME REARRANGEMENTS AND UPD
+left side
+** Copy-number changes
+*** Deletion
+*** Duplication
+*** Microdeletion and microduplication
+** Translocations
+*** Robertsonian fusion
+*** Reciprocal exchange
+*** Insertional movement
+right side
+** Other rearrangements
+*** Paracentric inversion excludes centromere
+*** Pericentric inversion includes centromere
+*** Isochromosome duplicates one arm
+*** Ring chromosome joins broken ends
+*** Chromothripsis shatters chromosomes
+** Uniparental disomy
+*** Both copies from one parent
+*** Can follow trisomy rescue
+*** Can alter imprinted expression
+*** Isodisomy may expose recessive variant
+@endmindmap

@@ -1,0 +1,31 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* CHROMOSOME STRUCTURE AND DETECTION
+left side
+** Chromosome architecture
+*** DNA and associated proteins
+*** Centromere and kinetochore
+*** Telomeres and replication origins
+*** p arm and q arm
+** Centromere classes
+*** Metacentric
+*** Submetacentric
+*** Acrocentric
+right side
+** Cytogenetic testing
+*** Karyotype and ideogram
+*** Amniocentesis and CVS
+*** FISH uses targeted probes
+*** CGH and microarray copy number
+*** Cell-free fetal DNA screening
+** Chromosome number
+*** Euploid versus aneuploid
+*** Trisomy and monosomy
+*** Polyploidy = extra whole sets
+*** Nondisjunction in meiosis
+@endmindmap

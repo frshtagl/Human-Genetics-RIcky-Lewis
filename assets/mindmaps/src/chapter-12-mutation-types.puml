@@ -1,0 +1,36 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* GENE MUTATION
+left side
+** Mutation origin
+*** Spontaneous DNA damage
+*** Replication errors
+*** Induced mutagens
+*** Germline versus somatic
+** Single-base changes
+*** Transition
+*** Transversion
+*** Missense
+*** Nonsense and synonymous
+right side
+** RNA and coding effects
+*** Splice-site changes
+*** Exon skipping
+*** Nonsense-mediated decay
+*** Frameshift versus in-frame
+** Larger sequence changes
+*** Insertions and deletions
+*** Tandem duplications
+*** Pseudogenes and transposons
+*** Expanding repeats
+** Phenotype
+*** Allelic diseases
+*** Mutation position matters
+*** Conditional mutations
+*** Loss or gain of function
+@endmindmap

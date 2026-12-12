@@ -1,0 +1,29 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* DNA DAMAGE AND REPAIR
+left side
+** Damage sources
+*** Replication errors
+*** Oxidative base damage
+*** UV photoproducts
+*** Chemical mutagens
+** Replication surveillance
+*** DNA polymerase proofreading
+*** Mismatch recognition
+*** Small insertion/deletion loops
+right side
+** Excision repair
+*** NER: bulky lesions
+*** BER: small damaged bases
+*** Photoreactivation absent in humans
+** Outcomes
+*** Correct repair restores sequence
+*** Misrepair can fix a mutation
+*** Damage tolerance bypasses lesions
+*** Repair defects increase genome instability
+@endmindmap
