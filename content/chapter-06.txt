@@ -200,7 +200,7 @@ The phenotype depends on the tissue involved and whether neighbouring cells can 
 
 6.4.5 X inactivation changes expression, not DNA sequence
 
-X inactivation is epigenetic. It changes which genes are expressed without changing the nucleotide sequence of the DNA. The silenced state is copied through mitotic cell divisions in a lineage, but the imprint is reset in the germ line so that developing eggs do not simply inherit a permanently inactive parental X.
+X inactivation is epigenetic. It changes which genes are expressed without changing the nucleotide sequence of the DNA. The silenced state is copied through mitotic cell divisions in a lineage. During female germ-cell development, the inactive X is reactivated before meiosis, so an egg does not pass on a permanently inactive maternal X. This reactivation is distinct from genomic imprinting, a separate parent-of-origin gene-expression mechanism.
 
 HIGH-YIELD COUNT
 

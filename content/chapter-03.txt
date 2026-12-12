@@ -33,6 +33,11 @@ The two resulting cells have one chromosome from each homologous pair, but each 
 • The process produces four haploid products in the typical meiotic pathway.
 There is no second round of DNA replication between meiosis I and meiosis II.
 
+3.2.4 SYNAPSIS, CROSSOVERS AND CHROMOSOME COHESION
+During prophase I, homologous chromosomes recognise and align. The synaptonemal complex helps hold homologs together while recombination is organised. Programmed DNA double-strand breaks initiate recombination; most are repaired without becoming crossovers, while a controlled subset produces exchanges between nonsister chromatids.
+
+A crossover creates a chiasma, the connection that helps keep homologous chromosomes paired until anaphase I. Cohesin maintains sister-chromatid cohesion and the geometry of the bivalent. Correct segregation depends on homolog recognition, recombination, chiasma formation, cohesion and spindle attachment. Too few or poorly positioned crossovers can make homolog separation less reliable; abnormal recombination can also create rearrangements.
+
 3.3 HOW MEIOSIS CREATES GENETIC VARIATION
 3.3.1 Crossing over
 Crossing over reshuffles DNA between homologous chromosomes.
@@ -65,6 +70,19 @@ Key comparison:
 • Sperm production involves relatively equal cytoplasmic divisions; oogenesis involves unequal divisions.
 • Female meiosis is arrested at defined stages and meiosis II completes after fertilization.
 
+3.4.4 NONDISJUNCTION AND ANEUPLOIDY
+Nondisjunction occurs when chromosomes fail to separate correctly. In meiosis I, homologous chromosomes fail to move to opposite poles. In meiosis II, sister chromatids fail to separate. The distinction predicts the gamete pattern in a simple model.
+
+TABLE — MEIOTIC NONDISJUNCTION
+| Error | Expected gametes in the simple model |
+| --- | --- |
+| Meiosis I nondisjunction | All four gametes are abnormal: two carry an extra copy (n+1) and two lack it (n−1). |
+| Meiosis II nondisjunction | Two gametes are normal; one carries an extra copy (n+1) and one lacks the chromosome (n−1). |
+
+Aneuploidy means gain or loss of individual chromosomes, such as trisomy or monosomy. It differs from polyploidy, which involves an additional complete chromosome set. Examples of viable human aneuploidies include trisomy 21, 18, 13 and selected sex-chromosome aneuploidies; phenotype and viability depend on the chromosome and biological context.
+
+Anaphase lag is another route to chromosome loss. A post-fertilisation mitotic error can create two or more cell lines with different chromosome complements; this is mosaicism, not a meiotic error present in the gamete.
+
 3.5 FERTILIZATION AND EARLY DEVELOPMENT
 3.5.1 Fertilization and zygote formation
 Fertilization occurs when a sperm penetrates the oocyte's protective layers and the genetic material from the two gametes is brought together. The resulting cell is a zygote, the first diploid cell of the new organism. Changes at the egg surface help prevent additional sperm from entering.
@@ -79,6 +97,13 @@ The zygote undergoes cleavage: rapid mitotic divisions that increase cell number
 
 3.5.3 Blastocyst, trophoblast and implantation
 The trophoblast contributes to the fetal portion of the placenta. Its differentiated outer layer, the syncytiotrophoblast, secretes human chorionic gonadotropin (hCG), which supports the hormonal environment of early pregnancy. The inner cell mass develops into the embryo.
+
+3.5.4 POSTZYGOTIC ERRORS AND MOSAICISM
+Mosaicism means that one individual contains two or more genetically distinct cell populations arising from a single fertilised egg. A postzygotic mitotic nondisjunction event, anaphase lag or another early developmental error can produce a normal cell line alongside an aneuploid line. Their proportions can differ between tissues.
+
+The clinical effect depends on the chromosome or variant, the proportion and distribution of affected cells, and the tissue involved. A blood test may not reflect the proportion in skin, brain, gonads or placenta. A negative result in one tissue does not always exclude low-level or tissue-limited mosaicism.
+
+Confined placental mosaicism occurs when an abnormal cell line is present in placental tissue while the fetus has a different chromosome complement. This matters when interpreting prenatal screening and placental sampling.
 
 3.6 EMBRYONIC DEVELOPMENT AND GERM LAYERS
 3.6.1 Gastrulation and establishment of the germ layers
@@ -113,6 +138,29 @@ These are diagnostic procedures, not the same as screening tests. The appropriat
 
 A genetic variant in a parent's germline may be passed to offspring. A birth defect caused only by an environmental exposure during one pregnancy is not automatically inherited by the next generation, although some exposures can affect reproductive cells or future reproductive health.
 
+3.7.4 CELL-FREE DNA SCREENING: WHAT IT CAN AND CANNOT TELL YOU
+Cell-free DNA (cfDNA) screening analyses short DNA fragments in maternal blood. The pregnancy-associated fraction is derived mainly from placental trophoblast cells; it is not a direct sample of fetal cells. cfDNA is a highly sensitive screening option for common autosomal trisomies 21, 18 and 13, but it estimates risk rather than establishing a fetal diagnosis.
+
+The 2025 Society for Maternal-Fetal Medicine (SMFM) Consult Series #74 recommends that cfDNA screening for trisomies 21, 18 and 13 be routinely available after pretest counselling. Screening for sex-chromosome aneuploidies is an opt-in consideration requiring appropriate counselling. The guidance does not recommend routine general-population cfDNA screening for microdeletion conditions; diagnostic testing is preferred when diagnostic information about a fetal copy-number variant is wanted.
+
+A positive result is not a diagnosis. Its positive predictive value depends on condition prevalence, pretest probability and test performance. A positive result should prompt genetic counselling and an offer of diagnostic testing. A nonreportable or “no-call” result is not a reassuring negative: low fetal fraction and other causes can be associated with increased aneuploidy risk and warrant counselling, ultrasound assessment and discussion of diagnostic options.
+
+cfDNA results can be influenced by confined placental mosaicism, a vanishing twin, maternal chromosome variation, maternal health conditions and technical factors. The test does not screen comprehensively for every chromosome disorder, single-gene condition, structural birth defect or developmental outcome.
+
+3.7.5 PRENATAL DIAGNOSTIC TESTING AND SAMPLE LIMITATIONS
+Screening estimates the chance of a condition; diagnostic testing analyses sampled cells or tissue to determine whether a specified chromosomal or molecular finding is present.
+
+| Method | What it measures and its main limitation |
+| --- | --- |
+| cfDNA screening | Mainly placental trophoblast-derived DNA in maternal blood; estimates risk and is not diagnostic. |
+| Chorionic villus sampling (CVS) | Samples placental chorionic villi; confined placental mosaicism can complicate interpretation. |
+| Amniocentesis | Samples amniotic fluid containing fetal cells for diagnostic testing; generally performed later than CVS. |
+| Ultrasound | Assesses fetal anatomy and development; cannot exclude every chromosome or single-gene condition. |
+
+Karyotyping detects many large numerical and structural chromosome changes. Chromosomal microarray detects submicroscopic copy-number gains and losses but generally not balanced rearrangements. Targeted molecular tests, gene panels, exome sequencing or genome sequencing may be appropriate for a suspected condition; each has detection limits.
+
+Because cfDNA and CVS both reflect placental biology, a positive result may require careful choice of confirmatory test. Amniocentesis can provide a more direct assessment of fetal cells for many questions. The best approach depends on chromosome, ultrasound findings, gestational age, patient preferences and specialist counselling. No test detects every possible genetic condition.
+
 3.8 MATURATION, AGING AND GENETIC INFLUENCES
 3.8.1 Aging as a multifactorial process
 Aging is a complex biological process influenced by inherited variation, gene regulation, cell damage, metabolism, immune function, lifestyle and environmental exposures. No single gene determines how long a person will live. Genetic studies identify variants associated with longevity or disease risk, but these associations do not guarantee an individual's outcome.
@@ -121,10 +169,17 @@ Aging is a complex biological process influenced by inherited variation, gene re
 Telomeres protect chromosome ends and often shorten as cells divide. DNA repair systems detect and correct many forms of DNA damage. Epigenetic mechanisms, such as DNA methylation and histone modification, influence gene activity without changing the underlying DNA sequence. Changes in these systems can affect development, cell function and age-related processes.
 
 3.8.3 Progeria and lamin A
-Hutchinson-Gilford progeria syndrome is a rare genetic condition usually caused by a pathogenic variant in LMNA that leads to an abnormal lamin A protein called progerin. It causes features of accelerated aging, especially in connective tissues and the cardiovascular system. Progeria illustrates how one molecular defect can reveal biological pathways relevant to broader questions about aging, but it is not a simple model of ordinary aging.
+Hutchinson-Gilford progeria syndrome (HGPS) is an ultra-rare laminopathy usually caused by a heterozygous LMNA variant that produces progerin. In classic HGPS, LMNA c.1824C>T activates a cryptic splice site, producing a protein with a 50-amino-acid deletion. Progerin remains permanently farnesylated and abnormally associates with the inner nuclear membrane, disrupting nuclear architecture. HGPS causes severe growth failure and premature cardiovascular disease. It reveals how nuclear-lamina biology affects cell function, but is not a simple model of ordinary aging.
 
 3.8.4 Parental age and genetic risk
 Maternal and paternal age can influence different genetic risks, but neither determines an outcome. Increasing maternal age is associated with a higher chance of certain chromosome-number errors in oocytes, in part because oocytes remain arrested for many years. Increasing paternal age is associated with a higher number of new single-nucleotide variants in offspring, partly because sperm-producing cell lineages continue dividing. These are population-level risk patterns, not predictions for an individual family.
+
+3.8.5 OOCYTE AGING, COHESION AND CHROMOSOME-SEGREGATION RISK
+Human primary oocytes can remain arrested in prophase I for many years. Research links age-associated oocyte aneuploidy with deterioration in cohesin-mediated cohesion, chiasma stability, kinetochore organisation, spindle dynamics, error correction, checkpoint signalling and mitochondrial function. Cohesin loss is important, but not the only proposed contributor.
+
+Advanced maternal age is associated with increased risk of oocyte aneuploidy. Recent reviews caution against treating every age group as one simple linear curve; some datasets report higher meiotic error rates at very young ages as well, and mechanisms may differ. This nuance does not remove the established increase in aneuploidy risk with advanced maternal age.
+
+Paternal age is a different mechanism: repeated divisions in sperm-producing germ-cell lineages contribute to an age-associated increase in de novo single-nucleotide variants. Maternal-age-related aneuploidy and paternal-age-related sequence variants should not be conflated. Both are population-level patterns, not deterministic predictions for an individual pregnancy.
 
 HIGH-YIELD FACTS TO MEMORIZE
 • Meiosis reduces the chromosome number; fertilization restores the diploid number.
@@ -141,6 +196,13 @@ HIGH-YIELD FACTS TO MEMORIZE
 • CVS samples chorionic villi; amniocentesis samples amniotic fluid.
 • Progeria is associated with an LMNA variant and abnormal lamin A processing.
 • Aging reflects genetic, cellular, physiological and environmental influences.
+• In a simple model, meiosis I nondisjunction makes all four gametes abnormal; meiosis II nondisjunction leaves two normal gametes.
+• Mosaicism can arise from a postzygotic mitotic error and may differ between tissues.
+• cfDNA screening mainly reflects placental trophoblast DNA and is not a diagnostic fetal sample.
+• A positive or nonreportable cfDNA result requires counselling and discussion of diagnostic testing; it is not a final diagnosis.
+• CVS samples placenta; amniocentesis samples amniotic fluid containing fetal cells.
+• Confined placental mosaicism can explain discordance between placental results and fetal chromosome status.
+• Advanced maternal age is associated with higher oocyte aneuploidy risk; cohesin and spindle deterioration are important mechanisms.
 
 COMMON EXAM CONFUSIONS
 Homologous chromosomes versus sister chromatids: homologs are the maternal and paternal versions of the same chromosome type; sister chromatids are duplicated copies of one chromosome.
@@ -180,5 +242,28 @@ Why it matters: The sample source and timing differ.
 Answer: A pathogenic LMNA variant that produces abnormal lamin A (progerin).
 Why it matters: It links a specific molecular defect to accelerated-aging features.
 
-FURTHER READING
-NCBI Bookshelf — Genetics, Meiosis; MedlinePlus Genetics — inheritance patterns and genetic testing; NHGRI Genetics Glossary. Full source list: docs/research-sources.md.
+8. Why is cfDNA screening not a diagnostic fetal test?
+Answer: Pregnancy-associated DNA fragments are derived mainly from placental trophoblast cells, and the assay estimates risk rather than establishing the fetal genotype.
+Why it matters: A positive result needs counselling and confirmatory diagnostic testing.
+
+9. What is confined placental mosaicism?
+Answer: A chromosome-abnormal cell line is present in placenta but absent or present at a different proportion in the fetus.
+Why it matters: Placental sampling and cfDNA results may not perfectly reflect fetal chromosome status.
+
+10. How do CVS and amniocentesis differ?
+Answer: CVS samples chorionic villi from placenta; amniocentesis samples amniotic fluid containing fetal cells.
+Why it matters: Sample origin influences interpretation of mosaic results.
+
+11. Why does advanced maternal age increase oocyte aneuploidy risk?
+Answer: Long-arrested oocytes can develop deterioration in cohesin, chiasma stability, spindle organisation and chromosome-segregation control.
+Why it matters: The risk is biological and probabilistic, not a prediction for an individual pregnancy.
+
+SELECTED REFERENCES
+
+• Lewis, R. Human Genetics: Concepts and Applications, 13th edition. McGraw Hill, 2021. Chapter 3, Meiosis, Development and Aging.
+• Society for Maternal-Fetal Medicine. Consult Series #74: Cell-free DNA screening for aneuploidies: Updated guidance. First published 18 November 2025. https://doi.org/10.1002/pmf2.70139
+• Huang W, Li X, Yang H, Huang H. The impact of maternal age on aneuploidy in oocytes. Ageing Research Reviews. 2024;97:102292. https://doi.org/10.1016/j.arr.2024.102292
+• Fu LL, et al. Causes and consequences of chromosomal cohesin loss. Mechanisms of Ageing and Development. 2026;229:112129. https://doi.org/10.1016/j.mad.2025.112129
+• GeneReviews. Hutchinson-Gilford Progeria Syndrome. Last update 13 March 2025. https://www.ncbi.nlm.nih.gov/books/NBK1121/
+
+Full source list and editorial notes: docs/research-sources.md.

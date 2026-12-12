@@ -296,7 +296,7 @@ The mitochondrial genome is small, but mitochondrial function depends on far mor
 THIS DISTINCTION IS ESSENTIAL
 A disease involving mitochondria is not necessarily inherited through the mother. Maternal inheritance applies to pathogenic variants in mitochondrial DNA. If the causative variant is in a nuclear gene, the condition may follow autosomal dominant, autosomal recessive or X-linked inheritance [R8, R9].
 
-12. MATERNAL INHERITANCE OF mtDNA
+5.12 MATERNAL INHERITANCE OF mtDNA
 In humans, the mitochondria of the early embryo are contributed overwhelmingly by the oocyte. Sperm mitochondria are normally excluded or eliminated after fertilization. Consequently, mtDNA variants are classically inherited through the maternal line.
 
 The typical pedigree pattern is:
@@ -310,7 +310,7 @@ Do not confuse maternal inheritance with X-linked inheritance. In X-linked inher
 A SIMPLE PEDIGREE CLUE
 If affected males and females occur in a family, affected mothers transmit the variant to children of either sex, and affected fathers do not transmit it, mitochondrial inheritance should be considered. However, real pedigrees can be complicated by heteroplasmy, variable expression, small family size and sporadic variants.
 
-13. HOW mtDNA DIFFERS FROM NUCLEAR DNA
+5.13 HOW mtDNA DIFFERS FROM NUCLEAR DNA
 Mitochondrial DNA and nuclear DNA differ in organization, copy number, gene content and inheritance.
 
 NUCLEAR DNA

@@ -280,6 +280,8 @@ Stem-cell interventions marketed for many unrelated diseases may lack credible e
 2.8.18 Ethical and governance considerations
 Stem-cell research raises questions about embryo donation and consent, donor privacy, genetic data, equitable access, ownership and commercialization, animal models, chimeric research, and the translation of experimental products into clinical use. Ethical review is not a substitute for scientific rigor, and scientific promise does not remove the need for consent and oversight. Requirements differ across jurisdictions; a study must follow applicable national law, institutional review and professional standards.
 
+The date and scope of the current ISSCR document matter: Version 1.2 (August 2025) made a targeted update to guidance on stem-cell-based embryo models (SCBEMs). The other sections remain as published in the 2021 guidelines. Do not describe the entire 2021 guideline as newly rewritten in 2025.
+
 2.8.19 How stem cells are identified in the laboratory
 No single marker establishes stem-cell identity. Investigators use combinations of surface markers, transcriptional profiles, functional assays and evidence of lineage output. For pluripotent cells, tests may include expression of OCT4, SOX2 and NANOG-associated programs, demonstration of differentiation into derivatives of all three germ layers, and assessment of genomic stability. For adult stem cells, assays are tissue-specific and may include colony formation, lineage output, long-term maintenance or transplantation-based function where ethically and scientifically appropriate.
 
@@ -544,7 +546,7 @@ Why it matters: A test result is informative only within the detection limits of
 
 SELECTED REFERENCES
 1. National Institutes of Health. Stem Cell Basics. Stem Cell Information. https://stemcells.nih.gov/info/basics/stc-basics/
-2. International Society for Stem Cell Research. Guidelines for Stem Cell Research and Clinical Translation, Version 1.2, August 2025. https://www.isscr.org/resources/guidelines-for-stem-cell-research
+2. International Society for Stem Cell Research. Guidelines for Stem Cell Research and Clinical Translation, Version 1.2, August 2025 (targeted SCBEM update; other sections remain as published in 2021). https://www.isscr.org/resources/guidelines-for-stem-cell-research
 3. Arai F, Suda T. Quiescent stem cells in the niche. StemBook. https://www.ncbi.nlm.nih.gov/books/NBK27036/
 4. Takahashi K, Yamanaka S. Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. Cell. 2006. doi:10.1016/j.cell.2006.07.024.
 5. Alberts B, et al. Molecular Biology of the Cell: Chromosomal DNA and Its Packaging in the Chromatin Fiber. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK26834/

@@ -95,7 +95,7 @@ A useful example:
 
 The second strand is complementary to the first. It is not identical to it. If the sequence of one strand is known, the complementary sequence can be predicted by applying the base-pairing rules and maintaining the antiparallel orientation.
 
-DNA is chemically stable enough to preserve information over long periods, but it is not unchangeable. Chemical damage, replication errors, radiation, reactive molecules and other processes can alter DNA. Cells have repair systems that detect and correct many forms of damage. DNA repair and mutation mechanisms are explored in Chapter 7.
+DNA is chemically stable enough to preserve information over long periods, but it is not unchangeable. Chemical damage, replication errors, radiation, reactive molecules and other processes can alter DNA. Cells have repair systems that detect and correct many forms of damage. DNA repair and mutation mechanisms are explored in Chapter 9.
 
 1.1.4 DNA VERSUS RNA
 DNA and RNA are both nucleic acids made of nucleotide chains, but they differ in important ways.
@@ -283,7 +283,7 @@ The Human Genome Project (HGP) was an international effort conducted from 1990 t
 
 In 2022, the Telomere-to-Telomere Consortium published the T2T-CHM13 assembly, which resolved major gaps in the previously incomplete human reference and introduced nearly 200 million base pairs of previously unresolved sequence. The original study also reported 238 Mbp of sequence added or corrected that does not align colinearly to GRCh38 over a 1-Mbp interval; this figure is not the same as 238 Mbp of wholly new sequence. The assembly resolved difficult regions including centromeric satellite arrays, segmental duplications and the short arms of acrocentric chromosomes. It was derived from a nearly homozygous cell line and is a major technical achievement, not a universal representation of all human diversity.
 
-The Human Pangenome Reference Consortium has developed a broader approach. Its first draft in 2023 included 47 phased diploid genome assemblies, representing 94 haplotypes from genetically diverse individuals. The expanded HPRC Data Release 2, announced in 2025 and further described in a 2026 consortium analysis, includes high-quality phased genomes from more than 200 individuals and 460 haplotypes. The 47-assembly figure is therefore the historical first-release count, not the current size of the resource. A pangenome aims to represent multiple sequence paths and structural differences rather than forcing all human variation onto a single linear sequence. This can improve variant discovery in regions where a single reference is incomplete or less representative.
+The Human Pangenome Reference Consortium has developed a broader approach. Its first draft in 2023 included 47 phased diploid genome assemblies, representing 94 haplotypes from genetically diverse individuals. The expanded HPRC Data Release 2, announced in 2025, includes high-quality phased genomes from more than 200 individuals and 460 haplotypes. A 2026 HPRC2 analysis reporting near-complete coverage of common variants observed in the All of Us Research Program cohort v8 is a bioRxiv preprint dated 22 July 2026 and had not been peer-reviewed at the time of review. Its greater-than-99% figure is specific to common variants observed in that cohort; it is not coverage of more than 99% of all human genetic diversity worldwide. The 47-assembly figure is therefore the historical first-release count, not the current size of the resource. A pangenome aims to represent multiple sequence paths and structural differences rather than forcing all human variation onto a single linear sequence. This can improve variant discovery in regions where a single reference is incomplete or less representative.
 
 Practical rule for genetics and bioinformatics: always record the reference assembly or genome build, chromosome, coordinate, reference allele, alternate allele and transcript when describing a variant. A coordinate without its reference system can be ambiguous.
 
@@ -329,7 +329,7 @@ At a simplified level:
 • Primers are removed and replaced with DNA, and DNA ligase joins fragments.
 • Proofreading and repair systems correct many errors.
 
-Replication is highly accurate but not perfect. A small number of errors escape correction and may become permanent sequence variants after another round of replication. DNA damage can also arise from environmental exposures and normal cellular chemistry. Chapter 7 explains replication, proofreading and repair in detail.
+Replication is highly accurate but not perfect. A small number of errors escape correction and may become permanent sequence variants after another round of replication. DNA damage can also arise from environmental exposures and normal cellular chemistry. Chapter 9 explains replication, proofreading and repair in detail.
 
 1.2.3 FROM DNA TO RNA: TRANSCRIPTION
 Transcription is the synthesis of an RNA molecule using one DNA strand as a template. For a protein-coding gene, RNA polymerase produces a precursor RNA that is processed into mature mRNA. The RNA sequence is complementary to the DNA template strand and resembles the coding DNA strand, except that RNA uses U instead of T.
@@ -1152,7 +1152,7 @@ SELECTED REFERENCES AND FURTHER READING
 15. NIH. Data Sharing Policies and Expectations. https://research.nih.gov/about-nhgri/Policies-Guidance/Data-Sharing-Policies-and-Expectations
 16. Human Pangenome Reference Consortium. HPRC Data Release 2. May 12, 2025. https://humanpangenome.org/hprc-data-release-2/
 17. Human Pangenome Reference Consortium. HPRC Release Timeline. https://humanpangenome.org/release-timeline/
-18. Human Pangenome Reference Consortium. HPRC2: A human pangenome reference with near-complete coverage of common genetic variation. 2026. https://pmc.ncbi.nlm.nih.gov/articles/PMC13419748/
+18. Human Pangenome Reference Consortium. HPRC2: A human pangenome reference with near-complete coverage of common genetic variation. bioRxiv preprint, 22 July 2026; not peer-reviewed at the time of review. https://doi.org/10.64898/2026.07.21.739710
 
 EDITORIAL AND CLINICAL SAFETY NOTE
 This chapter provides general educational information. It does not diagnose a person, interpret an individual's genetic test or replace clinical genetics advice. Clinical interpretation requires the exact variant, reference assembly, transcript, gene-disease validity, phenotype, family history, assay limitations and current professional guidance. Genetic risk is not always deterministic. A VUS is not a confirmed diagnosis, and a negative test does not exclude variant classes outside the validated scope of that test.
