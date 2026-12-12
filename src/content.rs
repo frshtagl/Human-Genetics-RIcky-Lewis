@@ -113,6 +113,50 @@ pub fn chapters() -> Vec<StudyChapter> {
     ]
 }
 
+#[derive(Debug, Clone)]
+pub struct QuizQuestion {
+    pub chapter_number: u32,
+    pub chapter_title: String,
+    pub question: String,
+    pub answer: String,
+}
+
+pub fn quiz_questions() -> Vec<QuizQuestion> {
+    let mut questions = Vec::new();
+    for chapter in chapters().into_iter().filter(|chapter| chapter.number >= 10) {
+        let mut in_mcq = false;
+        let mut pending_question: Option<String> = None;
+        for raw_line in chapter.body.lines() {
+            let line = raw_line.trim();
+            if line == "MCQ SELF-TEST" {
+                in_mcq = true;
+                continue;
+            }
+            if in_mcq && line == "GLOSSARY" {
+                break;
+            }
+            if !in_mcq || line.is_empty() {
+                continue;
+            }
+            if let Some(explanation) = line.strip_prefix("Answer:") {
+                if let Some(question) = pending_question.take() {
+                    questions.push(QuizQuestion {
+                        chapter_number: chapter.number,
+                        chapter_title: chapter.title.to_string(),
+                        question,
+                        answer: explanation.trim().to_string(),
+                    });
+                }
+            } else if let Some((number, question)) = line.split_once(". ") {
+                if !number.is_empty() && number.chars().all(|ch| ch.is_ascii_digit()) {
+                    pending_question = Some(question.to_string());
+                }
+            }
+        }
+    }
+    questions
+}
+
 pub fn one_liners() -> Vec<OneLiner> {
     include_str!("../content/one-liners.txt")
         .lines()
@@ -427,6 +471,17 @@ mod tests {
             assert!(chapter.body.contains("ACTIVE RECALL"));
             assert!(chapter.body.contains("SELECTED REFERENCES"));
         }
+    }
+
+    #[test]
+    fn quiz_bank_extracts_answered_questions_from_new_chapters() {
+        let questions = super::quiz_questions();
+        assert!(questions.len() >= 32, "Expected at least 32 MCQs, found {}", questions.len());
+        for chapter in 10..=13 {
+            assert!(questions.iter().any(|question| question.chapter_number == chapter),
+                "No quiz questions for chapter {chapter}");
+        }
+        assert!(questions.iter().all(|question| !question.question.is_empty() && !question.answer.is_empty()));
     }
 
     #[test]

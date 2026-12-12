@@ -222,6 +222,12 @@ export struct OneLinerGroup {
     lines: [OneLinerRow],
 }
 
+export struct QuizRow {
+    chapter: string,
+    question: string,
+    answer: string,
+}
+
 export struct StudyBlock {
     kind: int,
     text: string,
@@ -261,6 +267,8 @@ export component AppWindow inherits Window {
     in-out property<[StudyBlock]> study-blocks: [];
     in-out property<[OneLinerGroup]> one-liner-groups: [];
     in-out property<int> one-liner-filter: 0;
+    in-out property<[QuizRow]> quiz-questions: [];
+    in-out property<bool> quiz-answers-visible: false;
     in-out property<[SearchRow]> search-results: [];
     in-out property<[BookmarkRow]> bookmark-items: [];
     in-out property<string> page-label: "Original textbook reader";
@@ -1462,6 +1470,85 @@ export component AppWindow inherits Window {
             }
         }
 
+        if root.active-view == "quiz" : ScrollView {
+            vertical-stretch: 1;
+            VerticalBox {
+                padding: 18px;
+                spacing: 12px;
+                Text {
+                    text: "MCQ PRACTICE";
+                    color: root.accent-color;
+                    font-size: 10px;
+                    font-weight: 800;
+                }
+                Text {
+                    text: "Test your understanding";
+                    color: root.text-color;
+                    font-size: 25px;
+                    font-weight: 800;
+                }
+                Text {
+                    text: "32 textbook-aligned questions from Chapters 10–13. Attempt each question before revealing the answer and explanation.";
+                    color: root.muted-color;
+                    font-size: 12px;
+                    wrap: word-wrap;
+                    width: 100%;
+                }
+                ActionButton {
+                    dark-mode: root.dark-mode;
+                    primary: true;
+                    width: 150px;
+                    label: root.quiz-answers-visible ? "HIDE ANSWERS" : "REVEAL ANSWERS";
+                    clicked => { root.quiz-answers-visible = !root.quiz-answers-visible; }
+                }
+                for item in root.quiz-questions : Rectangle {
+                    background: root.surface-color;
+                    border-radius: 12px;
+                    border-width: 1px;
+                    border-color: root.border-color;
+                    VerticalBox {
+                        padding: 12px;
+                        spacing: 8px;
+                        Text {
+                            text: item.chapter;
+                            color: root.accent-color;
+                            font-size: 9px;
+                            font-weight: 800;
+                        }
+                        Text {
+                            text: item.question;
+                            color: root.text-color;
+                            font-size: 13px;
+                            font-weight: 700;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        if root.quiz-answers-visible : Rectangle {
+                            background: root.accent-soft-color;
+                            border-radius: 8px;
+                            VerticalBox {
+                                padding: 9px;
+                                spacing: 4px;
+                                Text {
+                                    text: "ANSWER & EXPLANATION";
+                                    color: root.accent-color;
+                                    font-size: 9px;
+                                    font-weight: 800;
+                                }
+                                Text {
+                                    text: item.answer;
+                                    color: root.body-color;
+                                    font-size: 11px;
+                                    wrap: word-wrap;
+                                    width: 100%;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
         if root.active-view == "search" : ScrollView {
             vertical-stretch: 1;
             VerticalBox {
@@ -1761,6 +1848,13 @@ export component AppWindow inherits Window {
                     label: "1-Liners";
                     selected: root.active-view == "one-liners";
                     clicked => { root.navigate("one-liners"); }
+                }
+                NavItem {
+                    dark-mode: root.dark-mode;
+                    horizontal-stretch: 1;
+                    label: "Quiz";
+                    selected: root.active-view == "quiz";
+                    clicked => { root.quiz-answers-visible = false; root.navigate("quiz"); }
                 }
                 NavItem {
                     dark-mode: root.dark-mode;

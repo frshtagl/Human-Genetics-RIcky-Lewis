@@ -3,7 +3,7 @@ pub mod content;
 pub mod storage;
 
 use book::{BookManifest, BookPage};
-use content::{StudyChapter, chapters, format_study_body, one_liners, search_documents};
+use content::{StudyChapter, chapters, format_study_body, one_liners, quiz_questions, search_documents};
 use slint::{ComponentHandle, Image, ModelRc, VecModel};
 use std::cell::RefCell;
 use std::collections::BTreeMap;
@@ -89,6 +89,19 @@ fn one_liner_groups() -> ModelRc<OneLinerGroup> {
                     count_label: count_label.into(),
                     lines: model(rows),
                 }
+            })
+            .collect(),
+    )
+}
+
+fn quiz_question_rows() -> ModelRc<QuizRow> {
+    model(
+        quiz_questions()
+            .into_iter()
+            .map(|question| QuizRow {
+                chapter: format!("CHAPTER {}", question.chapter_number).into(),
+                question: question.question.into(),
+                answer: question.answer.into(),
             })
             .collect(),
     )
@@ -504,6 +517,7 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     let chapter_list = state.borrow().chapters.clone();
     ui.set_chapters(chapter_rows(&chapter_list));
     ui.set_one_liner_groups(one_liner_groups());
+    ui.set_quiz_questions(quiz_question_rows());
     ui.set_app_status(status.into());
     ui.set_search_results(model(Vec::<SearchRow>::new()));
     ui.set_bookmark_items(model(Vec::<BookmarkRow>::new()));
