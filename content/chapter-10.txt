@@ -1,0 +1,24 @@
+CHAPTER 10 — GENE ACTION: FROM DNA TO PROTEIN
+
+CORE IDEA
+A gene is expressed when information in DNA is used to make a functional RNA or protein. The information flow is DNA → RNA → protein, with reverse transcription occurring in some biological systems.
+
+10.1 THE GENETIC CODE
+• A codon is a three-base mRNA unit. AUG usually initiates translation and codes for methionine.
+• UAA, UAG and UGA are stop codons. The code is degenerate because several codons can specify one amino acid, but each codon has one meaning.
+• Reading frame begins at the start codon. Insertions or deletions that are not multiples of three can cause a frameshift.
+
+10.2 TRANSCRIPTION
+RNA polymerase binds a promoter, locally unwinds DNA and synthesizes RNA 5′→3′ using the template strand. The coding strand resembles RNA except that DNA has T where RNA has U. In eukaryotes, the primary transcript receives a 5′ cap, a 3′ poly-A tail and intron removal by splicing.
+
+10.3 RNA PROCESSING AND SPLICING
+Exons remain in mature mRNA; introns are removed. Alternative splicing allows one gene to produce multiple mRNAs and proteins. Small regulatory RNAs can reduce translation or promote mRNA degradation.
+
+10.4 TRANSLATION
+Ribosomes read mRNA codons while tRNAs deliver amino acids through complementary anticodons. Translation proceeds through initiation, elongation and termination. Protein folding, cleavage and chemical modification can alter the final product.
+
+10.5 MUTATIONS AND GENE ACTION
+A DNA change may be silent, missense, nonsense, a splice-site change or a frameshift. Its effect depends on the altered sequence, protein domain, dosage and cellular context. Regulatory variants can change when, where or how strongly a gene is expressed.
+
+EXAM LINKS
+Promoter = DNA binding site for transcription machinery. Enhancer = regulatory DNA that can act at a distance. Template strand = copied during transcription. Always identify the strand being read.
