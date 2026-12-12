@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate offline chapter mindmaps and the high-yield one-liner bank."""
+"""Validate offline study chapters, mindmaps, one-liners and explained MCQs."""
 from collections import Counter
 from pathlib import Path
 import re
@@ -9,6 +9,7 @@ ONE_LINERS = ROOT / "content" / "one-liners.txt"
 MINDMAP_SOURCE = ROOT / "assets" / "mindmaps" / "src"
 MINDMAP_RENDERED = ROOT / "assets" / "mindmaps" / "rendered"
 UI_FILE = ROOT / "ui" / "app-window.slint"
+MCQS = ROOT / "content" / "mcqs.txt"
 
 counts = Counter()
 seen_topics = set()
@@ -63,5 +64,43 @@ missing_chapters = sorted(set(range(1, 14)) - covered)
 if missing_chapters:
     raise SystemExit(f"At least one mindmap is required for every chapter; missing: {missing_chapters}")
 
+
+mcq_counts = Counter()
+seen_questions = set()
+for line_number, raw in enumerate(MCQS.read_text(encoding="utf-8").splitlines(), 1):
+    line = raw.strip()
+    if not line or line.startswith("#"):
+        continue
+    if line.count("|") != 10:
+        raise SystemExit(f"{MCQS}:{line_number}: expected eleven pipe-delimited fields")
+    chapter, title, topic_group, topic, question, option_a, option_b, option_c, option_d, correct, explanation = line.split("|", 10)
+    try:
+        number = int(chapter)
+        answer_index = int(correct)
+    except ValueError as error:
+        raise SystemExit(f"{MCQS}:{line_number}: invalid chapter number or answer index") from error
+    fields = [title, topic_group, topic, question, option_a, option_b, option_c, option_d, explanation]
+    if number not in range(9, 14) or any(not field.strip() for field in fields):
+        raise SystemExit(f"{MCQS}:{line_number}: empty field or unsupported chapter")
+    if answer_index not in range(4):
+        raise SystemExit(f"{MCQS}:{line_number}: correct option index must be 0–3")
+    key = (number, question.casefold())
+    if key in seen_questions:
+        raise SystemExit(f"{MCQS}:{line_number}: duplicate question in chapter {number}")
+    seen_questions.add(key)
+    mcq_counts[number] += 1
+
+missing_mcqs = [chapter for chapter in range(9, 14) if mcq_counts[chapter] != 10]
+if missing_mcqs:
+    raise SystemExit("Chapters 9–13 must each have ten MCQs: " +
+                     ", ".join(f"{chapter} ({mcq_counts[chapter]})" for chapter in missing_mcqs))
+
+for chapter in range(10, 14):
+    chapter_file = ROOT / "content" / f"chapter-{chapter:02}.txt"
+    body = chapter_file.read_text(encoding="utf-8")
+    if "SOURCE ALIGNMENT" not in body or "ACTIVE RECALL" not in body:
+        raise SystemExit(f"{chapter_file}: missing source-alignment note or active-recall section")
+
 print(f"Validated {sum(counts.values())} one-liners (minimum 40 in every chapter).")
 print(f"Validated {len(sources)} rendered mindmaps covering all thirteen chapters.")
+print(f"Validated {sum(mcq_counts.values())} explained MCQs (ten per chapter, Chapters 9–13).")

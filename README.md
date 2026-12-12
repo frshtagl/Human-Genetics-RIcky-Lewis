@@ -6,18 +6,25 @@ Academic attribution shown in the app: Dr. Usman · UHS Lahore (as supplied by t
 
 An offline-first human genetics study companion and optional original-page reader, built with Rust and Slint for desktop and Android.
 
-The project has three independent content layers:
+The project has five connected study layers:
 
-1. **Built-in high-yield study guide.** Original, expanded explanations for all nine built-in chapters are compiled into the application. Chapter 1 is now a 13,448-word foundation covering DNA chemistry, genome architecture, gene expression, variation, reference genomes, pangenomes, clinical applications, metagenomics and bioethics. Chapter 4 is an independently authored 7,444-word module on single-gene inheritance; it does not reconstruct an unavailable textbook chapter. Chapters 6–9 now add original, high-yield modules on sex development, complex traits, behavioural genetics, and DNA structure, replication and sequencing. This layer works without images, PDFs, an account or an internet connection.
-2. **Chapter-wise One-liners.** 523 original high-yield facts cover all 13 chapters, with 40 or more per chapter. 363 mechanism-rich, exam-focused statements cover all thirteen chapters, including key mechanisms, inheritance patterns, chromosome biology, clinical distinctions and common exam traps. A chapter filter keeps revision focused.
-3. **Optional private textbook package.** Run the local importer on your own PDFs to add the original page images and extracted page text. This package remains on your device and is not committed to this public repository.
+1. **Built-in study library.** Thirteen chapters are compiled into the application. Chapters 10–13 are newly prepared as source-aligned study syntheses of the supplied textbook chapters, preserving their section sequence and learning outcomes. Existing chapter IDs and anchors remain intact.
+2. **One-liner revision.** The app includes 526 concise, high-yield revision points across all thirteen chapters, with at least 40 per chapter and a chapter filter.
+3. **Interactive MCQ practice.** Fifty original, explained questions cover Chapters 9–13. Learners can filter by chapter, select an answer, see whether it is correct, read the explanation and reset the question.
+4. **Visual learning.** Twenty-nine PlantUML mindmaps cover all thirteen chapters. Maps open in a dedicated viewer with zoom and pan; rendered SVGs are bundled for offline use.
+5. **Private textbook reader.** An optional local importer can add original page images and extracted text from personal PDFs. The private textbook package is not committed to this public repository.
+
+The interface retains the established teal/navy appearance, adds indigo and emerald accent palettes, and keeps light/dark modes. Search, bookmarks, chapter reading and original-page navigation remain available offline.
 
 ## What is included
 
 - Chapter library for Chapters 1–13, including an original Chapter 4 on single-gene inheritance.
 - Expanded text-first study notes for Chapters 1–13, available offline.
-- A dedicated, chapter-filtered One-liners tab with 523 high-yield revision points.
+- A dedicated, chapter-filtered One-liners tab with 526 high-yield revision points.
 - A unified teal-and-gold DNA-helix icon across the app masthead, desktop window and Android launcher.
+- An interactive MCQ practice tab with 50 explained questions for Chapters 9–13.
+- Twenty-nine offline PlantUML mindmaps with full-screen zoom and pan.
+- Three accent palettes (teal, indigo and emerald), each compatible with light and dark mode.
 - Chapter 1 includes 12 worked applications, 25 explained MCQs, a glossary and current references on genome assemblies, pangenomes, sequencing, privacy and microbiome research.
 - Chapters 4–9 include original mechanisms, clinical/research applications, comparison tables, worked reasoning, active recall, glossaries and explained MCQs; Chapters 6–9 retain their existing content; Chapters 10–13 are aligned to the newly supplied source chapters.
 - SQLite FTS5 search across study notes and, when installed, imported textbook pages.
