@@ -364,3 +364,168 @@
 9|Sanger chain termination|Fanconi pathway|The Fanconi-anemia network coordinates repair of interstrand DNA crosslinks that block replication and strand separation.
 9|Sanger chain termination|Translesion synthesis|Translesion synthesis lets specialised polymerases bypass DNA lesions; it is damage tolerance, not lesion excision.
 9|Sanger chain termination|ATM ATR checkpoints|ATM signalling is prominent after double-strand breaks; ATR signalling is important at stalled forks and exposed single-stranded DNA.
+
+# Supplied textbook chapters 10–13: 40 additional high-yield points per chapter
+10|Gene Action: From DNA to Protein|Gene expression|Gene expression copies information from DNA into RNA and uses RNA to assemble proteins.
+10|Gene Action: From DNA to Protein|Protein building blocks|The 20 amino acids used in human proteins are joined by peptide bonds.
+10|Gene Action: From DNA to Protein|Amino-acid structure|Each amino acid has a central carbon attached to an amino group, carboxyl group, hydrogen and R group.
+10|Gene Action: From DNA to Protein|R group|The variable R group distinguishes amino acids by their chemical properties.
+10|Gene Action: From DNA to Protein|Polypeptide|A polypeptide is a chain of amino acids; a protein contains one or more polypeptides.
+10|Gene Action: From DNA to Protein|Protein conformation|A protein's three-dimensional shape is its conformation and is essential to function.
+10|Gene Action: From DNA to Protein|Essential amino acids|Nine amino acids are essential because the body cannot synthesize them.
+10|Gene Action: From DNA to Protein|Conditionally essential|Six amino acids are conditionally essential in certain developmental or metabolic circumstances.
+10|Gene Action: From DNA to Protein|Nonessential amino acids|Five amino acids are nonessential because the body can synthesize them.
+10|Gene Action: From DNA to Protein|Dietary protein|Dietary proteins are digested into amino acids that cells reuse to build their own proteins.
+10|Gene Action: From DNA to Protein|Transcription|Transcription synthesizes RNA using one DNA strand as the template.
+10|Gene Action: From DNA to Protein|Template strand|The RNA sequence is complementary to the DNA template strand.
+10|Gene Action: From DNA to Protein|Coding strand|RNA resembles the DNA coding strand except that uracil replaces thymine.
+10|Gene Action: From DNA to Protein|RNA polymerase|RNA polymerase adds complementary ribonucleotides to a growing RNA chain.
+10|Gene Action: From DNA to Protein|mRNA|Messenger RNA carries a protein-coding message as three-base codons.
+10|Gene Action: From DNA to Protein|rRNA|Ribosomal RNA combines with proteins to form ribosomes.
+10|Gene Action: From DNA to Protein|tRNA|Transfer RNA carries an amino acid and matches it to an mRNA codon through its anticodon.
+10|Gene Action: From DNA to Protein|Anticodon|A tRNA anticodon is complementary to the mRNA codon it recognizes.
+10|Gene Action: From DNA to Protein|Promoter|A promoter is a DNA control sequence that signals where transcription begins.
+10|Gene Action: From DNA to Protein|Transcription factors|Transcription factors help regulate which genes are transcribed in a cell and under particular conditions.
+10|Gene Action: From DNA to Protein|Transcription initiation|Transcription begins when transcription factors help RNA polymerase bind to a gene's promoter.
+10|Gene Action: From DNA to Protein|5-prime cap|A cap of modified nucleotides is added to the 5′ end of eukaryotic mRNA.
+10|Gene Action: From DNA to Protein|Poly-A tail|A poly-A tail is added to the 3′ end of many eukaryotic mRNAs.
+10|Gene Action: From DNA to Protein|Introns|Introns are transcribed into pre-mRNA but are removed before translation.
+10|Gene Action: From DNA to Protein|Exons|Retained exons are joined to form mature mRNA.
+10|Gene Action: From DNA to Protein|Alternative splicing|Alternative splicing joins different combinations of exons and increases protein diversity.
+10|Gene Action: From DNA to Protein|Isoform|An isoform is an alternate protein form produced from a different combination of translated exons.
+10|Gene Action: From DNA to Protein|Codon|A codon is a sequence of three consecutive mRNA bases.
+10|Gene Action: From DNA to Protein|Genetic code size|The genetic code contains 64 possible codons.
+10|Gene Action: From DNA to Protein|Start codon|AUG commonly serves as the translation start codon and specifies methionine.
+10|Gene Action: From DNA to Protein|Stop codons|UAA, UAG and UGA signal termination of translation.
+10|Gene Action: From DNA to Protein|Degeneracy|The genetic code is degenerate because more than one codon can specify the same amino acid.
+10|Gene Action: From DNA to Protein|Nonoverlapping code|The genetic code is read in consecutive, nonoverlapping triplets.
+10|Gene Action: From DNA to Protein|Reading frame|The reading frame determines how a nucleotide sequence is grouped into codons.
+10|Gene Action: From DNA to Protein|Open reading frame|An open reading frame is a sequence without an in-frame stop codon that may encode a protein.
+10|Gene Action: From DNA to Protein|Translation initiation|Translation initiation assembles mRNA, a small ribosomal subunit and an initiator tRNA carrying methionine.
+10|Gene Action: From DNA to Protein|Ribosome A site|The ribosomal A site accepts the next aminoacyl-tRNA during elongation.
+10|Gene Action: From DNA to Protein|Ribosome P site|The ribosomal P site holds the growing polypeptide chain.
+10|Gene Action: From DNA to Protein|Protein folding|The amino-acid sequence is a major determinant of a protein's conformation.
+10|Gene Action: From DNA to Protein|Protein quality control|Chaperones assist folding, while ubiquitin can direct selected misfolded proteins to proteasomes.
+11|Gene Expression and Epigenetics|Housekeeping genes|Housekeeping genes are expressed in many cells because they support essential cellular functions.
+11|Gene Expression and Epigenetics|Tissue-specific expression|Different cell types express different gene sets even when they contain essentially the same genome.
+11|Gene Expression and Epigenetics|Temporal expression|Gene expression changes over time as development and environmental conditions change.
+11|Gene Expression and Epigenetics|Transcriptome|The transcriptome is the collection of mRNA molecules present in a cell at a particular time.
+11|Gene Expression and Epigenetics|Single-cell transcriptomics|Single-cell transcriptomics measures mRNA patterns in individual cells.
+11|Gene Expression and Epigenetics|Proteomics|Proteomics catalogs the proteins made by a cell type under defined conditions.
+11|Gene Expression and Epigenetics|Placental expression|Different placental cell populations express gene groups involved in immune modulation, invasion, blood supply and hormone production.
+11|Gene Expression and Epigenetics|Globin switching|Globin-chain switching changes which hemoglobin subunits are produced during development.
+11|Gene Expression and Epigenetics|Fetal hemoglobin|Fetal hemoglobin contains gamma globin chains alongside alpha chains.
+11|Gene Expression and Epigenetics|Adult hemoglobin|Adult hemoglobin production becomes predominant after birth and includes beta globin chains.
+11|Gene Expression and Epigenetics|Organ development|Cell specialization during organ development reflects changes in the genes that are expressed.
+11|Gene Expression and Epigenetics|Epigenetic|Epigenetic regulation changes gene activity without changing the underlying DNA base sequence.
+11|Gene Expression and Epigenetics|Promoter sequence|Variation in a promoter can alter the rate at which the encoded protein is synthesized.
+11|Gene Expression and Epigenetics|Gene copy number|More copies of a gene can increase the amount of its product.
+11|Gene Expression and Epigenetics|Transcription factor combinations|Different combinations of transcription factors help determine cell-specific gene expression.
+11|Gene Expression and Epigenetics|Chromatin remodeling|Chromatin remodeling changes how accessible DNA is to transcription machinery.
+11|Gene Expression and Epigenetics|Histone proteins|Histones package DNA and can be modified by small chemical groups.
+11|Gene Expression and Epigenetics|Histone acetylation|Histone acetylation is commonly associated with increased access to DNA for transcription.
+11|Gene Expression and Epigenetics|Histone phosphorylation|Histone phosphorylation can contribute to chromatin changes that permit transcription in the chapter's examples.
+11|Gene Expression and Epigenetics|Histone methylation|Histone methylation can selectively prevent transcription in particular chromatin contexts.
+11|Gene Expression and Epigenetics|MicroRNA|MicroRNAs are short RNAs that bind selected mRNAs and can block their translation.
+11|Gene Expression and Epigenetics|Microprotein|A microprotein is a very small protein that can fit into and alter the function of a larger protein.
+11|Gene Expression and Epigenetics|Alternative splicing|Alternative splicing combines different subsets of exons to produce different mRNA isoforms.
+11|Gene Expression and Epigenetics|Exons and introns|Introns are removed and exons are retained when many pre-mRNAs are processed.
+11|Gene Expression and Epigenetics|Protein diversity|Alternative splicing, intron use and protein processing increase protein diversity beyond gene number.
+11|Gene Expression and Epigenetics|Precursor processing|A precursor polypeptide can be cut into more than one functional protein product.
+11|Gene Expression and Epigenetics|Genes within genes|An intron of one gene can contain another protein-coding sequence.
+11|Gene Expression and Epigenetics|Overlapping genes|Different genes can occupy overlapping genomic regions, including opposite DNA strands.
+11|Gene Expression and Epigenetics|Protein isoforms|Different exon combinations can produce alternate forms of a protein.
+11|Gene Expression and Epigenetics|Protein modification|Post-translational processing can alter a protein after it is synthesized.
+11|Gene Expression and Epigenetics|Protein-coding fraction|The supplied chapter estimates that about 1.5 percent of human DNA directly encodes protein.
+11|Gene Expression and Epigenetics|Noncoding DNA|Noncoding genomic regions include introns, regulatory sequences, RNA genes, viral DNA and repeats.
+11|Gene Expression and Epigenetics|Reverse transcriptase|Reverse transcriptase copies an RNA sequence into DNA.
+11|Gene Expression and Epigenetics|Retrovirus|A retrovirus uses reverse transcriptase to make DNA from its RNA genome.
+11|Gene Expression and Epigenetics|Long noncoding RNA|Long noncoding RNAs can associate with chromatin and influence gene expression.
+11|Gene Expression and Epigenetics|Pseudogene|A pseudogene resembles a known gene but generally does not encode a normal functional protein.
+11|Gene Expression and Epigenetics|Piwi-interacting RNA|Piwi-interacting RNAs help keep transposable elements out of germline cells.
+11|Gene Expression and Epigenetics|Small nucleolar RNA|Small nucleolar RNAs help process ribosomal RNA in the nucleolus.
+11|Gene Expression and Epigenetics|Xist RNA|Xist RNA is listed among noncoding RNAs associated with X-chromosome inactivation.
+11|Gene Expression and Epigenetics|Transposon|A transposon is a repeated DNA sequence that can move or copy itself within the genome.
+11|Gene Expression and Epigenetics|Alu repeats|Alu sequences are common short repeated elements in the human genome.
+12|Gene Mutation|Mutation|A mutation is a change in a DNA sequence.
+12|Gene Mutation|Mutant|The term mutant commonly refers to the phenotype or allele associated with a genetic change.
+12|Gene Mutation|Polymorphism|In this chapter's terminology, a polymorphism is a DNA variant present in more than 1 percent of a population.
+12|Gene Mutation|Variant terminology|The term variant can refer to both polymorphisms and mutations.
+12|Gene Mutation|Germline mutation|A germline mutation can be transmitted to offspring.
+12|Gene Mutation|Somatic mutation|A somatic mutation arises in a non-reproductive cell and affects its descendant cell lineage.
+12|Gene Mutation|Somatic mosaicism|Somatic mosaicism occurs when only some body cells carry a mutation.
+12|Gene Mutation|Gonadal mosaicism|Gonadal mosaicism means only some egg or sperm cells carry a mutation.
+12|Gene Mutation|Loss of function|A loss-of-function mutation reduces or abolishes the normal activity of a gene product.
+12|Gene Mutation|Gain of function|A gain-of-function mutation increases or changes the activity of a gene product.
+12|Gene Mutation|Sickle cell disease|Sickle cell disease results from a single-base mutation in the beta-globin gene that changes an amino acid.
+12|Gene Mutation|Beta thalassemia|Beta thalassemia results from insufficient production of beta-globin chains.
+12|Gene Mutation|Collagen structure|Collagen polypeptides assemble into a precise triple-helical structure before forming fibrils and networks.
+12|Gene Mutation|Glycine in collagen|Glycine fits into the narrow central space of the collagen triple helix.
+12|Gene Mutation|Collagen variants|Collagen mutations can disrupt triple-helix formation, processing or assembly and affect connective tissues.
+12|Gene Mutation|Allelic diseases|Allelic diseases are different clinical conditions caused by mutations in the same gene.
+12|Gene Mutation|CFTR variation|Different CFTR variants can produce different clinical presentations, including respiratory and non-respiratory effects.
+12|Gene Mutation|Spontaneous mutation|Spontaneous mutations can arise from replication errors or chemical changes to DNA bases.
+12|Gene Mutation|Mutagen|A mutagen is an agent that can cause a change in DNA sequence.
+12|Gene Mutation|Repeat instability|Repeated DNA sequences can be prone to replication errors when strands misalign.
+12|Gene Mutation|Transition|A transition replaces a purine with a purine or a pyrimidine with a pyrimidine.
+12|Gene Mutation|Transversion|A transversion replaces a purine with a pyrimidine or vice versa.
+12|Gene Mutation|Point mutation|A point mutation changes a single DNA base.
+12|Gene Mutation|Missense mutation|A missense mutation changes a codon so that a different amino acid is incorporated.
+12|Gene Mutation|Nonsense mutation|A nonsense mutation changes an amino-acid-coding codon into a stop codon.
+12|Gene Mutation|Synonymous change|A synonymous change leaves the encoded amino acid unchanged but is not automatically without effect.
+12|Gene Mutation|Splice-site mutation|A splice-site mutation can alter intron removal and change the mRNA or protein product.
+12|Gene Mutation|Exon skipping|Exon skipping removes a segment of an exon from the mature mRNA and can delete amino acids from a protein.
+12|Gene Mutation|Nonsense-mediated decay|Nonsense-mediated decay destroys many mRNAs that contain premature stop codons.
+12|Gene Mutation|Insertion|An insertion adds DNA bases to a sequence.
+12|Gene Mutation|Deletion|A deletion removes part of a DNA sequence.
+12|Gene Mutation|Tandem duplication|A tandem duplication places an extra copy of a DNA sequence next to the original.
+12|Gene Mutation|Frameshift|A non-triplet insertion or deletion in a coding region can shift the downstream reading frame.
+12|Gene Mutation|Expanding repeat|An expanding repeat is a short DNA sequence whose copy number increases beyond its usual range.
+12|Gene Mutation|Conditional mutation|A conditional mutation produces its phenotype only under particular environmental conditions.
+12|Gene Mutation|Pseudogene|A pseudogene can arise when a duplicated gene accumulates changes that disrupt its original function.
+12|Gene Mutation|Transposon insertion|A transposon can disrupt a gene or regulatory region when it inserts at a new location.
+12|Gene Mutation|DNA proofreading|DNA polymerase proofreading checks newly synthesized DNA for errors.
+12|Gene Mutation|Nucleotide excision repair|Nucleotide excision repair removes a stretch of DNA containing bulky lesions such as UV damage.
+12|Gene Mutation|Base excision repair|Base excision repair replaces a small number of nucleotides to correct damage such as oxidation.
+12|Gene Mutation|Mismatch repair|Mismatch repair corrects noncomplementary bases and small loops that remain after DNA replication.
+13|Chromosomes|Cytogenetics|Cytogenetics studies chromosome variation and its relationship to phenotype.
+13|Chromosomes|Chromosome composition|A chromosome consists of DNA and associated proteins.
+13|Chromosomes|Heterochromatin|Heterochromatin stains darkly and contains many repeated DNA sequences.
+13|Chromosomes|Euchromatin|Euchromatin stains lightly and contains many protein-coding genes.
+13|Chromosomes|Origins of replication|Origins of replication are sites where DNA replication begins.
+13|Chromosomes|Centromere|The centromere contains DNA repeats and proteins that help assemble the kinetochore.
+13|Chromosomes|Kinetochore|The kinetochore provides the attachment site for spindle microtubules during cell division.
+13|Chromosomes|Telomeres|Telomeres protect the ends of chromosomes.
+13|Chromosomes|Subtelomeres|Subtelomeric regions contain telomere-like repeats that transition toward regions with more protein-coding genes.
+13|Chromosomes|p arm|The p arm is the short arm of a chromosome.
+13|Chromosomes|q arm|The q arm is the long arm of a chromosome.
+13|Chromosomes|Metacentric|A metacentric chromosome has a centromere near the middle and arms of similar length.
+13|Chromosomes|Submetacentric|A submetacentric chromosome has one shorter arm and one longer arm.
+13|Chromosomes|Acrocentric|An acrocentric chromosome has its centromere near one end.
+13|Chromosomes|Karyotype|A karyotype is an ordered display of chromosomes for examination.
+13|Chromosomes|Ideogram|An ideogram is a schematic representation of chromosome bands.
+13|Chromosomes|Amniocentesis|Amniocentesis samples amniotic fluid for fetal cells and related testing.
+13|Chromosomes|Chorionic villus sampling|Chorionic villus sampling obtains placental villus tissue for prenatal testing.
+13|Chromosomes|FISH|Fluorescence in situ hybridization uses labelled probes to detect selected chromosome regions.
+13|Chromosomes|Comparative genomic hybridization|Comparative genomic hybridization compares DNA copy number across genomic regions.
+13|Chromosomes|Chromosomal microarray|Chromosomal microarray detects many small deletions and duplications across the genome.
+13|Chromosomes|Cell-free fetal DNA|Cell-free fetal DNA screening looks for overrepresentation of DNA fragments from particular chromosomes.
+13|Chromosomes|Screening versus diagnosis|A positive cell-free fetal DNA screening result may require confirmation with a diagnostic test.
+13|Chromosomes|Euploid|A euploid cell has the usual chromosome-set number for the species.
+13|Chromosomes|Aneuploidy|Aneuploidy is the gain or loss of one or more individual chromosomes.
+13|Chromosomes|Trisomy|Trisomy is the presence of one extra chromosome.
+13|Chromosomes|Monosomy|Monosomy is the absence of one chromosome from a pair.
+13|Chromosomes|Polyploidy|Polyploidy is the presence of extra complete chromosome sets.
+13|Chromosomes|Nondisjunction|Nondisjunction is unequal chromosome distribution when chromosomes fail to separate during meiosis.
+13|Chromosomes|Mosaic chromosome number|Mitotic errors after fertilization can produce cell populations with different chromosome constitutions.
+13|Chromosomes|Autosomal trisomies|Recognized liveborn autosomal trisomies include trisomy 21, trisomy 18 and trisomy 13.
+13|Chromosomes|Sex chromosome aneuploidy|Examples include 45,X; 47,XXX; 47,XXY; and 47,XYY.
+13|Chromosomes|Deletion|A chromosome deletion removes a segment of genetic material.
+13|Chromosomes|Duplication|A chromosome duplication adds an extra copy of a DNA segment.
+13|Chromosomes|Microdeletion|A microdeletion is a small chromosome deletion that can be detected by molecular copy-number methods.
+13|Chromosomes|Robertsonian translocation|A Robertsonian translocation joins the long arms of two acrocentric chromosomes.
+13|Chromosomes|Reciprocal translocation|A reciprocal translocation exchanges segments between two nonhomologous chromosomes.
+13|Chromosomes|Insertional translocation|An insertional translocation moves a DNA segment from one chromosome into a nonhomologous chromosome.
+13|Chromosomes|Inversion|A paracentric inversion excludes the centromere, whereas a pericentric inversion includes it.
+13|Chromosomes|Isochromosome|An isochromosome has two copies of one chromosome arm and lacks the other arm.
+13|Chromosomes|Ring chromosome|A ring chromosome can form when chromosome ends lose telomeres and the exposed ends join.
