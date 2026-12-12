@@ -95,10 +95,10 @@ component MindmapViewer inherits Rectangle {
     in property<color> accent-color: #087e8b;
     in property<bool> dark-mode: false;
     in-out property<int> zoom: 50;
-    in-out property<bool> expanded: false;
+    callback open-requested(image, string, string, int, int, string);
 
     width: 100%;
-    height: root.expanded ? 650px : 450px;
+    height: 420px;
     background: root.surface-color;
     border-radius: 12px;
     border-width: 1px;
@@ -156,16 +156,16 @@ component MindmapViewer inherits Rectangle {
                 clicked => { root.zoom = root.zoom < 150 ? root.zoom + 10 : 150; }
             }
             ActionButton {
-                label: root.expanded ? "CLOSE" : "OPEN";
-                width: 76px;
+                label: "OPEN IMAGE";
+                width: 96px;
                 dark-mode: root.dark-mode;
-                clicked => { root.expanded = !root.expanded; }
+                clicked => { root.open-requested(root.map-image, root.map-title, root.map-summary, root.map-width, root.map-height, root.map-alt); }
             }
         }
 
         ScrollView {
             width: 100%;
-            height: root.expanded ? 480px : 280px;
+            height: 245px;
             content-width: root.map-width * root.zoom / 100 * 1px;
             content-height: root.map-height * root.zoom / 100 * 1px;
             horizontal-scrollbar-policy: as-needed;
@@ -180,7 +180,7 @@ component MindmapViewer inherits Rectangle {
         }
 
         Text {
-            text: "Use + / − to zoom; scroll or drag to pan.";
+            text: "Open the image for full-screen pan and zoom.";
             color: root.muted-color;
             font-size: 9px;
             width: 100%;
@@ -266,6 +266,14 @@ export component AppWindow inherits Window {
     in-out property<string> page-text: "";
     in-out property<image> page-image;
     in-out property<bool> has-page-image: false;
+    in-out property<bool> mindmap-fullscreen-open: false;
+    in-out property<image> mindmap-fullscreen-image;
+    in-out property<string> mindmap-fullscreen-title: "";
+    in-out property<string> mindmap-fullscreen-summary: "";
+    in-out property<string> mindmap-fullscreen-alt: "";
+    in-out property<int> mindmap-fullscreen-width: 1800;
+    in-out property<int> mindmap-fullscreen-height: 1400;
+    in-out property<int> mindmap-fullscreen-zoom: 20;
 
     callback navigate(string);
     callback navigate-back();
@@ -280,7 +288,24 @@ export component AppWindow inherits Window {
     callback next-page();
     callback resume-reading();
 
-    VerticalBox {
+    function show_mindmap(image_value: image, title_value: string, summary_value: string, width_value: int, height_value: int, alt_value: string) {
+        root.mindmap-fullscreen-image = image_value;
+        root.mindmap-fullscreen-title = title_value;
+        root.mindmap-fullscreen-summary = summary_value;
+        root.mindmap-fullscreen-width = width_value;
+        root.mindmap-fullscreen-height = height_value;
+        root.mindmap-fullscreen-alt = alt_value;
+        root.mindmap-fullscreen-zoom = root.width > 700px ? 50 : 20;
+        root.mindmap-fullscreen-open = true;
+    }
+
+    Rectangle {
+        width: 100%;
+        height: 100%;
+        background: root.canvas-color;
+        VerticalBox {
+            width: 100%;
+            height: 100%;
         padding: 0px;
         spacing: 0px;
 
@@ -535,7 +560,11 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
-                }
+                
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
                 if root.study-chapter-number == 9 : Rectangle {
                     background: root.surface-color;
                     border-radius: 12px;
@@ -668,7 +697,11 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
-                }
+                
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
                 if root.study-chapter-number == 6 : MindmapViewer {
                     map-title: "CHAPTER 6 · MATTERS OF SEX";
                     map-summary: "Sex development → hormone pathways → X-linked inheritance → X-inactivation → imprinting.";
@@ -683,7 +716,11 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
-                }
+                
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
                 if root.study-chapter-number == 1 : MindmapViewer {
                     map-title: "CHAPTER 1 · GENOME ARCHITECTURE";
                     map-summary: "Genome compartments → gene structure → chromatin → variant classes → interpretation.";
@@ -698,7 +735,11 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
-                }
+                
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
                 if root.study-chapter-number == 2 : MindmapViewer {
                     map-title: "CHAPTER 2 · CELL CYCLE AND CELL FATE";
                     map-summary: "Cell organelles → cell-cycle phases → checkpoints → cell fate → cell maintenance.";
@@ -713,7 +754,11 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
-                }
+                
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
                 if root.study-chapter-number == 2 : MindmapViewer {
                     map-title: "CHAPTER 2 · STEM-CELL POTENCY";
                     map-summary: "Self-renewal → potency hierarchy → niche → differentiation → experimental platforms.";
@@ -728,7 +773,11 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
-                }
+                
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
                 if root.study-chapter-number == 3 : MindmapViewer {
                     map-title: "CHAPTER 3 · MEIOSIS AND DEVELOPMENT";
                     map-summary: "Gametogenesis → meiosis I/II → variation → development → aneuploidy.";
@@ -743,7 +792,11 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
-                }
+                
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
                 if root.study-chapter-number == 4 : MindmapViewer {
                     map-title: "CHAPTER 4 · PEDIGREE AND RISK";
                     map-summary: "Pattern recognition → recurrence calculations → conditional probability → evidence.";
@@ -758,7 +811,11 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
-                }
+                
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
                 if root.study-chapter-number == 5 : MindmapViewer {
                     map-title: "CHAPTER 5 · NON-MENDELIAN GENETICS";
                     map-summary: "Allelic interactions → epistasis → penetrance → heterogeneity → mitochondrial inheritance.";
@@ -773,7 +830,11 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
-                }
+                
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
                 if root.study-chapter-number == 7 : MindmapViewer {
                     map-title: "CHAPTER 7 · COMPLEX TRAITS AND GWAS";
                     map-summary: "Polygenic architecture → heritability → study designs → GWAS → PRS.";
@@ -788,7 +849,11 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
-                }
+                
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
                 if root.study-chapter-number == 8 : MindmapViewer {
                     map-title: "CHAPTER 8 · BEHAVIOUR GENETICS";
                     map-summary: "Neural signalling → circadian biology → complex phenotypes → study designs → interpretation.";
@@ -803,7 +868,11 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
-                }
+                
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
                 if root.study-chapter-number == 9 : MindmapViewer {
                     map-title: "CHAPTER 9 · DNA DAMAGE AND REPAIR";
                     map-summary: "Damage → proofreading → MMR/BER/NER → double-strand break repair → genome stability.";
@@ -818,7 +887,11 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
-                }
+                
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
                 if root.study-chapter-number == 9 : MindmapViewer {
                     map-title: "CHAPTER 9 · PCR AND SEQUENCING";
                     map-summary: "PCR design and controls → Sanger → NGS → quality control → interpretation.";
@@ -833,7 +906,171 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
-                }
+                
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
+        if root.study-chapter-number == 1 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-01-gene-expression-regulation.svg");
+            map-title: "GENE EXPRESSION & REGULATION";
+            map-summary: "Chromatin, transcription factors, RNA processing and RNA stability.";
+            map-alt: "Gene expression and regulation mindmap.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            dark-mode: root.dark-mode;
+        
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
+
+        if root.study-chapter-number == 2 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-02-chromosome-cytogenetics.svg");
+            map-title: "CHROMOSOME ARCHITECTURE & TESTING";
+            map-summary: "Chromosome structure, segregation checkpoints and the strengths/limits of tests.";
+            map-alt: "Chromosome architecture and cytogenetic testing mindmap.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            dark-mode: root.dark-mode;
+        
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
+
+        if root.study-chapter-number == 3 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-03-meiotic-errors-prenatal-testing.svg");
+            map-title: "MEIOTIC ERRORS & PRENATAL TESTING";
+            map-summary: "Nondisjunction, mosaicism, cfDNA screening and diagnostic sampling.";
+            map-alt: "Meiotic errors and prenatal testing mindmap.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            dark-mode: root.dark-mode;
+        
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
+
+        if root.study-chapter-number == 4 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-04-probability-bayesian-risk.svg");
+            map-title: "PROBABILITY & BAYESIAN RISK";
+            map-summary: "Mendelian recurrence calculations, conditional risk and Bayesian updating.";
+            map-alt: "Mendelian probability and Bayesian risk mindmap.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            dark-mode: root.dark-mode;
+        
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
+
+        if root.study-chapter-number == 5 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-05-linkage-and-mapping.svg");
+            map-title: "LINKAGE & GENETIC MAPPING";
+            map-summary: "Recombination fraction, centimorgans, LOD scores and population LD.";
+            map-alt: "Linkage and mapping mindmap.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            dark-mode: root.dark-mode;
+        
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
+
+        if root.study-chapter-number == 6 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-06-sex-development-dsd.svg");
+            map-title: "SEX DEVELOPMENT & DSD";
+            map-summary: "Chromosomal, gonadal, hormone and receptor pathways with examples.";
+            map-alt: "Sex development and DSD mindmap.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            dark-mode: root.dark-mode;
+        
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
+
+        if root.study-chapter-number == 7 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-07-gwas-prs-pipeline.svg");
+            map-title: "GWAS TO POLYGENIC RISK";
+            map-summary: "Study design, quality control, association, fine-mapping and PRS calibration.";
+            map-alt: "GWAS and polygenic risk mindmap.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            dark-mode: root.dark-mode;
+        
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
+
+        if root.study-chapter-number == 8 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-08-behaviour-genetics-evidence.svg");
+            map-title: "BEHAVIOURAL GENETICS EVIDENCE";
+            map-summary: "Family, twin, adoption and molecular evidence without determinism.";
+            map-alt: "Behavioural genetics evidence mindmap.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            dark-mode: root.dark-mode;
+        
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+}
+
 
                 if root.study-chapter-number == 4 : Rectangle {
                     background: root.surface-color;
@@ -1467,6 +1704,54 @@ export component AppWindow inherits Window {
         Rectangle {
             height: 24px;
             background: root.canvas-color;
+        }
+        }
+
+        if root.mindmap-fullscreen-open : Rectangle {
+            x: 0px;
+            y: 24px;
+            width: 100%;
+            height: root.height - 48px;
+            background: root.canvas-color;
+            border-width: 1px;
+            border-color: root.border-color;
+            VerticalBox {
+                width: 100%;
+                height: 100%;
+                padding: 12px;
+                spacing: 8px;
+                HorizontalBox {
+                    spacing: 8px;
+                    Text { text: root.mindmap-fullscreen-title; color: root.accent-color; font-size: 13px; font-weight: 800; wrap: word-wrap; }
+                    Rectangle { horizontal-stretch: 1; }
+                    ActionButton { label: "CLOSE"; width: 68px; dark-mode: root.dark-mode; clicked => { root.mindmap-fullscreen-open = false; } }
+                }
+                Text { text: root.mindmap-fullscreen-summary; color: root.body-color; font-size: 11px; wrap: word-wrap; width: 100%; }
+                HorizontalBox {
+                    spacing: 6px;
+                    ActionButton { label: "−"; width: 44px; dark-mode: root.dark-mode; clicked => { root.mindmap-fullscreen-zoom = root.mindmap-fullscreen-zoom > 20 ? root.mindmap-fullscreen-zoom - 10 : 20; } }
+                    ActionButton { label: "FIT"; width: 54px; dark-mode: root.dark-mode; clicked => { root.mindmap-fullscreen-zoom = root.width > 700px ? 50 : 20; } }
+                    ActionButton { label: "+"; width: 44px; dark-mode: root.dark-mode; clicked => { root.mindmap-fullscreen-zoom = root.mindmap-fullscreen-zoom < 250 ? root.mindmap-fullscreen-zoom + 10 : 250; } }
+                    Rectangle { horizontal-stretch: 1; }
+                    Text { text: "SWIPE / DRAG TO PAN"; color: root.muted-color; font-size: 9px; font-weight: 700; }
+                }
+                ScrollView {
+                    width: 100%;
+                    vertical-stretch: 1;
+                    content-width: root.mindmap-fullscreen-width * root.mindmap-fullscreen-zoom / 100 * 1px;
+                    content-height: root.mindmap-fullscreen-height * root.mindmap-fullscreen-zoom / 100 * 1px;
+                    horizontal-scrollbar-policy: as-needed;
+                    vertical-scrollbar-policy: as-needed;
+                    Image {
+                        width: root.mindmap-fullscreen-width * root.mindmap-fullscreen-zoom / 100 * 1px;
+                        height: root.mindmap-fullscreen-height * root.mindmap-fullscreen-zoom / 100 * 1px;
+                        source: root.mindmap-fullscreen-image;
+                        image-fit: contain;
+                        accessible-label: root.mindmap-fullscreen-alt;
+                    }
+                }
+                Text { text: "Use + / − to zoom. Swipe or drag the canvas to pan."; color: root.muted-color; font-size: 9px; width: 100%; }
+            }
         }
     }
 }

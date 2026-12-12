@@ -351,7 +351,7 @@ mod tests {
         }
         assert!(chapter_two.body.contains("| Totipotent |"), "Chapter 2 is missing the stem-cell potency table");
         assert!(chapter_two.body.contains("| Conventional karyotype with banding |"), "Chapter 2 is missing the cytogenetic methods table");
-        for heading in ["3.1.1", "3.2.2", "3.5.3", "3.6.4", "3.8.4"] {
+        for heading in ["3.1.1", "3.2.2", "3.4.4", "3.5.3", "3.6.4", "3.7.4", "3.8.4", "3.8.5"] {
             assert!(chapter_three.body.contains(heading), "Chapter 3 missing {heading}");
         }
         for heading in ["4.1", "4.34"] {
@@ -390,7 +390,7 @@ mod tests {
             (6, &["SRY", "SOX9", "XIST", "Prader-Willi", "MCQ SELF-TEST", "SELECTED REFERENCES"]),
             (7, &["polygenic", "heritability", "GWAS", "polygenic risk score", "MCQ SELF-TEST"]),
             (8, &["orexin", "C4A", "neurexins", "trio sequencing", "MCQ SELF-TEST"]),
-            (9, &["semiconservative", "Okazaki", "PCR", "Sanger sequencing", "next-generation sequencing"]),
+            (9, &["semiconservative", "Okazaki", "PCR", "Sanger sequencing", "next-generation sequencing", "DNA DAMAGE AND REPAIR", "Mismatch repair", "Lynch syndrome", "Xeroderma pigmentosum"]),
         ];
 
         let chapters = super::chapters();
@@ -429,6 +429,19 @@ mod tests {
             "PROBLEM 12",
         ] {
             assert!(chapter.body.contains(topic), "Chapter 1 is missing: {topic}");
+        }
+    }
+
+    #[test]
+    fn chapters_three_and_nine_cover_prenatal_genetics_and_repair_pathways() {
+        let chapters = super::chapters();
+        let chapter_three = chapters.iter().find(|chapter| chapter.number == 3).unwrap();
+        for term in ["Synaptonemal complex", "Meiosis I nondisjunction", "cfDNA screening", "not a diagnostic fetal test", "Confined placental mosaicism"] {
+            assert!(chapter_three.body.contains(term), "Chapter 3 is missing: {term}");
+        }
+        let chapter_nine = chapters.iter().find(|chapter| chapter.number == 9).unwrap();
+        for term in ["9.5 DNA DAMAGE AND REPAIR", "Base excision repair", "Nucleotide excision repair", "Homologous recombination", "Lynch syndrome"] {
+            assert!(chapter_nine.body.contains(term), "Chapter 9 is missing: {term}");
         }
     }
 
@@ -472,7 +485,7 @@ mod tests {
             counts.keys().copied().collect::<Vec<_>>(),
             vec![1, 2, 3, 4, 5, 6, 7, 8, 9]
         );
-        assert!(counts.values().all(|count| *count >= 15));
+        assert!(counts.values().all(|count| *count >= 40));
     }
 
     #[test]

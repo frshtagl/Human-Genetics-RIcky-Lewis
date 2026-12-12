@@ -9,7 +9,7 @@ The built-in study notes were written as original explanations based on the supp
 - Nurk et al., [The Complete Sequence of a Human Genome](https://doi.org/10.1126/science.abj6987), *Science* (2022) — T2T-CHM13, the approximately 200 Mbp of previously unresolved sequence and the distinction between added and corrected sequence.
 
 - Human Pangenome Reference Consortium, [HPRC Data Release 2](https://humanpangenome.org/hprc-data-release-2/) and [Release Timeline](https://humanpangenome.org/release-timeline/) — expanded phased assemblies beyond the 2023 first draft.
-- Human Pangenome Reference Consortium, [HPRC2: A human pangenome reference with near-complete coverage of common genetic variation](https://pmc.ncbi.nlm.nih.gov/articles/PMC13419748/) (2026) — 460 haplotypes in the expanded resource.
+- Human Pangenome Reference Consortium, HPRC2: A human pangenome reference with near-complete coverage of common genetic variation (bioRxiv preprint, 22 July 2026; not peer-reviewed at the time of review). https://doi.org/10.64898/2026.07.21.739710 — reports 460 haplotypes and greater-than-99% coverage of common variants observed in the All of Us Research Program cohort v8; this cohort-specific figure is not global human-diversity coverage.
 - Centers for Disease Control and Prevention (CDC), [Genetics Basics](https://www.cdc.gov/genomics-and-health/about/) — DNA, genes, chromosomes and the relationship between genetics and health.
 - MedlinePlus Genetics, [What is DNA?](https://medlineplus.gov/genetics/understanding/basics/dna/) and [What is genetic testing?](https://medlineplus.gov/genetics/understanding/testing/genetictesting/) — accessible explanations of DNA and the scope and limitations of genetic testing.
 
@@ -150,7 +150,7 @@ The built-in study notes were written as original explanations based on the supp
 ## Chapter 2 — Stem-cell biology and chromosome architecture
 
 - National Institutes of Health, [Stem Cell Basics](https://stemcells.nih.gov/info/basics/stc-basics/) — self-renewal, potency, embryonic and adult stem cells, iPSC reprogramming, laboratory characterization, disease modelling and translational limitations.
-- International Society for Stem Cell Research, [Guidelines for Stem Cell Research and Clinical Translation, Version 1.2 (August 2025)](https://www.isscr.org/resources/guidelines-for-stem-cell-research) — scientific and ethical principles for stem-cell research and clinical translation, including the 2025 update concerning stem-cell-based embryo models.
+- International Society for Stem Cell Research, [Guidelines for Stem Cell Research and Clinical Translation, Version 1.2 (August 2025)](https://www.isscr.org/resources/guidelines-for-stem-cell-research) — scientific and ethical principles for stem-cell research and clinical translation; the August 2025 Version 1.2 update is targeted to stem-cell-based embryo models (SCBEMs), while other sections remain as published in 2021.
 - International Society for Stem Cell Research, [The ISSCR Guide to Stem Cell Treatments](https://www.isscr.org/resources/patient-guide) — patient-facing explanation of evidence standards and risks of unproven interventions.
 - Arai F, Suda T. [Quiescent stem cells in the niche](https://www.ncbi.nlm.nih.gov/books/NBK27036/). StemBook — stem-cell quiescence, bone-marrow niches and microenvironmental regulation.
 - Calvi LM, Link DC. [The hematopoietic stem cell niche in homeostasis and disease](https://pubmed.ncbi.nlm.nih.gov/26468230/). Blood (2015) — stromal heterogeneity and regulation of HSC self-renewal, quiescence and differentiation.
@@ -174,3 +174,21 @@ The built-in study notes were written as original explanations based on the supp
 - Distinguish the centromere from the kinetochore, and sister chromatids from homologous chromosomes.
 - Do not describe a balanced chromosome rearrangement as automatically harmless.
 - Explain that karyotype, FISH, chromosomal microarray and sequencing are complementary methods with different detection limits.
+
+
+## Chapter 3 — Meiosis, prenatal genetics and aging
+
+- Society for Maternal-Fetal Medicine, Consult Series #74: Cell-free DNA screening for aneuploidies: Updated guidance (first published 18 November 2025; ACOG-endorsed). https://doi.org/10.1002/pmf2.70139 — cfDNA screening for trisomies 21, 18 and 13; opt-in sex-chromosome screening; no routine general-population microdeletion screening; counselling and diagnostic follow-up for positive or nonreportable results.
+- Huang W, Li X, Yang H, Huang H. The impact of maternal age on aneuploidy in oocytes. Ageing Research Reviews. 2024;97:102292. https://doi.org/10.1016/j.arr.2024.102292 — cohesin, spindle, kinetochore, checkpoint and metabolic mechanisms in oocyte aneuploidy.
+- Fu LL, et al. Causes and consequences of chromosomal cohesin loss. Mechanisms of Ageing and Development. 2026;229:112129. https://doi.org/10.1016/j.mad.2025.112129 — review of cohesin loss and age-related oocyte chromosome-segregation errors.
+- GeneReviews, Hutchinson-Gilford Progeria Syndrome (last update 13 March 2025). https://www.ncbi.nlm.nih.gov/books/NBK1121/ — LMNA splicing, progerin and persistent farnesylation.
+
+Editorial caveat: cfDNA is screening, not diagnosis; the pregnancy-associated fraction is mainly placental. CVS samples placenta, so confined placental mosaicism can complicate interpretation. Maternal-age effects on oocyte aneuploidy involve interacting mechanisms and should not be reduced to a deterministic individual prediction.
+
+## Chapter 9 — DNA damage and repair
+
+- Alberts B, et al. Molecular Biology of the Cell. NCBI Bookshelf, DNA Repair. https://www.ncbi.nlm.nih.gov/books/NBK26879/ — overview of DNA lesions, repair pathways and human disease links.
+- GeneReviews, Xeroderma Pigmentosum. https://www.ncbi.nlm.nih.gov/books/NBK1397/ — nucleotide-excision repair defects and the POLH-related XP variant.
+- GeneReviews, Lynch Syndrome. https://www.ncbi.nlm.nih.gov/books/NBK1211/ — inherited mismatch-repair defects and cancer predisposition.
+
+Editorial caveat: BER, NER, MMR, HR, NHEJ, Fanconi-pathway repair and translesion synthesis are distinct but coordinated processes. A variant in a repair gene is not by itself a diagnosis; gene-disease validity, variant classification, inheritance and phenotype remain necessary.

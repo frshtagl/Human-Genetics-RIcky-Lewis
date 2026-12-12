@@ -148,3 +148,13 @@ Write original explanations and examples. Do not copy textbook passages, figures
 ## Mobile-first comparison tables
 
 Use native two-column text tables when the learner must compare categories, mechanisms, laboratory methods, stages or clinical consequences. Keep the first column short and the second column explanatory. Avoid wide multi-column tables, pasted spreadsheet layouts and image-only tables. A table should resolve a real comparison; do not add one merely for decoration. Each table must be understandable without color and remain legible at the smallest supported phone width.
+
+
+## Expanded revision and mindmap standard
+
+- Maintain at least 40 distinct, non-duplicative One-liners for each of the nine built-in chapters.
+- Each One-liner must state one mechanism, inheritance rule, quantitative relationship, diagnostic limitation or common reasoning trap; preserve assumptions and uncertainty.
+- Every chapter must have at least one PlantUML mindmap. Add focused maps only when a dense subtopic has a distinct conceptual structure not already clear in the overview map.
+- Keep maps to roughly 4–5 first-level branches and no more than three node levels. Use concise labels rather than paragraph text.
+- Every map must open in a dedicated full-screen image viewer with zoom controls and scroll/swipe/drag panning. The viewer and all SVG assets must remain available offline.
+- Scientific claims added to chapters or maps must be traceable to a named authoritative source in docs/research-sources.md; distinguish peer-reviewed work from preprints and state population or assay limits.
