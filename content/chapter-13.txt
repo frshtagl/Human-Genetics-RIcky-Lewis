@@ -1,0 +1,22 @@
+CHAPTER 13 — CHROMOSOMES
+
+CORE IDEA
+Chromosomes are DNA-protein structures that organize the genome and distribute it during cell division. Their number, structure and behavior are central to human genetics.
+
+13.1 CHROMOSOME ARCHITECTURE
+A replicated chromosome has two sister chromatids joined at a centromere. Telomeres protect chromosome ends. Karyotypes arrange chromosomes by size, centromere position and banding pattern. Humans usually have 46 chromosomes in 23 pairs.
+
+13.2 MITOSIS AND MEIOSIS
+Mitosis preserves chromosome number in somatic cells. Meiosis includes one DNA replication followed by two divisions, producing haploid gametes. Crossing-over and independent assortment create variation. Nondisjunction can produce aneuploid gametes.
+
+13.3 STRUCTURAL CHANGES
+Deletion removes DNA. Duplication repeats a segment. Inversion reverses a segment. Translocation moves DNA between chromosomes; a balanced rearrangement may have no obvious phenotype but can disrupt genes or impair meiosis. Unbalanced rearrangements alter dosage.
+
+13.4 CHROMOSOME NUMBER AND DOSAGE
+Trisomy is an extra chromosome; monosomy is a missing chromosome. Mosaicism occurs when genetically different cell lines arise from one zygote. Sex-chromosome aneuploidies often show variable effects because of X-inactivation and gene dosage.
+
+13.5 TESTING AND INTERPRETATION
+G-banded karyotyping detects large changes. FISH targets selected sequences. Chromosomal microarray detects many copy-number changes at higher resolution. Genome sequencing can identify sequence-level variants, but each method has limits and a normal result does not exclude every genetic condition.
+
+EXAM LINKS
+Balanced does not mean harmless. Resolution determines what a test can see. Meiotic nondisjunction explains many aneuploidies, while mitotic errors can create mosaicism.
