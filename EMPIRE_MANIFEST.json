@@ -4,7 +4,7 @@
   "last_updated": "2026-12-12",
   "last_verified_at": "2026-12-12T17:54:16Z",
   "last_verified_commit": "e9b8b9fea0177cbe1f05e0323486c3201646e116",
-  "last_commit_summary": "Expanded Chapter 3 meiosis and prenatal genetics, added Chapter 9 DNA repair, corrected scientific scope and formatting issues, added eight focused PlantUML maps (21 total), expanded One-liners to 363 (40+ per chapter), and upgraded mindmap viewing to a dedicated full-screen pan/zoom experience. CI verification is pending.",
+  "last_commit_summary": "CI verified on 12 December 2026: PlantUML rendering, study-asset validation, Rust all-target checks and tests, manifest schema, signed APK build, and signed AAB build/signature verification all passed. Physical-device interaction QA for mindmap pan/zoom remains pending.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -298,7 +298,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Expanded Chapter 3 meiosis and prenatal genetics, added Chapter 9 DNA repair, corrected scientific scope and formatting issues, added eight focused PlantUML maps (21 total), expanded One-liners to 363 (40+ per chapter), and upgraded mindmap viewing to a dedicated full-screen pan/zoom experience. CI verification is pending.",
+    "last_commit_summary": "CI verified on 12 December 2026: PlantUML rendering, study-asset validation, Rust all-target checks and tests, manifest schema, signed APK build, and signed AAB build/signature verification all passed. Physical-device interaction QA for mindmap pan/zoom remains pending.",
     "checklist": [
       {
         "step": 1,
@@ -343,7 +343,7 @@
       {
         "step": 9,
         "task": "Create and bundle 21 offline PlantUML mindmaps covering all nine chapters, including focused maps for dense subtopics.",
-        "status": "in_progress"
+        "status": "completed"
       },
       {
         "step": 10,
@@ -353,7 +353,7 @@
       {
         "step": 11,
         "task": "Maintain 363 distinct high-yield One-liners across all nine chapters, with at least 40 per chapter.",
-        "status": "in_progress"
+        "status": "completed"
       },
       {
         "step": 12,
