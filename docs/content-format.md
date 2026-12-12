@@ -127,3 +127,13 @@ For Punnett squares:
 - Add conditional-risk notes only where they teach a common exam distinction (for example, the 2/3 carrier probability for an unaffected sibling in a standard autosomal-recessive family).
 
 External textbook or web figures should be used only when they add information that an original diagram cannot provide. Record source, attribution and reuse terms alongside each external asset.
+
+
+## Open-licensed web figures
+
+Chapter 9's selected figures are stored in `assets/web-figures/chapter-09/`. Their creator, source page, license and published checksum are recorded in `assets/web-figures/ATTRIBUTION.md`.
+
+- Fetch with `bash scripts/fetch-web-figures.sh`; the script verifies each original file against the SHA-1 value published by Wikimedia Commons before replacing the committed preview asset.
+- CI runs the downloader before compiling APK, AAB and Rust targets. The resulting SVGs are packaged locally; no runtime network request is made.
+- Keep figure cards concise and swipeable. Each figure needs a high-yield caption and visible creator/license attribution.
+- Prefer public-domain or clearly licensed open educational resources. Do not include images with unclear ownership, unclear license terms or poor educational value.

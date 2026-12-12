@@ -305,6 +305,12 @@ ensure_rust
 ensure_java
 ensure_android_sdk
 ensure_cargo_apk2
+if ! bash "$ROOT/scripts/render-mindmaps.sh"; then
+  warn "PlantUML rendering unavailable; using committed SVG previews"
+fi
+if ! bash "$ROOT/scripts/fetch-web-figures.sh"; then
+  warn "Web figure download unavailable; using committed preview assets"
+fi
 run_checks
 build_apk
 

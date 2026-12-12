@@ -207,11 +207,17 @@ The \`-r\` flag reinstalls the app while preserving its local app data, includin
 │       └── rendered/
 │           ├── chapter-04-single-gene-inheritance.svg
 │           └── chapter-09-dna-structure-replication.svg
-│   └── diagrams/
-│       ├── pedigrees/
-│       │   └── chapter-04-autosomal-patterns.svg
-│       └── punnett/
-│           └── chapter-04-autosomal-recessive-cross.svg
+│   ├── diagrams/
+│   │   ├── pedigrees/
+│   │   │   └── chapter-04-autosomal-patterns.svg
+│   │   └── punnett/
+│   │       └── chapter-04-autosomal-recessive-cross.svg
+│   └── web-figures/
+│       ├── ATTRIBUTION.md
+│       └── chapter-09/
+│           ├── dna-double-helix.svg
+│           ├── replication-fork.svg
+│           └── pcr-cycle.svg
 ├── android/
 │   ├── app/
 │   │   ├── build.gradle.kts
@@ -231,6 +237,7 @@ The \`-r\` flag reinstalls the app while preserving its local app data, includin
 │       ├── android-apk.yml
 │       └── rust-checks.yml
 ├── scripts/
+│   ├── fetch-web-figures.sh
 │   ├── render-mindmaps.sh
 │   └── run-android-build.sh
 ├── Cargo.lock
@@ -263,9 +270,10 @@ To render after editing a mindmap on Ubuntu (Java 17+ and curl required):
 
 ```sh
 bash scripts/render-mindmaps.sh
+bash scripts/fetch-web-figures.sh
 ```
 
-Keep maps concise: 4–5 main branches, short labels and exam-critical facts only.
+Web figures are downloaded from Wikimedia Commons, verified against their published SHA-1 checksums, and bundled into the APK. The app makes no network request to display them. Full creator, source and license details are in `assets/web-figures/ATTRIBUTION.md`.
 
 ## Quality checks
 
