@@ -8,7 +8,7 @@ gradle = (ROOT / "android" / "app" / "build.gradle.kts").read_text(encoding="utf
 
 required_steps = [
     "Render PlantUML mindmaps",
-    "Validate chapter mindmaps and one-liners",
+    "Validate chapters, mindmaps, one-liners and MCQs",
     "Validate Android AAB release contract",
     "Run Rust compilation checks",
     "Run Rust tests",
@@ -28,6 +28,7 @@ required_workflow_tokens = [
     "workflow_dispatch",
     "branches:",
     "genetics-depth-foundation",
+    "study-library-ch10-13-mcqs",
     "github.event.pull_request.head.repo.full_name == github.repository",
     "cargo check --all-targets",
     "cargo test",
