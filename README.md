@@ -200,6 +200,13 @@ The \`-r\` flag reinstalls the app while preserving its local app data, includin
 ├── assets/
 │   ├── human-genetics-icon.svg
 │   └── human-genetics-icon.png
+├── android/
+│   ├── app/
+│   │   ├── build.gradle.kts
+│   │   └── src/main/AndroidManifest.xml
+│   ├── build.gradle.kts
+│   ├── gradle.properties
+│   └── settings.gradle.kts
 ├── android-res/
 │   ├── drawable/
 │   ├── mipmap-anydpi/
@@ -208,6 +215,7 @@ The \`-r\` flag reinstalls the app while preserving its local app data, includin
 │   └── values/
 ├── .github/
 │   └── workflows/
+│       ├── android-aab.yml
 │       ├── android-apk.yml
 │       └── rust-checks.yml
 ├── scripts/
@@ -242,7 +250,7 @@ cargo check --all-targets
 cargo test
 ~~~~
 
-GitHub Actions runs the Rust checks on pushes and pull requests. The separate Android APK Builder workflow builds and publishes a testable arm64 APK artifact on demand and for configured branch updates.
+GitHub Actions runs the Rust checks on pushes and pull requests. The Android APK Builder produces a testable arm64 APK; the separate Android AAB Builder produces an upload-key-signed ARM64 App Bundle for Google Play on trusted branch pushes or manual dispatch.
 
 ## Privacy
 
