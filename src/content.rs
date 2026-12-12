@@ -10,7 +10,7 @@ pub struct StudyChapter {
 }
 
 #[derive(Debug, Clone)]
-pub struct OneLiner {
+pub struct MindMap { pub chapter_number: u32, pub title: String, pub diagram: String, }\n\n#[derive(Debug, Clone)]\npub struct OneLiner {
     pub chapter_number: u32,
     pub chapter_title: String,
     pub topic: String,
@@ -47,6 +47,10 @@ pub fn chapters() -> Vec<StudyChapter> {
             subtitle: "Gene interactions, penetrance, mitochondrial inheritance, heteroplasmy and linkage",
             body: include_str!("../content/chapter-05.txt"),
         },
+        StudyChapter { id: "study-ch10", number: 10, title: "Gene Action: From DNA to Protein", subtitle: "Genetic code, transcription, RNA processing, translation and protein function", body: include_str!("../content/chapter-10.txt") },
+        StudyChapter { id: "study-ch11", number: 11, title: "Gene Expression and Epigenetics", subtitle: "Chromatin, regulation, imprinting, X-inactivation and noncoding RNA", body: include_str!("../content/chapter-11.txt") },
+        StudyChapter { id: "study-ch12", number: 12, title: "Gene Mutation", subtitle: "DNA damage, repair, variants, phenotype and cancer evolution", body: include_str!("../content/chapter-12.txt") },
+        StudyChapter { id: "study-ch13", number: 13, title: "Chromosomes", subtitle: "Chromosome architecture, division, rearrangements, aneuploidy and testing", body: include_str!("../content/chapter-13.txt") },
     ]
 }
 
@@ -66,7 +70,7 @@ pub fn one_liners() -> Vec<OneLiner> {
         .collect()
 }
 
-pub fn search_documents(chapters: &[StudyChapter]) -> Vec<StudyDocument> {
+pub fn mind_maps() -> Vec<MindMap> { vec![(10,"DNA to protein","DNA → transcription → RNA processing → translation → folded protein"),(11,"Epigenetic regulation","chromatin → transcription factors → expression → cell identity"),(12,"Mutation and repair","damage → repair pathway → variant → phenotype"),(13,"Chromosome change","number / structure → dosage → phenotype")].into_iter().map(|(n,t,d)| MindMap { chapter_number:n, title:t.to_string(), diagram:d.to_string() }).collect() }\n\npub fn search_documents(chapters: &[StudyChapter]) -> Vec<StudyDocument> {
     let one_liners = one_liners();
     chapters
         .iter()
@@ -97,7 +101,7 @@ mod tests {
     fn supplied_study_chapters_are_embedded_in_book_order() {
         let chapters = chapters();
         let numbers: Vec<u32> = chapters.iter().map(|chapter| chapter.number).collect();
-        assert_eq!(numbers, vec![1, 2, 3, 5]);
+        assert_eq!(numbers, vec![1, 2, 3, 5, 10, 11, 12, 13]);
         assert!(chapters.iter().all(|chapter| !chapter.body.trim().is_empty()));
     }
 
