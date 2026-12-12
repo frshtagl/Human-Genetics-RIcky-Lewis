@@ -157,7 +157,7 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
     if let Some(chapter) = chapter {
         state.borrow_mut().selected_chapter = index;
         ui.set_study_title(chapter.title.into());
-        ui.set_study_subtitle(chapter.subtitle.into());
+        ui.set_study_subtitle(chapter.subtitle.into());\n        ui.set_study_chapter_number(chapter.number as i32);
         let blocks = format_study_body(chapter.body)
             .into_iter()
             .map(|block| StudyBlock {

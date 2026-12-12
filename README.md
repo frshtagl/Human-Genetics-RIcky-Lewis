@@ -199,7 +199,12 @@ The \`-r\` flag reinstalls the app while preserving its local app data, includin
 │   └── one-liners.txt
 ├── assets/
 │   ├── human-genetics-icon.svg
-│   └── human-genetics-icon.png
+│   ├── human-genetics-icon.png
+│   └── mindmaps/
+│       ├── src/
+│       │   └── chapter-09-dna-structure-replication.puml
+│       └── rendered/
+│           └── chapter-09-dna-structure-replication.svg
 ├── android/
 │   ├── app/
 │   │   ├── build.gradle.kts
@@ -219,6 +224,7 @@ The \`-r\` flag reinstalls the app while preserving its local app data, includin
 │       ├── android-apk.yml
 │       └── rust-checks.yml
 ├── scripts/
+│   ├── render-mindmaps.sh
 │   └── run-android-build.sh
 ├── Cargo.lock
 ├── docs/
@@ -241,6 +247,18 @@ The \`-r\` flag reinstalls the app while preserving its local app data, includin
 ├── build.rs
 └── Cargo.toml
 ~~~~
+
+## PlantUML mindmaps
+
+Chapter mindmaps are authored as `.puml` files under `assets/mindmaps/src/` and bundled as SVGs under `assets/mindmaps/rendered/`. GitHub Actions regenerates the SVGs with the checksum-pinned PlantUML renderer before compiling the native app. The Slint reader displays each map inside its chapter with two-axis panning; the SVG is bundled locally, so it works offline.
+
+To render after editing a mindmap on Ubuntu (Java 17+ and curl required):
+
+```sh
+bash scripts/render-mindmaps.sh
+```
+
+Keep maps concise: 4–5 main branches, short labels and exam-critical facts only.
 
 ## Quality checks
 

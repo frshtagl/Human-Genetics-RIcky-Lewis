@@ -92,3 +92,19 @@ Rules:
 - Preserve important caveats; do not turn probabilities or associations into certainties.
 - Do not include a literal pipe in a field.
 - One-liners are compiled into the app, included in the built-in search documents and displayed in a chapter-filtered tab.
+
+
+## Offline PlantUML chapter mindmaps
+
+Chapter mindmap sources live in `assets/mindmaps/src/` and use PlantUML's `@startmindmap` syntax with `*` hierarchy nodes. The matching SVGs live in `assets/mindmaps/rendered/` and are embedded by Slint at compile time, so diagrams remain available offline.
+
+Authoring rules:
+- Keep one overview mindmap per chapter; add a second only when a genuinely dense subtopic needs its own map.
+- Use approximately 4–5 first-level branches and no more than 3 node levels.
+- Keep labels short: mechanisms, classifications, contrasts, diagnostic cues and exam-critical facts.
+- Do not put paragraphs, citations or decorative labels inside a mindmap.
+- Preserve caveats and directionality (for example, DNA synthesis is always 5′→3′).
+- Regenerate SVGs with `bash scripts/render-mindmaps.sh`. The script verifies the pinned PlantUML release before rendering.
+- GitHub Actions renders the source files before Rust, APK and AAB builds. The app uses the bundled SVGs and makes no runtime network request.
+
+The committed SVG is a build-safe preview; CI replaces it with the rendered PlantUML output before compiling the application.

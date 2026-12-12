@@ -41,6 +41,9 @@ jobs:
           distribution: temurin
           java-version: "17"
 
+      - name: Render PlantUML mindmaps
+        run: bash scripts/render-mindmaps.sh
+
       - name: Install Rust stable and Android target
         uses: dtolnay/rust-toolchain@stable
         with:

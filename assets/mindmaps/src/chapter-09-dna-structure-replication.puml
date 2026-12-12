@@ -1,0 +1,46 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* DNA STRUCTURE & REPLICATION
+left side
+** Hereditary material
+*** Stores genetic information
+*** Copies information accurately
+*** Permits heritable variation
+** Evidence for DNA
+*** Griffith: transformation
+*** Avery–MacLeod–McCarty: DNA is the transforming principle
+*** Hershey–Chase: DNA, not protein, enters bacteria
+*** Chargaff: A = T; G = C
+*** Franklin: X-ray diffraction
+*** Watson–Crick: double-helix model (1953)
+right side
+** DNA structure & packaging
+*** Nucleotide = deoxyribose + phosphate + base
+*** Purines: A/G; pyrimidines: C/T
+*** Backbone: phosphodiester bonds
+*** A–T: 2 H-bonds; G–C: 3
+*** Antiparallel strands: 5′→3′ / 3′→5′
+*** Nucleosome: ~147 bp around histone octamer
+** DNA replication
+*** Semiconservative: one parental + one new strand
+*** Meselson–Stahl: density-shift evidence
+*** Origins → bubbles → bidirectional forks
+*** Helicase opens; SSB stabilises; topoisomerase relieves strain
+*** Primase lays RNA primer; DNA polymerase extends 3′-OH
+*** Synthesis always 5′→3′
+*** Leading: continuous; lagging: Okazaki fragments
+*** Primer removal + ligase sealing; proofreading
+*** Telomeres; telomerase extends repeats
+** PCR & sequencing
+*** PCR: denature → anneal → extend
+*** Ideal copies: N₀ × 2ⁿ; real reactions plateau
+*** Sanger: ddNTP lacks 3′-OH → chain termination
+*** Capillary electrophoresis reads fragments by size
+*** NGS: massively parallel reads; depth/coverage
+*** Variant detection ≠ pathogenicity
+@endmindmap

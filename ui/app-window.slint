@@ -147,7 +147,7 @@ export component AppWindow inherits Window {
     in-out property<string> app-status: "Offline study library ready";
     in-out property<[ChapterRow]> chapters: [];
     in-out property<string> study-title: "Choose a chapter";
-    in-out property<string> study-subtitle: "";
+    in-out property<string> study-subtitle: "";\n    in-out property<int> study-chapter-number: 0;
     in-out property<[StudyBlock]> study-blocks: [];
     in-out property<[OneLinerGroup]> one-liner-groups: [];
     in-out property<int> one-liner-filter: 0;
@@ -409,6 +409,60 @@ export component AppWindow inherits Window {
                         changed(value) => {
                             root.reading-font-size = value;
                             root.font-size-changed(value);
+                        }
+                    }
+                }
+                if root.study-chapter-number == 9 : Rectangle {
+                    background: root.surface-color;
+                    border-radius: 12px;
+                    border-width: 1px;
+                    border-color: root.border-color;
+                    VerticalBox {
+                        padding: 10px;
+                        spacing: 6px;
+                        HorizontalBox {
+                            spacing: 8px;
+                            Text {
+                                text: "CHAPTER MINDMAP";
+                                color: root.accent-color;
+                                font-size: 10px;
+                                font-weight: 800;
+                            }
+                            Rectangle { horizontal-stretch: 1; }
+                            Text {
+                                text: "9 · DNA";
+                                color: root.muted-color;
+                                font-size: 9px;
+                                font-weight: 800;
+                            }
+                        }
+                        Text {
+                            text: "Evidence → structure → replication → PCR → sequencing";
+                            color: root.body-color;
+                            font-size: 11px;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        ScrollView {
+                            width: 100%;
+                            height: 360px;
+                            content-width: 2185px;
+                            content-height: 1894px;
+                            horizontal-scrollbar-policy: as-needed;
+                            vertical-scrollbar-policy: as-needed;
+                            Image {
+                                width: 2185px;
+                                height: 1894px;
+                                source: @image-url("../assets/mindmaps/rendered/chapter-09-dna-structure-replication.svg");
+                                image-fit: contain;
+                                accessible-label: "Chapter 9 PlantUML mindmap: DNA structure, evidence, replication, PCR and sequencing";
+                            }
+                        }
+                        Text {
+                            text: "Swipe or drag to explore the full-size vector map.";
+                            color: root.muted-color;
+                            font-size: 9px;
+                            width: 100%;
                         }
                     }
                 }
