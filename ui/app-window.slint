@@ -238,6 +238,7 @@ export component AppWindow inherits Window {
     background: root.canvas-color;
 
     in-out property<bool> dark-mode: false;
+    in-out property<int> color-scheme: 0;
     in-out property<int> reading-font-size: 16;
     out property<color> canvas-color: root.dark-mode ? #101a24 : #f3f6fa;
     out property<color> surface-color: root.dark-mode ? #1b2a38 : #ffffff;
@@ -246,8 +247,8 @@ export component AppWindow inherits Window {
     out property<color> text-color: root.dark-mode ? #edf3f8 : #142638;
     out property<color> body-color: root.dark-mode ? #d2dee8 : #26384a;
     out property<color> muted-color: root.dark-mode ? #a4b5c4 : #647589;
-    out property<color> accent-color: root.dark-mode ? #50c5cf : #087e8b;
-    out property<color> accent-soft-color: root.dark-mode ? #1b3b45 : #e3f3f5;
+    out property<color> accent-color: root.color-scheme == 1 ? (root.dark-mode ? #b8a2ff : #7051c5) : root.color-scheme == 2 ? (root.dark-mode ? #ffbd75 : #b65c17) : (root.dark-mode ? #50c5cf : #087e8b);
+    out property<color> accent-soft-color: root.color-scheme == 1 ? (root.dark-mode ? #30294a : #eee9ff) : root.color-scheme == 2 ? (root.dark-mode ? #493321 : #fff0df) : (root.dark-mode ? #1b3b45 : #e3f3f5);
     out property<color> hero-color: root.dark-mode ? #0d1a27 : #142d40;
     out property<color> hero-muted-color: root.dark-mode ? #b5c5d2 : #c2d1dc;
 
@@ -358,6 +359,13 @@ export component AppWindow inherits Window {
                         root.dark-mode = !root.dark-mode;
                         root.dark-mode-changed(root.dark-mode);
                     }
+                }
+                ActionButton {
+                    dark-mode: root.dark-mode;
+                    label: root.color-scheme == 0 ? "TEAL" : root.color-scheme == 1 ? "VIOLET" : "AMBER";
+                    width: 58px;
+                    height: 40px;
+                    clicked => { root.color-scheme = (root.color-scheme + 1) % 3; }
                 }
             }
         }
@@ -1295,7 +1303,11 @@ export component AppWindow inherits Window {
                         "Chapter 6",
                         "Chapter 7",
                         "Chapter 8",
-                        "Chapter 9"
+                        "Chapter 9",
+                        "Chapter 10",
+                        "Chapter 11",
+                        "Chapter 12",
+                        "Chapter 13"
                     ];
                     current-index <=> root.one-liner-filter;
                 }
