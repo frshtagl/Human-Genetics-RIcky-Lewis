@@ -1,0 +1,22 @@
+CHAPTER 11 — GENE EXPRESSION AND EPIGENETICS
+
+CORE IDEA
+Cells with the same genome become different because they express different subsets of genes. Regulation can occur at chromatin, transcriptional, RNA-processing, translational and post-translational levels.
+
+11.1 REGULATORY DNA AND TRANSCRIPTION FACTORS
+Promoters help initiate transcription. Enhancers and silencers bind transcription factors and communicate with promoters through DNA looping. Combinatorial control means a cell’s gene-expression pattern reflects many regulators acting together.
+
+11.2 EPIGENETIC CONTROL
+Epigenetics describes relatively stable changes in gene activity that do not alter the DNA sequence. DNA methylation at many promoter CpG sites is associated with reduced transcription. Histone acetylation generally loosens chromatin, whereas some histone methylation marks activate and others repress genes.
+
+11.3 CHROMATIN REMODELING
+Nucleosomes package DNA. Remodelers reposition or remove nucleosomes to expose regulatory sequences. Euchromatin is relatively open and transcriptionally accessible; heterochromatin is compact and generally less active.
+
+11.4 DEVELOPMENT, IMPRINTING AND X-INACTIVATION
+Cell lineages preserve expression programs through cell division. Genomic imprinting makes expression depend on parental origin. X-inactivation equalizes X-linked dosage in many female mammalian cells and creates a Barr body. Escape from X-inactivation explains why some X-linked genes have two active copies.
+
+11.5 NONCODING RNA AND ENVIRONMENT
+miRNAs and other noncoding RNAs regulate transcript stability and translation. Nutrition, stress, toxins and age can influence epigenetic marks. An epigenetic association does not automatically prove causation or inheritance across generations.
+
+EXAM LINKS
+Same DNA does not mean same transcriptome. Methylation is a mark, not a universal off-switch. Epigenetic regulation is reversible in principle, which makes it relevant to development, disease and therapy.
