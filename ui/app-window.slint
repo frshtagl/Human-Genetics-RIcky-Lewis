@@ -553,6 +553,9 @@ export component AppWindow inherits Window {
                     label: "‹ BACK";
                     width: 58px;
                     height: 40px;
+                    dark-mode: root.dark-mode;
+                    accent-color: root.accent-color;
+                    accent-soft-color: root.accent-soft-color;
                     clicked => { root.navigate-back(); }
                 }
                 Image {
@@ -2247,14 +2250,14 @@ export component AppWindow inherits Window {
                     spacing: 8px;
                     Text { text: root.mindmap-fullscreen-title; color: root.accent-color; font-size: 13px; font-weight: 800; wrap: word-wrap; }
                     Rectangle { horizontal-stretch: 1; }
-                    ActionButton { label: "CLOSE"; width: 68px; dark-mode: root.dark-mode; clicked => { root.mindmap-fullscreen-open = false; } }
+                    ActionButton { label: "CLOSE"; width: 68px; dark-mode: root.dark-mode; accent-color: root.accent-color; accent-soft-color: root.accent-soft-color; clicked => { root.mindmap-fullscreen-open = false; } }
                 }
                 Text { text: root.mindmap-fullscreen-summary; color: root.body-color; font-size: 11px; wrap: word-wrap; width: 100%; }
                 HorizontalBox {
                     spacing: 6px;
-                    ActionButton { label: "−"; width: 44px; dark-mode: root.dark-mode; clicked => { root.mindmap-fullscreen-zoom = root.mindmap-fullscreen-zoom > 20 ? root.mindmap-fullscreen-zoom - 10 : 20; } }
-                    ActionButton { label: "FIT"; width: 54px; dark-mode: root.dark-mode; clicked => { root.mindmap-fullscreen-zoom = root.width > 700px ? 50 : 20; } }
-                    ActionButton { label: "+"; width: 44px; dark-mode: root.dark-mode; clicked => { root.mindmap-fullscreen-zoom = root.mindmap-fullscreen-zoom < 250 ? root.mindmap-fullscreen-zoom + 10 : 250; } }
+                    ActionButton { label: "−"; width: 44px; dark-mode: root.dark-mode; accent-color: root.accent-color; accent-soft-color: root.accent-soft-color; clicked => { root.mindmap-fullscreen-zoom = root.mindmap-fullscreen-zoom > 20 ? root.mindmap-fullscreen-zoom - 10 : 20; } }
+                    ActionButton { label: "FIT"; width: 54px; dark-mode: root.dark-mode; accent-color: root.accent-color; accent-soft-color: root.accent-soft-color; clicked => { root.mindmap-fullscreen-zoom = root.width > 700px ? 50 : 20; } }
+                    ActionButton { label: "+"; width: 44px; dark-mode: root.dark-mode; accent-color: root.accent-color; accent-soft-color: root.accent-soft-color; clicked => { root.mindmap-fullscreen-zoom = root.mindmap-fullscreen-zoom < 250 ? root.mindmap-fullscreen-zoom + 10 : 250; } }
                     Rectangle { horizontal-stretch: 1; }
                     Text { text: "SWIPE / DRAG TO PAN"; color: root.muted-color; font-size: 9px; font-weight: 700; }
                 }

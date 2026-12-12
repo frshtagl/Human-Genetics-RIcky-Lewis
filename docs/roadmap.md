@@ -30,18 +30,22 @@
 - [x] Add page search and page navigation when a local package is installed.
 - [x] Keep original PDFs, extracted textbook text and page images out of the public repository.
 
-## Current milestone — M3: complete the nine-chapter Human Genetics study library
+## Current milestone — M3: complete the thirteen-chapter Human Genetics study library and native reading experience
 
-- [x] Expand original, offline-first study notes across all nine built-in chapters.
-- [x] Add chapter-wise PlantUML coverage and focused maps for dense mechanisms (21 maps total).
-- [x] Add a dedicated full-screen image viewer with zoom and scroll/swipe/drag panning.
-- [x] Expand the One-liners bank to 363 distinct revision statements (at least 40 per chapter).
-- [x] Expand Chapter 3 with meiotic segregation errors, mosaicism, cfDNA screening, diagnostic testing and age-related oocyte aneuploidy.
-- [x] Add DNA damage and repair pathways, clinical examples and pathway-selection practice to Chapter 9.
-- [x] Correct cross-chapter references, source status, guideline scope, section numbering and escaped-newline formatting found during editorial review.
-- [ ] Complete the scientific/editorial audit of all nine chapters, including worked calculations, MCQ explanations and reference quality.
-- [ ] Install the current APK on a physical Android device and inspect navigation, dark mode, font sizes, tables, mindmap touch-pan and zoom.
-- [ ] Run final Rust checks, tests, manifest validation, PlantUML rendering and signed APK/AAB builds after the editorial pass.
+- [x] Expand original, offline-first study notes across all thirteen built-in chapters.
+- [x] Integrate source-aligned Chapters 10–13 from the four newly supplied textbook PDFs while preserving existing Chapters 1–9 IDs and anchors.
+- [x] Add chapter-wise PlantUML coverage and focused maps for dense mechanisms (29 maps total).
+- [x] Add a dedicated full-screen image viewer with zoom and scroll/swipe/drag panning; physical-device interaction QA remains pending.
+- [x] Expand the One-liners bank to 526 distinct revision statements (at least 40 per chapter).
+- [x] Add a dedicated interactive MCQ practice tab with 50 explained questions across Chapters 9–13.
+- [x] Add three persistent accent palettes (teal, indigo and emerald) while retaining light and dark modes.
+- [x] Add CI validation for chapter coverage, mindmap rendering, one-liners, MCQ structure and AAB release-contract requirements.
+- [x] Verify Rust all-target checks, 20 unit tests, the signed ARM64 APK and the signed ARM64 AAB on the integration branch.
+- [ ] Complete the scientific/editorial audit of all thirteen chapters, including worked calculations, MCQ explanations and reference quality.
+- [ ] Install the current APK on a physical Android device and inspect navigation, palette changes, dark mode, font sizes, touch targets, saved state and mindmap pan/zoom.
+- [ ] Re-run final checks on the active development branch after integrating the tested changes.
+
+The project owner explicitly approved extending the study library from Chapter 9 through Chapter 13, adding MCQ practice and adding the three accent palettes on 2026-12-13. This is an approved M3 scope expansion, not automatic approval for Chapter 14 or later.
 
 ## Deferred until M3 is complete
 
@@ -57,9 +61,10 @@
 
 ## M3 visual study expansion and release hardening
 
-- [x] Add a PlantUML mindmap for every built-in chapter, plus focused maps for stem-cell potency, pedigree risk, DNA repair and sequencing (21 maps total).
-- [x] Add chapter-wise one-liners with at least 30 distinct revision points per chapter (363 total).
-- [x] Add CI validation for one-liner coverage, mindmap source/rendered assets and UI wiring.
+- [x] Add a PlantUML mindmap for every built-in chapter, plus focused maps for stem-cell potency, pedigree risk, DNA repair and sequencing (29 maps total).
+- [x] Add chapter-wise one-liners with at least 40 distinct revision points per chapter (526 total).
+- [x] Add CI validation for one-liner coverage, mindmap source/rendered assets, MCQ structure and UI wiring.
+- [x] Add 50 explained MCQs across Chapters 9–13 and three persistent accent palettes.
 - [x] Preserve the signed AAB workflow and add a regression guard for its build, signing, ARM64 contents and artifact-upload requirements.
 - [ ] Verify the expanded mindmap viewer's pan and zoom behaviour on a physical Android device.
 - [x] Confirm the signed AAB artifact and verify that its signer-certificate SHA-256 matches the persistent upload keystore.

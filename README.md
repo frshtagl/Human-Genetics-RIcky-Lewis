@@ -109,7 +109,7 @@ By default, each build creates a temporary development signing key on the runner
 
 ### Build a signed Google Play App Bundle (AAB)
 
-The separate **Android AAB Builder** workflow uses `cargo-ndk` to compile the Rust/Slint native library and Gradle to package a signed Android App Bundle. It runs automatically on pushes to `main` and `genetics-depth-foundation`, and can also be started manually from **Actions → Android AAB Builder → Run workflow**. It intentionally does not run for pull requests: the workflow uses a private upload key, so signing secrets must never be exposed to untrusted pull-request code.
+The separate **Android AAB Builder** workflow uses `cargo-ndk` to compile the Rust/Slint native library and Gradle to package a signed Android App Bundle. It runs automatically on pushes to `main`, `genetics-depth-foundation` and `study-library-ch10-13-mcqs`, and can also be started manually from **Actions → Android AAB Builder → Run workflow**. It intentionally does not run for pull requests: the workflow uses a private upload key, so signing secrets must never be exposed to untrusted pull-request code.
 
 #### One-time upload-key setup
 
