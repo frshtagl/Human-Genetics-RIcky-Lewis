@@ -1,0 +1,124 @@
+CHAPTER 10 — GENE ACTION: FROM DNA TO PROTEIN
+
+CHAPTER SNAPSHOT
+
+DNA stores genetic instructions, but cells must access those instructions to make proteins. RNA links the information in DNA to the amino-acid sequence of a protein. Gene expression therefore connects genotype with phenotype through transcription, RNA processing, translation and protein folding.
+
+LEARNING OUTCOMES
+
+By the end of this chapter, you should be able to:
+• Explain the relationship between proteins and amino acids, and between genes and proteins.
+• Identify the major RNA types and their functions.
+• Explain the role of transcription factors and describe transcription.
+• Explain how researchers deciphered the genetic code.
+• Describe the steps of protein synthesis.
+• Define the four levels of protein structure and explain protein folding.
+
+10.1 THE IMPORTANCE OF PROTEINS
+
+Genes provide instructions for making specific proteins. Proteins perform structural, transport, signalling, immune, movement and catalytic functions. Enzymes are proteins that accelerate biochemical reactions. Protein production and activity are major links between genotype and phenotype.
+
+Amino acids are the building blocks of proteins. The 20 amino acids used in human proteins share a central carbon bonded to an amino group, an acid (carboxyl) group, a hydrogen atom and a variable R group. The R group gives each amino acid its distinctive chemical properties. Amino acids join through peptide bonds to form polypeptide chains. A protein contains one or more polypeptides.
+
+Nine amino acids are essential in the diet because the body cannot synthesize them. Six are conditionally essential in particular developmental or metabolic circumstances; the remaining five are nonessential because the body can make them. Dietary proteins are digested into amino acids, which cells reuse to build their own proteins. An animal protein eaten as food does not simply become the same protein in the person who eats it.
+
+The sequence of amino acids influences the protein's three-dimensional conformation. A change in the sequence can alter folding, stability, activity or interactions. A protein may also be affected when its amount is too low, too high or when it is made in the wrong tissue.
+
+10.2 TRANSCRIPTION COPIES THE INFORMATION IN DNA
+
+Transcription copies the information in a gene into an RNA molecule. RNA polymerase uses one DNA strand, the template strand, as its guide. The opposite strand is the coding strand. The RNA is complementary to the template and has almost the same sequence as the coding strand, except that RNA uses uracil (U) instead of thymine (T).
+
+RNA is usually single-stranded and contains ribose. Its bases can pair within the same molecule, causing it to fold into a shape needed for its function. The three major RNA types are:
+
+| RNA type | Main role |
+| --- | --- |
+| Messenger RNA (mRNA) | Carries a protein-coding message as codons. |
+| Ribosomal RNA (rRNA) | Combines with proteins to form ribosomes. |
+| Transfer RNA (tRNA) | Matches an mRNA codon to its amino acid using an anticodon. |
+
+Other RNAs regulate gene expression or participate in RNA processing. The structure of each RNA type is related to its function.
+
+10.2.1 Transcription factors and promoters
+
+A promoter is a DNA control sequence that signals where transcription begins. Transcription factors bind to promoters or other regulatory DNA sequences and help determine which genes are transcribed in a particular cell type and under particular conditions. RNA polymerase is recruited to the gene and adds complementary RNA nucleotides to a growing transcript.
+
+10.2.2 Main stages of transcription
+
+1. Initiation: transcription factors help RNA polymerase bind at the promoter and position the enzyme.
+2. Elongation: RNA polymerase moves along the template strand and extends the RNA chain by adding complementary ribonucleotides.
+3. Termination: transcription ends and the RNA transcript is released.
+
+10.2.3 Processing the RNA message
+
+A newly transcribed eukaryotic mRNA is modified before it is used for translation. A cap of modified nucleotides is added to the 5′ end and a poly-A tail is added to the 3′ end. These changes support the stability and use of the RNA.
+
+Many genes contain exons and introns. Introns are transcribed but removed from the RNA; retained exons are joined to form mature mRNA. Alternative splicing combines exons in different arrangements, allowing one gene to produce more than one mRNA and more than one protein isoform. Introns can be numerous and much longer than exons.
+
+10.3 TRANSLATION OF A PROTEIN
+
+Translation uses the codon sequence in mRNA to assemble amino acids into a polypeptide. A codon is a sequence of three consecutive mRNA bases. The genetic code is the correspondence between codons and amino acids.
+
+The genetic code is triplet and nonoverlapping. It is degenerate because more than one codon can specify the same amino acid, but a codon has one usual meaning. The code is nearly universal across organisms. Of the 64 possible codons, 61 specify amino acids and three signal termination. AUG commonly acts as the start codon and specifies methionine; UAA, UAG and UGA are stop codons.
+
+Researchers deciphered the code by linking defined RNA sequences to the amino acids produced during protein synthesis. The reading frame determines how a nucleotide sequence is divided into consecutive triplets. A frameshift, often caused by an insertion or deletion of one or two bases, changes the downstream grouping of codons. An open reading frame is a stretch of sequence without an in-frame stop codon and may indicate a protein-coding region.
+
+10.3.1 Steps of translation
+
+1. Initiation: mRNA, a small ribosomal subunit and an initiator tRNA carrying methionine assemble into an initiation complex. The large ribosomal subunit joins.
+2. Elongation: a tRNA pairs its anticodon with the next mRNA codon. The ribosome forms a peptide bond, moves along the mRNA and adds further amino acids. The P site holds the growing chain; the A site accepts the next aminoacyl-tRNA.
+3. Termination: when a stop codon enters the ribosome, translation ends and the polypeptide is released.
+
+A single mRNA can be translated repeatedly, and several ribosomes can use the same mRNA. This makes protein production efficient: many copies of a protein can be made from relatively few gene copies.
+
+10.4 PROCESSING A PROTEIN
+
+A newly made polypeptide must fold into a particular three-dimensional conformation to function. Four levels describe protein structure:
+
+| Level | Description |
+| --- | --- |
+| Primary | The linear sequence of amino acids. |
+| Secondary | Local folds formed by interactions among nearby amino acids in the chain. |
+| Tertiary | The overall three-dimensional folding of one polypeptide, influenced by interactions among more distant amino acids and the surrounding environment. |
+| Quaternary | The association of two or more polypeptide subunits into one functional protein. |
+
+The primary amino-acid sequence is a major determinant of folding. Interactions among amino-acid side chains and with water help the chain adopt its conformation. Some proteins require additional processing before they function. Proinsulin, for example, is cut to form active insulin; other proteins may have sugars attached or must assemble with other polypeptides.
+
+Chaperone proteins bind newly made polypeptides and help them fold correctly. Other proteins help form bonds and monitor folding. Misfolded or excess proteins may be tagged with ubiquitin and sent to proteasomes for dismantling. Protein misfolding can cause disease. A prion is an infectious protein conformation that can induce other copies of the protein to adopt the same abnormal shape.
+
+HIGH-YIELD DISTINCTIONS
+
+| Do not confuse | Correct distinction |
+| --- | --- |
+| Transcription and translation | Transcription makes RNA from a DNA template; translation uses mRNA to assemble a polypeptide. |
+| Template and coding strands | RNA is complementary to the template strand and resembles the coding strand except U replaces T. |
+| Exons and introns | Introns are removed from the pre-mRNA; retained exons are joined. |
+| Codon and anticodon | A codon is on mRNA; an anticodon is on tRNA. |
+| Reading frame and sequence | The reading frame determines how bases are grouped into triplets. |
+| Folding and translation | Translation builds the chain; folding produces its functional conformation. |
+
+ACTIVE RECALL
+
+1. What are the four parts attached to the central carbon of an amino acid? Answer: An amino group, a carboxyl group, hydrogen and an R group.
+2. Which DNA strand is used as the transcription template? Answer: The template strand; RNA is complementary to it.
+3. What are the three major RNA types? Answer: mRNA, rRNA and tRNA.
+4. What is alternative splicing? Answer: Joining different combinations of retained exons to create different mature transcripts.
+5. What happens at a stop codon? Answer: Translation terminates and the polypeptide is released.
+6. What is the main determinant of a protein's primary structure? Answer: Its amino-acid sequence.
+7. What do chaperones do? Answer: They assist polypeptide folding and help reduce misfolding.
+
+GLOSSARY
+
+Amino acid — Small organic molecule that is a protein building block.
+Anticodon — Three-base tRNA sequence complementary to an mRNA codon.
+Codon — Three consecutive mRNA bases specifying an amino acid or stop signal.
+Conformation — Three-dimensional shape of a molecule.
+Frameshift — Change in the reading frame caused by insertion or deletion of bases.
+Isoform — Alternate protein form produced from a different combination of translated exons.
+Polypeptide — Long chain of amino acids.
+Promoter — DNA control sequence that signals the start of a gene.
+Proteasome — Multiprotein structure that dismantles selected proteins.
+Chaperone — Protein that binds a polypeptide and assists folding.
+
+SOURCE ALIGNMENT
+
+This study module follows the supplied Chapter 10, sections 10.1–10.4. It is an original study synthesis, not a reproduction of the textbook.

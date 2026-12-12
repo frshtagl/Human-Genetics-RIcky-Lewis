@@ -1,0 +1,130 @@
+CHAPTER 11 — GENE EXPRESSION AND EPIGENETICS
+
+CHAPTER SNAPSHOT
+
+Gene expression changes across tissues and over time. Cells with essentially the same genome can produce different sets of proteins because different genes are active in different circumstances. Epigenetic regulation changes gene activity through chemical and structural changes associated with DNA and chromatin, without changing the underlying DNA sequence.
+
+LEARNING OUTCOMES
+
+By the end of this chapter, you should be able to:
+• Define epigenetic.
+• Explain how the placenta, globin-chain switching, organ development and cell-specific protein production illustrate gene expression over time.
+• Explain how small molecules binding histones remodel chromatin and affect gene expression.
+• Describe how microRNAs and microproteins influence gene activity and protein function.
+• Explain how exons and introns increase the number of proteins encoded by genes.
+• Discuss how viral DNA, noncoding RNAs and repeated DNA sequences contribute to the human genome.
+
+11.1 GENE EXPRESSION THROUGH TIME AND TISSUE
+
+Gene expression is not constant. Some genes are transcribed in most cells because they perform functions needed to keep cells alive; these are called housekeeping genes. Other genes are active only in particular tissues, developmental stages or environmental conditions.
+
+The transcriptome is the collection of mRNA molecules present in a cell at a particular time. Single-cell transcriptomics measures mRNA patterns in individual cells, helping researchers identify which genes are active in different cell populations and how those patterns change. Proteomics catalogs the proteins made by a cell type under defined conditions. Transcriptomics measures RNA; proteomics measures proteins.
+
+The placenta illustrates coordinated gene expression. It contains several specialized cell populations. Different groups of genes contribute to maternal immune modulation, invasion of the uterine lining, development of the blood supply and hormone production needed to maintain pregnancy. Cells that ultimately become the same type may activate suites of genes in different orders.
+
+11.1.1 Globin-chain switching
+
+Hemoglobin is made of four polypeptide chains. The types of globin chains produced change during development. Embryonic globin chains are replaced by fetal chains, and after birth adult globin-chain production becomes predominant. Fetal hemoglobin contains gamma chains; adult hemoglobin predominantly contains beta chains alongside alpha chains. The switch reflects changes in gene expression, not a change in the DNA sequence of the globin genes.
+
+11.1.2 Gene expression during organ development
+
+As organs develop, cells become specialized by activating some genes and reducing or stopping expression of others. A developing pancreas, for example, produces different cell types with different patterns of gene expression and different protein products. The same principle applies to other tissues: cell identity is reflected in the combination and timing of expressed genes.
+
+11.1.3 Epigenetic regulation
+
+Epigenetic changes are chemical modifications associated with DNA or its packaging proteins that influence gene activity without changing the DNA base sequence. Such changes help explain how the same genome can be used differently in distinct tissues and at different times.
+
+11.2 CONTROL OF GENE EXPRESSION
+
+A gene contains regulatory information as well as protein-coding information. The promoter is an internal control sequence where RNA polymerase and transcription factors bind. A change in promoter sequence can alter the rate at which a protein is produced. Increasing the number of copies of a gene can also increase its expression.
+
+Transcription factors bind to promoters or to regulatory DNA sequences located farther away. Different combinations of transcription factors help cells express the sets of genes needed for their specialized functions.
+
+11.2.1 Chromatin remodeling
+
+DNA is packaged with histone proteins into chromatin. Histones can interact with small chemical groups that alter how tightly DNA is packaged and whether transcription factors can access it. In chromatin remodeling, some DNA regions become more exposed to transcription machinery while others become less accessible.
+
+Histone acetylation and phosphorylation are commonly associated with a more permissive state for transcription in the examples covered in this chapter. Histone methylation can contribute to selective repression. The effect depends on the histone site and regulatory context; do not treat every histone modification as having one universal effect.
+
+11.2.2 MicroRNAs and microproteins
+
+MicroRNAs are short RNAs that bind to selected mRNAs and can block their translation into protein. They act after transcription, providing another level of gene-expression control. Microproteins are very small proteins that can fit into parts of larger proteins and alter how those proteins function. Their effect may depend on the protein they bind and the cellular context.
+
+11.3 MAXIMIZING GENETIC INFORMATION
+
+The number of proteins produced by the human genome exceeds the number of protein-coding genes. Several processes increase the information obtained from a gene.
+
+Alternative splicing allows different combinations of exons to be retained in mature mRNA. Different exon combinations can produce different protein isoforms. A gene with several exons can therefore contribute more than one protein product.
+
+Introns are not always passive spaces between exons. A gene may contain another gene within one of its introns, sometimes on the opposite DNA strand. A single genomic region can therefore contain overlapping information. Protein precursors may also be cut into separate functional products, and proteins can be modified after translation. These processes increase protein diversity beyond the number of protein-coding genes.
+
+11.4 MOST OF THE HUMAN GENOME DOES NOT ENCODE PROTEIN
+
+Only a small fraction of human DNA directly encodes protein. The supplied chapter estimates this fraction at about 1.5 percent. The remaining genome includes viral sequences, genes for noncoding RNAs, introns, promoters and other regulatory sequences, pseudogenes and repeated DNA.
+
+11.4.1 Viral DNA and retroviruses
+
+Some DNA sequences in the human genome represent remnants of past viral infection. Retroviruses have RNA genomes. Their reverse transcriptase copies viral RNA into DNA, which can then integrate into a host chromosome. These sequences provide evidence of ancient viral activity in the ancestry of the genome.
+
+11.4.2 Noncoding RNAs and pseudogenes
+
+Noncoding RNAs include tRNA, rRNA, long noncoding RNA, microRNA, small nuclear RNA, small nucleolar RNA, Piwi-interacting RNA, telomerase RNA and Xist RNA. Their functions differ: some participate in translation, RNA processing, gene regulation, telomere maintenance or suppression of transposable elements in germ cells.
+
+A pseudogene resembles a protein-coding gene but generally does not produce a normal functional protein. Pseudogenes can arise when a duplicated gene accumulates changes that impair its protein-coding ability. Their presence does not mean that every pseudogene has no biological effect.
+
+11.4.3 Repeated DNA and transposons
+
+Repeated sequences make up a substantial part of the human genome. Transposons are DNA sequences that can move or copy themselves to new genomic locations. Their insertion can disrupt genes or regulatory regions. Alu sequences are a common type of repeat in the human genome. Other repeated sequences include telomeres, centromeres, segmental duplications and simple repeats.
+
+Not every repeated sequence has a fully understood function. The presence of a sequence that does not encode protein is not, by itself, proof that the sequence is useless.
+
+HIGH-YIELD COMPARISONS
+
+| Term | Meaning |
+| --- | --- |
+| Transcriptome | Collection of mRNAs in a cell at a given time. |
+| Proteome | Collection of proteins made by a cell under defined conditions. |
+| Housekeeping gene | Gene expressed in many cells to support essential cellular functions. |
+| Epigenetic change | Change in gene activity associated with DNA/chromatin that does not alter the DNA base sequence. |
+| Alternative splicing | Different combinations of exons are joined to make different transcripts. |
+| MicroRNA | Short RNA that binds target mRNA and can block translation. |
+| Microprotein | Very small protein that can alter the function of a larger protein. |
+| Transposon | DNA sequence able to move or copy itself within the genome. |
+
+COMMON EXAM TRAPS
+
+• Transcriptomics measures RNA; proteomics measures proteins.
+• Different cell types can have the same genome but different transcriptomes.
+• Gene expression can change over time without a DNA mutation.
+• Promoter sequence and gene copy number can affect expression.
+• MicroRNAs act on target mRNAs after transcription.
+• Alternative splicing changes the exon combination in mature mRNA.
+• Introns can contain other genes or regulatory information.
+• Most human DNA does not directly encode protein, but noncoding does not mean automatically functionless.
+
+ACTIVE RECALL
+
+1. What is the transcriptome? Answer: The collection of mRNAs in a cell at a particular time.
+2. What is the difference between transcriptomics and proteomics? Answer: Transcriptomics measures RNA; proteomics catalogs proteins.
+3. What is globin-chain switching? Answer: Developmental changes in which globin genes are expressed, changing the chains in hemoglobin.
+4. How can histones affect gene expression? Answer: Chemical modifications alter chromatin accessibility to transcription machinery.
+5. How can one gene produce several protein isoforms? Answer: Alternative splicing retains different combinations of exons.
+6. What does reverse transcriptase do? Answer: It copies RNA into DNA.
+7. What is a transposon? Answer: A DNA sequence that can move or copy itself within the genome.
+
+GLOSSARY
+
+Epigenetic — Relating to regulation of gene activity without a change in DNA base sequence.
+Housekeeping gene — Gene expressed in many cell types for essential functions.
+Transcriptome — Collection of mRNAs in a cell.
+Proteomics — Study or catalog of proteins made by a cell.
+Alternative splicing — Joining different combinations of exons in mature RNA.
+MicroRNA — Short regulatory RNA that binds target mRNA.
+Long noncoding RNA — RNA longer than 200 nucleotides that does not encode a conventional protein and can regulate gene expression.
+Pseudogene — DNA sequence similar to a known gene that generally does not encode a normal functional protein.
+Retrovirus — Virus with an RNA genome that uses reverse transcriptase.
+Transposon — DNA sequence that can move within the genome.
+
+SOURCE ALIGNMENT
+
+This study module follows the supplied Chapter 11, sections 11.1–11.4. It retains the chapter's emphasis on gene expression over time and tissue, chromatin control, information expansion and non-protein-coding DNA.

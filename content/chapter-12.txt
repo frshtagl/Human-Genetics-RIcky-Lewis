@@ -1,0 +1,160 @@
+CHAPTER 12 — GENE MUTATION
+
+CHAPTER SNAPSHOT
+
+A mutation is a change in DNA sequence. Mutations vary in size and effect: they can alter one base, change RNA processing, add or remove DNA, expand repeats or affect entire genes. The phenotype depends on where the change occurs, how it affects the gene product and which cells carry it. DNA repair systems reduce the number of changes that become permanent mutations.
+
+LEARNING OUTCOMES
+
+By the end of this chapter, you should be able to:
+• Distinguish mutation from mutant and define polymorphism.
+• Distinguish germline and somatic mutations.
+• Describe mutations in beta-globin and collagen genes.
+• Explain how different mutations in one gene can cause different diseases.
+• Explain spontaneous and induced mutations.
+• Describe point mutations, splice-site changes, insertions, deletions, pseudogenes, transposons and repeat expansions.
+• Explain why the position of a mutation matters and define a conditional mutation.
+• Describe the types of DNA damage and the major repair mechanisms.
+
+12.1 THE NATURE OF GENE VARIANTS
+
+A mutation is a change in DNA sequence. It may affect one base, a larger segment, a whole gene or, at a larger scale, a chromosome. The term mutant commonly refers to the phenotype or allele associated with a change. A mutation can reduce a protein's amount or function, increase its activity, create a new activity or have no obvious effect.
+
+A polymorphism is a DNA variant present in more than 1 percent of a population in the terminology used in this chapter. The term variant can refer to both polymorphisms and mutations. Frequency alone does not establish whether a variant is harmful, neutral or beneficial.
+
+12.1.1 Germline and somatic mutations
+
+A germline mutation is present in reproductive cells or their precursors and can be transmitted to offspring. A constitutional variant present from the fertilized ovum is found in many or all cells. A somatic mutation occurs in a non-reproductive cell and affects the descendants of that cell. If only some cells carry the change, the individual is a somatic mosaic.
+
+Gonadal mosaicism occurs when only a proportion of egg or sperm cells carry a variant. A parent can therefore have no obvious phenotype and still transmit a variant to more than one child. The distribution of a somatic mutation helps explain why some genetic conditions affect only selected tissues or body regions.
+
+12.2 A CLOSER LOOK AT TWO MUTATIONS
+
+12.2.1 Beta-globin variants
+
+The beta-globin gene provides an example of how a small DNA change can have a major effect on a protein. Sickle cell disease results from a single-base substitution in the beta-globin gene that changes one amino acid in the beta-globin chain. The altered hemoglobin can form fibers under low-oxygen conditions, changing red-cell shape and affecting blood flow.
+
+Beta-thalassemia illustrates a different consequence of beta-globin variants: too little or no beta-globin chain is produced. Thus, variants in the same gene can affect either the structure of a protein or the amount of protein made.
+
+12.2.2 Collagen variants
+
+Collagen is a major structural protein in connective tissues. Its three polypeptide chains must form a precise triple-helical structure before they assemble into fibrils and networks outside cells. The repeated structure has a narrow central space that accommodates glycine. Changes that disturb the sequence, processing or assembly of collagen can impair the structure of bone, skin, joints, blood vessels, eyes and other tissues.
+
+Different collagen-gene variants can have different consequences. Reduced collagen production can contribute to osteogenesis imperfecta; changes that disrupt collagen assembly can contribute to forms of Ehlers-Danlos syndrome; variants in type II collagen can affect joints and the eye. The phenotype depends on the collagen type, gene, variant and tissue distribution.
+
+12.3 ALLELIC DISEASES
+
+Allelic diseases are different clinical conditions caused by different mutations in the same gene. The variants may occur in different parts of the gene, remove different amounts of DNA or change how the protein interacts with other molecules. A single gene can therefore be associated with more than one disease name or clinical presentation.
+
+Examples in the supplied chapter include sickle cell disease and beta-thalassemia, which both involve the beta-globin gene, and different conditions associated with the DMD, FBN1, FGFR3, GBA, PSEN1, RET and other genes. CFTR variants can also produce a range of clinical outcomes, including respiratory disease, male infertility or other features. The label attached to a gene is not enough to predict the effect of every variant in it.
+
+12.4 CAUSES OF MUTATION
+
+Spontaneous mutations arise without deliberate exposure to a mutagen. They can result from DNA replication errors or chemical changes to DNA bases. Some DNA sequence contexts, especially repeated sequences, are more prone to errors because strands can misalign during replication.
+
+Induced mutations arise after exposure to mutagens. Mutagens can add, remove or substitute DNA bases. Exposure can be intentional, accidental or environmental. A DNA lesion is not automatically a fixed mutation: repair may restore the original sequence. If the lesion is copied or repaired incorrectly, a permanent sequence change can result.
+
+The spontaneous mutation rate differs among genes and genomic regions. Gonadal mosaicism can occur when a spontaneous mutation arises in only some cells that later contribute to gametes.
+
+12.5 TYPES OF MUTATIONS
+
+12.5.1 Point mutations
+
+A point mutation changes one DNA base. A transition replaces a purine with another purine or a pyrimidine with another pyrimidine. A transversion replaces a purine with a pyrimidine or vice versa.
+
+A missense mutation changes a codon so that a different amino acid is incorporated. A nonsense mutation changes an amino-acid-coding codon into a stop codon, potentially shortening the protein. A synonymous change leaves the encoded amino acid unchanged, although its position can still matter for RNA processing or gene expression.
+
+12.5.2 Splice-site mutations
+
+Splice-site mutations affect the signals that guide intron removal. They can cause extra or missing amino acids in a protein, exon skipping or an altered reading frame. A change that creates a new splice site within an exon can cause part of the exon to be treated as an intron and removed.
+
+Nonsense-mediated decay is a cellular response that destroys many mRNAs containing premature stop codons. It can prevent production of shortened proteins that might otherwise harm the cell.
+
+12.5.3 Insertions, deletions and duplications
+
+An insertion adds DNA bases; a deletion removes them. If the number of bases added or removed is not a multiple of three in a coding region, the reading frame may shift. A frameshift changes the downstream codons. An in-frame change adds or removes whole codons without changing the downstream reading frame.
+
+A tandem duplication places an extra copy of a DNA sequence next to the original. Copy-number variants reflect differences in the number of copies of a DNA segment among individuals.
+
+12.5.4 Pseudogenes, transposons and expanding repeats
+
+A pseudogene can arise when a duplicated gene accumulates changes that disrupt its original function. Pseudogene sequences can also interfere with chromosome pairing or recombination in some circumstances.
+
+Transposons can move or copy themselves into new genomic locations. Their insertion may disrupt a gene or its regulation. Expanding repeats occur when short repeated DNA sequences increase in copy number, often through misalignment during replication. Repeat expansion can contribute to anticipation, in which symptoms appear earlier or become more severe across successive generations in certain disorders.
+
+12.6 THE IMPORTANCE OF POSITION
+
+The effect of a mutation depends partly on its location. A change in a coding region may alter an amino acid; a change in a promoter can alter how much protein is made; and a change at a splice site can alter the mature mRNA. A substitution in one position of a codon may have a different effect from a substitution in another position.
+
+The genetic code limits some consequences of mutation. Multiple codons can specify the same amino acid, so some base changes are synonymous. Other substitutions may replace one amino acid with a chemically similar one, which can sometimes reduce the effect on protein structure. However, a synonymous change is not automatically harmless.
+
+A conditional mutation produces its phenotype only under certain environmental conditions. The same genotype may therefore have different visible effects under different temperatures, chemical exposures or other environmental circumstances.
+
+12.7 DNA REPAIR
+
+DNA polymerase proofreading checks newly synthesized DNA. Additional repair pathways recognize and correct DNA damage or replication errors. These systems help preserve the sequence of the genome.
+
+| Repair mechanism | Main role |
+| --- | --- |
+| Proofreading | DNA polymerase checks newly added bases during replication. |
+| Nucleotide excision repair (NER) | Removes a stretch of DNA containing bulky lesions, including damage caused by ultraviolet light. |
+| Base excision repair (BER) | Removes and replaces a small number of bases, including bases damaged by oxidation. |
+| Mismatch repair (MMR) | Detects and corrects mismatched bases and small loops that remain after replication. |
+| Damage tolerance | Allows replication to continue past some lesions; it does not necessarily remove the original damage. |
+
+Photoreactivation uses light energy to split certain pyrimidine dimers, but humans do not have this repair pathway. Repair defects can increase mutation rates, chromosome damage and cancer risk. Disorders associated with DNA repair defects include xeroderma pigmentosum, ataxia telangiectasia and certain inherited cancer syndromes.
+
+HIGH-YIELD COMPARISONS
+
+| Term | Key distinction |
+| --- | --- |
+| Mutation | Change in DNA sequence. |
+| Mutant | Often refers to the resulting phenotype or allele. |
+| Polymorphism | Variant present in more than 1% of a population in the chapter's terminology. |
+| Germline mutation | Can be transmitted to offspring. |
+| Somatic mutation | Arises in non-reproductive cells; can produce mosaicism. |
+| Transition | Purine-to-purine or pyrimidine-to-pyrimidine substitution. |
+| Transversion | Purine-to-pyrimidine or pyrimidine-to-purine substitution. |
+| Missense | Changes an encoded amino acid. |
+| Nonsense | Creates a premature stop codon. |
+| Frameshift | Changes downstream codon grouping. |
+| Allelic diseases | Different conditions caused by variants in the same gene. |
+
+COMMON EXAM TRAPS
+
+• A mutation is a sequence change; the phenotype depends on its consequence.
+• A common polymorphism is not necessarily harmful or harmless.
+• Somatic mosaicism and gonadal mosaicism are different.
+• A beta-globin variant can change protein structure or reduce protein production.
+• Different variants in one gene can cause different diseases.
+• A frameshift is usually caused by a non-triplet insertion or deletion in a coding region.
+• NER, BER and MMR recognize different classes of DNA problems.
+• DNA damage and a permanent mutation are not identical.
+
+ACTIVE RECALL
+
+1. What is a polymorphism in this chapter's terminology? Answer: A DNA variant present in more than 1 percent of the population.
+2. What is gonadal mosaicism? Answer: The presence of genetically distinct cell populations in the ovary or testis, so only some gametes carry a variant.
+3. How do sickle cell disease and beta-thalassemia illustrate different beta-globin effects? Answer: Sickle cell disease changes the beta-globin protein; beta-thalassemia reduces beta-globin production.
+4. What is an allelic disease? Answer: A distinct clinical condition caused by a different mutation in the same gene.
+5. What is the difference between transition and transversion? Answer: A transition stays within the purine or pyrimidine class; a transversion switches between classes.
+6. What is a frameshift? Answer: A change in the reading frame caused by a non-triplet insertion or deletion.
+7. Which repair pathway corrects bulky UV lesions? Answer: Nucleotide excision repair.
+8. Which repair pathway corrects mismatched bases and small loops? Answer: Mismatch repair.
+
+GLOSSARY
+
+Allelic diseases — Different diseases caused by mutations in the same gene.
+Conditional mutation — Mutation whose phenotype appears only under specified environmental conditions.
+Germline mutation — Mutation that can be passed to offspring.
+Gonadal mosaicism — Two or more genetically distinct cell populations in an ovary or testis.
+Missense mutation — Point mutation that changes an encoded amino acid.
+Nonsense mutation — Point mutation that creates a premature stop codon.
+Polymorphism — DNA variant present in more than 1 percent of a population in this chapter's terminology.
+Somatic mosaicism — Genetically distinct somatic cell populations in one individual.
+Transition — Purine-to-purine or pyrimidine-to-pyrimidine substitution.
+Transversion — Purine-to-pyrimidine or pyrimidine-to-purine substitution.
+
+SOURCE ALIGNMENT
+
+This study module follows the supplied Chapter 12, sections 12.1–12.7. It distinguishes the chapter's terminology and examples from broader clinical variant-classification frameworks.

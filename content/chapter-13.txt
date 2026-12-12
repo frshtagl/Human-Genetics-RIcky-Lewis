@@ -1,0 +1,152 @@
+CHAPTER 13 — CHROMOSOMES
+
+CHAPTER SNAPSHOT
+
+Chromosomes package DNA and transmit sets of genes through cell division and reproduction. Chromosome abnormalities can involve number, structure or the parental origin of the DNA. Cytogenetic tests reveal chromosome-level changes, but each method has a different resolution and set of limitations.
+
+LEARNING OUTCOMES
+
+By the end of this chapter, you should be able to:
+• Identify the major parts of a chromosome and classify chromosomes by centromere position.
+• Explain how chromosomes are obtained, prepared, detected and displayed.
+• Explain how atypical chromosome numbers arise and distinguish polyploidy from aneuploidy.
+• Describe selected aneuploid conditions.
+• Distinguish balanced from unbalanced chromosome rearrangements.
+• Describe deletions, duplications, translocations, inversions, isochromosomes and ring chromosomes.
+• Explain uniparental disomy and its possible health effects.
+
+13.1 PORTRAIT OF A CHROMOSOME
+
+A chromosome consists of DNA and associated proteins. The DNA carries genes and regulatory sequences; the proteins help package and organize it. Heterochromatin stains darkly and contains many repeated sequences, whereas euchromatin stains more lightly and contains many protein-coding genes.
+
+A chromosome needs structures that allow it to replicate and remain intact. These include origins of replication, centromeres and telomeres. Origins are sites where replication begins. The centromere contains DNA repeats and associated proteins that assemble the kinetochore, which attaches to the spindle during cell division. Telomeres protect chromosome ends. Subtelomeric regions contain telomere-like repeats that gradually transition into regions with more protein-coding genes.
+
+The centromere divides a chromosome into a short arm (p) and a long arm (q). Chromosomes can be classified by centromere position:
+
+| Type | Centromere position |
+| --- | --- |
+| Metacentric | Near the middle, producing arms of approximately equal length. |
+| Submetacentric | Off-centre, producing one shorter and one longer arm. |
+| Acrocentric | Near one end, producing a very short arm and a long arm. |
+
+13.2 DETECTING CHROMOSOMES
+
+Cytogenetics is the study of chromosome variation and its relationship to phenotype. Chromosomes are collected from cells, prepared for examination and displayed in an ordered arrangement called a karyotype. A karyotype allows chromosome number, size, centromere position and large structural changes to be examined.
+
+Amniocentesis and chorionic villus sampling (CVS) can provide fetal cells for chromosome analysis. Amniocentesis samples amniotic fluid; CVS samples placental chorionic villi. Chromosomes can be cultured and stained to reveal banding patterns. An ideogram is a schematic representation of chromosome bands. Digital karyotypes display chromosome images and their band patterns.
+
+Fluorescence in situ hybridization (FISH) uses fluorescent DNA probes to identify selected chromosome regions. It can test for a targeted deletion, duplication or rearrangement. Comparative genomic hybridization (CGH) and chromosomal microarray methods compare DNA copy number across genomic regions and can detect many small copy-number variants that may be below the resolution of conventional karyotyping.
+
+Cell-free fetal DNA analysis examines DNA fragments circulating in maternal blood. An overrepresentation of fragments from a particular chromosome can indicate an increased chance of a fetal chromosome-number abnormality. This is a screening approach; a positive screening result may require confirmation with a diagnostic test.
+
+Chromosomal shorthand records the chromosome number, sex-chromosome constitution and any detected abnormality. The notation must be read carefully because the same total chromosome count can arise from different structural arrangements.
+
+13.3 ATYPICAL CHROMOSOME NUMBER
+
+A euploid human somatic cell has the usual diploid complement: 22 pairs of autosomes and one pair of sex chromosomes. A typical diploid somatic cell therefore has 46 chromosomes.
+
+Aneuploidy is the presence of one or more extra or missing individual chromosomes. Trisomy means one extra chromosome; monosomy means one chromosome is missing. Polyploidy is the presence of extra complete chromosome sets, such as triploidy or tetraploidy. Aneuploidy and polyploidy are not the same.
+
+13.3.1 Nondisjunction
+
+Nondisjunction is unequal chromosome distribution during meiosis. It occurs when homologous chromosomes or sister chromatids fail to separate as expected. A gamete may receive an extra chromosome or lack one. After fertilization, this can produce an aneuploid embryo. Mitotic errors after fertilization can produce mosaic individuals with more than one chromosome constitution.
+
+13.3.2 Autosomal and sex-chromosome aneuploidies
+
+Most complete autosomal aneuploidies are severe and many do not continue developing as embryos. Among liveborn individuals, recognized autosomal trisomies include trisomy 21, trisomy 18 and trisomy 13. The phenotype and severity vary. Some cases involve mosaicism or a translocation rather than a simple extra free chromosome.
+
+Sex-chromosome aneuploidies include 45,X; 47,XXX; 47,XXY; and 47,XYY. The effects are variable. Extra or missing sex chromosomes can influence development, fertility, growth and learning, but chromosome constitution alone does not determine an individual's abilities or life course.
+
+In general, monosomies are often more harmful than trisomies, and autosomal aneuploidies are often more severe than sex-chromosome aneuploidies. These are broad patterns, not absolute rules for every chromosome abnormality.
+
+13.4 ATYPICAL CHROMOSOME STRUCTURE
+
+A structurally atypical chromosome may contain too much, too little or rearranged DNA. A chromosome is described as balanced when there is no net gain or loss of genetic material at the level being assessed. An unbalanced chromosome has extra or missing material. A balanced rearrangement may still affect health if a breakpoint disrupts a gene or its regulation, and it may create reproductive risk.
+
+13.4.1 Deletions and duplications
+
+A deletion removes a DNA segment. A duplication adds an extra copy. Misaligned pairing and crossing over during meiosis can produce deletions and duplications. Small deletions and duplications are called microdeletions and microduplications; together they are examples of copy-number variants.
+
+13.4.2 Translocations
+
+A translocation moves DNA between nonhomologous chromosomes or inserts a segment from one chromosome into another. Major forms include:
+
+• Robertsonian translocation: the short arms of two acrocentric chromosomes break and the long arms join to form one larger chromosome.
+• Reciprocal translocation: two nonhomologous chromosomes exchange segments. The rearrangement may be balanced, but meiotic segregation can produce unbalanced gametes.
+• Insertional translocation: a segment from one chromosome is inserted into a nonhomologous chromosome.
+
+A translocation carrier may have no obvious phenotype if the rearrangement is balanced, yet may have an increased chance of producing gametes with extra or missing chromosome material.
+
+13.4.3 Inversions
+
+An inversion occurs when a chromosome segment is reversed in orientation. A paracentric inversion does not include the centromere; a pericentric inversion includes it. During meiosis, crossing over within an inversion loop can produce recombinant chromosomes with deletions and duplications. This can create reproductive problems for a heterozygote.
+
+13.4.4 Isochromosomes, ring chromosomes and chromothripsis
+
+An isochromosome has two copies of one chromosome arm and lacks the other arm. It can form when the centromere divides in the wrong plane during cell division.
+
+A ring chromosome can form when chromosome ends lose their telomeres and the exposed ends join. Ring chromosomes may be unstable during cell division and can produce abnormal cell populations.
+
+Chromothripsis is a rare event in which one or more chromosomes shatter into many pieces and are reassembled. The result can be a complex rearrangement with losses and rearrangements of genetic material.
+
+13.5 UNIPARENTAL DISOMY — A DOUBLE DOSE FROM ONE PARENT
+
+Uniparental disomy (UPD) occurs when both copies of a chromosome or chromosome segment are inherited from one parent rather than one copy from each parent. It can arise through nondisjunction involving both gametes or when an early embryo with an extra chromosome loses one copy during development (trisomy rescue).
+
+UPD can affect health in two major ways. First, it can make a recessive disease-causing variant homozygous if both copies carry the same variant. Second, it can alter the expression of an imprinted gene because both copies have the same parental origin. The outcome depends on the chromosome and region involved.
+
+HIGH-YIELD COMPARISONS
+
+| Term | Meaning |
+| --- | --- |
+| Euploid | Cell with the normal chromosome-set number for the species. |
+| Aneuploid | Cell with one or more extra or missing individual chromosomes. |
+| Polyploid | Cell with extra complete chromosome sets. |
+| Karyotype | Ordered display of chromosomes for analysis. |
+| FISH | Fluorescent probes used to test selected chromosome regions. |
+| Microarray / CGH | Genome-wide assessment of many copy-number changes. |
+| Balanced rearrangement | Rearrangement without a net gain or loss at the tested resolution. |
+| Unbalanced rearrangement | Rearrangement with extra or missing chromosome material. |
+| Paracentric inversion | Inverted segment excludes the centromere. |
+| Pericentric inversion | Inverted segment includes the centromere. |
+| UPD | Both copies of a chromosome or region inherited from one parent. |
+
+COMMON EXAM TRAPS
+
+• The p arm is short; the q arm is long.
+• A karyotype and an ideogram are related but not identical: one displays chromosome images, the other is a schematic band map.
+• FISH is targeted; microarray assesses copy-number differences across many regions.
+• Cell-free fetal DNA is a screening approach, not a definitive diagnosis.
+• Aneuploidy changes individual chromosome number; polyploidy changes complete sets.
+• A balanced rearrangement can still disrupt a gene or affect reproduction.
+• Paracentric inversions exclude the centromere; pericentric inversions include it.
+• UPD can affect imprinting or expose a recessive variant.
+
+ACTIVE RECALL
+
+1. What are the three essential chromosome structures highlighted in this chapter? Answer: Origins of replication, centromeres and telomeres.
+2. What is the difference between heterochromatin and euchromatin? Answer: Heterochromatin stains darkly and contains many repeats; euchromatin stains lightly and contains many protein-coding genes.
+3. What does FISH detect? Answer: Selected chromosome regions targeted by fluorescent DNA probes.
+4. How does cell-free fetal DNA analysis identify possible trisomy? Answer: It detects overrepresentation of DNA fragments from a chromosome in maternal blood.
+5. What is the difference between aneuploidy and polyploidy? Answer: Aneuploidy affects individual chromosome number; polyploidy adds complete chromosome sets.
+6. What distinguishes Robertsonian and reciprocal translocations? Answer: Robertsonian translocations fuse long arms of two acrocentric chromosomes; reciprocal translocations exchange segments between nonhomologous chromosomes.
+7. What is UPD? Answer: Inheriting both copies of a chromosome or region from one parent.
+
+GLOSSARY
+
+Aneuploidy — Gain or loss of individual chromosomes.
+Acrocentric — Chromosome with its centromere near one end.
+Centromere — Chromosome region where the kinetochore assembles.
+Cytogenetics — Study of chromosome variation and its effects.
+Euchromatin — Light-staining chromosome regions containing many protein-coding genes.
+Heterochromatin — Dark-staining chromosome regions containing many repeated sequences.
+Isochromosome — Chromosome with two copies of one arm and loss of the other.
+Karyotype — Ordered display of chromosomes.
+Nondisjunction — Unequal distribution of chromosomes during meiosis.
+Polyploidy — Presence of extra complete chromosome sets.
+Translocation — Movement or exchange of DNA between nonhomologous chromosomes.
+Uniparental disomy — Inheritance of both chromosome copies from one parent.
+
+SOURCE ALIGNMENT
+
+This study module follows the supplied Chapter 13, sections 13.1–13.5. It preserves the textbook's distinctions between chromosome-number changes, structural rearrangements and uniparental disomy.
