@@ -1,7 +1,7 @@
 {
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-12T17:54:16Z",
+  "last_updated": "2026-12-12",
   "last_verified_at": "2026-12-12T17:54:16Z",
   "last_verified_commit": "e9b8b9fea0177cbe1f05e0323486c3201646e116",
   "last_commit_summary": "Expanded the app to 13 offline PlantUML mindmaps with an open/zoom/pan viewer and 273 high-yield one-liners (30+ per chapter). Rust checks, tests, APK and signed AAB builds passed on push and same-repository pull request; AAB signature and persistent upload-key certificate identity were verified.",
