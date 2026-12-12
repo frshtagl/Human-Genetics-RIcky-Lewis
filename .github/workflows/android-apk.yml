@@ -6,6 +6,7 @@ on:
       - main
       - "agent/**"
       - genetics-depth-foundation
+      - study-library-ch10-13-mcqs
   pull_request:
     branches:
       - main
@@ -44,7 +45,7 @@ jobs:
       - name: Render PlantUML mindmaps
         run: bash scripts/render-mindmaps.sh
 
-      - name: Validate chapter mindmaps and one-liners
+      - name: Validate chapters, mindmaps, one-liners and MCQs
         run: python3 scripts/validate-study-assets.py
 
       - name: Fetch and verify open-licensed web figures
