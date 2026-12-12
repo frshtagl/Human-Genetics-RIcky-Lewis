@@ -87,6 +87,7 @@ chapter_number|chapter_title|topic|one-sentence high-yield statement
 
 Rules:
 - Include all nine chapter numbers and use the exact chapter title from `src/content.rs`.
+- Maintain at least 40 distinct topics per chapter; the CI validator checks the minimum and rejects duplicate topic labels within a chapter.
 - Keep one fact per record; use the topic field as a short retrieval cue.
 - State the mechanism, inheritance rule, quantitative relationship or limitation precisely.
 - Preserve important caveats; do not turn probabilities or associations into certainties.

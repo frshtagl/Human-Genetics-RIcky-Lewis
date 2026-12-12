@@ -30,24 +30,24 @@
 - [x] Add page search and page navigation when a local package is installed.
 - [x] Keep original PDFs, extracted textbook text and page images out of the public repository.
 
-## Current priority — polish the existing chapters and reader
+## Current milestone — M3: complete the nine-chapter Human Genetics study library
 
-- [x] Standardize the chapter-based numbering across Chapters 1–5.
-- [x] Give Chapters 2 and 3 a logical subsection hierarchy without padding them with filler.
-- [x] Add native reader rendering for parts, sections, subsections, paragraphs and lists.
-- [ ] Cross-check definitions, mechanisms, clinical examples, worked calculations and MCQ answer keys across all five chapters.
-- [ ] Review repeated explanations, heading consistency, terminology and reference quality.
-- [x] Run GitHub Actions Rust checks and unit tests.
-- [x] Build, sign, verify and upload a fresh ARM64 Android APK artifact.
-- [ ] Install the APK on a real Android device and inspect the reader at small and large font sizes.
+- [x] Expand original, offline-first study notes across all nine built-in chapters.
+- [x] Add chapter-wise PlantUML coverage and focused maps for dense mechanisms (21 maps total).
+- [x] Add a dedicated full-screen image viewer with zoom and scroll/swipe/drag panning.
+- [x] Expand the One-liners bank to 363 distinct revision statements (at least 40 per chapter).
+- [x] Expand Chapter 3 with meiotic segregation errors, mosaicism, cfDNA screening, diagnostic testing and age-related oocyte aneuploidy.
+- [x] Add DNA damage and repair pathways, clinical examples and pathway-selection practice to Chapter 9.
+- [x] Correct cross-chapter references, source status, guideline scope, section numbering and escaped-newline formatting found during editorial review.
+- [ ] Complete the scientific/editorial audit of all nine chapters, including worked calculations, MCQ explanations and reference quality.
+- [ ] Install the current APK on a physical Android device and inspect navigation, dark mode, font sizes, tables, mindmap touch-pan and zoom.
+- [ ] Run final Rust checks, tests, manifest validation, PlantUML rendering and signed APK/AAB builds after the editorial pass.
 
-## Deferred — do not start until the existing material is polished
+## Deferred until M3 is complete
 
-- [ ] Add a safe in-app import flow for the private page package on Android.
-- [ ] Test the reader with the user's private 114-page package and review imported page numbering, headings, tables and figure references.
-- [ ] Reassess whether Chapter 2 or 3 needs further depth after the editorial review; add material only where a verified learning gap remains.
-- [ ] Add Chapter 6 and later modules only after the existing five chapters meet the quality standard.
-- [ ] Consider additional learning tools only when the current reading and reference experience is reliable.
+- [ ] Add a safe in-app import flow for the user's private page package on Android.
+- [ ] Test the reader with the private source package and review page numbering, headings, tables and figure references.
+- [ ] Consider further study systems or standalone apps only after the current reader and content library are stable and the user approves the next phase.
 
 ## Product boundaries
 - Keep the app offline-first and text-first.
@@ -57,8 +57,8 @@
 
 ## M3 visual study expansion and release hardening
 
-- [x] Add a PlantUML mindmap for every built-in chapter, plus focused maps for stem-cell potency, pedigree risk, DNA repair and sequencing (13 maps total).
-- [x] Add chapter-wise one-liners with at least 30 distinct revision points per chapter (273 total).
+- [x] Add a PlantUML mindmap for every built-in chapter, plus focused maps for stem-cell potency, pedigree risk, DNA repair and sequencing (21 maps total).
+- [x] Add chapter-wise one-liners with at least 30 distinct revision points per chapter (363 total).
 - [x] Add CI validation for one-liner coverage, mindmap source/rendered assets and UI wiring.
 - [x] Preserve the signed AAB workflow and add a regression guard for its build, signing, ARM64 contents and artifact-upload requirements.
 - [ ] Verify the expanded mindmap viewer's pan and zoom behaviour on a physical Android device.

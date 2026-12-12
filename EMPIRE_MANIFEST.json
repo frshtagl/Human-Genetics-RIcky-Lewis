@@ -4,7 +4,7 @@
   "last_updated": "2026-12-12",
   "last_verified_at": "2026-12-12T17:54:16Z",
   "last_verified_commit": "e9b8b9fea0177cbe1f05e0323486c3201646e116",
-  "last_commit_summary": "Expanded the app to 13 offline PlantUML mindmaps with an open/zoom/pan viewer and 273 high-yield one-liners (30+ per chapter). Rust checks, tests, APK and signed AAB builds passed on push and same-repository pull request; AAB signature and persistent upload-key certificate identity were verified.",
+  "last_commit_summary": "Expanded Chapter 3 meiosis and prenatal genetics, added Chapter 9 DNA repair, corrected scientific scope and formatting issues, added eight focused PlantUML maps (21 total), expanded One-liners to 363 (40+ per chapter), and upgraded mindmap viewing to a dedicated full-screen pan/zoom experience. CI verification is pending.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -298,7 +298,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Added 13 offline PlantUML mindmaps with expanded open/zoom/pan viewing, and 273 unique high-yield One-liners (at least 30 per chapter). Rust checks, tests, APK, signed AAB, signature verification and persistent upload-certificate identity checks all passed.",
+    "last_commit_summary": "Expanded Chapter 3 meiosis and prenatal genetics, added Chapter 9 DNA repair, corrected scientific scope and formatting issues, added eight focused PlantUML maps (21 total), expanded One-liners to 363 (40+ per chapter), and upgraded mindmap viewing to a dedicated full-screen pan/zoom experience. CI verification is pending.",
     "checklist": [
       {
         "step": 1,
@@ -342,18 +342,18 @@
       },
       {
         "step": 9,
-        "task": "Create and bundle chapter-wise PlantUML mindmaps covering all nine chapters, including focused maps for stem-cell potency, pedigree risk, DNA repair and sequencing.",
-        "status": "completed"
+        "task": "Create and bundle 21 offline PlantUML mindmaps covering all nine chapters, including focused maps for dense subtopics.",
+        "status": "in_progress"
       },
       {
         "step": 10,
-        "task": "Add an expanded image-style mindmap viewer with open/close, zoom and scroll-pan controls.",
-        "status": "completed"
+        "task": "Provide a dedicated full-screen image-style mindmap viewer with zoom and scroll/swipe/drag panning.",
+        "status": "in_progress"
       },
       {
         "step": 11,
-        "task": "Expand One-liners to at least 30 distinct high-yield revision facts per chapter.",
-        "status": "completed"
+        "task": "Maintain 363 distinct high-yield One-liners across all nine chapters, with at least 40 per chapter.",
+        "status": "in_progress"
       },
       {
         "step": 12,
@@ -368,9 +368,9 @@
       "Android reader is inspected on a physical device at default and larger font sizes.",
       "Rust checks, unit tests and the Android APK build pass after final M3 changes.",
       "A filterable One-liners tab covers all nine chapters, and the Human Genetics icon is consistent across the masthead, desktop window and Android launcher.",
-      "All nine chapters have mindmap coverage: 13 PlantUML sources render to offline SVG assets and are referenced in the app.",
-      "The mindmap viewer supports expanded viewing, zoom controls and scroll-based panning.",
-      "The One-liners bank contains 273 unique revision points, with at least 30 in every chapter.",
+      "All nine chapters have mindmap coverage: 21 PlantUML sources render to offline SVG assets and are referenced in the app.",
+      "The mindmap viewer supports dedicated full-screen viewing, zoom controls and scroll/swipe/drag panning.",
+      "The One-liners bank contains 363 unique revision points, with at least 30 in every chapter.",
       "AAB CI verifies the bundle signature and checks that the signing certificate matches the persistent Play upload keystore; the signed AAB artifact is uploaded."
     ],
     "scope_limits": [
