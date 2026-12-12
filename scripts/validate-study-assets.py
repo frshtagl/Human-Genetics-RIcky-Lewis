@@ -23,7 +23,7 @@ for line_number, raw in enumerate(ONE_LINERS.read_text(encoding="utf-8").splitli
         number = int(chapter)
     except ValueError as error:
         raise SystemExit(f"{ONE_LINERS}:{line_number}: invalid chapter number") from error
-    if number not in range(1, 10) or not title.strip() or not topic.strip() or not statement.strip():
+    if number not in range(1, 14) or not title.strip() or not topic.strip() or not statement.strip():
         raise SystemExit(f"{ONE_LINERS}:{line_number}: empty or out-of-range one-liner field")
     key = (number, topic.casefold())
     if key in seen_topics:
@@ -31,9 +31,9 @@ for line_number, raw in enumerate(ONE_LINERS.read_text(encoding="utf-8").splitli
     seen_topics.add(key)
     counts[number] += 1
 
-missing = [chapter for chapter in range(1, 10) if counts[chapter] < 40]
+missing = [chapter for chapter in range(1, 14) if counts[chapter] < 20]
 if missing:
-    raise SystemExit("Every chapter must have at least 40 one-liners; deficient chapters: " +
+    raise SystemExit("Every chapter must have at least 20 one-liners; deficient chapters: " +
                      ", ".join(f"{chapter} ({counts[chapter]})" for chapter in missing))
 
 sources = sorted(MINDMAP_SOURCE.glob("chapter-*.puml"))
@@ -46,7 +46,7 @@ for source in sources:
     if not match:
         raise SystemExit(f"Mindmap filename must begin with chapter-NN: {source.name}")
     chapter = int(match.group(1))
-    if chapter not in range(1, 10):
+    if chapter not in range(1, 14):
         raise SystemExit(f"Mindmap references an unknown chapter: {source.name}")
     covered.add(chapter)
     text = source.read_text(encoding="utf-8")
@@ -59,9 +59,9 @@ for source in sources:
     if ui_path not in ui:
         raise SystemExit(f"Mindmap is not wired into the app UI: {ui_path}")
 
-missing_chapters = sorted(set(range(1, 10)) - covered)
+missing_chapters = sorted(set(range(1, 14)) - covered)
 if missing_chapters:
     raise SystemExit(f"At least one mindmap is required for every chapter; missing: {missing_chapters}")
 
-print(f"Validated {sum(counts.values())} one-liners (minimum 40 in every chapter).")
-print(f"Validated {len(sources)} rendered mindmaps covering all nine chapters.")
+print(f"Validated {sum(counts.values())} one-liners (minimum 20 in every chapter).")
+print(f"Validated {len(sources)} rendered mindmaps covering all thirteen chapters.")

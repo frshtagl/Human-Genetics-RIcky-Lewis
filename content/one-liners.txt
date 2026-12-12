@@ -364,3 +364,108 @@
 9|Sanger chain termination|Fanconi pathway|The Fanconi-anemia network coordinates repair of interstrand DNA crosslinks that block replication and strand separation.
 9|Sanger chain termination|Translesion synthesis|Translesion synthesis lets specialised polymerases bypass DNA lesions; it is damage tolerance, not lesion excision.
 9|Sanger chain termination|ATM ATR checkpoints|ATM signalling is prominent after double-strand breaks; ATR signalling is important at stalled forks and exposed single-stranded DNA.
+
+# Supplied textbook chapters 10–13: high-yield revision facts
+10|Gene Action: From DNA to Protein|Amino acid|Each common amino acid has an amino group, carboxyl group, hydrogen and distinctive R group.
+10|Gene Action: From DNA to Protein|Essential amino acids|Nine amino acids are essential in the human diet.
+10|Gene Action: From DNA to Protein|Peptide bond|Peptide bonds join amino acids into polypeptide chains.
+10|Gene Action: From DNA to Protein|Gene-to-protein|Genes provide information determining a protein's amino-acid sequence.
+10|Gene Action: From DNA to Protein|mRNA|Messenger RNA carries the coding message from DNA to ribosomes.
+10|Gene Action: From DNA to Protein|tRNA|Transfer RNA carries amino acids and recognises mRNA codons using an anticodon.
+10|Gene Action: From DNA to Protein|rRNA|Ribosomal RNA is a structural and catalytic component of ribosomes.
+10|Gene Action: From DNA to Protein|snRNA|Small nuclear RNA participates in pre-mRNA splicing.
+10|Gene Action: From DNA to Protein|Transcription factors|Transcription factors bind DNA and help regulate transcription.
+10|Gene Action: From DNA to Protein|Promoter|A promoter helps position transcription machinery near a transcription start site.
+10|Gene Action: From DNA to Protein|Enhancer|An enhancer can influence transcription from a distance.
+10|Gene Action: From DNA to Protein|Transcription stages|Transcription proceeds through initiation, elongation and termination.
+10|Gene Action: From DNA to Protein|RNA direction|RNA polymerase reads DNA template 3′→5′ and synthesises RNA 5′→3′.
+10|Gene Action: From DNA to Protein|5-prime cap|The 5′ cap supports mRNA stability, export and translation initiation.
+10|Gene Action: From DNA to Protein|Splicing|Splicing removes introns and joins exons in pre-mRNA.
+10|Gene Action: From DNA to Protein|Alternative splicing|Alternative splicing can produce different mature transcripts from one gene.
+10|Gene Action: From DNA to Protein|Codon|A codon is a three-nucleotide mRNA unit.
+10|Gene Action: From DNA to Protein|Start codon|AUG is the usual translation start codon and encodes methionine.
+10|Gene Action: From DNA to Protein|Stop codons|UAA, UAG and UGA are the three standard stop codons.
+10|Gene Action: From DNA to Protein|Translation termination|A release factor recognises a stop codon and promotes polypeptide release.
+10|Gene Action: From DNA to Protein|Primary structure|Primary protein structure is the linear amino-acid sequence.
+10|Gene Action: From DNA to Protein|Secondary structure|Alpha helices and beta sheets are common secondary structures.
+10|Gene Action: From DNA to Protein|Tertiary structure|Tertiary structure is the overall three-dimensional conformation of one polypeptide.
+10|Gene Action: From DNA to Protein|Quaternary structure|Quaternary structure is the association of multiple polypeptide subunits.
+10|Gene Action: From DNA to Protein|Protein folding|Protein conformation is essential for biological function.
+11|Gene Expression and Epigenetics|Transcriptome|The transcriptome is the RNA collection in a cell or tissue at a particular time.
+11|Gene Expression and Epigenetics|Housekeeping genes|Housekeeping genes support basic cellular functions in many cell types.
+11|Gene Expression and Epigenetics|Tissue-specific expression|Different tissues express different suites of genes.
+11|Gene Expression and Epigenetics|Developmental expression|Gene expression changes as cells and organs develop.
+11|Gene Expression and Epigenetics|Placenta|Placental cells express genes involved in invasion, blood supply, hormones and immune modulation.
+11|Gene Expression and Epigenetics|Single-cell transcriptomics|Single-cell transcriptomics distinguishes expression profiles among cell populations.
+11|Gene Expression and Epigenetics|Globin-chain switching|Embryonic, fetal and adult haemoglobins have different globin-chain compositions.
+11|Gene Expression and Epigenetics|Cell differentiation|Cell specialisation involves selective activation and repression of genes.
+11|Gene Expression and Epigenetics|Epigenetic|Epigenetic changes influence gene activity without altering DNA base sequence.
+11|Gene Expression and Epigenetics|Histones|Histone proteins package DNA into chromatin.
+11|Gene Expression and Epigenetics|Histone acetylation|Histone acetylation is often associated with more open chromatin.
+11|Gene Expression and Epigenetics|Histone methylation|Histone methylation can activate or repress depending on residue and context.
+11|Gene Expression and Epigenetics|Chromatin remodelling|Chromatin remodelling changes nucleosome organisation and DNA accessibility.
+11|Gene Expression and Epigenetics|MicroRNA|MicroRNAs can reduce translation or promote degradation of target RNAs.
+11|Gene Expression and Epigenetics|Microprotein|A microprotein is a small protein, distinct from a microRNA.
+11|Gene Expression and Epigenetics|Exon|An exon is retained in mature RNA after splicing.
+11|Gene Expression and Epigenetics|Intron|An intron is removed from pre-mRNA during splicing.
+11|Gene Expression and Epigenetics|Alternative splicing|Alternative splicing varies exon inclusion and can generate multiple transcript isoforms.
+11|Gene Expression and Epigenetics|Noncoding DNA|Noncoding DNA includes regulatory sequences, introns, repeats and RNA genes.
+11|Gene Expression and Epigenetics|Endogenous retroviral DNA|Endogenous retroviral sequences are inherited remnants of ancient viral integrations.
+11|Gene Expression and Epigenetics|Repeated DNA|Repeated DNA sequences occur in tandem or interspersed arrangements.
+11|Gene Expression and Epigenetics|Tandem repeats|Tandem repeats are repeated DNA units located adjacent to one another.
+11|Gene Expression and Epigenetics|Long noncoding RNA|Long noncoding RNAs can influence gene regulation and chromatin.
+11|Gene Expression and Epigenetics|Gene expression over time|Gene expression varies with tissue, developmental stage and environmental signals.
+12|Gene Mutation|Mutation|A mutation is a change in genetic material.
+12|Gene Mutation|Mutant|A mutant is an organism, cell or allele carrying a mutation.
+12|Gene Mutation|Polymorphism|A polymorphism is a relatively common DNA variant; frequency alone does not prove harmlessness.
+12|Gene Mutation|Germline mutation|A germline mutation can be transmitted to offspring.
+12|Gene Mutation|Somatic mutation|A somatic mutation arises in a non-reproductive cell lineage.
+12|Gene Mutation|Gonadal mosaicism|Gonadal mosaicism means only a subset of reproductive cells carries a variant.
+12|Gene Mutation|Sickle-cell disease|A beta-globin single-base substitution can cause sickle-cell disease.
+12|Gene Mutation|Beta-thalassaemia|Some beta-globin variants reduce or prevent production of beta-globin chains.
+12|Gene Mutation|Collagen genes|Variants in collagen genes can affect connective tissues.
+12|Gene Mutation|Allelic disease|Different variants in one gene can cause distinct disorders.
+12|Gene Mutation|Spontaneous mutation|Spontaneous mutations can arise from replication errors or chemical DNA damage.
+12|Gene Mutation|Induced mutation|Induced mutations arise after exposure to mutagens.
+12|Gene Mutation|Deamination|Deamination is a chemical change that removes an amino group from a base.
+12|Gene Mutation|Depurination|Depurination removes a purine base from DNA.
+12|Gene Mutation|UV mutagenesis|Ultraviolet radiation can produce pyrimidine dimers.
+12|Gene Mutation|Transition|A transition substitutes purine for purine or pyrimidine for pyrimidine.
+12|Gene Mutation|Transversion|A transversion substitutes a purine for a pyrimidine or vice versa.
+12|Gene Mutation|Splice-site variant|A splice-site variant can cause exon skipping or intron retention.
+12|Gene Mutation|Frameshift|A non-triplet coding indel can change the downstream reading frame.
+12|Gene Mutation|Pseudogene|A pseudogene resembles a functional gene but has lost some normal protein-coding capacity.
+12|Gene Mutation|Transposon|A transposon is a mobile DNA element that can disrupt coding or regulatory DNA.
+12|Gene Mutation|Conditional mutation|A conditional mutation has an observable effect only under particular conditions.
+12|Gene Mutation|Base excision repair|Base excision repair removes many small chemically altered bases.
+12|Gene Mutation|Nucleotide excision repair|Nucleotide excision repair removes bulky helix-distorting lesions such as UV photoproducts.
+12|Gene Mutation|Mismatch repair|Mismatch repair corrects replication mismatches and small insertion-deletion loops.
+13|Chromosomes|Chromosome|A chromosome is DNA associated with proteins.
+13|Chromosomes|Sister chromatids|A replicated chromosome consists of two sister chromatids joined at the centromere.
+13|Chromosomes|Centromere|The centromere is the major chromosome constriction and site of kinetochore assembly.
+13|Chromosomes|Kinetochore|The kinetochore enables spindle attachment to a chromosome.
+13|Chromosomes|Telomere|Telomeres protect chromosome ends.
+13|Chromosomes|Euchromatin|Euchromatin is generally less condensed and often gene-rich.
+13|Chromosomes|Heterochromatin|Heterochromatin is more condensed and often enriched in repetitive sequences.
+13|Chromosomes|p arm|The p arm is the short chromosome arm.
+13|Chromosomes|q arm|The q arm is the long chromosome arm.
+13|Chromosomes|Metacentric|A metacentric chromosome has a centromere near the middle.
+13|Chromosomes|Submetacentric|A submetacentric chromosome has an off-centre centromere.
+13|Chromosomes|Acrocentric|An acrocentric chromosome has a centromere near one end.
+13|Chromosomes|Karyotype|A karyotype arranges chromosomes into homologous pairs.
+13|Chromosomes|G-banding|G-banding reveals characteristic chromosome light and dark bands.
+13|Chromosomes|FISH|FISH uses fluorescent DNA probes to detect selected chromosome regions.
+13|Chromosomes|Chromosomal microarray|Chromosomal microarray detects many copy-number gains and losses.
+13|Chromosomes|Aneuploidy|Aneuploidy is gain or loss of individual chromosomes.
+13|Chromosomes|Polyploidy|Polyploidy is the presence of extra complete chromosome sets.
+13|Chromosomes|Nondisjunction|Nondisjunction is failure of homologues or sister chromatids to separate.
+13|Chromosomes|Meiosis I error|Meiosis I nondisjunction involves homologous chromosomes.
+13|Chromosomes|Meiosis II error|Meiosis II nondisjunction involves sister chromatids.
+13|Chromosomes|Trisomy 21|Trisomy 21 is Down syndrome.
+13|Chromosomes|Balanced rearrangement|A balanced rearrangement has no net gain or loss at the test's resolution.
+13|Chromosomes|Robertsonian translocation|A Robertsonian translocation involves fusion of long arms of two acrocentric chromosomes.
+13|Chromosomes|Paracentric inversion|A paracentric inversion does not include the centromere.
+13|Chromosomes|Pericentric inversion|A pericentric inversion includes the centromere.
+13|Chromosomes|Isochromosome|An isochromosome has two copies of one arm and lacks the other arm.
+13|Chromosomes|Ring chromosome|A ring chromosome forms when broken chromosome ends join.
+13|Chromosomes|UPD|Uniparental disomy is inheritance of both copies of a chromosome or segment from one parent.

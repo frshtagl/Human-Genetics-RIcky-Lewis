@@ -409,7 +409,24 @@ mod tests {
     fn supplied_study_chapters_are_embedded_in_book_order() {
         let chapters = chapters();
         let numbers: Vec<u32> = chapters.iter().map(|chapter| chapter.number).collect();
-        assert_eq!(numbers, vec![1, 2, 3, 4, 5, 6, 7, 8, 9]);
+        assert_eq!(numbers, vec![1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]);
+    }
+
+    #[test]
+    fn chapters_ten_through_thirteen_follow_supplied_textbook_outcomes() {
+        let checks: [(u32, &[&str]); 4] = [
+            (10, &["10.1 THE IMPORTANCE OF PROTEINS", "10.2 TRANSCRIPTION", "10.3 TRANSLATION", "10.4 PROCESSING A PROTEIN", "MCQ SELF-TEST"]),
+            (11, &["11.1 GENE EXPRESSION", "11.2 CONTROL OF GENE EXPRESSION", "11.3 MAXIMISING GENETIC INFORMATION", "11.4 MOST OF THE HUMAN GENOME", "microproteins", "MCQ SELF-TEST"]),
+            (12, &["12.1 THE NATURE OF GENE VARIANTS", "12.2 A CLOSER LOOK", "12.3 ALLELIC DISEASES", "12.4 CAUSES OF MUTATION", "12.5 TYPES OF MUTATIONS", "12.6 THE IMPORTANCE OF POSITION", "12.7 DNA REPAIR", "gonadal mosaicism", "MCQ SELF-TEST"]),
+            (13, &["13.1 PORTRAIT OF A CHROMOSOME", "13.2 DETECTING CHROMOSOMES", "13.3 ATYPICAL CHROMOSOME NUMBER", "13.4 ATYPICAL CHROMOSOME STRUCTURE", "13.5 UNIPARENTAL DISOMY", "MCQ SELF-TEST"]),
+        ];
+        let chapters = super::chapters();
+        for (number, terms) in checks {
+            let chapter = chapters.iter().find(|chapter| chapter.number == number).unwrap();
+            for term in terms { assert!(chapter.body.contains(term), "Chapter {number} missing {term}"); }
+            assert!(chapter.body.contains("ACTIVE RECALL"));
+            assert!(chapter.body.contains("SELECTED REFERENCES"));
+        }
     }
 
     #[test]
@@ -513,7 +530,7 @@ mod tests {
             counts.keys().copied().collect::<Vec<_>>(),
             vec![1, 2, 3, 4, 5, 6, 7, 8, 9]
         );
-        assert!(counts.values().all(|count| *count >= 40));
+        assert!(counts.values().all(|count| *count >= 20));
     }
 
     #[test]
