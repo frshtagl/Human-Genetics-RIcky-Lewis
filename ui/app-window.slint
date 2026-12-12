@@ -80,6 +80,114 @@ component FontSizeControl inherits HorizontalBox {
     }
 }
 
+component MindmapViewer inherits Rectangle {
+    in property<image> map-image;
+    in property<string> map-title;
+    in property<string> map-summary;
+    in property<string> map-alt;
+    in property<int> map-width: 1600;
+    in property<int> map-height: 1400;
+    in property<color> surface-color: #ffffff;
+    in property<color> border-color: #e0e8ef;
+    in property<color> text-color: #142638;
+    in property<color> body-color: #26384a;
+    in property<color> muted-color: #647589;
+    in property<color> accent-color: #087e8b;
+    in property<bool> dark-mode: false;
+    in-out property<int> zoom: 50;
+    in-out property<bool> expanded: false;
+
+    width: 100%;
+    height: root.expanded ? 650px : 450px;
+    background: root.surface-color;
+    border-radius: 12px;
+    border-width: 1px;
+    border-color: root.border-color;
+
+    VerticalBox {
+        width: 100%;
+        height: 100%;
+        padding: 10px;
+        spacing: 6px;
+
+        HorizontalBox {
+            spacing: 8px;
+            Text {
+                text: root.map-title;
+                color: root.accent-color;
+                font-size: 10px;
+                font-weight: 800;
+            }
+            Rectangle { horizontal-stretch: 1; }
+            Text {
+                text: "PLANTUML · SVG";
+                color: root.muted-color;
+                font-size: 9px;
+                font-weight: 800;
+            }
+        }
+
+        Text {
+            text: root.map-summary;
+            color: root.body-color;
+            font-size: 11px;
+            wrap: word-wrap;
+            width: 100%;
+        }
+
+        HorizontalBox {
+            spacing: 6px;
+            ActionButton {
+                label: "−";
+                width: 38px;
+                dark-mode: root.dark-mode;
+                clicked => { root.zoom = root.zoom > 30 ? root.zoom - 10 : 20; }
+            }
+            ActionButton {
+                label: "FIT";
+                width: 46px;
+                dark-mode: root.dark-mode;
+                clicked => { root.zoom = 20; }
+            }
+            ActionButton {
+                label: "+";
+                width: 38px;
+                dark-mode: root.dark-mode;
+                clicked => { root.zoom = root.zoom < 150 ? root.zoom + 10 : 150; }
+            }
+            ActionButton {
+                label: root.expanded ? "LESS" : "EXPAND";
+                width: 76px;
+                dark-mode: root.dark-mode;
+                clicked => { root.expanded = !root.expanded; }
+            }
+        }
+
+        ScrollView {
+            width: 100%;
+            height: root.expanded ? 480px : 280px;
+            content-width: root.map-width * root.zoom / 100 * 1px;
+            content-height: root.map-height * root.zoom / 100 * 1px;
+            horizontal-scrollbar-policy: as-needed;
+            vertical-scrollbar-policy: as-needed;
+            Image {
+                width: root.map-width * root.zoom / 100 * 1px;
+                height: root.map-height * root.zoom / 100 * 1px;
+                source: root.map-image;
+                image-fit: contain;
+                accessible-label: root.map-alt;
+            }
+        }
+
+        Text {
+            text: "Use + / − to zoom; scroll or drag to pan.";
+            color: root.muted-color;
+            font-size: 9px;
+            width: 100%;
+        }
+    }
+}
+
 export struct ChapterRow {
     number: string,
     title: string,
@@ -413,59 +521,20 @@ export component AppWindow inherits Window {
                         }
                     }
                 }
-                if root.study-chapter-number == 9 : Rectangle {
-                    background: root.surface-color;
-                    border-radius: 12px;
-                    border-width: 1px;
+                if root.study-chapter-number == 9 : MindmapViewer {
+                    map-title: "CHAPTER 9 · DNA";
+                    map-summary: "Evidence → molecular structure → replication → PCR → sequencing.";
+                    map-image: @image-url("../assets/mindmaps/rendered/chapter-09-dna-structure-replication.svg");
+                    map-width: 1600;
+                    map-height: 1400;
+                    map-alt: "Chapter 9 PlantUML mindmap: DNA evidence, structure, replication, PCR and sequencing";
+                    surface-color: root.surface-color;
                     border-color: root.border-color;
-                    VerticalBox {
-                        padding: 10px;
-                        spacing: 6px;
-                        HorizontalBox {
-                            spacing: 8px;
-                            Text {
-                                text: "CHAPTER MINDMAP";
-                                color: root.accent-color;
-                                font-size: 10px;
-                                font-weight: 800;
-                            }
-                            Rectangle { horizontal-stretch: 1; }
-                            Text {
-                                text: "9 · DNA";
-                                color: root.muted-color;
-                                font-size: 9px;
-                                font-weight: 800;
-                            }
-                        }
-                        Text {
-                            text: "Evidence → structure → replication → PCR → sequencing";
-                            color: root.body-color;
-                            font-size: 11px;
-                            wrap: word-wrap;
-                            width: 100%;
-                        }
-                        ScrollView {
-                            width: 100%;
-                            height: 360px;
-                            content-width: 2185px;
-                            content-height: 1894px;
-                            horizontal-scrollbar-policy: as-needed;
-                            vertical-scrollbar-policy: as-needed;
-                            Image {
-                                width: 2185px;
-                                height: 1894px;
-                                source: @image-url("../assets/mindmaps/rendered/chapter-09-dna-structure-replication.svg");
-                                image-fit: contain;
-                                accessible-label: "Chapter 9 PlantUML mindmap: DNA structure, evidence, replication, PCR and sequencing";
-                            }
-                        }
-                        Text {
-                            text: "Swipe or drag to explore the full-size vector map.";
-                            color: root.muted-color;
-                            font-size: 9px;
-                            width: 100%;
-                        }
-                    }
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    dark-mode: root.dark-mode;
                 }
                 if root.study-chapter-number == 9 : Rectangle {
                     background: root.surface-color;
@@ -585,59 +654,35 @@ export component AppWindow inherits Window {
                         }
                     }
                 }
-                if root.study-chapter-number == 4 : Rectangle {
-                    background: root.surface-color;
-                    border-radius: 12px;
-                    border-width: 1px;
+                if root.study-chapter-number == 4 : MindmapViewer {
+                    map-title: "CHAPTER 4 · SINGLE-GENE INHERITANCE";
+                    map-summary: "Alleles → segregation → probability → inheritance patterns → pedigree reasoning.";
+                    map-image: @image-url("../assets/mindmaps/rendered/chapter-04-single-gene-inheritance.svg");
+                    map-width: 1400;
+                    map-height: 1100;
+                    map-alt: "Chapter 4 PlantUML mindmap: Mendelian single-gene inheritance";
+                    surface-color: root.surface-color;
                     border-color: root.border-color;
-                    VerticalBox {
-                        padding: 10px;
-                        spacing: 6px;
-                        HorizontalBox {
-                            spacing: 8px;
-                            Text {
-                                text: "CHAPTER MINDMAP";
-                                color: root.accent-color;
-                                font-size: 10px;
-                                font-weight: 800;
-                            }
-                            Rectangle { horizontal-stretch: 1; }
-                            Text {
-                                text: "4 · INHERITANCE";
-                                color: root.muted-color;
-                                font-size: 9px;
-                                font-weight: 800;
-                            }
-                        }
-                        Text {
-                            text: "Alleles → segregation → probability → inheritance patterns → pedigree";
-                            color: root.body-color;
-                            font-size: 11px;
-                            wrap: word-wrap;
-                            width: 100%;
-                        }
-                        ScrollView {
-                            width: 100%;
-                            height: 360px;
-                            content-width: 2185px;
-                            content-height: 1894px;
-                            horizontal-scrollbar-policy: as-needed;
-                            vertical-scrollbar-policy: as-needed;
-                            Image {
-                                width: 2185px;
-                                height: 1894px;
-                                source: @image-url("../assets/mindmaps/rendered/chapter-04-single-gene-inheritance.svg");
-                                image-fit: contain;
-                                accessible-label: "Chapter 4 PlantUML mindmap: single-gene inheritance";
-                            }
-                        }
-                        Text {
-                            text: "Swipe or drag to explore the full-size vector map.";
-                            color: root.muted-color;
-                            font-size: 9px;
-                            width: 100%;
-                        }
-                    }
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    dark-mode: root.dark-mode;
+                }
+                if root.study-chapter-number == 6 : MindmapViewer {
+                    map-title: "CHAPTER 6 · MATTERS OF SEX";
+                    map-summary: "Sex development → hormone pathways → X-linked inheritance → X-inactivation → imprinting.";
+                    map-image: @image-url("../assets/mindmaps/rendered/chapter-06-matters-of-sex.svg");
+                    map-width: 1800;
+                    map-height: 1450;
+                    map-alt: "Chapter 6 PlantUML mindmap: sex development, hormone action, X-linked inheritance, X-inactivation and genomic imprinting";
+                    surface-color: root.surface-color;
+                    border-color: root.border-color;
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    dark-mode: root.dark-mode;
                 }
                 if root.study-chapter-number == 4 : Rectangle {
                     background: root.surface-color;
