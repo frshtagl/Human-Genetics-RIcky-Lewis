@@ -55,7 +55,7 @@ fn chapter_rows(chapters: &[StudyChapter]) -> ModelRc<ChapterRow> {
     )
 }
 
-fn one_liner_groups() -> ModelRc<OneLinerGroup> {
+fn mind_map_rows() -> ModelRc<MindMapRow> { model(content::mind_maps().into_iter().map(|m| MindMapRow { chapter_number: m.chapter_number as i32, title: m.title.into(), diagram: m.diagram.into() }).collect()) }\n\nfn one_liner_groups() -> ModelRc<OneLinerGroup> {
     let mut grouped = BTreeMap::<u32, (String, Vec<content::OneLiner>)>::new();
 
     for line in one_liners() {
@@ -458,7 +458,7 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     let ui = AppWindow::new()?;
     let chapter_list = state.borrow().chapters.clone();
     ui.set_chapters(chapter_rows(&chapter_list));
-    ui.set_one_liner_groups(one_liner_groups());
+    ui.set_one_liner_groups(one_liner_groups());\n    ui.set_mind_maps(mind_map_rows());
     ui.set_app_status(status.into());
     ui.set_search_results(model(Vec::<SearchRow>::new()));
     ui.set_bookmark_items(model(Vec::<BookmarkRow>::new()));
