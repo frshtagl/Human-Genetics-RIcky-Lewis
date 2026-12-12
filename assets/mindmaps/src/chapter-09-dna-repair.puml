@@ -31,7 +31,9 @@ right side
 *** Repair failure increases mutation burden
 *** Replication stress can cause chromosome instability
 ** Clinical relevance
-*** Repair genes can be tumour suppressors
-*** Pathway defects create characteristic sensitivities
-*** Assay and tissue context affect interpretation
+*** NER defects: xeroderma pigmentosum (XP)
+*** MMR defects: Lynch syndrome
+*** HR defects: BRCA1/2-associated susceptibility
+*** Fanconi pathway: interstrand-crosslink repair
+*** POLH defect: XP variant; NER remains intact
 @endmindmap
