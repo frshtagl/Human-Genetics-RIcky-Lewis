@@ -1,0 +1,25 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+* CHROMOSOME STRUCTURE AND ABNORMALITIES
+** Chromosome anatomy
+*** Chromatids, centromere and kinetochore
+*** Telomeres, euchromatin and heterochromatin
+*** Metacentric, submetacentric and acrocentric
+** Detection
+*** Metaphase preparation and karyotype
+*** G-banding and FISH
+*** Chromosomal microarray
+** Numerical abnormalities
+*** Aneuploidy and polyploidy
+*** Nondisjunction and mosaicism
+** Structural abnormalities
+*** Deletion, duplication and translocation
+*** Inversions, isochromosomes and rings
+** Uniparental disomy
+*** Heterodisomy and isodisomy
+*** Imprinting and recessive-allele effects
+@endmindmap

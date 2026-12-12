@@ -1,0 +1,23 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+* GENE MUTATION AND DNA REPAIR
+** Nature of variants
+*** Mutation, mutant and polymorphism
+*** Germline, somatic and gonadal mosaicism
+** Examples and causes
+*** Beta-globin and collagen variants
+*** Spontaneous and induced mutations
+** Mutation types
+*** Transitions and transversions
+*** Splice-site changes and indels
+*** Pseudogenes and transposons
+*** Position and conditional effects
+** DNA repair
+*** Direct reversal, BER and NER
+*** Mismatch repair
+*** Double-strand break repair
+@endmindmap

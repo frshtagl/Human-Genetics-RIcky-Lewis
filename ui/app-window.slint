@@ -1080,6 +1080,78 @@ export component AppWindow inherits Window {
 }
 
 
+        if root.study-chapter-number == 10 : MindmapViewer {
+            map-title: "GENE ACTION · DNA TO PROTEIN";
+            map-summary: "Transcription → RNA processing → genetic code → translation → protein folding.";
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-10-gene-action-dna-to-protein.svg");
+            map-width: 1800;
+            map-height: 1450;
+            map-alt: "Chapter 10 PlantUML mindmap: GENE ACTION · DNA TO PROTEIN";
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            dark-mode: root.dark-mode;
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+        }
+        if root.study-chapter-number == 11 : MindmapViewer {
+            map-title: "GENE EXPRESSION · EPIGENETICS";
+            map-summary: "Time and tissue → chromatin regulation → RNA control → genome diversity.";
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-11-gene-expression-epigenetics.svg");
+            map-width: 1800;
+            map-height: 1450;
+            map-alt: "Chapter 11 PlantUML mindmap: GENE EXPRESSION · EPIGENETICS";
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            dark-mode: root.dark-mode;
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+        }
+        if root.study-chapter-number == 12 : MindmapViewer {
+            map-title: "GENE MUTATION · DNA REPAIR";
+            map-summary: "Variant meaning → causes → sequence changes → position effects → repair pathways.";
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-12-gene-mutation-repair.svg");
+            map-width: 1800;
+            map-height: 1450;
+            map-alt: "Chapter 12 PlantUML mindmap: GENE MUTATION · DNA REPAIR";
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            dark-mode: root.dark-mode;
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+        }
+        if root.study-chapter-number == 13 : MindmapViewer {
+            map-title: "CHROMOSOMES · STRUCTURE AND ABNORMALITIES";
+            map-summary: "Chromosome anatomy → detection → numerical changes → structural changes → UPD.";
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-13-chromosomes-structure-abnormalities.svg");
+            map-width: 1800;
+            map-height: 1450;
+            map-alt: "Chapter 13 PlantUML mindmap: CHROMOSOMES · STRUCTURE AND ABNORMALITIES";
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            dark-mode: root.dark-mode;
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+        }
                 if root.study-chapter-number == 4 : Rectangle {
                     background: root.surface-color;
                     border-radius: 12px;

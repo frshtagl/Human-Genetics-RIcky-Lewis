@@ -1,0 +1,23 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+* GENE EXPRESSION AND EPIGENETICS
+** Expression through time and tissue
+*** Transcriptome and housekeeping genes
+*** Placenta and organ development
+*** Embryonic, fetal and adult globin switching
+** Epigenetic control
+*** Histone modifications
+*** Chromatin remodelling
+*** MicroRNAs and microproteins
+** Maximising information
+*** Exons and introns
+*** Alternative splicing
+** Noncoding genome
+*** Endogenous viral DNA
+*** Noncoding RNA genes
+*** Tandem and interspersed repeats
+@endmindmap

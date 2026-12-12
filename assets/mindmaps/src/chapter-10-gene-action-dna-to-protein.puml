@@ -1,0 +1,24 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+* GENE ACTION: DNA TO PROTEIN
+** Protein and amino acids
+*** Amino-acid sequence
+*** Peptide bonds
+*** Four levels of protein structure
+** Transcription
+*** RNA polymerase and transcription factors
+*** Initiation, elongation and termination
+** RNA processing
+*** 5′ cap and poly-A tail
+*** Splicing and alternative splicing
+** Translation
+*** Codons and anticodons
+*** Initiation, elongation and termination
+** Protein fate
+*** Folding and chaperones
+*** Modification, targeting and degradation
+@endmindmap
