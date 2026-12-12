@@ -572,7 +572,7 @@ mod tests {
     }
 
     #[test]
-    fn one_liners_cover_all_nine_chapters_with_high_yield_depth() {
+    fn one_liners_cover_all_thirteen_chapters_with_high_yield_depth() {
         let lines = super::one_liners();
         let mut counts = std::collections::BTreeMap::<u32, usize>::new();
         for line in &lines {
@@ -583,7 +583,7 @@ mod tests {
         }
         assert_eq!(
             counts.keys().copied().collect::<Vec<_>>(),
-            vec![1, 2, 3, 4, 5, 6, 7, 8, 9]
+            vec![1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
         );
         assert!(counts.values().all(|count| *count >= 20));
     }
