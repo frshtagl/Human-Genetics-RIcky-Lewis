@@ -214,7 +214,7 @@ component McqOption inherits Rectangle {
     in property<bool> revealed: false;
     in property<bool> dark-mode: false;
     in property<color> surface-color: #ffffff;
-    in property<color> border-color: #e0e8ef;
+    in property<color> frame-border-color: #e0e8ef;
     in property<color> body-color: #26384a;
     in property<color> accent-color: #087e8b;
     in property<color> accent-soft-color: #e3f3f5;
@@ -229,7 +229,7 @@ component McqOption inherits Rectangle {
     border-width: 1px;
     border-color: root.revealed && root.correct
         ? (root.dark-mode ? #3e8b68 : #86cda2)
-        : (root.selected ? root.accent-color : root.border-color);
+        : (root.selected ? root.accent-color : root.frame-border-color);
     Text {
         text: root.label;
         color: root.revealed && root.correct
@@ -263,7 +263,7 @@ component McqCard inherits Rectangle {
     in property<string> explanation;
     in property<bool> dark-mode: false;
     in property<color> surface-color: #ffffff;
-    in property<color> border-color: #e0e8ef;
+    in property<color> frame-border-color: #e0e8ef;
     in property<color> text-color: #142638;
     in property<color> body-color: #26384a;
     in property<color> muted-color: #647589;
@@ -276,7 +276,7 @@ component McqCard inherits Rectangle {
     background: root.surface-color;
     border-radius: 14px;
     border-width: 1px;
-    border-color: root.border-color;
+    border-color: root.frame-border-color;
     VerticalBox {
         padding: 14px;
         spacing: 8px;
@@ -303,7 +303,7 @@ component McqCard inherits Rectangle {
             revealed: root.answer-visible;
             dark-mode: root.dark-mode;
             surface-color: root.surface-color;
-            border-color: root.border-color;
+            frame-border-color: root.frame-border-color;
             body-color: root.body-color;
             accent-color: root.accent-color;
             accent-soft-color: root.accent-soft-color;
@@ -316,7 +316,7 @@ component McqCard inherits Rectangle {
             revealed: root.answer-visible;
             dark-mode: root.dark-mode;
             surface-color: root.surface-color;
-            border-color: root.border-color;
+            frame-border-color: root.frame-border-color;
             body-color: root.body-color;
             accent-color: root.accent-color;
             accent-soft-color: root.accent-soft-color;
@@ -329,7 +329,7 @@ component McqCard inherits Rectangle {
             revealed: root.answer-visible;
             dark-mode: root.dark-mode;
             surface-color: root.surface-color;
-            border-color: root.border-color;
+            frame-border-color: root.frame-border-color;
             body-color: root.body-color;
             accent-color: root.accent-color;
             accent-soft-color: root.accent-soft-color;
@@ -342,7 +342,7 @@ component McqCard inherits Rectangle {
             revealed: root.answer-visible;
             dark-mode: root.dark-mode;
             surface-color: root.surface-color;
-            border-color: root.border-color;
+            frame-border-color: root.frame-border-color;
             body-color: root.body-color;
             accent-color: root.accent-color;
             accent-soft-color: root.accent-soft-color;
@@ -1862,7 +1862,7 @@ export component AppWindow inherits Window {
                     explanation: question.explanation;
                     dark-mode: root.dark-mode;
                     surface-color: root.surface-color;
-                    border-color: root.border-color;
+                    frame-border-color: root.border-color;
                     text-color: root.text-color;
                     body-color: root.body-color;
                     muted-color: root.muted-color;
