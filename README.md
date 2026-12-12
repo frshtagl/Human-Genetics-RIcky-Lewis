@@ -100,6 +100,53 @@ The workflow also runs automatically on pushes to \`main\`, \`agent/**\` and \`g
 
 By default, each build creates a temporary development signing key on the runner. For repeat test installs that must upgrade in place, you may optionally add the GitHub Actions repository secrets `ANDROID_RELEASE_KEYSTORE_BASE64` and `ANDROID_RELEASE_KEYSTORE_PASSWORD`. Store a base64-encoded, single-key Java keystore and its password in those secrets; use the same password for the keystore and private key. The workflow validates the keystore before building. If both secrets are present, the same development key is reused; if neither is present, an ephemeral key is generated; if only one is present, the build fails rather than silently changing signing identity. Never commit or paste the keystore or password into source files or chat. This remains development signing, not a permanent Play Store signing identity. When switching from an earlier ephemeral-signed install to a persistent key for the first time, uninstall the old app before installing the new one.
 
+### Build a signed Google Play App Bundle (AAB)
+
+The separate **Android AAB Builder** workflow uses `cargo-ndk` to compile the Rust/Slint native library and Gradle to package a signed Android App Bundle. It runs automatically on pushes to `main` and `genetics-depth-foundation`, and can also be started manually from **Actions → Android AAB Builder → Run workflow**. It intentionally does not run for pull requests: the workflow uses a private upload key, so signing secrets must never be exposed to untrusted pull-request code.
+
+#### One-time upload-key setup
+
+Create a dedicated, long-lived Play upload keystore on a trusted machine. Do not reuse the temporary APK development key, commit the keystore, or send it through chat.
+
+```sh
+keytool -genkeypair -v \
+  -keystore human-genetics-upload.jks \
+  -alias human-genetics-upload \
+  -keyalg RSA -keysize 2048 -validity 10000
+```
+
+Keep the keystore and both passwords in a secure backup. Then encode the keystore for a GitHub Actions secret:
+
+```sh
+base64 -w 0 human-genetics-upload.jks
+```
+
+In the repository, open **Settings → Secrets and variables → Actions → New repository secret** and create these four secrets:
+
+| Secret | Value |
+|---|---|
+| `ANDROID_UPLOAD_KEYSTORE_BASE64` | The complete base64 output from the command above |
+| `ANDROID_UPLOAD_STORE_PASSWORD` | The keystore password |
+| `ANDROID_UPLOAD_KEY_ALIAS` | `human-genetics-upload` |
+| `ANDROID_UPLOAD_KEY_PASSWORD` | The private-key password |
+
+The workflow checks all four secrets and verifies the keystore and alias before signing. If a secret is missing or invalid, the release build fails rather than producing an unsigned bundle.
+
+You can also export the public upload certificate if Play Console asks for it:
+
+```sh
+keytool -export -rfc \
+  -keystore human-genetics-upload.jks \
+  -alias human-genetics-upload \
+  -file human-genetics-upload-certificate.pem
+```
+
+The private keystore must remain backed up. The public certificate is safe to register with Google Play. For a new Play Store app, enroll in **Play App Signing** and use this key as the upload key; Google Play then signs the APKs delivered to users. If the app already has a Play Console upload certificate, use the matching existing upload key instead of creating a different one.
+
+Each workflow run assigns a unique version code (`1,000,000 + GitHub Actions run number`) and takes the human-readable version name from `Cargo.toml`. If this app already has a Play Store release with a version code above that range, adjust the version-code base before uploading.
+
+After the first successful run, download **Human-Genetics-Android-AAB** from the workflow run's **Artifacts** section. It contains the signed `human-genetics-reader.aab` and the public upload certificate. Upload the AAB to the appropriate track in Google Play Console; the workflow does not publish to the Play Store automatically.
+
 ### Build locally with one command
 
 On a Linux machine with internet access, run:
