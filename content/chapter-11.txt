@@ -12,7 +12,7 @@ LEARNING OUTCOMES
 6. Discuss how viral DNA, noncoding RNAs and repeated DNA sequences account for large proportions of the human genome.
 
 11.1 GENE EXPRESSION THROUGH TIME AND TISSUE
-Gene expression is the use of information in a gene to produce a functional RNA or protein. The collection of RNA molecules present in a cell or tissue at a particular time is its transcriptome. Different tissues express different suites of genes, and a tissue can alter expression as an organism develops, ages or responds to its environment.
+Gene expression is the use of information in a gene to produce a functional RNA or protein. The textbook defines the transcriptome as the collection of mRNA molecules in a cell. Single-cell transcriptomics catalogs mRNAs in individual cells, while proteomics catalogs the proteins a cell makes under particular conditions. Different tissues express different suites of genes, and a tissue can alter expression as an organism develops, ages or responds to its environment.
 
 Housekeeping genes support basic cellular functions and are expressed in many cell types. Other genes are tissue-specific, developmental-stage-specific or responsive to internal and external signals. Gene expression is dynamic rather than fixed.
 
@@ -29,31 +29,29 @@ As organs develop, cells acquire specialised functions by turning selected genes
 Gene expression is regulated by chromatin structure, transcription factors, RNA processing and RNA stability. DNA associates with histone proteins to form chromatin. Chemical groups attached to histones influence DNA packaging and accessibility to transcription machinery.
 
 11.2.1 Histone modification and chromatin remodelling
-Histones can be modified by small chemical groups, including acetyl, methyl and phosphate groups. These modifications alter interactions among histones, DNA and regulatory proteins. Histone acetylation is often associated with more open chromatin and greater access for transcription factors. Histone methylation can be associated with activation or repression depending on residue and context; it is not uniformly activating or silencing.
+The three major small chemical groups discussed in the textbook are acetyl, methyl and phosphate groups. Acetylation and phosphorylation of certain histone proteins enable transcription of associated genes by making DNA more accessible to transcription factors and RNA polymerase. Deacetylases remove acetyl groups and can shut transcription off. In the textbook model, methylation at specific histone sites attracts proteins that prevent transcription and can spread gene silencing. These changes are epigenetic because they alter gene activity without changing the DNA base sequence.
 
 Chromatin-remodelling complexes reposition or restructure nucleosomes, changing DNA accessibility. Epigenetic changes do not alter the DNA base sequence. Many are reversible and can be maintained through cell division; transmission through multiple generations is more limited and locus-dependent.
 
 11.2.2 MicroRNAs and microproteins
-MicroRNAs are short noncoding RNAs that associate with protein complexes and bind target RNAs. They can reduce translation or promote degradation of target transcripts, lowering production of particular proteins.
-
-Microproteins are small proteins that can influence the activity of larger proteins or protein complexes, including components of gene-expression pathways. Do not confuse microproteins with microRNAs: one is a small protein, the other is a short RNA.
+MicroRNAs are short noncoding RNAs (about 21–22 bases in the textbook description) that bind selected mRNAs and block their translation into protein. Microproteins are very small proteins that fit into structural pockets of larger proteins and alter their function. Do not confuse microproteins with microRNAs: one is a small protein, the other is a short RNA.
 
 11.3 MAXIMISING GENETIC INFORMATION
 Many eukaryotic genes contain exons and introns. Exons are retained in mature RNA, while introns are removed during splicing. Alternative splicing combines exons in different ways, allowing one gene to produce multiple mRNA transcripts and potentially different protein products. The number and function of products depend on transcript stability, translation and tissue context.
 
-Alternative splicing can involve exon skipping, alternative 5′ or 3′ splice sites and intron retention. A change in splicing can alter a protein sequence, remove a functional domain or change whether an RNA is translated.
+Alternative splicing can involve exon skipping, alternative 5′ or 3′ splice sites and intron retention. Introns can also contain sequences that encode regulatory RNAs, including microRNAs. Protein diversity is further increased by post-translational modification and by cleavage of a precursor polypeptide into two functional proteins. A change in splicing can alter a protein sequence, remove a functional domain or change whether an RNA is translated.
 
 11.4 MOST OF THE HUMAN GENOME DOES NOT ENCODE PROTEIN
-Only a small fraction of the human genome directly encodes protein. The remaining DNA includes introns, regulatory sequences, structural regions, repeated sequences, remnants of ancient viral insertions and genes that produce functional noncoding RNAs.
+Only about 1.5% of human DNA directly encodes protein, according to the supplied chapter. The remaining genome includes viral sequences, genes for noncoding RNAs, pseudogenes, introns, promoters and other control sequences, and repeated sequences such as transposons. Non-protein-coding DNA is not automatically nonfunctional.
 
 11.4.1 Viral DNA
-Endogenous retroviral sequences are remnants of viral DNA that became integrated into ancestral germline genomes and were inherited. Most no longer form infectious viruses, although some sequences have been co-opted for biological functions or can influence gene regulation.
+Some viruses leave DNA sequences in host genomes. Retroviruses use reverse transcriptase to copy their RNA genome into DNA, which can then insert into a human chromosome. Inherited viral-derived sequences are part of the non-protein-coding genome; their presence does not mean that an infectious virus is present.
 
 11.4.2 Noncoding RNAs
 Noncoding RNA genes produce RNA molecules that are not translated into proteins. Examples include rRNA, tRNA, snRNA, miRNA and long noncoding RNA. These molecules participate in protein synthesis, RNA processing, gene regulation and chromatin organisation. Non-protein-coding DNA is therefore not simply “junk.”
 
 11.4.3 Repeated DNA sequences
-Repeated DNA occurs in many forms, including tandem and interspersed repeats. Some repeats contribute to chromosome structure, genome organisation and gene regulation. Repeat copy number can vary among individuals and influence phenotype or genomic stability. Repeated sequences can also provide substrates for recombination and mutation.
+Repeated DNA occurs in many forms, including transposons, segmental duplications, pseudogene copies, simple sequence repeats, telomeres and centromeric sequences. Some repeats contribute to chromosome structure and genome organisation; others can provide raw material for evolutionary change or influence mutation and recombination.
 
 HIGH-YIELD COMPARISON
 | Concept | Main point | Example |

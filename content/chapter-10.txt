@@ -39,7 +39,7 @@ Transcription factors bind particular DNA sequences and regulate transcription. 
 Eukaryotic pre-mRNA is processed: a 5′ cap is added, introns are removed and exons joined by splicing, and a poly-A tail is added at the 3′ end. These modifications support stability, export and translation. Alternative splicing retains different exon combinations in mature transcripts.
 
 10.3 TRANSLATION OF A PROTEIN
-Translation converts mRNA nucleotide sequence into an amino-acid sequence. The genetic code is read in triplets called codons. There are 64 possible codons: 61 specify amino acids and three signal termination. AUG is the usual start codon and encodes methionine; UAA, UAG and UGA are stop codons.
+Translation converts mRNA nucleotide sequence into an amino-acid sequence. The genetic code is read in triplets called codons. There are 64 possible codons: 61 specify amino acids and three signal termination. The code is triplet, nonoverlapping and degenerate, and is nearly universal (with known exceptions, including mitochondrial codes). AUG is the usual start codon and encodes methionine; UAA, UAG and UGA are stop codons.
 
 Researchers deciphered the code using cell-free protein-synthesis systems, synthetic RNA molecules and experiments linking RNA sequences to amino acids incorporated into proteins.
 

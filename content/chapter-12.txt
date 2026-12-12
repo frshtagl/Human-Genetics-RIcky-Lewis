@@ -20,7 +20,7 @@ LEARNING OUTCOMES
 14. Describe types of DNA repair.
 
 12.1 THE NATURE OF GENE VARIANTS
-A mutation is a change in genetic material; a mutant is an organism, cell or allele carrying a mutation. A polymorphism is a relatively common DNA variant, traditionally often defined using a population frequency threshold around 1%. Frequency alone does not prove that a variant is harmless. “Variant” is a broad term for DNA differences, including benign, uncertain and disease-associated changes.
+A mutation is a change in a gene's base sequence that can cause a mutant phenotype; a mutant is an organism, cell or allele carrying a mutation. A mutation may disrupt a protein's function or abundance, or introduce a new function. In general, many loss-of-function mutations are recessive and many gain-of-function mutations are dominant, although inheritance depends on the gene and mechanism. A polymorphism is a relatively common DNA variant, traditionally often defined using a population frequency threshold around 1%. Frequency alone does not prove that a variant is harmless. “Variant” is a broad term for DNA differences, including benign, uncertain and disease-associated changes.
 
 Germline mutations occur in cells that contribute to eggs or sperm and can be transmitted to offspring. Somatic mutations arise in non-reproductive cells and are generally not inherited by offspring, although they can contribute to mosaicism, cancer or tissue-specific disease. Gonadal mosaicism occurs when only a subset of reproductive cells carries a variant, creating recurrence risk even when the variant is not detected in parental blood.
 
@@ -52,12 +52,10 @@ Insertions add DNA bases and deletions remove them. In coding sequence, an inser
 Translocations and other rearrangements move DNA segments to new locations. A rearrangement can interrupt a gene, change its regulatory environment or bring it near a different promoter. Copy-number variants include deletions and duplications that alter the number of copies of a genomic segment.
 
 12.5.4 Pseudogenes and transposons
-Pseudogenes resemble functional genes but have lost some or all ability to encode a normal functional product. Their sequences can contribute to mutations through recombination with related functional genes or by disrupting genomic organisation.
-
-Transposons are mobile DNA elements. Their insertion into a gene or regulatory region can disrupt normal function or alter expression. Some transposable elements move through an RNA intermediate; others move as DNA.
+A pseudogene is a DNA sequence similar to a protein-encoding gene but is not translated into a normal protein. A pseudogene can arise when a duplicate of a gene accumulates mutations; similarity between the pseudogene and its functional counterpart can disrupt chromosome pairing and contribute to abnormal recombination. Transposons are mobile DNA elements: they can disrupt the site they leave, shut off transcription of a gene they enter, or alter a reading frame if the inserted length is not divisible by three.
 
 12.6 THE IMPORTANCE OF POSITION
-A mutation's consequence depends on where it occurs. A coding variant can change an amino acid, create a stop codon or alter splicing. A regulatory variant can change amount, timing or tissue distribution of expression. A variant in a region with little measurable function may have no detectable effect. Different positions in one gene can therefore produce different phenotypes.
+A mutation's consequence depends on where it occurs. A coding variant can change an amino acid, create a stop codon or alter splicing. A regulatory variant can change amount, timing or tissue distribution of expression. A variant in a region with little measurable function may have no detectable effect. In globin genes, some variants affect oxygen transport while others may have little effect; synonymous codons can limit the consequences of a base change, and a substitution may sometimes replace an amino acid with one of similar shape.
 
 A conditional mutation produces an observable effect only under particular environmental or physiological conditions. A temperature-sensitive variant, for example, may impair protein function at one temperature but not another.
 
@@ -65,11 +63,12 @@ A conditional mutation produces an observable effect only under particular envir
 DNA is damaged by replication errors, spontaneous chemical reactions, ultraviolet light, ionising radiation and other exposures. Repair systems recognise different classes of damage:
 • Direct reversal: some lesions can be chemically reversed without removing a stretch of DNA. Humans lack photoreactivation that uses light to split UV-induced pyrimidine dimers.
 • Base excision repair (BER): removes small chemically altered bases; DNA glycosylases recognise damaged bases, and the site is processed and replaced.
-• Nucleotide excision repair (NER): removes a short DNA segment containing bulky, helix-distorting lesions, including UV photoproducts.
-• Mismatch repair (MMR): corrects mispaired bases and small insertion/deletion loops that escape replication proofreading.
-• Double-strand break repair: homologous recombination uses a homologous DNA template; nonhomologous end joining rejoins broken ends and can introduce small sequence changes.
+• Nucleotide excision repair (NER): removes and replaces up to about 30 nucleotides around bulky DNA damage such as UV-induced pyrimidine dimers.
+• Base excision repair (BER): replaces about one to five nucleotides to correct small lesions such as oxidative base damage.
+• Mismatch repair (MMR): checks newly replicated DNA and corrects mismatched bases and small loops.
+• Other repair processes restore damage to the sugar-phosphate backbone. Damage tolerance can allow DNA replication to continue beyond a mismatch or lesion, although it does not necessarily remove the damage.
 
-DNA repair reduces mutation accumulation but is not perfect. A defect in a repair pathway can increase susceptibility to particular mutation types and disease.
+DNA repair reduces mutation accumulation but is not perfect. Humans do not have photoreactivation repair, which uses visible light to split pyrimidine dimers. Mutations in DNA-repair genes can increase chromosome breakage and cancer risk; disorders discussed in the textbook include xeroderma pigmentosum, trichothiodystrophy and ataxia telangiectasia.
 
 HIGH-YIELD COMPARISON
 | Concept | Definition or consequence |
