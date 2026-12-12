@@ -373,7 +373,7 @@ export component AppWindow inherits Window {
                     label: root.color-scheme == 0 ? "TEAL" : root.color-scheme == 1 ? "VIOLET" : "AMBER";
                     width: 58px;
                     height: 40px;
-                    clicked => { root.color-scheme = (root.color-scheme + 1) % 3; }
+                    clicked => { root.color-scheme = root.color-scheme == 2 ? 0 : root.color-scheme + 1; }
                 }
             }
         }
