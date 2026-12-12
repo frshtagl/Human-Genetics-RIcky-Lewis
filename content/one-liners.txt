@@ -143,3 +143,46 @@
 9|DNA Structure and Replication|PCR|PCR selectively amplifies a target DNA region through repeated denaturation, primer annealing and extension using a thermostable DNA polymerase such as Taq.
 9|DNA Structure and Replication|Sanger sequencing|Sanger sequencing uses chain-terminating dideoxynucleotides to generate DNA fragments whose terminal bases reveal the sequence after size separation.
 9|DNA Structure and Replication|Next-generation sequencing|Next-generation sequencing reads millions of DNA fragments in parallel, greatly increasing sequencing throughput compared with traditional single-fragment methods.
+10|Gene Action: From DNA to Protein|Genetic code|The genetic code is degenerate but unambiguous.
+10|Gene Action: From DNA to Protein|Transcription|RNA polymerase synthesizes RNA 5′→3′ using the template strand.
+10|Gene Action: From DNA to Protein|Splicing|Alternative splicing allows one gene to produce multiple transcript isoforms.
+10|Gene Action: From DNA to Protein|Translation|Ribosomes read mRNA codons while tRNAs deliver amino acids.
+10|Gene Action: From DNA to Protein|Start codon|AUG usually initiates translation.
+10|Gene Action: From DNA to Protein|Frameshift|A non-triplet insertion or deletion changes downstream codons.
+10|Gene Action: From DNA to Protein|Promoter|A promoter helps recruit transcription machinery.
+10|Gene Action: From DNA to Protein|Enhancer|An enhancer can regulate transcription from a distance.
+10|Gene Action: From DNA to Protein|Stop codons|UAA, UAG and UGA terminate translation.
+10|Gene Action: From DNA to Protein|Regulatory variant|A noncoding variant can alter gene expression.
+11|Gene Expression and Epigenetics|Epigenetics|Epigenetic regulation changes gene activity without changing DNA sequence.
+11|Gene Expression and Epigenetics|DNA methylation|Promoter CpG methylation is often associated with reduced transcription.
+11|Gene Expression and Epigenetics|Histone acetylation|Histone acetylation commonly loosens chromatin.
+11|Gene Expression and Epigenetics|Chromatin|Euchromatin is relatively open; heterochromatin is relatively compact.
+11|Gene Expression and Epigenetics|Imprinting|Expression can depend on parental origin.
+11|Gene Expression and Epigenetics|X-inactivation|X-inactivation balances X-linked dosage in many female mammalian cells.
+11|Gene Expression and Epigenetics|Barr body|A Barr body is a largely inactive X chromosome.
+11|Gene Expression and Epigenetics|Noncoding RNA|miRNAs can reduce translation or promote transcript degradation.
+11|Gene Expression and Epigenetics|Environment|Nutrition, stress and toxins can influence epigenetic states.
+11|Gene Expression and Epigenetics|Reversibility|Many epigenetic marks are potentially reversible.
+12|Gene Mutation|Mutation|A mutation is a heritable change in DNA sequence or chromosome structure.
+12|Gene Mutation|Germline|Germline variants can enter the next generation; somatic variants affect cell lineages.
+12|Gene Mutation|Substitution|A base substitution may be silent, missense or nonsense.
+12|Gene Mutation|Frameshift|A non-triplet insertion or deletion shifts the reading frame.
+12|Gene Mutation|Base-excision repair|Base-excision repair removes small chemically altered bases.
+12|Gene Mutation|Nucleotide-excision repair|Nucleotide-excision repair removes bulky lesions.
+12|Gene Mutation|Mismatch repair|Mismatch repair corrects replication errors.
+12|Gene Mutation|Penetrance|Penetrance is the proportion of carriers who show the phenotype.
+12|Gene Mutation|Expressivity|Expressivity describes the degree of phenotype.
+12|Gene Mutation|Driver|A driver mutation contributes to cancer-cell growth or survival.
+13|Chromosomes|Centromere|The centromere is important for kinetochore attachment.
+13|Chromosomes|Telomere|Telomeres protect chromosome ends.
+13|Chromosomes|Mitosis|Mitosis generally preserves chromosome number.
+13|Chromosomes|Meiosis|Meiosis produces haploid gametes after one replication and two divisions.
+13|Chromosomes|Crossing-over|Crossing-over exchanges DNA between homologous chromosomes.
+13|Chromosomes|Nondisjunction|Nondisjunction is failure of chromosome separation.
+13|Chromosomes|Aneuploidy|Aneuploidy is gain or loss of individual chromosomes.
+13|Chromosomes|Deletion|A deletion removes a chromosome segment.
+13|Chromosomes|Duplication|A duplication creates extra segment copies.
+13|Chromosomes|Inversion|An inversion reverses a chromosome segment.
+13|Chromosomes|Translocation|A translocation moves DNA between chromosome locations.
+13|Chromosomes|Mosaicism|Mosaicism results from genetically different cell lines in one zygote.
+13|Chromosomes|Microarray|Microarray detects many copy-number changes at high resolution.
