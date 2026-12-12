@@ -202,6 +202,7 @@ The \`-r\` flag reinstalls the app while preserving its local app data, includin
 │   ├── human-genetics-icon.png
 │   └── mindmaps/
 │       ├── src/
+│       │   ├── chapter-04-single-gene-inheritance.puml
 │       │   └── chapter-09-dna-structure-replication.puml
 │       └── rendered/
 │           ├── chapter-04-single-gene-inheritance.svg

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="600" viewBox="0 0 720 600" role="img" aria-label="Punnett square for two heterozygous autosomal recessive carrier parents">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="620" viewBox="0 0 720 620" role="img" aria-label="Punnett square for two heterozygous autosomal recessive carrier parents">
 <rect width="720" height="600" rx="20" fill="#F8FAFC"/>
 <text x="360" y="44" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="26" font-weight="800" fill="#17384A">Aa × Aa · CARRIER × CARRIER</text>
 <text x="360" y="82" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#526779">Each parent contributes one allele per gamete</text>
