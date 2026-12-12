@@ -93,6 +93,34 @@ pub fn chapters() -> Vec<StudyChapter> {
             subtitle: "Genetic material, DNA structure, replication, PCR and sequencing",
             body: include_str!("../content/chapter-09.txt"),
         },
+        StudyChapter {
+            id: "study-ch10",
+            number: 10,
+            title: "Gene Action: From DNA to Protein",
+            subtitle: "Amino acids, transcription, RNA processing, translation and protein folding",
+            body: include_str!("../content/chapter-10.txt"),
+        },
+        StudyChapter {
+            id: "study-ch11",
+            number: 11,
+            title: "Gene Expression and Epigenetics",
+            subtitle: "Expression across time and tissue, chromatin control, alternative splicing and noncoding DNA",
+            body: include_str!("../content/chapter-11.txt"),
+        },
+        StudyChapter {
+            id: "study-ch12",
+            number: 12,
+            title: "Gene Mutation",
+            subtitle: "Mutation classes, beta-globin and collagen variants, allelic diseases and DNA repair",
+            body: include_str!("../content/chapter-12.txt"),
+        },
+        StudyChapter {
+            id: "study-ch13",
+            number: 13,
+            title: "Chromosomes",
+            subtitle: "Chromosome structure, cytogenetic testing, aneuploidy, rearrangements and UPD",
+            body: include_str!("../content/chapter-13.txt"),
+        },
     ]
 }
 
