@@ -391,7 +391,7 @@
 10|Gene Action: From DNA to Protein|Tertiary structure|Tertiary structure is the overall three-dimensional conformation of one polypeptide.
 10|Gene Action: From DNA to Protein|Quaternary structure|Quaternary structure is the association of multiple polypeptide subunits.
 10|Gene Action: From DNA to Protein|Protein folding|Protein conformation is essential for biological function.
-11|Gene Expression and Epigenetics|Transcriptome|The transcriptome is the RNA collection in a cell or tissue at a particular time.
+11|Gene Expression and Epigenetics|Transcriptome|The supplied textbook defines the transcriptome as the collection of mRNA molecules in a cell.
 11|Gene Expression and Epigenetics|Housekeeping genes|Housekeeping genes support basic cellular functions in many cell types.
 11|Gene Expression and Epigenetics|Tissue-specific expression|Different tissues express different suites of genes.
 11|Gene Expression and Epigenetics|Developmental expression|Gene expression changes as cells and organs develop.

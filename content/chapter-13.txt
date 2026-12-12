@@ -52,7 +52,7 @@ A reciprocal translocation exchanges segments between two nonhomologous chromoso
 An inversion occurs when a chromosome segment breaks, rotates and reinserts in reverse orientation. A paracentric inversion does not include the centromere. A pericentric inversion includes the centromere. Inversions can be balanced, but breakpoints can disrupt genes, and crossing over within an inversion loop can produce unbalanced recombinant chromosomes.
 
 13.4.4 Isochromosomes and ring chromosomes
-An isochromosome contains two copies of one chromosome arm and lacks the other arm. This duplicates genetic material from one arm and loses material from the other, altering gene dosage.
+An isochromosome contains two copies of one chromosome arm and lacks the other arm. It can form when the centromere divides in the wrong plane during cell division. This duplicates genetic material from one arm and loses material from the other, altering gene dosage.
 
 A ring chromosome forms when telomeres are lost, leaving chromosome ends that can adhere and form a circle. Genes near the ends may be lost or disrupted, and ring chromosomes can be unstable during cell division.
 

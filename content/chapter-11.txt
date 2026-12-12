@@ -82,14 +82,14 @@ ACTIVE RECALL
 6. Name three non-protein-coding genome components. Answer: Introns, regulatory sequences and noncoding RNA genes; repeats and endogenous viral sequences are further examples.
 
 MCQ SELF-TEST
-1. The transcriptome is: A. All DNA B. RNA present in a cell at a given time C. All proteins in blood D. All chromosome bands
-Answer: B. The transcriptome is the collection of RNA molecules expressed in a defined cell or tissue at a particular time.
+1. The transcriptome is: A. All DNA B. mRNA molecules in a cell C. All proteins in blood D. All chromosome bands
+Answer: B. The supplied textbook defines the transcriptome as the collection of mRNA molecules in a cell.
 2. Globin-chain switching is: A. DNA deletion B. Developmental gene-expression change C. Nondisjunction D. Protein digestion
 Answer: B. Different globin genes are expressed at different developmental stages.
 3. Which histone modification is often associated with more accessible chromatin? A. Acetylation B. Every methylation mark C. DNA deletion D. Translocation
 Answer: A. Histone acetylation is commonly associated with more open chromatin, although context matters.
 4. A microRNA is: A. A small protein B. A short noncoding RNA C. A chromosome D. A DNA polymerase
-Answer: B. MicroRNAs regulate target RNA stability and translation.
+Answer: B. MicroRNAs bind selected mRNAs and block their translation into protein.
 5. Alternative splicing involves: A. DNA replication B. Different exon combinations C. Chromosome duplication D. Protein degradation only
 Answer: B. Alternative splicing produces different mature transcripts from a pre-mRNA.
 6. Which statement is correct? A. All noncoding DNA is useless B. Noncoding DNA includes regulatory sequences and RNA genes C. All repeats are viral D. Introns encode all proteins
@@ -101,7 +101,7 @@ Answer: B. Microproteins are small proteins; miRNAs are noncoding RNAs.
 
 GLOSSARY
 Gene expression — Use of genetic information to produce functional RNA or protein.
-Transcriptome — RNA molecules present in a cell or tissue at a particular time.
+Transcriptome — The collection of mRNA molecules in a cell, as defined in the supplied textbook.
 Epigenetic — Gene-activity regulation without changing DNA base sequence.
 Histone modification — Chemical alteration of histones that can affect chromatin and transcription.
 MicroRNA — Short noncoding RNA regulating target RNA.
