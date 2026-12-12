@@ -4,7 +4,7 @@
   "last_updated": "2026-12-12",
   "last_verified_at": "2026-12-11T21:53:15Z",
   "last_verified_commit": "6dd7d8702c3d65e901eb346f550728536f8066fc",
-  "last_commit_summary": "Added 179 chapter-wise high-yield one-liners across all nine chapters, a chapter filter and search indexing, and refreshed the Human Genetics icon across the masthead, desktop window and Android launcher. Rust checks, tests, schema validation and Android ARM64 APK build passed.",
+  "last_commit_summary": "Added the Gradle Android packaging project and a separate upload-key-signed Android App Bundle workflow; owner upload-key secrets remain to be configured and AAB CI verification is pending.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -171,6 +171,40 @@
         "never_commit_secrets": true,
         "upgrade_note": "The latest verified workflow used the ephemeral fallback (runner environment showed the temporary keystore and default development password). To keep signing identity between builds, configure both repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD. If neither is configured, each build uses a temporary key; if only one is configured, the build fails. Switching from an old ephemeral-signed install to a persistent key requires one uninstall/reinstall."
       }
+    },
+    "android_aab": {
+      "path": ".github/workflows/android-aab.yml",
+      "push_branches": [
+        "main",
+        "genetics-depth-foundation"
+      ],
+      "pull_request_base": "not-triggered (release signing secrets are not exposed to pull-request workflows)",
+      "manual_dispatch": true,
+      "build_command": "cargo ndk -t arm64-v8a -o android/app/src/main/jniLibs --link-libcxx-shared build --release --lib; gradle -p android bundleRelease",
+      "checks": [
+        "Rust host compilation checks and unit tests",
+        "Android ARM64 native library and libc++_shared.so presence",
+        "Gradle release App Bundle generation",
+        "JAR signature verification with jarsigner",
+        "AAB contains the expected ARM64 native library"
+      ],
+      "artifact": {
+        "name": "Human-Genetics-Android-AAB",
+        "filename": "human-genetics-reader.aab",
+        "retention_days": 30
+      },
+      "signing": {
+        "mode": "upload_key_for_play_app_signing",
+        "secret_names": [
+          "ANDROID_UPLOAD_KEYSTORE_BASE64",
+          "ANDROID_UPLOAD_STORE_PASSWORD",
+          "ANDROID_UPLOAD_KEY_ALIAS",
+          "ANDROID_UPLOAD_KEY_PASSWORD"
+        ],
+        "production_signing_configured": false,
+        "never_commit_secrets": true,
+        "description": "A persistent owner-managed Play upload keystore signs every release AAB; Google Play App Signing manages the app-signing key used for distributed APKs. The workflow intentionally does not run on pull_request events."
+      }
     }
   },
   "architecture_boundaries": {
@@ -186,7 +220,8 @@
     ".github/workflows/": "Cloud CI, Android build, signing, and artifact delivery.",
     "docs/": "Architecture, content standards, references, UI rules, and roadmap.",
     "content/one-liners.txt": "Chapter-indexed high-yield revision statements, one record per line: chapter number, chapter title, topic and statement.",
-    "assets/human-genetics-icon.png": "Shared icon asset used by the Slint masthead/window and Android raster launcher fallback."
+    "assets/human-genetics-icon.png": "Shared icon asset used by the Slint masthead/window and Android raster launcher fallback.",
+    "android/": "Gradle Android application module and NativeActivity manifest; packages the Rust shared library produced by cargo-ndk into a signed Play Store App Bundle."
   },
   "privacy_rules": [
     "Never commit source textbook PDFs, extracted source-book text, page images, private local book packages, or user-specific source documents.",
@@ -206,7 +241,8 @@
     "Do not add chapters beyond Chapter 9, flashcards, simulations, AI features or unrelated UI controls until M3 is complete and the user approves the next phase; Chapters 6–9 are explicitly user-authorized.",
     "Keep the reader text-first; never add fake image placeholders or decorative clutter.",
     "Use repository-relative paths and runner environment variables; do not hardcode machine-specific absolute paths.",
-    "Never claim tests, reviews, builds, or milestones are complete without checking evidence."
+    "Never claim tests, reviews, builds, or milestones are complete without checking evidence.",
+    "The Android AAB workflow signs release bundles with a private upload key; do not add pull_request triggers or expose signing secrets to untrusted pull-request code."
   ],
   "verified_milestones": [
     {
@@ -336,6 +372,8 @@
   ],
   "owner_setup_required": [
     "If in-place test APK upgrades are wanted, configure both GitHub Actions repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD with a single-key development keystore. Do not send the keystore or password in chat.",
-    "Enable a GitHub branch protection rule or ruleset for main: require pull requests, block force pushes and deletion, and require the Rust checks and Android APK Builder checks. Current integration access could not verify legacy protection settings; no repository rulesets were returned."
+    "Enable a GitHub branch protection rule or ruleset for main: require pull requests, block force pushes and deletion, and require the Rust checks and Android APK Builder checks. Current integration access could not verify legacy protection settings; no repository rulesets were returned.",
+    "Before the first signed Android AAB build, create or use the upload key registered for this app in Google Play Console and configure repository Actions secrets ANDROID_UPLOAD_KEYSTORE_BASE64, ANDROID_UPLOAD_STORE_PASSWORD, ANDROID_UPLOAD_KEY_ALIAS, and ANDROID_UPLOAD_KEY_PASSWORD. Back up the private keystore securely; never commit it or send it in chat.",
+    "Enroll the app in Google Play App Signing when creating its first Play Console release. If the app already has a Play Console upload certificate, keep using the matching existing private upload key."
   ]
 }
