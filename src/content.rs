@@ -17,6 +17,17 @@ pub struct OneLiner {
     pub text: String,
 }
 
+#[derive(Debug, Clone)]
+pub struct Mcq {
+    pub chapter_number: u32,
+    pub chapter_title: String,
+    pub topic: String,
+    pub question: String,
+    pub options: [String; 4],
+    pub correct_option: usize,
+    pub explanation: String,
+}
+
 pub fn chapters() -> Vec<StudyChapter> {
     vec![
         StudyChapter {
@@ -101,8 +112,51 @@ pub fn one_liners() -> Vec<OneLiner> {
         .collect()
 }
 
+pub fn mcqs() -> Vec<Mcq> {
+    include_str!("../content/mcqs.txt")
+        .lines()
+        .filter(|line| !line.trim().is_empty() && !line.trim_start().starts_with('#'))
+        .filter_map(|line| {
+            let mut fields = line.splitn(11, '|');
+            let chapter_number = fields.next()?.parse::<u32>().ok()?;
+            let chapter_title = fields.next()?.trim().to_string();
+            let topic_group = fields.next()?.trim();
+            let topic_name = fields.next()?.trim();
+            let question = fields.next()?.trim().to_string();
+            let options = [
+                fields.next()?.trim().to_string(),
+                fields.next()?.trim().to_string(),
+                fields.next()?.trim().to_string(),
+                fields.next()?.trim().to_string(),
+            ];
+            let correct_option = fields.next()?.parse::<usize>().ok()?;
+            let explanation = fields.next()?.trim().to_string();
+            if correct_option >= 4
+                || chapter_title.is_empty()
+                || topic_group.is_empty()
+                || topic_name.is_empty()
+                || question.is_empty()
+                || options.iter().any(String::is_empty)
+                || explanation.is_empty()
+            {
+                return None;
+            }
+            Some(Mcq {
+                chapter_number,
+                chapter_title,
+                topic: format!("{topic_group} · {topic_name}"),
+                question,
+                options,
+                correct_option,
+                explanation,
+            })
+        })
+        .collect()
+}
+
 pub fn search_documents(chapters: &[StudyChapter]) -> Vec<StudyDocument> {
     let one_liners = one_liners();
+    let mcqs = mcqs();
     chapters
         .iter()
         .map(|chapter| {
@@ -112,13 +166,28 @@ pub fn search_documents(chapters: &[StudyChapter]) -> Vec<StudyDocument> {
                 .map(|line| format!("{}: {}", line.topic, line.text))
                 .collect::<Vec<_>>()
                 .join("\n");
+            let question_facts = mcqs
+                .iter()
+                .filter(|question| question.chapter_number == chapter.number)
+                .map(|question| {
+                    format!(
+                        "MCQ {}: {} Options: {} Correct answer: {}. {}",
+                        question.topic,
+                        question.question,
+                        question.options.join("; "),
+                        question.options[question.correct_option],
+                        question.explanation
+                    )
+                })
+                .collect::<Vec<_>>()
+                .join("\n");
 
             StudyDocument {
                 id: chapter.id.to_string(),
                 chapter_number: chapter.number,
                 chapter_title: chapter.title.to_string(),
                 section_title: chapter.subtitle.to_string(),
-                content: format!("{}\n{}\n{}", chapter.subtitle, chapter.body, quick_facts),
+                content: format!("{}\n{}\n{}\n{}", chapter.subtitle, chapter.body, quick_facts, question_facts),
             }
         })
         .collect()
@@ -381,7 +450,7 @@ mod tests {
     fn supplied_study_chapters_are_embedded_in_book_order() {
         let chapters = chapters();
         let numbers: Vec<u32> = chapters.iter().map(|chapter| chapter.number).collect();
-        assert_eq!(numbers, vec![1, 2, 3, 4, 5, 6, 7, 8, 9]);
+        assert_eq!(numbers, vec![1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]);
     }
 
     #[test]
@@ -472,7 +541,7 @@ mod tests {
     }
 
     #[test]
-    fn one_liners_cover_all_nine_chapters_with_high_yield_depth() {
+    fn one_liners_cover_all_thirteen_chapters_with_high_yield_depth() {
         let lines = super::one_liners();
         let mut counts = std::collections::BTreeMap::<u32, usize>::new();
         for line in &lines {
@@ -494,4 +563,38 @@ mod tests {
         let chapter_eight = documents.iter().find(|doc| doc.chapter_number == 8).unwrap();
         assert!(chapter_eight.content.contains("Complement and synaptic pruning"));
     }
+    #[test]
+    fn new_textbook_chapters_follow_their_supplied_section_structure() {
+        let chapters = super::chapters();
+        let checks: [(u32, &[&str]); 4] = [
+            (10, &["10.1 THE IMPORTANCE OF PROTEINS", "10.2 TRANSCRIPTION", "10.3 TRANSLATION", "10.4 PROCESSING A PROTEIN"]),
+            (11, &["11.1 GENE EXPRESSION THROUGH TIME AND TISSUE", "11.2 CONTROL OF GENE EXPRESSION", "11.3 MAXIMIZING GENETIC INFORMATION", "11.4 MOST OF THE HUMAN GENOME"]),
+            (12, &["12.1 THE NATURE OF GENE VARIANTS", "12.2 A CLOSER LOOK AT TWO MUTATIONS", "12.3 ALLELIC DISEASES", "12.7 DNA REPAIR"]),
+            (13, &["13.1 PORTRAIT OF A CHROMOSOME", "13.2 DETECTING CHROMOSOMES", "13.3 ATYPICAL CHROMOSOME NUMBER", "13.4 ATYPICAL CHROMOSOME STRUCTURE", "13.5 UNIPARENTAL DISOMY"]),
+        ];
+        for (number, headings) in checks {
+            let chapter = chapters.iter().find(|chapter| chapter.number == number).unwrap();
+            for heading in headings {
+                assert!(chapter.body.to_uppercase().contains(heading), "Chapter {number} missing {heading}");
+            }
+            assert!(chapter.body.contains("ACTIVE RECALL"));
+            assert!(chapter.body.contains("SOURCE ALIGNMENT"));
+        }
+    }
+
+    #[test]
+    fn explained_mcq_bank_has_ten_questions_for_each_source_chapter() {
+        let questions = super::mcqs();
+        assert_eq!(questions.len(), 50);
+        for chapter in 9..=13 {
+            let selected: Vec<_> = questions.iter().filter(|question| question.chapter_number == chapter).collect();
+            assert_eq!(selected.len(), 10, "Chapter {chapter} should have ten questions");
+            for question in selected {
+                assert!(question.correct_option < 4);
+                assert!(question.options.iter().all(|option| !option.is_empty()));
+                assert!(!question.explanation.is_empty());
+            }
+        }
+    }
+
 }

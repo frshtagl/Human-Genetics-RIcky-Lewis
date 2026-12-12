@@ -3,7 +3,7 @@ pub mod content;
 pub mod storage;
 
 use book::{BookManifest, BookPage};
-use content::{StudyChapter, chapters, format_study_body, one_liners, search_documents};
+use content::{StudyChapter, chapters, format_study_body, mcqs, one_liners, search_documents};
 use slint::{ComponentHandle, Image, ModelRc, VecModel};
 use std::cell::RefCell;
 use std::collections::BTreeMap;
@@ -89,6 +89,27 @@ fn one_liner_groups() -> ModelRc<OneLinerGroup> {
                     count_label: count_label.into(),
                     lines: model(rows),
                 }
+            })
+            .collect(),
+    )
+}
+
+fn mcq_rows() -> ModelRc<McqRow> {
+    model(
+        mcqs()
+            .into_iter()
+            .map(|question| McqRow {
+                chapter_number: question.chapter_number as i32,
+                chapter_label: format!("CH {:02}", question.chapter_number).into(),
+                topic: question.topic.into(),
+                question: question.question.into(),
+                option_a: question.options[0].clone().into(),
+                option_b: question.options[1].clone().into(),
+                option_c: question.options[2].clone().into(),
+                option_d: question.options[3].clone().into(),
+                correct_option: question.correct_option as i32,
+                correct_answer: question.options[question.correct_option].clone().into(),
+                explanation: question.explanation.into(),
             })
             .collect(),
     )
@@ -489,7 +510,7 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     }));
 
     let ui = AppWindow::new()?;
-    let (saved_dark_mode, saved_font_size) = {
+    let (saved_dark_mode, saved_font_size, saved_palette) = {
         let state_ref = state.borrow();
         let dark_mode = state_ref.store.preference("dark_mode").ok().flatten()
             .as_deref() == Some("true");
@@ -497,13 +518,19 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
             .and_then(|value| value.parse::<i32>().ok())
             .filter(|value| (12..=24).contains(value))
             .unwrap_or(16);
-        (dark_mode, font_size)
+        let palette = state_ref.store.preference("color_palette").ok().flatten()
+            .and_then(|value| value.parse::<i32>().ok())
+            .filter(|value| (0..=2).contains(value))
+            .unwrap_or(0);
+        (dark_mode, font_size, palette)
     };
     ui.set_dark_mode(saved_dark_mode);
     ui.set_reading_font_size(saved_font_size);
+    ui.set_color_palette(saved_palette);
     let chapter_list = state.borrow().chapters.clone();
     ui.set_chapters(chapter_rows(&chapter_list));
     ui.set_one_liner_groups(one_liner_groups());
+    ui.set_mcq_questions(mcq_rows());
     ui.set_app_status(status.into());
     ui.set_search_results(model(Vec::<SearchRow>::new()));
     ui.set_bookmark_items(model(Vec::<BookmarkRow>::new()));
@@ -539,6 +566,15 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
         let _ = state_for_theme.borrow().store.set_preference(
             "dark_mode",
             if enabled { "true" } else { "false" },
+        );
+    });
+
+    let state_for_palette = state.clone();
+    ui.on_palette_changed(move |palette| {
+        let value = palette.clamp(0, 2);
+        let _ = state_for_palette.borrow().store.set_preference(
+            "color_palette",
+            &value.to_string(),
         );
     });
 
