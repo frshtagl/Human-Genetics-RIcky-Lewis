@@ -1,0 +1,48 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* MATTERS OF SEX
+left side
+** Developmental levels
+*** Chromosomal → gonadal → internal ducts → external genitalia
+*** Secondary sex traits are hormone-responsive
+*** Gender identity is distinct from chromosomes and anatomy
+** Gonadal pathways
+*** Testis: SRY → SOX9
+*** Ovary: WNT4 / RSPO1 / FOXL2 network
+*** Ovarian development is an active pathway
+** Hormone action
+*** Sertoli cells → AMH → Müllerian regression
+*** Leydig cells → testosterone → Wolffian development
+*** 5α-reductase → DHT → external genitalia and prostate
+*** Receptor defects block response despite hormone production
+** DSD discriminators
+*** CAIS: 46,XY; testes; androgen-receptor failure
+*** 5α-reductase deficiency: low DHT; testosterone present
+*** 21-hydroxylase deficiency: common cause of 46,XX virilisation
+right side
+** X-linked inheritance
+*** XLR: often males; no father-to-son transmission
+*** XLD: affected father → all daughters, no sons
+*** Heterozygous mother: 50% allele transmission per child
+*** Affected father passes his X to every daughter
+** X-inactivation
+*** XIST RNA coats and silences one X chromosome
+*** Barr bodies ≈ number of X chromosomes − 1
+*** Random inactivation → cellular mosaicism
+*** Skewing can create a manifesting heterozygote
+*** Some genes escape inactivation
+** Genomic imprinting
+*** Parent-of-origin-specific gene expression
+*** Imprints are erased and reset during gametogenesis
+*** Prader-Willi: loss of paternal expression at 15q11-q13
+*** Angelman: loss of maternal UBE3A expression in neurons
+** Exam distinctions
+*** Sex-limited / sex-influenced ≠ sex-linked
+*** Imprinting ≠ anticipation
+*** Pedigree suggests; molecular testing confirms
+@endmindmap
