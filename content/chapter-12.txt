@@ -1,0 +1,22 @@
+CHAPTER 12 — GENE MUTATION
+
+CORE IDEA
+Mutation is a heritable change in DNA sequence or chromosome structure. Mutations generate variation, but their effects range from neutral to beneficial or disease-causing.
+
+12.1 SOURCES OF MUTATION
+Replication errors, spontaneous chemical changes, radiation and mutagenic chemicals can damage DNA. Germline mutations can pass to offspring; somatic mutations affect cell lineages and can contribute to cancer without entering the next generation.
+
+12.2 SMALL-SCALE VARIANTS
+A substitution may be silent, missense or nonsense. Insertions and deletions can create frameshifts. Splice-site variants disrupt RNA processing. Regulatory variants alter gene expression without changing the protein sequence.
+
+12.3 DNA REPAIR
+Base-excision repair removes small damaged bases. Nucleotide-excision repair removes bulky, helix-distorting lesions. Mismatch repair corrects replication mispairs. Double-strand breaks are repaired by homologous recombination or nonhomologous end joining. Repair failure increases mutation burden.
+
+12.4 MUTATION, PHENOTYPE AND POPULATION
+The same variant can have different effects because of penetrance, expressivity, genetic background and environment. A variant’s clinical interpretation uses population frequency, segregation, functional evidence and computational or laboratory data. Rare does not mean pathogenic.
+
+12.5 CANCER AND MUTATION
+Driver mutations promote growth or survival, whereas passenger mutations do not cause the cancer phenotype. Oncogenes are activated growth-promoting genes; tumor-suppressor genes normally restrain proliferation or preserve genome integrity. Cancer evolves through clonal selection.
+
+EXAM LINKS
+Germline versus somatic describes the cell lineage carrying the change. Loss-of-function and gain-of-function describe altered activity. A frameshift changes downstream codons, while a missense changes one amino acid and must be interpreted in context.
