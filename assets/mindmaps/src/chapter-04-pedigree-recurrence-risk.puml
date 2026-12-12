@@ -1,0 +1,39 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* PEDIGREE ANALYSIS AND RECURRENCE RISK
+left side
+** Read the pedigree
+*** Confirm legend, relationships and phenotype definition
+*** Mark sex, affected status and generations
+*** Note age, onset and unaffected older relatives
+** Recognise patterns
+*** AD: often vertical; male-to-male possible
+*** AR: affected siblings; carrier parents possible
+*** XLR: often more affected males; no father-to-son
+*** XLD: affected father transmits to all daughters
+*** mtDNA: maternal transmission with heteroplasmy
+** Check alternatives
+*** Reduced or age-dependent penetrance
+*** De novo variants and germline mosaicism
+*** Phenocopies, locus and allelic heterogeneity
+right side
+** Calculate risk
+*** AD heterozygote × unaffected: 1/2 per conception
+*** AR carrier × carrier: 1/4 affected
+*** Unaffected sibling of AR case: 2/3 carrier
+*** XLR carrier mother: 1/2 of sons affected
+** Conditional probability
+*** Define the prior probability
+*** Update with family history or test likelihood
+*** State assumptions and test limitations
+** Evidence hierarchy
+*** Pedigree suggests an inheritance model
+*** Molecular testing evaluates the candidate variant
+*** Segregation supports or weakens causality
+*** A pattern alone is not molecular confirmation
+@endmindmap

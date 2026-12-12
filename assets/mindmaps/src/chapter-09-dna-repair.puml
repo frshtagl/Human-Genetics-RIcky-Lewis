@@ -1,0 +1,37 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* DNA DAMAGE AND REPAIR
+left side
+** Sources of damage
+*** Replication errors and mismatches
+*** Oxidation and spontaneous base loss
+*** UV-induced pyrimidine dimers
+*** Double-strand breaks and crosslinks
+** Replication fidelity
+*** DNA polymerase selects complementary base
+*** 3-prime to 5-prime proofreading removes mismatch
+*** Mismatch repair corrects post-replication errors
+** Base and bulky-lesion repair
+*** BER removes damaged individual bases
+*** NER removes bulky helix-distorting lesions
+*** Repair synthesis fills the gap
+right side
+** Double-strand break repair
+*** Homologous recombination uses a template
+*** Most accurate in S and G2 when sister chromatid exists
+*** NHEJ rejoins ends without long homology
+*** NHEJ can introduce small insertions or deletions
+** Genome stability
+*** Checkpoints pause the cell cycle
+*** Repair failure increases mutation burden
+*** Replication stress can cause chromosome instability
+** Clinical relevance
+*** Repair genes can be tumour suppressors
+*** Pathway defects create characteristic sensitivities
+*** Assay and tissue context affect interpretation
+@endmindmap

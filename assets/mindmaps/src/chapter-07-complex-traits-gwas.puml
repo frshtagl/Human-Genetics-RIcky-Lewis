@@ -1,0 +1,41 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* COMPLEX TRAITS, HERITABILITY AND GWAS
+left side
+** Trait architecture
+*** Many loci contribute small effects
+*** Additive and non-additive genetic effects
+*** Environment and development modify phenotype
+*** Continuous and threshold traits
+** Heritability
+*** Narrow-sense: additive genetic variance
+*** Broad-sense: total genetic variance
+*** Population and environment specific
+*** Not an individual-level prediction
+** Family designs
+*** Twin concordance
+*** Adoption and family studies
+*** Empiric recurrence risk
+*** Shared environment and ascertainment matter
+right side
+** GWAS logic
+*** Test variant-trait association
+*** Correct for population structure
+*** Account for multiple testing
+*** Replicate in independent cohorts
+** From signal to mechanism
+*** Linkage disequilibrium can tag causal variants
+*** Fine-mapping narrows candidate variants
+*** Functional studies test biological effect
+*** Association is not causation
+** Polygenic scores
+*** Sum weighted alleles across many loci
+*** Require calibration and validation
+*** Portability differs across ancestry groups
+*** Not a diagnosis or deterministic forecast
+@endmindmap

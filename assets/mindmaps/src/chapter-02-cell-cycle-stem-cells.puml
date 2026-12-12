@@ -1,0 +1,39 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* CELL CYCLE AND CELL FATE
+left side
+** Cell organisation
+*** Nucleus: stores nuclear DNA
+*** Mitochondria: ATP and signalling
+*** ER and Golgi: protein and lipid processing
+*** Lysosome: intracellular degradation
+** Cell cycle
+*** G1: growth and biosynthesis
+*** S: DNA replication
+*** G2: preparation and repair
+*** M: mitosis and cytokinesis
+** Checkpoints
+*** G1/S: damage and growth conditions
+*** G2/M: replication completion and DNA integrity
+*** Spindle: chromosome attachment
+*** p53, RB, cyclins and CDKs coordinate progression
+right side
+** Cell division
+*** Mitosis separates sister chromatids
+*** Cytokinesis divides cytoplasm
+*** Daughter cells usually retain chromosome number
+** Cell fate
+*** Self-renewal maintains a stem-cell pool
+*** Differentiation produces specialised states
+*** Niche signals regulate fate and quiescence
+** Cell maintenance
+*** Intrinsic apoptosis: mitochondrial cytochrome c pathway
+*** Extrinsic apoptosis: death-receptor pathway
+*** Caspases execute programmed cell death
+*** Autophagy recycles cellular components
+@endmindmap

@@ -178,3 +178,97 @@
 9|DNA Structure and Replication|PCR|PCR selectively amplifies a target DNA region through repeated denaturation, primer annealing and extension using a thermostable DNA polymerase such as Taq.
 9|DNA Structure and Replication|Sanger sequencing|Sanger sequencing uses chain-terminating dideoxynucleotides to generate DNA fragments whose terminal bases reveal the sequence after size separation.
 9|DNA Structure and Replication|Next-generation sequencing|Next-generation sequencing reads millions of DNA fragments in parallel, greatly increasing sequencing throughput compared with traditional single-fragment methods.
+1|Reference genome|Coordinate framework|A reference genome provides a shared coordinate system for describing variants; it is a model sequence and does not represent every allele carried by every person.
+1|Exons and untranslated regions|RNA structure|Exons remain in mature RNA, but their untranslated regions are not translated into amino-acid sequence.
+1|Alternative splicing|Transcript diversity|Alternative splicing combines exons in different patterns so one gene can produce multiple transcript and protein isoforms.
+1|Promoter versus enhancer|Promoter-enhancer distinction|Promoters help position transcription machinery near a transcription start site, whereas enhancers can regulate transcription from a distance and in a cell-type-specific manner.
+1|Regulatory variant|Expression effect|A regulatory variant can change transcription-factor binding or chromatin activity and alter gene expression without changing the encoded protein sequence.
+1|Small insertion and deletion|Variant class|A small insertion or deletion changes the number of nucleotides in a local sequence; its coding effect depends partly on whether the length is a multiple of three.
+1|Missense variant|Missense effect|A missense variant substitutes one amino acid for another; its effect depends on residue conservation, protein structure, domain and biological context.
+1|Nonsense variant|Nonsense-mediated decay|A nonsense variant introduces a premature termination codon and may produce a truncated protein or trigger nonsense-mediated mRNA decay.
+1|Frameshift variant|Reading frame|A coding insertion or deletion not divisible by three shifts the downstream reading frame and commonly changes the resulting amino-acid sequence.
+1|Splice-site variant|RNA processing|A splice-altering variant can cause exon skipping, intron retention or use of a cryptic splice site, changing the mature transcript.
+1|Haplotype|Allele phase|A haplotype is a set of alleles on the same chromosome that tend to be inherited together; phasing identifies which variants lie on each homolog.
+1|Pseudogene|Genome annotation|A pseudogene resembles a functional gene but has lost some or all normal protein-coding capacity; some pseudogenes can still be transcribed or influence regulation.
+1|Repetitive DNA|Genome composition|Repeated DNA includes tandem repeats and interspersed elements; repeat expansion or insertion can alter gene function and genome stability.
+1|Telomeres|Chromosome ends|Telomeres are repetitive DNA-protein structures that protect linear chromosome ends from degradation, end-to-end fusion and inappropriate DNA-damage responses.
+1|Mitochondrial genome|Genome compartment|Human mitochondrial DNA is a small circular genome encoding 13 oxidative-phosphorylation proteins, 22 tRNAs and 2 rRNAs; mitochondrial disease can also arise from nuclear genes.
+2|Cell-cycle checkpoints|Cell-cycle control|G1/S, G2/M and spindle-assembly checkpoints delay progression when DNA integrity, replication or chromosome attachment is not adequate.
+2|Niche signalling|Stem-cell regulation|A stem-cell niche is the local cellular and molecular environment that regulates stem-cell quiescence, self-renewal, survival and differentiation.
+3|Homologous chromosomes|Homologous pair|Homologous chromosomes carry the same genes at corresponding loci but may carry different alleles; one homolog is inherited from each parent.
+3|Sister chromatids|Chromatid terminology|Sister chromatids are duplicated copies of one chromosome joined after DNA replication; they separate during mitosis or meiosis II.
+3|Synapsis|Prophase I|During prophase I, homologous chromosomes pair along their length through the synaptonemal complex, enabling recombination between homologs.
+3|Chiasmata|Recombination|Chiasmata are visible connections between homologous chromosomes that reflect crossover events and help hold homologs together until meiosis I separation.
+3|Meiosis I nondisjunction|Meiosis I segregation|If homologous chromosomes fail to separate in meiosis I, all four resulting gametes are typically aneuploid: two with an extra chromosome and two missing it.
+3|Meiosis II nondisjunction|Meiosis II segregation|If sister chromatids fail to separate in one meiosis II division, the usual outcome is two normal gametes, one with an extra chromosome and one missing it.
+3|Aneuploidy|Chromosome number|Aneuploidy is the gain or loss of individual chromosomes, such as trisomy or monosomy; it is distinct from a change in complete chromosome-set number.
+3|Postzygotic mosaicism|Developmental genetics|A postzygotic mitotic variant can create genetically distinct cell populations in one individual; the phenotype depends partly on the tissues and proportion of affected cells.
+3|Oocyte meiotic arrest|Oocyte meiotic timing|Primary oocytes remain arrested in prophase I for years, while the ovulated secondary oocyte usually remains arrested in metaphase II until fertilization.
+3|Gametogenesis outcome|Sex-specific division|A typical primary spermatocyte produces four functional sperm, whereas a primary oocyte produces one large ovum and small polar bodies through unequal cytokinesis.
+3|Random fertilization|Genetic diversity|Random fertilization combines one genetically distinct sperm with one genetically distinct egg and adds variation beyond crossing over and independent assortment.
+3|Blastocyst lineages|Blastocyst cell lineages|The blastocyst inner cell mass gives rise to the embryo proper, whereas trophoblast lineages contribute to the fetal component of the placenta.
+3|Cleavage|Cleavage divisions|Cleavage consists of rapid mitotic divisions after fertilization that increase cell number without a corresponding increase in the overall size of the early conceptus.
+3|Germ-layer derivatives|Germ-layer fate|Ectoderm forms much of the nervous system and epidermis, mesoderm contributes to muscle, bone and blood, and endoderm forms much of the gut and respiratory lining.
+4|Autosomal-dominant recurrence|AD recurrence risk|For a heterozygous affected parent and an unaffected non-carrier partner, each conception has a 50% chance of inheriting the variant, assuming full penetrance.
+4|Autosomal-recessive recurrence|AR recurrence risk|When both parents are carriers of the same autosomal-recessive condition, each conception has a 25% affected, 50% carrier and 25% non-carrier probability.
+4|X-linked recessive carrier mother|XLR carrier recurrence|With a carrier mother and unaffected father, each son has a 50% chance of being affected and each daughter has a 50% chance of being a carrier.
+4|X-linked recessive affected father|XLR father transmission|An affected father transmits his X chromosome to every daughter and his Y chromosome to every son; there is no father-to-son transmission of an X-linked variant.
+4|X-linked dominant affected father|XLD father transmission|An affected father transmits an X-linked dominant variant to all daughters and none of his sons, assuming the variant is present in his only X chromosome.
+4|Bayesian pedigree reasoning|Conditional probability|Bayesian risk calculation updates a prior probability using the likelihood of observed family history or test results to obtain a posterior probability.
+4|De novo recurrence|Germline mosaicism|A de novo variant usually implies a low recurrence risk for the parents, but germline mosaicism means the risk is not necessarily zero.
+4|Reduced penetrance|Pedigree interpretation|Reduced or age-dependent penetrance can make a dominant condition appear to skip a generation even when the variant is transmitted.
+5|Incomplete dominance ratio|Incomplete dominance ratio|In incomplete dominance, the heterozygote has an intermediate phenotype; the genotype ratio for a simple heterozygote cross remains 1:2:1.
+5|Codominant expression|Codominant phenotype|In codominance, both allelic products are detectably expressed in the heterozygote, as with the A and B antigens in the AB blood group.
+5|Epistatic interaction|Gene interaction|Epistasis occurs when variation at one locus modifies or masks the phenotypic effect of variation at another locus.
+5|Allelic heterogeneity|Allelic variation|Allelic heterogeneity means different pathogenic variants in the same gene can cause the same or related clinical phenotypes.
+5|Locus heterogeneity|Locus variation|Locus heterogeneity means variants in different genes can produce similar or clinically indistinguishable phenotypes.
+5|Pleiotropic effects|Genotype-phenotype|Pleiotropy describes one gene influencing multiple phenotypic traits, often because its product acts in several tissues or biological pathways.
+5|Recombination fraction|Linkage analysis|A recombination fraction near 50% is consistent with unlinked loci or loci far apart on the same chromosome; it cannot distinguish those possibilities by itself.
+5|Complementation test|Gene mapping|In a classical complementation test, two recessive mutations that fail to restore the normal phenotype when combined often affect the same gene, subject to biological exceptions.
+6|SRY pathway activation|Gonadal differentiation|In the usual testis-development pathway, SRY activity promotes SOX9 and supporting-cell differentiation in the bipotential gonad.
+6|Anti-Mullerian hormone|Mullerian duct regression|Sertoli cells in the developing testes produce anti-Mullerian hormone, which promotes regression of the Mullerian ducts.
+6|Testosterone and Wolffian ducts|Wolffian duct development|Testosterone produced by fetal Leydig cells supports development of Wolffian-duct structures such as the epididymis, vas deferens and seminal vesicles.
+6|Dihydrotestosterone|DHT synthesis|Conversion of testosterone to dihydrotestosterone by 5-alpha-reductase is important for typical development of external male genitalia and the prostate.
+6|Complete androgen insensitivity|Androgen receptor resistance|Complete androgen insensitivity usually involves a 46,XY individual with testes and androgen-receptor resistance; anti-Mullerian hormone action means a uterus is typically absent.
+6|5-alpha-reductase deficiency|Reduced DHT synthesis|Reduced conversion of testosterone to dihydrotestosterone can cause undervirilization of external genitalia in a 46,XY individual despite testosterone production.
+6|Turner syndrome|45,X phenotype|Turner syndrome classically involves 45,X and is associated with short stature and gonadal dysgenesis, although mosaic karyotypes also occur.
+6|Klinefelter syndrome|47,XXY phenotype|Klinefelter syndrome classically involves 47,XXY and is associated with testicular dysfunction, hypergonadotropic hypogonadism and frequent infertility.
+6|X-inactivation mosaicism|Dosage compensation|In typical XX somatic cells, one X chromosome is largely inactivated early in development, creating a mosaic of cell lineages with different active X chromosomes.
+6|Barr body count|Cytogenetics|In the usual rule, the number of Barr bodies equals the number of X chromosomes minus one; genes in pseudoautosomal regions and other escape genes remain expressed.
+6|Pseudoautosomal regions|Sex chromosomes|Pseudoautosomal regions on X and Y chromosomes share homologous sequence and recombine during meiosis, so genes in these regions do not follow ordinary X-linked inheritance.
+6|Imprinting reset|Parent-of-origin effects|Genomic imprint marks are erased and re-established during germ-cell development according to the sex of the transmitting parent.
+7|Narrow-sense heritability|Narrow-sense h2|Narrow-sense heritability is the proportion of phenotypic variance attributable to additive genetic variance in a defined population and environment.
+7|Broad-sense heritability|Broad-sense H2|Broad-sense heritability includes total genetic variance, including additive, dominance and epistatic components, relative to phenotypic variance.
+7|Heritability is population-specific|Population-specific estimate|Heritability describes variation in a particular population and environment; it does not estimate how genetic an individual person or trait is.
+7|High heritability and modifiability|Trait modifiability|A highly heritable trait can still respond strongly to environmental or medical intervention because heritability is not a measure of immutability.
+7|GWAS interpretation|Association studies|A genome-wide association study identifies statistical associations between variants and a trait; the associated marker is not automatically the causal variant or gene.
+7|Genome-wide significance|Statistical threshold|A commonly used GWAS significance threshold is P less than 5 x 10^-8 to account for many tested variants, although study design and ancestry context matter.
+7|Population stratification confounding|GWAS confounding|Population stratification can create spurious genetic associations when allele frequencies and trait distributions both differ across ancestry-related groups.
+7|Linkage disequilibrium|Fine-mapping|A GWAS marker may tag a nearby causal variant through linkage disequilibrium, so association alone does not identify the functional change.
+7|P-value versus effect size|Statistical interpretation|A small P-value indicates evidence against a null model under its assumptions; it does not show that the effect is large or clinically useful.
+7|Polygenic risk score|Risk prediction|A polygenic risk score combines many alleles weighted by estimated effects and requires calibration and validation in the population where it is used.
+7|Gene-environment interaction|Complex traits|A gene-environment interaction occurs when the effect of a genetic difference on a phenotype varies across environmental exposures or contexts.
+7|Twin-study concordance|Family studies|Higher concordance in monozygotic than dizygotic twins can support genetic influence, but it does not by itself separate genes from all shared environmental effects.
+7|Sources of missing heritability|Research interpretation|Missing heritability can reflect rare variants, structural variation, non-additive effects, gene-environment interaction, measurement error and limits of study design.
+8|Polygenic behaviour|Behavioural genetics|Most behavioural traits arise from many genetic influences of small or context-dependent effect interacting with development, learning and environment.
+8|Neurotransmitter release|Vesicle exocytosis|At a chemical synapse, presynaptic calcium entry triggers synaptic-vesicle fusion and neurotransmitter release into the synaptic cleft.
+8|Neurotransmitter clearance|Signal termination|Neurotransmitter signalling is terminated or reshaped by reuptake, enzymatic degradation, diffusion and receptor regulation.
+8|CNS and PNS myelin|Neurobiology|Oligodendrocytes form myelin in the central nervous system, whereas Schwann cells form myelin around peripheral-nerve axons.
+8|Suprachiasmatic nucleus|Circadian biology|The suprachiasmatic nucleus in the hypothalamus is a central circadian pacemaker that receives retinal light information and helps synchronise daily rhythms.
+8|PER2 and sleep timing|Circadian genetics|Certain rare PER2 variants can alter circadian timing and cause familial advanced sleep phase, which is distinct from ordinary morning preference.
+8|Orexin and wakefulness|Sleep-wake regulation|Orexin, also called hypocretin, helps stabilise wakefulness; loss of orexin-producing neurons is strongly linked to narcolepsy type 1.
+8|HLA and narcolepsy|Association interpretation|HLA-DQB1*06:02 is strongly associated with narcolepsy type 1 but is not sufficient by itself to diagnose the disorder.
+8|General intelligence factor|Psychometrics|The general intelligence factor g is a statistical construct summarising correlations among cognitive tasks, not a single gene or brain region.
+8|Heritability and intelligence|Intelligence heritability|Heritability estimates for cognitive measures describe population variation under particular conditions and do not determine an individual's potential.
+8|Tolerance dependence addiction|Clinical distinction|Tolerance, physical dependence and addiction are related but distinct concepts; none should be inferred from a single gene variant.
+8|Psychiatric genetic architecture|Complex disease|Many psychiatric conditions are highly polygenic, with risk shaped by numerous common and rare variants plus developmental and environmental influences.
+8|De novo variants in trios|Genetic analysis|Trio sequencing can identify variants present in a child but absent from both parents, yet de novo status alone does not establish pathogenicity.
+9|Griffith transformation|Griffith experiment|Griffith demonstrated a heritable transforming principle in bacteria but did not identify its chemical nature as DNA.
+9|Avery-MacLeod-McCarty|Avery-DNase evidence|Avery, MacLeod and McCarty showed that destroying DNA with DNase abolished bacterial transformation, supporting DNA as the transforming principle.
+9|Hershey-Chase experiment|Hershey-Chase labelling|The Hershey-Chase experiment used labelled bacteriophage DNA and protein to show that DNA entered bacteria and directed production of new viruses.
+9|Chargaff relationships|Base composition|In double-stranded DNA, adenine content approximately equals thymine content and guanine content approximately equals cytosine content.
+9|Meselson-Stahl experiment|Replication evidence|Meselson and Stahl used density labelling to provide evidence that DNA replication is semiconservative.
+9|DNA polymerase requirement|Replication chemistry|DNA polymerases extend an existing primer from a free 3-prime hydroxyl group and synthesise the new strand in the 5-prime-to-3-prime direction.
+9|Replication fork proteins|Fork protein roles|Helicase unwinds DNA, single-strand binding proteins stabilise exposed templates and topoisomerase relieves torsional strain ahead of the fork.
+9|Leading and lagging strands|Strand synthesis pattern|The leading strand is synthesised continuously toward the replication fork, whereas the lagging strand is made discontinuously as Okazaki fragments.
+9|Sanger chain termination|Sequencing chemistry|Sanger sequencing uses dideoxynucleotides that lack a 3-prime hydroxyl group, terminating DNA-chain extension at incorporated bases.

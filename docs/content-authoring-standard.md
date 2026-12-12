@@ -135,6 +135,16 @@ Write original explanations and examples. Do not copy textbook passages, figures
 - [ ] No private textbook material or personal data has been committed.
 
 
+## High-yield visual mindmaps
+
+- Provide at least one chapter-level mindmap for every built-in chapter; add a second map only when it separates a genuinely different mechanism or problem-solving task.
+- Keep the root concept clear and organise the map into a small number of meaningful branches.
+- Prefer short, exam-relevant nodes: definitions, causal steps, key comparisons, calculations, exceptions and interpretation traps.
+- Use hierarchy to show relationships; do not turn the map into a miniature chapter or duplicate paragraphs.
+- Preserve scientific qualifications. Association is not causation, a variant is not a diagnosis, and a pedigree pattern is not molecular confirmation.
+- Render maps to local SVG assets so they work offline. The app should let learners open a map in a dedicated viewer, pan across it and zoom without internet access.
+- Keep every map source in `assets/mindmaps/src/`; generated SVGs belong in `assets/mindmaps/rendered/`. CI must render and validate every source before packaging.
+
 ## Mobile-first comparison tables
 
 Use native two-column text tables when the learner must compare categories, mechanisms, laboratory methods, stages or clinical consequences. Keep the first column short and the second column explanatory. Avoid wide multi-column tables, pasted spreadsheet layouts and image-only tables. A table should resolve a real comparison; do not add one merely for decoration. Each table must be understandable without color and remain legible at the smallest supported phone width.

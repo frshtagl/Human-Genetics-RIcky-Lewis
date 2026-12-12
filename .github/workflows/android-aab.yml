@@ -50,6 +50,12 @@ jobs:
       - name: Render PlantUML mindmaps
         run: bash scripts/render-mindmaps.sh
 
+      - name: Validate chapter mindmaps and one-liners
+        run: python3 scripts/validate-study-assets.py
+
+      - name: Validate Android AAB release contract
+        run: python3 scripts/validate-release-contract.py
+
       - name: Fetch and verify open-licensed web figures
         run: bash scripts/fetch-web-figures.sh
 
@@ -245,6 +251,13 @@ jobs:
           jarsigner -verify -verbose -certs "$AAB_PATH" > "$RUNNER_TEMP/aab-signature-verification.log"
           grep -qi "jar verified" "$RUNNER_TEMP/aab-signature-verification.log"
 
+          EXPECTED_CERT_SHA256="$(keytool -printcert -file dist/human-genetics-upload-certificate.pem | awk '/SHA256:/{print $2; exit}')"
+          ACTUAL_CERT_SHA256="$(keytool -printcert -jarfile "$AAB_PATH" | awk '/SHA256:/{print $2; exit}')"
+          if [[ -z "$EXPECTED_CERT_SHA256" || -z "$ACTUAL_CERT_SHA256" || "$EXPECTED_CERT_SHA256" != "$ACTUAL_CERT_SHA256" ]]; then
+            echo "::error::The AAB signer certificate does not match the persistent Play upload keystore."
+            exit 1
+          fi
+
           unzip -l "$AAB_PATH" | grep -q 'base/lib/arm64-v8a/libhuman_genetics_reader.so'
           unzip -l "$AAB_PATH" | grep -q 'base/lib/arm64-v8a/libc++_shared.so'
 
@@ -256,6 +269,7 @@ jobs:
             echo "- Version code: \`$APP_VERSION_CODE\`"
             echo "- ABI: \`arm64-v8a\`"
             echo "- Upload-key signature: verified"
+            echo "- Upload certificate SHA-256: ${ACTUAL_CERT_SHA256}"
             echo "- Native Rust and C++ runtime libraries: verified"
           } >> "$GITHUB_STEP_SUMMARY"
 

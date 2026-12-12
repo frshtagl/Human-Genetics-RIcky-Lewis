@@ -53,3 +53,13 @@
 - Keep the app offline-first and text-first.
 - Preserve original page images only in the user's private local package.
 - Do not add accounts, cloud sync, ads, analytics or an AI tutor unless explicitly requested.
+
+
+## M3 visual study expansion and release hardening
+
+- [x] Add a PlantUML mindmap for every built-in chapter, plus focused maps for stem-cell potency, pedigree risk, DNA repair and sequencing (13 maps total).
+- [x] Add chapter-wise one-liners with at least 30 distinct revision points per chapter (273 total).
+- [x] Add CI validation for one-liner coverage, mindmap source/rendered assets and UI wiring.
+- [x] Preserve the signed AAB workflow and add a regression guard for its build, signing, ARM64 contents and artifact-upload requirements.
+- [ ] Verify the expanded mindmap viewer's pan and zoom behaviour on a physical Android device.
+- [ ] Confirm the new signed AAB artifact and signer-certificate fingerprint after these content changes.

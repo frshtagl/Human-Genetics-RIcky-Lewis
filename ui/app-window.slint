@@ -88,7 +88,7 @@ component MindmapViewer inherits Rectangle {
     in property<int> map-width: 1600;
     in property<int> map-height: 1400;
     in property<color> surface-color: #ffffff;
-    in property<color> border-color: #e0e8ef;
+    in property<color> frame-border-color: #e0e8ef;
     in property<color> text-color: #142638;
     in property<color> body-color: #26384a;
     in property<color> muted-color: #647589;
@@ -102,7 +102,7 @@ component MindmapViewer inherits Rectangle {
     background: root.surface-color;
     border-radius: 12px;
     border-width: 1px;
-    border-color: root.border-color;
+    border-color: root.frame-border-color;
 
     VerticalBox {
         width: 100%;
@@ -156,7 +156,7 @@ component MindmapViewer inherits Rectangle {
                 clicked => { root.zoom = root.zoom < 150 ? root.zoom + 10 : 150; }
             }
             ActionButton {
-                label: root.expanded ? "LESS" : "EXPAND";
+                label: root.expanded ? "CLOSE" : "OPEN";
                 width: 76px;
                 dark-mode: root.dark-mode;
                 clicked => { root.expanded = !root.expanded; }
@@ -529,7 +529,7 @@ export component AppWindow inherits Window {
                     map-height: 1400;
                     map-alt: "Chapter 9 PlantUML mindmap: DNA evidence, structure, replication, PCR and sequencing";
                     surface-color: root.surface-color;
-                    border-color: root.border-color;
+                    frame-border-color: root.border-color;
                     text-color: root.text-color;
                     body-color: root.body-color;
                     muted-color: root.muted-color;
@@ -662,7 +662,7 @@ export component AppWindow inherits Window {
                     map-height: 1100;
                     map-alt: "Chapter 4 PlantUML mindmap: Mendelian single-gene inheritance";
                     surface-color: root.surface-color;
-                    border-color: root.border-color;
+                    frame-border-color: root.border-color;
                     text-color: root.text-color;
                     body-color: root.body-color;
                     muted-color: root.muted-color;
@@ -677,13 +677,164 @@ export component AppWindow inherits Window {
                     map-height: 1450;
                     map-alt: "Chapter 6 PlantUML mindmap: sex development, hormone action, X-linked inheritance, X-inactivation and genomic imprinting";
                     surface-color: root.surface-color;
-                    border-color: root.border-color;
+                    frame-border-color: root.border-color;
                     text-color: root.text-color;
                     body-color: root.body-color;
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     dark-mode: root.dark-mode;
                 }
+                if root.study-chapter-number == 1 : MindmapViewer {
+                    map-title: "CHAPTER 1 · GENOME ARCHITECTURE";
+                    map-summary: "Genome compartments → gene structure → chromatin → variant classes → interpretation.";
+                    map-image: @image-url("../assets/mindmaps/rendered/chapter-01-genome-architecture.svg");
+                    map-width: 1600;
+                    map-height: 1300;
+                    map-alt: "Human genome organisation, gene structure, chromatin, variant types and interpretation.";
+                    surface-color: root.surface-color;
+                    frame-border-color: root.border-color;
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    dark-mode: root.dark-mode;
+                }
+                if root.study-chapter-number == 2 : MindmapViewer {
+                    map-title: "CHAPTER 2 · CELL CYCLE AND CELL FATE";
+                    map-summary: "Cell organelles → cell-cycle phases → checkpoints → cell fate → cell maintenance.";
+                    map-image: @image-url("../assets/mindmaps/rendered/chapter-02-cell-cycle-stem-cells.svg");
+                    map-width: 1700;
+                    map-height: 1350;
+                    map-alt: "Cell organisation, cell-cycle phases, checkpoints, stem-cell regulation and apoptosis.";
+                    surface-color: root.surface-color;
+                    frame-border-color: root.border-color;
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    dark-mode: root.dark-mode;
+                }
+                if root.study-chapter-number == 2 : MindmapViewer {
+                    map-title: "CHAPTER 2 · STEM-CELL POTENCY";
+                    map-summary: "Self-renewal → potency hierarchy → niche → differentiation → experimental platforms.";
+                    map-image: @image-url("../assets/mindmaps/rendered/chapter-02-stem-cell-potency.svg");
+                    map-width: 1700;
+                    map-height: 1300;
+                    map-alt: "Stem-cell potency, niche regulation, differentiation, iPSCs and organoid models.";
+                    surface-color: root.surface-color;
+                    frame-border-color: root.border-color;
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    dark-mode: root.dark-mode;
+                }
+                if root.study-chapter-number == 3 : MindmapViewer {
+                    map-title: "CHAPTER 3 · MEIOSIS AND DEVELOPMENT";
+                    map-summary: "Gametogenesis → meiosis I/II → variation → development → aneuploidy.";
+                    map-image: @image-url("../assets/mindmaps/rendered/chapter-03-meiosis-development.svg");
+                    map-width: 1800;
+                    map-height: 1450;
+                    map-alt: "Gametogenesis, meiosis, sources of variation, early development and chromosome errors.";
+                    surface-color: root.surface-color;
+                    frame-border-color: root.border-color;
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    dark-mode: root.dark-mode;
+                }
+                if root.study-chapter-number == 4 : MindmapViewer {
+                    map-title: "CHAPTER 4 · PEDIGREE AND RISK";
+                    map-summary: "Pattern recognition → recurrence calculations → conditional probability → evidence.";
+                    map-image: @image-url("../assets/mindmaps/rendered/chapter-04-pedigree-recurrence-risk.svg");
+                    map-width: 1800;
+                    map-height: 1400;
+                    map-alt: "Pedigree pattern recognition, recurrence risk, Bayes reasoning and molecular confirmation.";
+                    surface-color: root.surface-color;
+                    frame-border-color: root.border-color;
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    dark-mode: root.dark-mode;
+                }
+                if root.study-chapter-number == 5 : MindmapViewer {
+                    map-title: "CHAPTER 5 · NON-MENDELIAN GENETICS";
+                    map-summary: "Allelic interactions → epistasis → penetrance → heterogeneity → mitochondrial inheritance.";
+                    map-image: @image-url("../assets/mindmaps/rendered/chapter-05-non-mendelian-genetics.svg");
+                    map-width: 1800;
+                    map-height: 1450;
+                    map-alt: "Beyond Mendel: allelic relationships, epistasis, penetrance, heterogeneity and linkage.";
+                    surface-color: root.surface-color;
+                    frame-border-color: root.border-color;
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    dark-mode: root.dark-mode;
+                }
+                if root.study-chapter-number == 7 : MindmapViewer {
+                    map-title: "CHAPTER 7 · COMPLEX TRAITS AND GWAS";
+                    map-summary: "Polygenic architecture → heritability → study designs → GWAS → PRS.";
+                    map-image: @image-url("../assets/mindmaps/rendered/chapter-07-complex-traits-gwas.svg");
+                    map-width: 1800;
+                    map-height: 1450;
+                    map-alt: "Complex trait genetics, heritability, GWAS, fine-mapping and polygenic risk scores.";
+                    surface-color: root.surface-color;
+                    frame-border-color: root.border-color;
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    dark-mode: root.dark-mode;
+                }
+                if root.study-chapter-number == 8 : MindmapViewer {
+                    map-title: "CHAPTER 8 · BEHAVIOUR GENETICS";
+                    map-summary: "Neural signalling → circadian biology → complex phenotypes → study designs → interpretation.";
+                    map-image: @image-url("../assets/mindmaps/rendered/chapter-08-behaviour-genetics.svg");
+                    map-width: 1800;
+                    map-height: 1450;
+                    map-alt: "Neurogenetics, circadian rhythms, behavioural phenotypes and genetic study interpretation.";
+                    surface-color: root.surface-color;
+                    frame-border-color: root.border-color;
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    dark-mode: root.dark-mode;
+                }
+                if root.study-chapter-number == 9 : MindmapViewer {
+                    map-title: "CHAPTER 9 · DNA DAMAGE AND REPAIR";
+                    map-summary: "Damage → proofreading → MMR/BER/NER → double-strand break repair → genome stability.";
+                    map-image: @image-url("../assets/mindmaps/rendered/chapter-09-dna-repair.svg");
+                    map-width: 1800;
+                    map-height: 1450;
+                    map-alt: "DNA damage sources, proofreading, mismatch repair, BER, NER, HR and NHEJ.";
+                    surface-color: root.surface-color;
+                    frame-border-color: root.border-color;
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    dark-mode: root.dark-mode;
+                }
+                if root.study-chapter-number == 9 : MindmapViewer {
+                    map-title: "CHAPTER 9 · PCR AND SEQUENCING";
+                    map-summary: "PCR design and controls → Sanger → NGS → quality control → interpretation.";
+                    map-image: @image-url("../assets/mindmaps/rendered/chapter-09-pcr-sequencing.svg");
+                    map-width: 1800;
+                    map-height: 1450;
+                    map-alt: "PCR steps, controls, Sanger sequencing, NGS and variant-call interpretation.";
+                    surface-color: root.surface-color;
+                    frame-border-color: root.border-color;
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    dark-mode: root.dark-mode;
+                }
+
                 if root.study-chapter-number == 4 : Rectangle {
                     background: root.surface-color;
                     border-radius: 12px;
@@ -888,7 +1039,7 @@ export component AppWindow inherits Window {
                     font-weight: 800;
                 }
                 Text {
-                    text: "179 mechanism-rich revision points across all nine chapters. Filter by chapter to focus.";
+                    text: "273 high-yield revision points across all nine chapters, with at least 30 per chapter. Filter by chapter to focus.";
                     color: root.muted-color;
                     font-size: 12px;
                     wrap: word-wrap;
