@@ -44,6 +44,9 @@ jobs:
       - name: Render PlantUML mindmaps
         run: bash scripts/render-mindmaps.sh
 
+      - name: Fetch and verify open-licensed web figures
+        run: bash scripts/fetch-web-figures.sh
+
       - name: Install Rust stable and Android target
         uses: dtolnay/rust-toolchain@stable
         with:

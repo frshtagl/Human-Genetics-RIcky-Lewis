@@ -467,6 +467,124 @@ export component AppWindow inherits Window {
                         }
                     }
                 }
+                if root.study-chapter-number == 9 : Rectangle {
+                    background: root.surface-color;
+                    border-radius: 12px;
+                    border-width: 1px;
+                    border-color: root.border-color;
+                    VerticalBox {
+                        padding: 12px;
+                        spacing: 7px;
+                        HorizontalBox {
+                            spacing: 8px;
+                            Text {
+                                text: "HIGH-YIELD WEB FIGURES";
+                                color: root.accent-color;
+                                font-size: 10px;
+                                font-weight: 800;
+                            }
+                            Rectangle { horizontal-stretch: 1; }
+                            Text {
+                                text: "3 OPEN FIGURES";
+                                color: root.muted-color;
+                                font-size: 9px;
+                                font-weight: 800;
+                            }
+                        }
+                        Text {
+                            text: "Selected educational diagrams, bundled locally for offline study.";
+                            color: root.body-color;
+                            font-size: 10px;
+                            width: 100%;
+                            wrap: word-wrap;
+                        }
+                        ScrollView {
+                            width: 100%;
+                            height: 250px;
+                            content-width: 900px;
+                            content-height: 240px;
+                            horizontal-scrollbar-policy: as-needed;
+                            vertical-scrollbar-policy: as-needed;
+                            HorizontalBox {
+                                width: 900px;
+                                height: 240px;
+                                spacing: 12px;
+                                Rectangle {
+                                    width: 280px;
+                                    height: 240px;
+                                    background: root.background-color;
+                                    border-radius: 10px;
+                                    border-width: 1px;
+                                    border-color: root.border-color;
+                                    VerticalBox {
+                                        padding: 8px;
+                                        spacing: 4px;
+                                        Text { text: "DNA DOUBLE HELIX"; color: root.body-color; font-size: 10px; font-weight: 800; }
+                                        Image {
+                                            source: @image-url("../assets/web-figures/chapter-09/dna-double-helix.svg");
+                                            width: 260px;
+                                            height: 140px;
+                                            image-fit: contain;
+                                            accessible-label: "DNA double helix infographic";
+                                        }
+                                        Text { text: "Visual overview of the double-helical structure."; color: root.body-color; font-size: 9px; wrap: word-wrap; width: 100%; }
+                                        Text { text: "Biochemlife · CC BY-SA 4.0"; color: root.muted-color; font-size: 8px; width: 100%; }
+                                    }
+                                }
+                                Rectangle {
+                                    width: 280px;
+                                    height: 240px;
+                                    background: root.background-color;
+                                    border-radius: 10px;
+                                    border-width: 1px;
+                                    border-color: root.border-color;
+                                    VerticalBox {
+                                        padding: 8px;
+                                        spacing: 4px;
+                                        Text { text: "REPLICATION FORK"; color: root.body-color; font-size: 10px; font-weight: 800; }
+                                        Image {
+                                            source: @image-url("../assets/web-figures/chapter-09/replication-fork.svg");
+                                            width: 260px;
+                                            height: 140px;
+                                            image-fit: contain;
+                                            accessible-label: "DNA replication fork with leading and lagging strands";
+                                        }
+                                        Text { text: "Leading/lagging strands, primers and Okazaki fragments."; color: root.body-color; font-size: 9px; wrap: word-wrap; width: 100%; }
+                                        Text { text: "Madprime / Woudloper · CC BY-SA 3.0"; color: root.muted-color; font-size: 8px; wrap: word-wrap; width: 100%; }
+                                    }
+                                }
+                                Rectangle {
+                                    width: 280px;
+                                    height: 240px;
+                                    background: root.background-color;
+                                    border-radius: 10px;
+                                    border-width: 1px;
+                                    border-color: root.border-color;
+                                    VerticalBox {
+                                        padding: 8px;
+                                        spacing: 4px;
+                                        Text { text: "PCR AMPLIFICATION"; color: root.body-color; font-size: 10px; font-weight: 800; }
+                                        Image {
+                                            source: @image-url("../assets/web-figures/chapter-09/pcr-cycle.svg");
+                                            width: 260px;
+                                            height: 140px;
+                                            image-fit: contain;
+                                            accessible-label: "PCR cycle: denaturation, annealing and extension";
+                                        }
+                                        Text { text: "Denaturation → annealing → extension."; color: root.body-color; font-size: 9px; wrap: word-wrap; width: 100%; }
+                                        Text { text: "Enzoklop · CC BY-SA 4.0"; color: root.muted-color; font-size: 8px; width: 100%; }
+                                    }
+                                }
+                            }
+                        }
+                        Text {
+                            text: "Swipe horizontally to explore all three figures.";
+                            color: root.muted-color;
+                            font-size: 9px;
+                            width: 100%;
+                        }
+                    }
+                }
                 if root.study-chapter-number == 4 : Rectangle {
                     background: root.surface-color;
                     border-radius: 12px;

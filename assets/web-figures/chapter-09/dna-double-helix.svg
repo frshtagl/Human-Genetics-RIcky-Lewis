@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="DNA DOUBLE HELIX preview; replaced by verified Wikimedia figure during build">
+<rect width="512" height="512" rx="18" fill="#F8FAFC"/>
+<rect x="12" y="12" width="488" height="488" rx="16" fill="#FFFFFF" stroke="#B8C9D5" stroke-width="3"/>
+<text x="256" y="248" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" fill="#17384A">DNA DOUBLE HELIX</text>
+<text x="256" y="284" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#526779">Open educational figure downloaded at build time</text>
+<text x="256" y="477" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#718596">Verified source figure replaces this preview in CI builds</text>
+</svg>
