@@ -436,7 +436,7 @@ mod tests {
     fn chapters_three_and_nine_cover_prenatal_genetics_and_repair_pathways() {
         let chapters = super::chapters();
         let chapter_three = chapters.iter().find(|chapter| chapter.number == 3).unwrap();
-        for term in ["Synaptonemal complex", "Meiosis I nondisjunction", "cfDNA screening", "not a diagnostic fetal test", "Confined placental mosaicism"] {
+        for term in ["synaptonemal complex", "Meiosis I nondisjunction", "cfDNA screening", "not a diagnostic fetal test", "Confined placental mosaicism"] {
             assert!(chapter_three.body.contains(term), "Chapter 3 is missing: {term}");
         }
         let chapter_nine = chapters.iter().find(|chapter| chapter.number == 9).unwrap();
