@@ -20,7 +20,7 @@ export struct BookmarkRow {
     index: int,
 }
 
-export struct OneLinerRow {
+export struct MindMapRow { chapter_number: int, title: string, diagram: string, }\n\nexport struct OneLinerRow {
     number: string,
     topic: string,
     text: string,
@@ -51,7 +51,7 @@ export component AppWindow inherits Window {
     in-out property<string> study-body: "";
     in-out property<[SearchRow]> search-results: [];
     in-out property<[BookmarkRow]> bookmark-items: [];
-    in-out property<[OneLinerGroup]> one-liner-groups: [];
+    in-out property<[OneLinerGroup]> one-liner-groups: [];\n    in-out property<[MindMapRow]> mind-maps: [];
     in-out property<int> one-liner-filter: 0;
     in-out property<string> page-label: "Original textbook reader";
     in-out property<string> page-text: "";
@@ -117,9 +117,9 @@ export component AppWindow inherits Window {
         HorizontalBox {
             height: 42px;
             spacing: 2px;
-            Button { width: 19.2%; text: "Home"; clicked => { root.navigate("home"); } }
+            Button { width: 14.2%; text: "Home"; clicked => { root.navigate("home"); } }
             Button { width: 19.2%; text: "Study"; clicked => { root.navigate("study"); } }
-            Button { width: 19.2%; text: "1-Liners"; clicked => { root.navigate("one-liners"); } }
+            Button { width: 14.2%; text: "1-Liners"; clicked => { root.navigate("one-liners"); } }\n            Button { width: 14.2%; text: "Mindmaps"; clicked => { root.navigate("mindmaps"); } }\n            Button { width: 14.2%; text: "MCQs"; clicked => { root.navigate("mcqs"); } }
             Button { width: 19.2%; text: "Search"; clicked => { root.navigate("search"); } }
             Button { width: 19.2%; text: "Saved"; clicked => { root.navigate("bookmarks"); } }
         }
@@ -412,7 +412,7 @@ export component AppWindow inherits Window {
             }
         }
 
-        if root.active-view == "search" : VerticalBox {
+        if root.active-view == "mindmaps" : ScrollView { VerticalBox { spacing: 10px; Text { text: "VISUAL REVISION"; color: #747b70; font-size: 10px; font-weight: 700; } Text { text: "Mindmaps"; color: #20251f; font-size: 24px; font-weight: 700; } Text { text: "Compact, text-first maps for fast recall. They remain offline and preserve the existing chapter anchors."; color: #697260; font-size: 12px; wrap: word-wrap; width: 100%; } for map in root.mind-maps : Rectangle { background: #ffffff; border-radius: 12px; VerticalBox { padding: 14px; spacing: 8px; Text { text: "CHAPTER " + map.chapter_number; color: #7b8c63; font-size: 10px; font-weight: 700; } Text { text: map.title; color: #252a23; font-size: 15px; font-weight: 700; } Text { text: map.diagram; color: #30372d; font-size: 13px; wrap: word-wrap; width: 100%; } } } } }\n\n        if root.active-view == "mcqs" : ScrollView { VerticalBox { spacing: 10px; Text { text: "ACTIVE RECALL"; color: #747b70; font-size: 10px; font-weight: 700; } Text { text: "MCQs"; color: #20251f; font-size: 24px; font-weight: 700; } Text { text: "Quick self-test"; color: #252a23; font-size: 15px; font-weight: 700; } Text { text: "1. Which process removes introns? Splicing.\\n\\n2. Which repair pathway corrects replication mismatches? Mismatch repair.\\n\\n3. What is the usual translation start codon? AUG.\\n\\n4. What is nondisjunction? Failure of homologs or sister chromatids to separate.\\n\\n5. Which chromosome structures protect ends? Telomeres.\\n\\n6. What is penetrance? The proportion of carriers who express a phenotype."; color: #30372d; font-size: 13px; wrap: word-wrap; width: 100%; } } }\n\n        if root.active-view == "search" : VerticalBox {
             spacing: 10px;
             Text {
                 text: "SEARCH THE STUDY LIBRARY";
