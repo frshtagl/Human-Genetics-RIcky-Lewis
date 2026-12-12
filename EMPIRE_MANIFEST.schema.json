@@ -405,7 +405,8 @@
         "provider",
         "directory",
         "rust_checks",
-        "android_apk"
+        "android_apk",
+        "android_aab"
       ],
       "properties": {
         "provider": {
@@ -527,6 +528,85 @@
                       "const": true
                     },
                     "upgrade_note": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "additionalProperties": true
+            }
+          ]
+        },
+        "android_aab": {
+          "allOf": [
+            {
+              "$ref": "#/$defs/workflow"
+            },
+            {
+              "type": "object",
+              "required": [
+                "build_command",
+                "checks",
+                "artifact",
+                "signing"
+              ],
+              "properties": {
+                "build_command": {
+                  "type": "string"
+                },
+                "checks": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "artifact": {
+                  "type": "object",
+                  "required": [
+                    "name",
+                    "filename",
+                    "retention_days"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "filename": {
+                      "type": "string"
+                    },
+                    "retention_days": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "additionalProperties": false
+                },
+                "signing": {
+                  "type": "object",
+                  "required": [
+                    "mode",
+                    "secret_names",
+                    "production_signing_configured",
+                    "never_commit_secrets"
+                  ],
+                  "properties": {
+                    "mode": {
+                      "const": "upload_key_for_play_app_signing"
+                    },
+                    "secret_names": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "production_signing_configured": {
+                      "type": "boolean"
+                    },
+                    "never_commit_secrets": {
+                      "const": true
+                    },
+                    "description": {
                       "type": "string"
                     }
                   },
