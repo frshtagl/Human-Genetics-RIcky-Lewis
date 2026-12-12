@@ -1,0 +1,39 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* MEIOSIS, DEVELOPMENT AND AGING
+left side
+** Gametogenesis
+*** Spermatogenesis: four functional sperm per primary spermatocyte
+*** Oogenesis: one large ovum plus polar bodies
+*** Primary oocyte arrests in prophase I
+*** Secondary oocyte arrests in metaphase II
+** Meiosis I: reductional
+*** Prophase I: synapsis and crossing over
+*** Metaphase I: independent assortment
+*** Anaphase I: homologous chromosomes separate
+*** Sister chromatids remain joined
+** Meiosis II: equational
+*** No second DNA replication
+*** Sister chromatids separate
+*** Haploid products form
+right side
+** Sources of variation
+*** Crossing over reshuffles linked alleles
+*** Independent assortment distributes homologs
+*** Random fertilisation combines distinct gametes
+** Developmental sequence
+*** Zygote → cleavage → morula → blastocyst
+*** Inner cell mass forms embryo proper
+*** Trophoblast contributes to fetal placenta
+*** Gastrulation establishes three germ layers
+** Errors and aging
+*** Nondisjunction causes aneuploid gametes
+*** Postzygotic errors can cause mosaicism
+*** Maternal age relates to oocyte aneuploidy risk
+*** Aging is multifactorial, not single-gene destiny
+@endmindmap

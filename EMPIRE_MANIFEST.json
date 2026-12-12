@@ -1,0 +1,421 @@
+{
+  "manifest_version": "2.1.0",
+  "schema_version": "1.0.0",
+  "last_updated": "2026-12-12",
+  "last_verified_at": "2026-12-12T17:54:16Z",
+  "last_verified_commit": "e9b8b9fea0177cbe1f05e0323486c3201646e116",
+  "last_commit_summary": "Expanded the app to 13 offline PlantUML mindmaps with an open/zoom/pan viewer and 273 high-yield one-liners (30+ per chapter). Rust checks, tests, APK and signed AAB builds passed on push and same-repository pull request; AAB signature and persistent upload-key certificate identity were verified.",
+  "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
+  "authority_model": {
+    "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
+    "github": "Authoritative for live branch heads, PR state, commits, workflow runs, artifacts, repository settings, and actual file contents.",
+    "conflict": "If manifest and GitHub disagree, verify live state first. Do not blindly follow stale values; update the manifest and report access limitations."
+  },
+  "project": {
+    "name": "Human Genetics",
+    "repository": "frshtagl/Human-Genetics-RIcky-Lewis",
+    "product": "Offline-first native Human Genetics study and reference app for Android and desktop.",
+    "status": "active_development",
+    "default_branch": "main",
+    "active_branch": "genetics-depth-foundation",
+    "pull_request": {
+      "number": 1,
+      "title": "Polish genetics chapters and native reading experience",
+      "base": "main",
+      "head": "genetics-depth-foundation",
+      "status": "open",
+      "mergeable_at_verification": true
+    }
+  },
+  "vision": {
+    "codename": "Offline-First Vertical Knowledge and Simulation Suite",
+    "goal": "Build reusable, low-bloat Rust foundations for scientific and educational reference apps, study tools, and local simulations, built in the cloud and run offline.",
+    "near_term_priority": "Finish and verify the current Human Genetics before expanding the product or creating additional apps.",
+    "principles": [
+      "Cloud-built, offline-run: GitHub Actions builds; built-in content and core reading work without internet.",
+      "Single Rust core: keep parsing, search, storage, and domain logic separate from UI and Android glue.",
+      "High-density minimalism: prioritize useful content, clear hierarchy, readable typography, and low clutter.",
+      "Text-first: images are optional enhancements, never fake placeholders or prerequisites.",
+      "CI-gated progress: verify tests and Android builds before claiming success."
+    ]
+  },
+  "execution_model": {
+    "build": "GitHub Actions hosted runners; local Rust, Android SDK, and NDK are not required for CI APK builds.",
+    "runtime": "Built-in study library and reader are designed to work offline.",
+    "local_development": "Optional. Desktop development and private PDF import may use local Rust/Python tools.",
+    "device_testing": "A physical Android device or emulator is still required for visual, touch, installation, and upgrade QA.",
+    "meaning": "Cloud-native describes build and artifact delivery, not the absence of device testing or optional local import workflows."
+  },
+  "repository_context": {
+    "language": "Rust 2024",
+    "ui": "Slint 1.19",
+    "database": "SQLite via rusqlite 0.43.0 with bundled SQLite",
+    "android": {
+      "target": "aarch64-linux-android",
+      "abi": "arm64-v8a",
+      "application_id": "com.frst.humangeneticsreader",
+      "minimum_sdk": 26,
+      "target_sdk": 35,
+      "java": "17",
+      "platform": "android-35",
+      "build_tools": "35.0.0",
+      "ndk": "30.0.16248370",
+      "apk_builder": "cargo-apk2 1.5.0"
+    },
+    "built_in_chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "content_policy": "Original, expanded, text-first study notes for all nine built-in chapters. Chapter 4 is independently authored single-gene inheritance material; it does not reconstruct an unavailable source chapter.",
+    "private_book_package": {
+      "description": "Optional user-generated page text, metadata, and images prepared from the user's own PDFs.",
+      "default_directory": ".local-book/",
+      "environment_override": "HGR_BOOK_DIR",
+      "may_be_committed": false
+    },
+    "dependency_policy": "Do not add, upgrade, or remove Cargo dependencies without explicit user approval."
+  },
+  "git_governance": {
+    "default_branch": "main",
+    "active_branch": "genetics-depth-foundation",
+    "main_direct_push": "prohibited_by_project_policy",
+    "branch_protection": {
+      "branches": [
+        "main"
+      ],
+      "required_checks": [
+        "check",
+        "Build arm64 APK",
+        "Build signed ARM64 AAB"
+      ],
+      "enforcement": "not_fully_verified",
+      "note": "The project requires Rust checks, Android APK build and signed Android AAB build before release. GitHub rulesets returned an empty list and the legacy branch-protection endpoint was inaccessible to this integration, so required-check enforcement could not be changed or verified here."
+    },
+    "commit_rules": [
+      "Commit only to the active development branch unless the user explicitly authorizes another branch.",
+      "Never commit directly to main.",
+      "Do not force-push, reset, or rewrite shared history without explicit approval.",
+      "Use small descriptive commits and expected-SHA checks when updating refs."
+    ],
+    "pull_request_rules": [
+      "Keep PR #1 targeting main while it remains open.",
+      "Do not merge, close, retarget, or replace the PR without user authorization.",
+      "Verify live PR head, base, state, and mergeability before each work session.",
+      "Require relevant CI checks to pass before recommending merge."
+    ],
+    "handoff": "Update the manifest when verified project state, milestone, branch, PR, CI evidence, or approved constraints materially change. Prefer the same commit as the corresponding code change. Never create a meaningless end-of-session commit. The current session accidentally created commit 945dce839e93ca457b5e896bc3c7fb0c4bd66c7c directly on main before reading this policy; do not force-rewrite shared history. The same feature is being integrated on the approved active branch genetics-depth-foundation."
+  },
+  "ci_pipeline": {
+    "provider": "GitHub Actions",
+    "directory": ".github/workflows/",
+    "rust_checks": {
+      "path": ".github/workflows/rust-checks.yml",
+      "push_branches": [
+        "main",
+        "agent/**",
+        "genetics-depth-foundation"
+      ],
+      "pull_request_base": "main",
+      "manual_dispatch": true,
+      "checks": [
+        "cargo check --all-targets",
+        "cargo test",
+        "Python importer syntax",
+        "example book-config JSON",
+        "manifest JSON Schema validation",
+        "Chapter mindmap and one-liner coverage validation",
+        "Android AAB release-contract regression validation"
+      ],
+      "latest_verified_run_id": 49006218014,
+      "latest_verified_commit": "e9b8b9fea0177cbe1f05e0323486c3201646e116"
+    },
+    "android_apk": {
+      "path": ".github/workflows/android-apk.yml",
+      "push_branches": [
+        "main",
+        "agent/**",
+        "genetics-depth-foundation"
+      ],
+      "pull_request_base": "main",
+      "manual_dispatch": true,
+      "build_command": "cargo apk2 build --target aarch64-linux-android --lib --release",
+      "checks": [
+        "Rust compilation and tests",
+        "importer and config validation",
+        "ARM64 library presence",
+        "APK signature verification with apksigner",
+        "PlantUML mindmap rendering and UI reference validation",
+        "At least 30 unique One-liners per chapter validation"
+      ],
+      "artifact": {
+        "name": "Human-Genetics-Android-APK",
+        "filename": "human-genetics-arm64.apk",
+        "retention_days": 30,
+        "verified_run_id": 49006218017,
+        "verified_commit": "e9b8b9fea0177cbe1f05e0323486c3201646e116",
+        "verified_artifact_id": 16630258468,
+        "verified_size_bytes": 12408883,
+        "expires_at": "2027-01-11T17:53:38Z"
+      },
+      "signing": {
+        "mode": "persistent_development_key_if_secrets_configured_else_ephemeral",
+        "persistent_keystore_supported": true,
+        "persistent_keystore_status": "not_configured",
+        "secret_names": [
+          "ANDROID_RELEASE_KEYSTORE_BASE64",
+          "ANDROID_RELEASE_KEYSTORE_PASSWORD"
+        ],
+        "production_signing_configured": false,
+        "never_commit_secrets": true,
+        "upgrade_note": "The latest verified workflow used the ephemeral fallback (runner environment showed the temporary keystore and default development password). To keep signing identity between builds, configure both repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD. If neither is configured, each build uses a temporary key; if only one is configured, the build fails. Switching from an old ephemeral-signed install to a persistent key requires one uninstall/reinstall."
+      }
+    },
+    "android_aab": {
+      "path": ".github/workflows/android-aab.yml",
+      "push_branches": [
+        "main",
+        "genetics-depth-foundation"
+      ],
+      "pull_request_base": "main (same-repository pull requests run with configured secrets; fork pull requests are excluded from signing-secret workflows)",
+      "manual_dispatch": true,
+      "build_command": "cargo ndk -t arm64-v8a -o android/app/src/main/jniLibs --link-libcxx-shared build --release --lib; gradle -p android bundleRelease",
+      "checks": [
+        "Rust host compilation checks and unit tests",
+        "Android ARM64 native library and libc++_shared.so presence",
+        "Gradle release App Bundle generation",
+        "JAR signature verification with jarsigner",
+        "AAB contains the expected ARM64 native library",
+        "PlantUML mindmap rendering and UI reference validation",
+        "At least 30 unique One-liners per chapter validation",
+        "AAB signer certificate SHA-256 must match the public certificate exported from the persistent upload keystore",
+        "AAB release-contract regression validation"
+      ],
+      "artifact": {
+        "name": "Human-Genetics-Android-AAB",
+        "filename": "human-genetics-reader.aab",
+        "retention_days": 30
+      },
+      "signing": {
+        "mode": "upload_key_for_play_app_signing",
+        "secret_names": [
+          "ANDROID_UPLOAD_KEYSTORE_BASE64",
+          "ANDROID_UPLOAD_STORE_PASSWORD",
+          "ANDROID_UPLOAD_KEY_ALIAS",
+          "ANDROID_UPLOAD_KEY_PASSWORD"
+        ],
+        "production_signing_configured": false,
+        "never_commit_secrets": true,
+        "description": "The persistent owner-managed Play upload keystore is configured and has signed the latest AAB successfully. CI verified the JAR signature and confirmed that the AAB signer certificate SHA-256 matches the public certificate exported from that keystore. Google Play App Signing enrollment and Play Console registration remain unverified."
+      },
+      "latest_verified_run_id": 49006218100,
+      "latest_verified_pr_run_id": 49006221994,
+      "latest_verified_commit": "e9b8b9fea0177cbe1f05e0323486c3201646e116",
+      "latest_verified_at": "2026-12-12T17:54:16Z",
+      "latest_verified_artifact_id": 16629993035,
+      "latest_verified_artifact_size_bytes": 20951689,
+      "latest_verified_artifact_expires_at": "2027-01-11T17:54:13Z",
+      "latest_signer_certificate_match": true
+    }
+  },
+  "architecture_boundaries": {
+    "src/main.rs": "Desktop entry point.",
+    "src/lib.rs": "Application setup, Slint integration, callbacks, platform glue, and app-state orchestration.",
+    "src/content.rs": "Built-in chapter metadata/loading, plain-text parsing into study blocks, and search-document preparation. This is a file, not a src/content/ directory.",
+    "content/": "Embedded plain-text chapter files.",
+    "src/book.rs": "Loads and deserializes the optional local book package manifest and page metadata.",
+    "src/storage.rs": "SQLite search indexes, bookmarks, and local reading state.",
+    "ui/app-window.slint": "Slint UI and presentation only; no raw content parsing or domain logic.",
+    "tools/import_pdf.py": "Optional local preparation tool for private source PDFs; never upload its private output.",
+    "book-config.example.json": "Example configuration; private source paths stay in untracked local config.",
+    ".github/workflows/": "Cloud CI, Android build, signing, and artifact delivery.",
+    "docs/": "Architecture, content standards, references, UI rules, and roadmap.",
+    "content/one-liners.txt": "Chapter-indexed high-yield revision statements, one record per line: chapter number, chapter title, topic and statement.",
+    "assets/human-genetics-icon.png": "Shared icon asset used by the Slint masthead/window and Android raster launcher fallback.",
+    "android/": "Gradle Android application module and NativeActivity manifest; packages the Rust shared library produced by cargo-ndk into a signed Play Store App Bundle."
+  },
+  "privacy_rules": [
+    "Never commit source textbook PDFs, extracted source-book text, page images, private local book packages, or user-specific source documents.",
+    "Keep .local-book/ and local import configuration private and untracked.",
+    "Never commit signing keystores, passwords, tokens, or other secrets.",
+    "Public content may include original explanatory notes, application code, and bibliographic references.",
+    "No cloud sync, accounts, ads, analytics, telemetry, or remote AI services without explicit user approval."
+  ],
+  "agent_guardrails": [
+    "Read this manifest and EMPIRE_MANIFEST.schema.json before changing branches, source, content, or workflows.",
+    "Fetch live branch refs, default branch, current PR, recent Actions runs, and relevant files before work; GitHub state overrides stale manifest values.",
+    "Verify the active branch is genetics-depth-foundation. If branch or PR state differs, stop and report the mismatch; do not silently switch to agent/android-apk-builder.",
+    "Work only on the next unfinished active_milestone item unless the user changes scope; the user explicitly expanded the current scope through Chapter 9 on 2026-12-12.",
+    "Do not add, upgrade, or remove Cargo crates without explicit approval.",
+    "Do not change chapter order or remove source-derived material without explicit task scope.",
+    "During editorial review, preserve meaning and coverage; correct demonstrable errors and cite authoritative sources for new scientific claims.",
+    "Keep the reader text-first; never add fake image placeholders or decorative clutter.",
+    "Use repository-relative paths and runner environment variables; do not hardcode machine-specific absolute paths.",
+    "Never claim tests, reviews, builds, or milestones are complete without checking evidence.",
+    "The Android AAB workflow signs release bundles with a private upload key; do not add pull_request triggers or expose signing secrets to untrusted pull-request code.",
+    "The owner explicitly approved chapter-wide PlantUML mindmaps, an image-style open/zoom/pan viewer and expanded chapter-wise One-liners. These are in scope; do not add chapters beyond Chapter 9 or unrelated study systems without approval."
+  ],
+  "verified_milestones": [
+    {
+      "id": "M1",
+      "title": "Core content embedding and book ordering",
+      "status": "completed",
+      "evidence": [
+        "cargo test passed",
+        "content::tests::supplied_study_chapters_are_embedded_in_book_order"
+      ]
+    },
+    {
+      "id": "M2",
+      "title": "GitHub Actions Android APK build and artifact delivery",
+      "status": "completed",
+      "evidence": [
+        "Rust checks passed on commit 31a10cc906a666769461e754a1cba32b9c942961 (run 48858413930).",
+        "Android APK Builder passed on the same commit (run 48858413971).",
+        "ARM64 native library and APK signature verification passed.",
+        "Artifact 16560523060 was uploaded as Human-Genetics-Reader-Android-APK.",
+        "Latest verification: Rust checks including Draft 2020-12 manifest validation passed (run 48861863800).",
+        "Latest Android APK Builder passed with signing fallback, ARM64 library and signature verification (run 48861863851); artifact 16563621137 uploaded.",
+        "Latest verified checkpoint: commit 5c42326afc37d7b5f47b61b823d06d3c764a6195; Rust checks and schema validation passed in run 48862511375.",
+        "Android APK Builder passed on the same commit in run 48862511439; artifact 16562802192 uploaded."
+      ],
+      "limitations": [
+        "The APK uses a temporary development signing key.",
+        "Physical-device visual QA is not verified.",
+        "Persistent upgrade signing and Play Store signing are not configured."
+      ]
+    }
+  ],
+  "active_milestone": {
+    "id": "M3",
+    "title": "Expand the high-yield study library through Chapter 9 and polish Android identity and reading experience",
+    "status": "in_progress",
+    "branch": "genetics-depth-foundation",
+    "pull_request": 1,
+    "last_commit_summary": "Added 13 offline PlantUML mindmaps with expanded open/zoom/pan viewing, and 273 unique high-yield One-liners (at least 30 per chapter). Rust checks, tests, APK, signed AAB, signature verification and persistent upload-certificate identity checks all passed.",
+    "checklist": [
+      {
+        "step": 1,
+        "task": "Reconcile the manifest with live repository, branch, PR, architecture, workflows, and APK evidence.",
+        "status": "completed"
+      },
+      {
+        "step": 2,
+        "task": "Add EMPIRE_MANIFEST.json and EMPIRE_MANIFEST.schema.json and enforce schema validation in GitHub Actions.",
+        "status": "completed"
+      },
+      {
+        "step": 3,
+        "task": "Complete scientific/editorial audit of all nine chapters: definitions, mechanisms, examples, calculations, MCQ explanations and keys, terminology, and references.",
+        "status": "in_progress"
+      },
+      {
+        "step": 4,
+        "task": "Add original high-yield Chapter 6–9 study guides aligned to the supplied source chapters, with mechanisms, clinical/research applications, comparison tables, worked reasoning and explained MCQs.",
+        "status": "completed"
+      },
+      {
+        "step": 5,
+        "task": "Set the Human Genetics Android label and custom adaptive launcher icon; refine reading rhythm and consistent touch targets.",
+        "status": "completed"
+      },
+      {
+        "step": 6,
+        "task": "Install APK on a physical Android device and inspect reading, navigation, dark mode, font sizes, touch targets and saved state.",
+        "status": "pending"
+      },
+      {
+        "step": 7,
+        "task": "Run schema validation, Rust checks, unit tests and the Android ARM64 APK build after final integration.",
+        "status": "completed"
+      },
+      {
+        "step": 8,
+        "task": "Add a chapter-filtered One-liners tab with high-yield statements for all nine chapters and unify the Human Genetics icon across the masthead, desktop window and Android launcher.",
+        "status": "completed"
+      },
+      {
+        "step": 9,
+        "task": "Create and bundle chapter-wise PlantUML mindmaps covering all nine chapters, including focused maps for stem-cell potency, pedigree risk, DNA repair and sequencing.",
+        "status": "completed"
+      },
+      {
+        "step": 10,
+        "task": "Add an expanded image-style mindmap viewer with open/close, zoom and scroll-pan controls.",
+        "status": "completed"
+      },
+      {
+        "step": 11,
+        "task": "Expand One-liners to at least 30 distinct high-yield revision facts per chapter.",
+        "status": "completed"
+      },
+      {
+        "step": 12,
+        "task": "Add CI validation for study assets and AAB release-contract/signing identity; verify signed AAB and upload artifact.",
+        "status": "completed"
+      }
+    ],
+    "definition_of_done": [
+      "Manifest validates against its schema and live GitHub state is accurately recorded.",
+      "All nine built-in chapters receive a documented scientific/editorial review without removing source-aligned coverage or adding filler.",
+      "Worked examples, calculations and MCQ keys are checked against explanations and references.",
+      "Android reader is inspected on a physical device at default and larger font sizes.",
+      "Rust checks, unit tests and the Android APK build pass after final M3 changes.",
+      "A filterable One-liners tab covers all nine chapters, and the Human Genetics icon is consistent across the masthead, desktop window and Android launcher.",
+      "All nine chapters have mindmap coverage: 13 PlantUML sources render to offline SVG assets and are referenced in the app.",
+      "The mindmap viewer supports expanded viewing, zoom controls and scroll-based panning.",
+      "The One-liners bank contains 273 unique revision points, with at least 30 in every chapter.",
+      "AAB CI verifies the bundle signature and checks that the signing certificate matches the persistent Play upload keystore; the signed AAB artifact is uploaded."
+    ],
+    "scope_limits": [
+      "Chapters 6–9 were explicitly approved by the project owner on 2026-12-12 and are part of the current M3 scope.",
+      "Do not add Chapter 10 or later until M3 is complete and the user approves the next phase.",
+      "Do not add new study systems, simulations or AI features during M3.",
+      "Keep the reader text-first and uncluttered; do not add fake image placeholders or decorative dashboard elements.",
+      "The chapter-wise One-liners tab and matching icon refinements were explicitly requested by the project owner on 2026-12-12 as part of M3.",
+      "The project owner explicitly approved the expanded PlantUML mindmap library, image-style pan/zoom viewer and chapter-wise One-liners expansion on 2026-12-12."
+    ]
+  },
+  "future_roadmap": [
+    {
+      "phase": "M4 — Private local book-package import and verification",
+      "status": "deferred",
+      "depends_on": "M3",
+      "objective": "Provide a safe Android flow for installing the user's private page package and verify page numbering, extracted text, figures, and optional images without uploading private files."
+    },
+    {
+      "phase": "M5 — Reusable reader foundations",
+      "status": "vision_only",
+      "depends_on": "M3 and M4",
+      "objective": "Evaluate reading-progress persistence, reusable book configuration, and standalone book builds only after stability and user approval."
+    },
+    {
+      "phase": "Long-term — Offline study, reference, and simulation tools",
+      "status": "vision_only",
+      "depends_on": "user_approval",
+      "objective": "Consider spaced repetition, local search-assisted Q&A, and scientific visualizations as separate optional modules, not current tasks."
+    }
+  ],
+  "agent_bootstrap_instructions": [
+    "Read EMPIRE_MANIFEST.json and EMPIRE_MANIFEST.schema.json.",
+    "Verify repository, default branch, active branch head, PR #1 state/head SHA, and latest workflow runs directly through GitHub.",
+    "Confirm the next unfinished active_milestone item before making changes.",
+    "Do not work on agent/android-apk-builder unless the user explicitly changes the active branch.",
+    "Make the smallest coherent change; avoid speculative refactors and unrelated features.",
+    "Run relevant Rust tests and CI validation; Android-facing changes require the Android APK workflow to pass.",
+    "Update the manifest and roadmap in the same commit when milestone status or verified state changes.",
+    "Report branch, commit, CI result, artifact link, and remaining device-only checks. Never claim physical-device QA without evidence."
+  ],
+  "owner_setup_required": [
+    "If in-place test APK upgrades are wanted, configure both GitHub Actions repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD with a single-key development keystore. Do not send the keystore or password in chat.",
+    "Enroll the app in Google Play App Signing when creating its first Play Console release. If the app already has a Play Console upload certificate, keep using the matching existing private upload key.",
+    "Enable a GitHub branch protection rule or ruleset for main requiring pull requests and the Rust checks, Android APK Builder and Android AAB Builder checks. The integration could not change or verify branch protection settings.",
+    "Back up the configured Android Play upload keystore securely and keep it unchanged for future releases. The CI signer-identity check is passing; Google Play App Signing enrollment and Play Console certificate registration still need confirmation."
+  ]
+}

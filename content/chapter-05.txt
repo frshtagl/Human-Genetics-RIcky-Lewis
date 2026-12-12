@@ -24,7 +24,7 @@ By the end of this chapter, you should be able to:
 
 PART I — WHEN GENE EXPRESSION APPEARS TO ALTER MENDELIAN RATIOS
 
-1. THE MENDELIAN BASELINE: WHAT THE RATIOS ASSUME
+5.1 THE MENDELIAN BASELINE: WHAT THE RATIOS ASSUME
 Mendelian ratios are predictions under defined conditions. For a monohybrid cross between two heterozygotes (Aa × Aa), the expected genotypes are 1 AA : 2 Aa : 1 aa. If A is completely dominant to a, the expected phenotypes are 3 dominant : 1 recessive. For a dihybrid cross (AaBb × AaBb), the familiar 9:3:3:1 phenotypic ratio requires, among other assumptions, independent assortment, complete penetrance, equal viability and a simple relationship between genotype and phenotype.
 
 A ratio can change even when segregation has occurred normally. For example:
@@ -39,7 +39,7 @@ A ratio can change even when segregation has occurred normally. For example:
 
 The key distinction is between transmission and expression. Mendel's laws describe the transmission of alleles. The phenotype is the result of what those alleles do in a particular biological and environmental context.
 
-2. LETHAL ALLELE COMBINATIONS
+5.2 LETHAL ALLELE COMBINATIONS
 A lethal genotype is an allele combination that prevents survival. The effect may occur during embryonic development, childhood or later life. In classical inheritance problems, the most important point is that a lethal genotype can remove one expected offspring class from the observed group.
 
 Consider a hypothetical autosomal gene with:
@@ -68,7 +68,7 @@ Achondroplasia is usually caused by a heterozygous gain-of-function pathogenic v
 EXAM TRAP
 Do not say that every person with achondroplasia has an affected parent. Most cases are de novo. Also do not confuse the 1/4 risk per conception of the biallelic genotype with the 1/3 proportion among surviving children who are unaffected.
 
-3. MULTIPLE ALLELES AND ALLELIC HETEROGENEITY
+5.3 MULTIPLE ALLELES AND ALLELIC HETEROGENEITY
 A diploid person normally carries two alleles at an autosomal locus, one inherited from each parent. However, a gene can have many different alleles across a population. Mutation can create substitutions, insertions, deletions, splice variants and other sequence changes. Therefore, a gene is not necessarily limited to one normal and one mutant form.
 
 Multiple alleles can create several possible genotypes and phenotypes. The ABO blood group system is a classic example. Three common allele categories are:
@@ -95,7 +95,7 @@ A compound heterozygote is not the same as a person who carries one variant in e
 GENOTYPE DOES NOT ALWAYS PREDICT THE ENTIRE CLINICAL COURSE
 Knowing the exact variants can improve diagnosis and help estimate likely manifestations, but clinical outcome may also depend on modifier genes, environment, age, treatment and chance biological variation. A genotype-phenotype association is a guide, not an infallible forecast.
 
-4. DIFFERENT DOMINANCE RELATIONSHIPS
+5.4 DIFFERENT DOMINANCE RELATIONSHIPS
 Dominance describes the relationship between alleles at the same gene locus, judged by the phenotype of a heterozygote. It is not an intrinsic label that tells us whether an allele is biologically active or inactive in every tissue.
 
 A. COMPLETE DOMINANCE
@@ -123,7 +123,7 @@ LDLR encodes the LDL receptor. The receptor binds LDL particles and helps liver 
 EXAM TRAP
 Do not confuse codominance with incomplete dominance. AB blood is not an intermediate blood group: both antigens are present. Also, dominance is about the phenotype in a heterozygote, not whether one allele is literally switched off.
 
-5. EPISTASIS: INTERACTION BETWEEN DIFFERENT GENES
+5.5 EPISTASIS: INTERACTION BETWEEN DIFFERENT GENES
 Epistasis occurs when a variant at one gene changes, masks or modifies the phenotypic effect of another gene. The interaction is between different loci. This differs from dominance, which describes the relationship between alleles of the same gene.
 
 Terminology:
@@ -158,7 +158,7 @@ Dominance: interaction between alleles at one locus.
 Epistasis: interaction between genotypes at two or more loci.
 A heterozygote may show complete dominance without any epistasis. Epistasis can occur even when each individual locus has ordinary Mendelian segregation.
 
-6. PENETRANCE AND VARIABLE EXPRESSIVITY
+5.6 PENETRANCE AND VARIABLE EXPRESSIVITY
 People with the same pathogenic variant do not always show the same clinical features. Two important terms describe different aspects of this variation.
 
 PENETRANCE
@@ -196,7 +196,7 @@ FACTORS THAT MODIFY PENETRANCE AND EXPRESSIVITY
 
 Modern population-based studies also highlight ascertainment bias. If a study recruits people because they already have a disease, it can overestimate how often a variant causes disease in everyone who carries it. Genotype-first population studies can give a different estimate. Penetrance is therefore a measured probability in a defined group, not a universal fixed percentage for every population and every age [R5, R13].
 
-7. PLEIOTROPY: ONE GENE, MANY EFFECTS
+5.7 PLEIOTROPY: ONE GENE, MANY EFFECTS
 Pleiotropy occurs when one gene influences multiple traits, tissues or organ systems. This can happen because a protein is used in several tissues, participates in a shared pathway, or has multiple biological functions.
 
 CLINICAL EXAMPLE: MARFAN SYNDROME
@@ -212,7 +212,7 @@ Pleiotropy describes the number or diversity of traits affected by one gene.
 Variable expressivity describes differences in severity or presentation among people who carry a disease-associated genotype.
 A pleiotropic disorder can also show variable expressivity, but the terms answer different questions.
 
-8. GENETIC HETEROGENEITY: SIMILAR PHENOTYPE, DIFFERENT GENETIC CAUSES
+5.8 GENETIC HETEROGENEITY: SIMILAR PHENOTYPE, DIFFERENT GENETIC CAUSES
 Genetic heterogeneity means that a similar or apparently identical phenotype can result from pathogenic variants in different genetic locations. Two major forms must be distinguished.
 
 A. ALLELIC HETEROGENEITY
@@ -245,7 +245,7 @@ This result is expected only if the two parents' pathogenic variants affect diff
 CLINICAL IMPORTANCE
 Genetic heterogeneity changes how genetic testing is selected. Testing only one gene may miss the cause when several genes can produce the same phenotype. A multigene panel, exome sequencing or genome sequencing may be appropriate depending on the clinical question. A negative result in one gene does not exclude a genetic cause if locus heterogeneity is possible [R7].
 
-9. PHENOCOPIES: WHEN THE ENVIRONMENT MIMICS INHERITANCE
+5.9 PHENOCOPIES: WHEN THE ENVIRONMENT MIMICS INHERITANCE
 A phenocopy is a phenotype produced by an environmental influence that resembles a phenotype usually associated with a genetic condition.
 
 EXAMPLE: THALIDOMIDE AND LIMB REDUCTION
@@ -262,7 +262,7 @@ Several family members may share an environment, exposure, diet, infection or cu
 EXAM TRAP
 A phenocopy is not a new allele and is not automatically transmitted to offspring. The phenotype may resemble an inherited condition, but the cause is environmental.
 
-10. THE HUMAN GENOME SEQUENCE: WHY "SINGLE-GENE" DOES NOT ALWAYS MEAN "SIMPLE"
+5.10 THE HUMAN GENOME SEQUENCE: WHY "SINGLE-GENE" DOES NOT ALWAYS MEAN "SIMPLE"
 Genome sequencing has revealed that many traits once thought to have a straightforward one-gene explanation are influenced by additional genes, regulatory elements and environmental factors.
 
 The same clinical syndrome may have:
@@ -281,7 +281,7 @@ This is a conceptual model, not a simple arithmetic equation. The components int
 
 PART II — MITOCHONDRIAL GENES
 
-11. MITOCHONDRIA AND THEIR GENOME
+5.11 MITOCHONDRIA AND THEIR GENOME
 Mitochondria are organelles involved in ATP production, especially through oxidative phosphorylation. They contain their own DNA, called mitochondrial DNA (mtDNA), as well as proteins imported from the cytoplasm that are encoded by nuclear genes.
 
 The human mitochondrial genome is a small, circular DNA molecule of approximately 16,569 base pairs. It contains 37 genes:
@@ -334,7 +334,7 @@ MITOCHONDRIAL DNA
 MUTATION RATE: A NECESSARY NUANCE
 Many introductory texts describe mtDNA as having a higher mutation rate than nuclear DNA. This is a useful historical generalization, but it should not be treated as a single fixed rule for every sequence, tissue, age or method of measurement. Mitochondrial DNA experiences a distinct environment and has different replication and repair systems. Reactive oxygen species, DNA maintenance pathways and selection all influence which mtDNA variants accumulate. The important exam point is that mtDNA has distinctive mutation and inheritance patterns, not that every mtDNA base changes at one universal faster rate.
 
-14. MITOCHONDRIAL DISORDERS
+5.14 MITOCHONDRIAL DISORDERS
 Mitochondrial disorders can affect organs with high energy requirements, especially the brain, skeletal muscle, heart, eyes, ears and endocrine organs. However, nearly any organ system can be involved.
 
 Common clinical clues include:
@@ -357,7 +357,7 @@ LEIGH SYNDROME — a progressive neurological disorder that can result from path
 CLINICAL REASONING
 If a child has a mitochondrial disease caused by a nuclear gene on chromosome 1, the recurrence risk may follow the inheritance pattern of that nuclear gene. It is not automatically a maternal mtDNA risk. If the disease is caused by an mtDNA variant, maternal transmission and heteroplasmy become central to risk assessment.
 
-15. HETEROPLASMY, HOMOPLASMY AND THE THRESHOLD EFFECT
+5.15 HETEROPLASMY, HOMOPLASMY AND THE THRESHOLD EFFECT
 A cell contains many copies of mtDNA. These copies are not always genetically identical.
 
 HETEROPLASMY
@@ -388,12 +388,12 @@ A mother may have a low mutant proportion in the tissues most important for her 
 
 HIGH-YIELD DISTINCTIONS
 Heteroplasmy = mixture of mtDNA variants within a cell or tissue.
-Homoplasmy = one mtDNA sequence predominates at the relevant site.
+Homoplasmy = all mtDNA molecules carry the same sequence at the site being considered.
 Bottleneck = a restricted sample of mtDNA contributes to the next generation.
 Replicative segregation = mutant and normal mtDNA proportions can shift as cells divide.
 Threshold effect = clinical dysfunction appears when mutant load exceeds a tissue-specific functional threshold.
 
-16. MITOCHONDRIAL DNA IN FORENSICS AND ANCESTRY
+5.16 MITOCHONDRIAL DNA IN FORENSICS AND ANCESTRY
 Mitochondrial DNA can be useful in forensic investigations because many copies may be present in a cell, whereas nuclear DNA is present in only two copies of most autosomal loci. mtDNA can sometimes be recovered from hair shafts, old bones or degraded biological material when nuclear DNA is too damaged or scarce.
 
 LIMITATIONS
@@ -404,14 +404,14 @@ LIMITATIONS
 
 mtDNA can also be used to study maternal ancestry and ancient population history. It traces one lineage: the maternal line. It does not represent a person's complete ancestry because most of the genome is inherited from both parents and from many ancestors.
 
-17. MITOCHONDRIAL REPLACEMENT: AN ADVANCED APPLICATION
+5.17 MITOCHONDRIAL REPLACEMENT: AN ADVANCED APPLICATION
 Mitochondrial replacement techniques are designed to reduce the transmission of certain pathogenic mtDNA variants. In simplified terms, nuclear genetic material from an intended parent's oocyte or zygote is transferred into donor cytoplasm containing healthy mitochondria. The resulting embryo carries nuclear DNA from the intended parents and a small amount of mtDNA from the mitochondrial donor.
 
 This is sometimes described in popular media as creating a "three-parent baby." That phrase is scientifically imprecise: the donor contributes mitochondrial DNA, not an equivalent share of the nuclear genome. These techniques raise important questions about safety, long-term follow-up, reproductive autonomy, consent and regulation. Availability and legal status differ between countries. They are preventive reproductive technologies, not a treatment that repairs the mitochondria of an already-born child.
 
 PART III — LINKAGE
 
-18. WHAT IS GENETIC LINKAGE?
+5.18 WHAT IS GENETIC LINKAGE?
 Genes located on the same chromosome are physically linked. Genes that lie close together are more likely to be transmitted together because a crossover is less likely to occur between them during meiosis.
 
 Mendel's law of independent assortment applies to genes that assort independently. Genes on different chromosomes usually assort independently. Genes on the same chromosome may also behave as if unlinked when they are far apart, because recombination can occur between them often enough that the recombinant proportion approaches 50%.
@@ -419,7 +419,7 @@ Mendel's law of independent assortment applies to genes that assort independentl
 LINKAGE DOES NOT STOP SEGREGATION
 The alleles at each locus still segregate. Linkage changes how combinations of alleles at different loci are packaged into gametes. Parental combinations are usually more frequent than recombinant combinations when two genes are linked.
 
-19. CROSSING OVER AND RECOMBINATION
+5.19 CROSSING OVER AND RECOMBINATION
 During prophase I of meiosis, homologous chromosomes pair. Non-sister chromatids can exchange corresponding DNA segments at crossover sites. This exchange is crossing over.
 
 If two loci lie on opposite sides of a crossover, the allele combinations on the resulting chromatids may differ from the original parental combinations. These are recombinant chromosomes.
@@ -432,7 +432,7 @@ New allele combinations created by recombination between homologous chromosomes.
 
 The terms parental and recombinant depend on the original arrangement of alleles. You must know the phase of the heterozygote before deciding which offspring are recombinant.
 
-20. CIS AND TRANS CONFIGURATIONS
+5.20 CIS AND TRANS CONFIGURATIONS
 Consider a double heterozygote AaBb.
 
 CIS (COUPLING) CONFIGURATION:
@@ -449,7 +449,7 @@ If the individual is in trans, Ab and aB are parental combinations; AB and ab ar
 EXAM TRAP
 Do not label offspring as parental or recombinant merely because they have two dominant or two recessive traits. First establish which alleles were together on each parental chromosome.
 
-21. RECOMBINATION FREQUENCY
+5.21 RECOMBINATION FREQUENCY
 Recombination frequency (RF) is the proportion of informative offspring or meiotic products that are recombinant for the two loci.
 
 Formula:
@@ -471,7 +471,7 @@ The estimated genetic distance is approximately 4 centimorgans (cM) for this sho
 WHY A TESTCROSS IS USEFUL
 A double heterozygote is crossed with a double recessive individual. The recessive parent contributes only ab gametes, so each offspring's phenotype or genotype reveals which gamete came from the heterozygous parent. This makes parental and recombinant gamete frequencies easier to identify.
 
-22. CENTIMORGANS AND GENETIC MAPS
+5.22 CENTIMORGANS AND GENETIC MAPS
 A centimorgan is a unit of genetic map distance. For a short interval, 1 cM corresponds approximately to a 1% recombination frequency.
 
 A genetic linkage map shows the relative order of genes and the distances between them based on recombination frequencies.
@@ -494,7 +494,7 @@ x — 4 cM — z — 6 cM — y
 
 The alternative order would not explain the pairwise distances as simply. A third marker therefore helps determine the relative order of loci.
 
-23. WHY RECOMBINATION FREQUENCY CANNOT EXCEED 50%
+5.23 WHY RECOMBINATION FREQUENCY CANNOT EXCEED 50%
 For two loci, the observed recombinant fraction approaches 50% as the loci become very far apart or assort independently. It does not exceed 50% in the ordinary two-locus model.
 
 Why?
@@ -506,7 +506,7 @@ Therefore:
 • RF near 50% is consistent with independent assortment, but it cannot distinguish genes on different chromosomes from genes far apart on the same chromosome.
 • Long distances should be estimated by combining smaller intervals or using appropriate mapping functions.
 
-24. SOLVING LINKAGE PROBLEMS
+5.24 SOLVING LINKAGE PROBLEMS
 Use a consistent sequence:
 1. Identify the two genes and their alleles.
 2. Determine the parental phase: cis (AB/ab) or trans (Ab/aB).
@@ -539,7 +539,7 @@ If the phase is AB/ab and RF = 16%, the total recombinant gamete frequency is 16
 
 This equal split is an assumption for the standard model. Real data can be affected by selection, viability differences, segregation distortion or sampling error.
 
-25. LOD SCORES: STATISTICAL EVIDENCE FOR LINKAGE
+5.25 LOD SCORES: STATISTICAL EVIDENCE FOR LINKAGE
 In family-based linkage analysis, researchers ask whether a marker and a disease-associated locus are inherited together more often than expected by chance.
 
 The LOD score means logarithm of the odds. It compares the likelihood of the observed family data under a specified recombination fraction (theta) with the likelihood under no linkage (theta = 0.5).
@@ -552,7 +552,7 @@ A LOD score of +3 corresponds to a likelihood ratio of 1,000:1 in favour of link
 CRITICAL CORRECTION
 A high LOD score means strong statistical evidence for linkage. It does not, by itself, mean that two genes are physically closer together. The estimated recombination fraction and the evidence supporting linkage are related but different quantities.
 
-26. GENETIC MARKERS
+5.26 GENETIC MARKERS
 A genetic marker is a DNA sequence or variant that can be followed through a family or population. It may be:
 • A single-nucleotide polymorphism (SNP).
 • A short tandem repeat (STR).
@@ -564,7 +564,7 @@ A marker does not have to cause the disease. It is useful when it lies near a di
 LIMITATION
 A crossover can separate a marker from the disease-causing variant. The farther apart they are, the greater the chance of separation. Direct testing of the pathogenic variant is preferable when the causal variant is known and a reliable test is available.
 
-27. HAPLOTYPES AND LINKAGE DISEQUILIBRIUM
+5.27 HAPLOTYPES AND LINKAGE DISEQUILIBRIUM
 A haplotype is a combination of alleles or DNA variants located on one chromosome and inherited together as a segment. A diploid person generally has two haplotypes for a given autosomal region: one inherited from each parent.
 
 Linkage disequilibrium (LD) is the non-random association of alleles at different loci in a population. Two variants are in LD when particular allele combinations occur more or less frequently than expected if the loci were independent.
@@ -584,7 +584,7 @@ LD describes a statistical association between alleles in a population. LD can b
 HAPLOTYPE BLOCKS
 Some regions contain groups of variants that are commonly inherited together because historical recombination between them has been limited. These are often called haplotype blocks. Their structure is not identical in every population. Population history and ancestry affect LD patterns.
 
-28. FROM LINKAGE ANALYSIS TO GENOME-WIDE ASSOCIATION STUDIES
+5.28 FROM LINKAGE ANALYSIS TO GENOME-WIDE ASSOCIATION STUDIES
 Classical linkage analysis follows the inheritance of chromosome segments through families. It was particularly useful for locating rare, highly penetrant variants that segregate in families.
 
 Genome-wide association studies (GWAS) examine many genetic variants across large groups of people and test whether particular variants are statistically associated with a trait or disease. GWAS often use linkage disequilibrium: a measured marker may be associated with a phenotype because it is correlated with a nearby causal variant.
@@ -631,7 +631,7 @@ TABLE 4. MITOCHONDRIAL TERMS
 mtDNA — DNA genome located in mitochondria.
 Maternal inheritance — usual transmission of mtDNA through the oocyte.
 Heteroplasmy — mixture of different mtDNA variants within a cell or tissue.
-Homoplasmy — one mtDNA sequence predominates at the locus being considered.
+Homoplasmy — all mtDNA molecules carry the same sequence at the site being considered.
 Bottleneck — restricted sampling of mtDNA during oocyte development and transmission.
 Replicative segregation — changing distribution of mtDNA variants during cell division.
 Threshold effect — dysfunction becomes apparent when mutant mtDNA exceeds a functional threshold in a tissue.
@@ -921,7 +921,7 @@ Genetic linkage — tendency of loci on the same chromosome to be inherited toge
 Genetic marker — a polymorphic DNA sequence used to track a chromosomal region.
 Haplotype — a combination of alleles or variants on one chromosome.
 Heteroplasmy — coexistence of different mtDNA sequences within a cell or tissue.
-Homoplasmy — predominance of one mtDNA sequence at a locus in a cell or tissue.
+Homoplasmy — all mtDNA molecules carry the same sequence at the site being considered in a cell or tissue.
 Incomplete dominance — a heterozygote has an intermediate phenotype.
 Incomplete penetrance — not all individuals with a genotype express the associated phenotype.
 Locus heterogeneity — pathogenic variants in different genes cause a similar phenotype.
@@ -961,6 +961,7 @@ SELECTED RESEARCH REFERENCES
 [R13] Guidance for estimating penetrance of monogenic disease-causing variants in population cohorts. Nature Genetics. 2024. https://www.nature.com/articles/s41588-024-01842-3
 [R14] NCBI Bookshelf. The Hh Blood Group and Bombay Phenotype. https://www.ncbi.nlm.nih.gov/books/NBK2268/
 [R15] National Lipid Association. Update on familial hypercholesterolemia: expert clinical consensus. Journal of Clinical Lipidology. 2026. https://www.lipidjournal.com/article/S1933-2874(26)00010-3/fulltext
+[R16] GeneReviews. Glossary: Homoplasmy and heteroplasmy. https://www.ncbi.nlm.nih.gov/books/NBK5191/
 
 EDITORIAL NOTE
 This resource is for education and examination preparation. It is not a substitute for a genetics professional's assessment, laboratory interpretation or medical care.

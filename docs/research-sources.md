@@ -6,23 +6,36 @@ The built-in study notes were written as original explanations based on the supp
 
 - National Human Genome Research Institute (NHGRI), [DNA Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet) — DNA, chromosomes, nuclear and mitochondrial DNA, and genome organization.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — alleles, chromosomes, exome, genome, genotype, phenotype, gene regulation and related terminology.
+- Nurk et al., [The Complete Sequence of a Human Genome](https://doi.org/10.1126/science.abj6987), *Science* (2022) — T2T-CHM13, the approximately 200 Mbp of previously unresolved sequence and the distinction between added and corrected sequence.
+
+- Human Pangenome Reference Consortium, [HPRC Data Release 2](https://humanpangenome.org/hprc-data-release-2/) and [Release Timeline](https://humanpangenome.org/release-timeline/) — expanded phased assemblies beyond the 2023 first draft.
+- Human Pangenome Reference Consortium, [HPRC2: A human pangenome reference with near-complete coverage of common genetic variation](https://pmc.ncbi.nlm.nih.gov/articles/PMC13419748/) (2026) — 460 haplotypes in the expanded resource.
 - Centers for Disease Control and Prevention (CDC), [Genetics Basics](https://www.cdc.gov/genomics-and-health/about/) — DNA, genes, chromosomes and the relationship between genetics and health.
 - MedlinePlus Genetics, [What is DNA?](https://medlineplus.gov/genetics/understanding/basics/dna/) and [What is genetic testing?](https://medlineplus.gov/genetics/understanding/testing/genetictesting/) — accessible explanations of DNA and the scope and limitations of genetic testing.
 
 ## Chapter 2 — Cells
 
-- National Center for Biotechnology Information (NCBI) Bookshelf, [Cell Biology](https://www.ncbi.nlm.nih.gov/books/NBK518839/) — cell structure, organelles, differentiation, cell cycle and cell death.
-- NCBI Bookshelf, [Cell Membranes](https://www.ncbi.nlm.nih.gov/books/NBK9928/) — phospholipid bilayers, membrane proteins, transport and signaling.
+- NCBI Bookshelf, [Cell Biology](https://www.ncbi.nlm.nih.gov/books/NBK518839/) — National Library of Medicine overview updated September 25, 2025; covers organelles, cell cycle, cell death, differentiation, stem cells, membrane transport and signalling.
+- NCBI Bookshelf, [Cell Membranes](https://www.ncbi.nlm.nih.gov/books/NBK9928/) — phospholipid bilayers, membrane proteins, transport and signalling.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — chromosome, chromatin, nucleotide, ribosome and related terms.
 
 ## Chapter 3 — Meiosis, development and aging
 
-- NCBI Bookshelf, [Genetics, Meiosis](https://www.ncbi.nlm.nih.gov/books/NBK482462/) — reduction division, gametes, crossing over and independent assortment.
+- NCBI Bookshelf, [Meiosis](https://www.ncbi.nlm.nih.gov/books/NBK26840/) — chromosome pairing, crossing over, reductional and equational divisions.
+- NCBI Bookshelf, [Embryology, Week 1](https://www.ncbi.nlm.nih.gov/books/NBK554562/) and [Embryology, Fertilization](https://www.ncbi.nlm.nih.gov/books/NBK542186/) — fertilization, cleavage, morula, blastocyst and early development.
+- OpenStax, [Embryonic Development](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development) — gastrulation, implantation, and embryonic/fetal period terminology.
 - MedlinePlus Genetics, [Inheritance Patterns](https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/) — inheritance concepts, including mitochondrial inheritance.
 - MedlinePlus Genetics, [Hutchinson-Gilford Progeria Syndrome](https://medlineplus.gov/genetics/condition/hutchinson-gilford-progeria-syndrome/) — LMNA variants and the abnormal lamin A protein.
 - CDC, [About Birth Defects](https://www.cdc.gov/birth-defects/about/index.html) — definitions and the multifactorial nature of birth defects.
 - Review, [Parental mosaicism for apparent de novo genetic variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC9995893/) — age-related patterns in de novo variants and the importance of interpreting population-level risks carefully.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — haploid, diploid, chromosome and genetic variation.
+
+## Chapter 4–5 — Inheritance and clinical interpretation
+- GeneReviews, [Glossary: Homoplasmy and Heteroplasmy](https://www.ncbi.nlm.nih.gov/books/NBK5191/) — definitions of mitochondrial DNA homoplasmy and heteroplasmy.
+
+- ClinGen, [Variant Classification Guidance](https://www.clinicalgenome.org/tools/clingen-variant-classification-guidance) — expert recommendations for applying ACMG/AMP variant interpretation criteria; page updated July 2025.
+- Richards et al., [ACMG/AMP Standards and Guidelines for the Interpretation of Sequence Variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/) — five-tier classification framework and the principle that a VUS should not be used as a clinical decision-making result.
+- GeneReviews, [Primary Mitochondrial Disorders Overview](https://www.ncbi.nlm.nih.gov/books/NBK1224/) — mtDNA and nuclear causes, maternal transmission, heteroplasmy and tissue-specific threshold effects.
 
 ## Application and implementation references
 
@@ -64,3 +77,100 @@ The built-in study notes were written as original explanations based on the supp
 - Treat mitochondrial mutation-rate comparisons as context-dependent.
 - Explain that a LOD score measures statistical evidence for linkage, not physical distance.
 - Distinguish physical linkage within families from linkage disequilibrium in populations.
+
+
+## Chapter 4 — Single-gene inheritance
+
+- MedlinePlus Genetics, [Inheritance Patterns](https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/) — autosomal dominant/recessive, X-linked, Y-linked, codominant and mitochondrial inheritance.
+- OpenStax Biology 2e, [Laws of Inheritance](https://openstax.org/books/biology/pages/12-3-laws-of-inheritance) — segregation, independent assortment, probability and extensions of Mendelian inheritance.
+- NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — allele, genotype, phenotype, haplotype, linkage and related terminology.
+- GeneReviews, [Huntington Disease](https://www.ncbi.nlm.nih.gov/books/NBK1305/) — HTT CAG repeat ranges, anticipation, parent-of-origin instability and predictive testing.
+- NHGRI, [Duchenne Muscular Dystrophy](https://www.genome.gov/Genetic-Disorders/Duchenne-Muscular-Dystrophy) — X-linked inheritance and manifestations in carrier females.
+- CDC, [Genetic Testing](https://www.cdc.gov/genomics-and-health/counseling-testing/genetic-testing.html) — test selection, secondary findings and the difference between clinical and direct-to-consumer testing.
+- ACMG/AMP, [Standards and Guidelines for the Interpretation of Sequence Variants](https://pubmed.ncbi.nlm.nih.gov/25741868/) — five-tier variant classification and evidence framework.
+- ClinGen, [Gene-Disease Validity SOP Version 12](https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedures-version-12/) — current framework for evaluating evidence that variation in a gene causes a disease; released February 2026.
+
+## Master curriculum — cross-cutting references
+
+- NCBI Bookshelf, [Molecular Biology of the Cell](https://www.ncbi.nlm.nih.gov/books/NBK21054/) — DNA replication, repair, recombination, transcription, RNA processing and translation.
+- HGVS, [General Variant Description Recommendations](https://hgvs-nomenclature.org/stable/recommendations/general/) — reference sequences and standardized variant descriptions at DNA, RNA and protein levels.
+- ClinGen, [Gene-Disease Validity Curation](https://www.clinicalgenome.org/curation-activities/gene-disease-validity/) — evidence-based gene–disease relationships.
+- ClinGen, [Dosage Sensitivity Curation](https://www.clinicalgenome.org/curation-activities/dosage-sensitivity/) — haploinsufficiency and triplosensitivity evidence.
+- CPIC, [Clinical Pharmacogenetics Implementation Consortium Guidelines](https://www.clinpgx.org/cpic/guidelines) — use of available genotype results to guide selected medication decisions.
+- National Cancer Institute, [Cancer Genetics Overview](https://www.cancer.gov/publications/pdq/information-summaries/genetics/overview-hp-pdq) — germline and somatic variation and hereditary cancer concepts.
+- NCBI Bookshelf, [Genetic Testing: Current Approaches](https://www.ncbi.nlm.nih.gov/books/NBK279899/) — strengths and limitations of sequencing, chromosomal microarray and other test modalities.
+- NHGRI, [Educational Resources](https://www.genome.gov/About-Genomics/Educational-Resources) — genomics education and healthcare-provider resources.
+- Nature Reviews Genetics, [Principles and methods for transferring polygenic risk scores across global populations](https://www.nature.com/articles/s41576-023-00637-2) (2024) — ancestry-related limits to polygenic score transferability.
+- EMBL-EBI, [Evaluating Polygenic Score Performance](https://www.ebi.ac.uk/training/online/courses/polygenic-scores-pgs-catalog/pgs-development-and-evaluation/evaluating-pgs-performance/) — population composition, ancestry and model-performance considerations.
+- ClinGen, [Gene-Disease Validity SOP Version 12](https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedures-version-12/) (2026) — updated gene–disease evidence curation framework.
+
+## Chapter 4 editorial checks
+
+- A 50% transmission probability is not automatically a 50% probability of clinical disease when penetrance is incomplete or age-dependent.
+- An unaffected sibling's 2/3 carrier probability applies only under the stated fully penetrant autosomal recessive carrier-parent model.
+- Do not claim that heterozygous females are always asymptomatic in X-linked disorders.
+- Do not assume that a negative parental blood test excludes germline mosaicism.
+- Distinguish mitochondrial DNA disorders from disorders caused by nuclear genes encoding mitochondrial proteins.
+- A VUS is not a positive molecular diagnosis; variant classification and patient-level diagnosis are distinct.
+- A negative test only addresses variant classes within that assay's validated technical and interpretive scope.
+
+
+## Expanded Chapter 1 — genome architecture, sequencing and global genomics
+
+- NHGRI, [DNA Sequencing Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet) — sequencing principles, technology development and the scale of the human genome.
+- NHGRI, [Human Genome Project Fact Sheet](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project) — HGP milestones, the limitations of early assemblies and the 2022 T2T completion milestone.
+- NHGRI, [Human Genome Reference Sequence](https://www.genome.gov/genetics-glossary/Human-Genome-Reference-Sequence) — reference sequence as a comparison framework rather than the genome of one person.
+- NHGRI, [ENCODE Project](https://www.genome.gov/Funded-Programs-Projects/ENCODE-Project-ENCyclopedia-Of-DNA-Elements) — candidate cis-regulatory elements and functional genome annotations.
+- GENCODE, [Human Release 50 Statistics](https://www.gencodegenes.org/human/stats.html) — current gene and transcript annotation counts; counts depend on release and annotation rules.
+- Nurk S, et al. [The complete sequence of a human genome](https://doi.org/10.1126/science.abj6987). *Science*. 2022;376(6588):44–53 — T2T-CHM13 and previously unresolved complex genomic regions.
+- Liao WW, et al. [A draft human pangenome reference](https://doi.org/10.1038/s41586-023-05896-x). *Nature*. 2023;617:312–324 — 47 phased diploid assemblies, structural diversity and the pangenome approach.
+- NIST, [A Draft Human Pangenome Reference](https://www.nist.gov/publications/draft-human-pangenome-reference) — technical summary of the draft human pangenome and its impact on variant discovery.
+- NCBI Bookshelf, [The Human Genome](https://www.ncbi.nlm.nih.gov/books/NBK21134/) — genome organization, genes, transcripts, repeats, pseudogenes and mitochondrial DNA.
+- NCBI Bookshelf, [Chromosomal DNA and Its Packaging in the Chromatin Fiber](https://www.ncbi.nlm.nih.gov/books/NBK26834/) — nucleosomes, histones, chromatin organization and regulatory DNA.
+- NHGRI, [Privacy in Genomics](https://www.genome.gov/about-genomics/policy-issues/Privacy) — privacy risks, identifiable populations and genomic data governance.
+- NHGRI, [Informed Consent](https://www.genome.gov/about-genomics/policy-issues/Informed-Consent) — consent considerations for long-term storage, data sharing, unexpected findings and familial implications.
+- NIH Human Microbiome Project, [HMP resources](https://www.hmpdacc.org/hmp/hmp/) and [About the Human Microbiome](https://www.hmpdacc.org/ihmp/overview/) — marker-gene and shotgun metagenomic approaches to microbial communities.
+
+## Chapter 1 editorial checks
+
+- State genome size as an approximate haploid nuclear genome length; do not confuse it with the diploid DNA content of a typical somatic cell.
+- Distinguish the exome from the whole genome and specify that clinical exome capture and coverage vary by assay.
+- Do not equate exons with coding sequence; exons can contain untranslated regions.
+- Explain that noncoding DNA includes known functional regions, but do not claim that every noncoding base has a proven function.
+- State that GENCODE gene counts are annotation-release dependent.
+- Explain that a reference genome is a coordinate framework, not an ideal or universal human sequence.
+- Describe T2T-CHM13 and the human pangenome as important but distinct resources; neither removes all reference or representation limitations.
+- Distinguish sequence variant, pathogenic variant, VUS and clinical diagnosis.
+- Describe heritability as a population-level statistic, not an individual-level percentage.
+- Distinguish genetic ancestry from ethnicity, nationality and race.
+- Explain that metagenomic associations do not by themselves prove causation.
+- Preserve informed consent, privacy, family implications, group-level risks and equitable representation as core genomics ethics topics.
+
+
+## Chapter 2 — Stem-cell biology and chromosome architecture
+
+- National Institutes of Health, [Stem Cell Basics](https://stemcells.nih.gov/info/basics/stc-basics/) — self-renewal, potency, embryonic and adult stem cells, iPSC reprogramming, laboratory characterization, disease modelling and translational limitations.
+- International Society for Stem Cell Research, [Guidelines for Stem Cell Research and Clinical Translation, Version 1.2 (August 2025)](https://www.isscr.org/resources/guidelines-for-stem-cell-research) — scientific and ethical principles for stem-cell research and clinical translation, including the 2025 update concerning stem-cell-based embryo models.
+- International Society for Stem Cell Research, [The ISSCR Guide to Stem Cell Treatments](https://www.isscr.org/resources/patient-guide) — patient-facing explanation of evidence standards and risks of unproven interventions.
+- Arai F, Suda T. [Quiescent stem cells in the niche](https://www.ncbi.nlm.nih.gov/books/NBK27036/). StemBook — stem-cell quiescence, bone-marrow niches and microenvironmental regulation.
+- Calvi LM, Link DC. [The hematopoietic stem cell niche in homeostasis and disease](https://pubmed.ncbi.nlm.nih.gov/26468230/). Blood (2015) — stromal heterogeneity and regulation of HSC self-renewal, quiescence and differentiation.
+- Takahashi K, Yamanaka S. [Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors](https://pubmed.ncbi.nlm.nih.gov/16904174/). Cell (2006) — original OSKM reprogramming study in mouse cells; human iPSC methods followed in 2007.
+- [Intestinal Stem Cells](https://www.ncbi.nlm.nih.gov/books/NBK54089/) — Wnt, BMP, Notch and other pathways involved in intestinal stem-cell renewal and lineage decisions.
+- Alberts B, et al. [Chromosomal DNA and Its Packaging in the Chromatin Fiber](https://www.ncbi.nlm.nih.gov/books/NBK26834/). Molecular Biology of the Cell — nucleosomes, histones, replication origins, centromeres and telomeres.
+- Cooper GM. [Chromosomes and Chromatin](https://www.ncbi.nlm.nih.gov/books/NBK9863/). The Cell: A Molecular Approach — centromeres, kinetochores and chromosome segregation.
+- Chauhan PR, Tanaka J. [Genetics, Chromosome Abnormalities](https://www.ncbi.nlm.nih.gov/books/NBK557691/). StatPearls; updated April 11, 2026 — numerical and structural chromosome abnormalities and clinical mechanisms.
+- MedlinePlus Genetics, [Can changes in the structure of chromosomes affect health and development?](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/structuralchanges/) — deletions, duplications, inversions, translocations and other structural changes.
+- Society for Maternal-Fetal Medicine, [Consult Series #41: The use of chromosomal microarray for prenatal diagnosis](https://publications.smfm.org/publications/584-society-for-maternal-fetal-medicine-consult-series-41/) — CMA strengths, limitations and clinical interpretation; reaffirmed 2024.
+- [How to choose a test for prenatal genetic diagnosis: a practical overview](https://pmc.ncbi.nlm.nih.gov/articles/PMC9877133/) — comparison of karyotype, FISH, microarray and sequencing, including assay-specific blind spots.
+
+### Chapter 2 editorial notes
+
+- Potency is developmental range, not a synonym for proliferation or clinical usefulness.
+- Describe the classic hematopoietic lineage tree as a simplified framework; avoid implying every lineage decision is a rigid binary sequence.
+- Use “mesenchymal stromal cells” where appropriate and do not assume every marketed MSC product has proven stem-cell function.
+- Distinguish pluripotent from totipotent cells and explain that pluripotency does not imply autonomous formation of a complete organism.
+- Do not present every marketed stem-cell intervention as established treatment; evidence, regulatory status and indication must be evaluated separately.
+- Count chromosomes by centromeres. After S phase, a typical diploid human cell has 46 duplicated chromosomes and 92 chromatids.
+- Distinguish the centromere from the kinetochore, and sister chromatids from homologous chromosomes.
+- Do not describe a balanced chromosome rearrangement as automatically harmless.
+- Explain that karyotype, FISH, chromosomal microarray and sequencing are complementary methods with different detection limits.

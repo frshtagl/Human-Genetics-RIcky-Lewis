@@ -1,0 +1,39 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* BEYOND MENDEL'S LAWS
+left side
+** Allelic relationships
+*** Complete dominance: heterozygote resembles one homozygote
+*** Incomplete dominance: intermediate heterozygote
+*** Codominance: both products expressed
+*** Multiple alleles: more than two population alleles
+** Gene interactions
+*** Epistasis: one locus modifies another
+*** Complementary genes: joint function required
+*** Modifier genes alter severity or expression
+** Phenotype complexity
+*** Penetrance: proportion expressing a phenotype
+*** Expressivity: range or severity of expression
+*** Pleiotropy: one gene, multiple traits
+*** Phenocopy: environmental mimic of genetic phenotype
+right side
+** Genetic heterogeneity
+*** Allelic: different variants in one gene
+*** Locus: different genes, similar phenotype
+*** Genetic background modifies outcome
+** Mitochondrial inheritance
+*** Usually maternal transmission
+*** Heteroplasmy: mixture of mtDNA genotypes
+*** Threshold effect: tissue-specific disease expression
+*** Bottleneck and replicative segregation alter load
+** Linkage and mapping
+*** Linked loci co-segregate more often
+*** Recombination fraction estimates distance
+*** 1 percent recombination approximates 1 cM over short intervals
+*** LOD score evaluates linkage evidence
+@endmindmap

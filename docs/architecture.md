@@ -2,18 +2,18 @@
 
 ## Product direction
 
-The reader has two separate content layers:
+The reader has three separate content layers:
 
-- **Built-in study companion:** original, expanded high-yield notes for supplied Chapters 1–3 and 5 are compiled into the Rust application. Chapter 4 remains pending its source PDF.
-- **One-liner revision layer:** 144 mechanism-rich, chapter-grouped facts cover supplied Chapters 1–3 and 5–9; Chapter 4 is explicitly marked as awaiting its source. Facts for Chapters 1–3 and 5 are also included in their study-note search documents; all chapter groups remain available offline in the One-liners tab.
+- **Built-in study companion:** original, expanded high-yield notes for Chapters 1–5 are compiled into the Rust application. Chapter 4 is an original single-gene inheritance module and does not depend on a supplied textbook PDF. It is searchable and works offline without the source book files.
+- **Chapter-wise One-liners:** 179 original, mechanism-rich revision statements cover all nine chapters. The Slint tab groups them by chapter, provides a chapter filter and works offline.
 - **Optional original-page package:** the user's own PDFs are processed locally into page images, extracted text and navigation metadata. This package is not stored in the public repository.
 
 This separation keeps the public project lightweight and avoids uploading copyrighted source material.
 
 ## Components
 
-- **UI (Slint):** overview, chapter study view, chapter-filtered One-liners tab, search, bookmarks and optional original-page reader.
-- **Branding:** one original DNA-helix asset is used for the Slint window/header and the Android launcher resource.
+- **UI (Slint):** Android-first navy/teal interface with persistent touch navigation, chapter library, chapter-filtered One-liners tab, typography-led study view, search, bookmarks and optional original-page reader. See docs/ui-design.md for the visual system and layout rules.
+- **Branding:** one teal-and-gold DNA-helix icon is shared by the masthead, desktop window, README and Android launcher.
 - **Core (Rust):** embedded study content, manifest loading, chapter/page navigation and callback wiring.
 - **Search (SQLite FTS5):** separate full-text indexes for study notes and imported page text.
 - **Local state (SQLite):** bookmarks and last reading position.
@@ -27,7 +27,7 @@ Search queries are normalized into FTS5 prefix terms. Study-note hits and import
 - a study-note hit opens its chapter;
 - a page hit opens the corresponding original source page.
 
-The supplied study chapters (1–3 and 5) are indexed on app startup. If a local manifest exists, its page text is indexed as well.
+The built-in study chapters (1–9) are indexed on app startup, with their chapter-wise one-liners appended to the corresponding search documents. The master curriculum and content-authoring standard define the planned expansion across 36 genetics modules. If a local manifest exists, its page text is indexed as well.
 
 ## Page rendering
 
@@ -36,6 +36,29 @@ When an imported page has an image path and the image exists, Slint displays the
 ## Android storage
 
 The Android build uses Slint's Android activity backend. Built-in study notes are compiled into the application. An optional local page package is searched for in the application's private data directory at book-package/. The current UI does not yet include a document-picker import flow.
+
+## AI-agent operating contract
+
+The repository-root `EMPIRE_MANIFEST.json` records the approved project direction, active development branch, current milestone, architecture boundaries, and handoff rules. Validate it against `EMPIRE_MANIFEST.schema.json` before relying on it.
+
+The manifest records intent and verified checkpoints; GitHub remains authoritative for live branch heads, pull-request state, commits, workflow runs, artifacts, and repository settings. If those sources disagree, verify the live state and reconcile the manifest rather than following stale instructions.
+
+The active development branch is `genetics-depth-foundation`; PR #1 targets `main`. Do not use the older `agent/android-apk-builder` branch unless the user explicitly changes direction. The Rust checks workflow validates the manifest schema. Project policy prohibits direct commits to `main`, but repository branch-protection enforcement has not been fully verified through the current integration.
+
+## Android build pipeline
+
+The Android build is reproducible through \`.github/workflows/android-apk.yml\` and the local \`scripts/run-android-build.sh\` helper.
+
+- **Target:** \`aarch64-linux-android\` / \`arm64-v8a\`, Android API 26 minimum and API 35 target.
+- **Toolchain:** Java 17, Rust stable, Android platform 35, build tools 35.0.0, NDK 30.0.16248370 and cargo-apk2 1.5.0.
+- **Build checks:** \`cargo check --all-targets\`, \`cargo test\`, Python importer syntax and example book-config validation.
+- **Packaging:** \`cargo apk2 build --target aarch64-linux-android --lib --release\`. Android package metadata in Cargo.toml declares the app ID, activity, target, and shared C++ runtime packaging required by the Slint Android renderer.
+- **Verification:** the workflow checks for the ARM64 native library and verifies the APK signature with Android build-tools \`apksigner\`.
+- **Artifact:** \`human-genetics-reader-arm64.apk\` is uploaded as \`Human-Genetics-Reader-Android-APK\` and retained for 30 days.
+
+The workflow supports manual \`workflow_dispatch\` builds. It also runs on pushes to main, the Android-builder branches and the active \`genetics-depth-foundation\` development branch, plus pull requests targeting main. The local script can build directly to \`dist/\`, or push the current branch, wait for Actions and download the artifact when requested.
+
+By default, the workflow generates an ephemeral development keystore. If both `ANDROID_RELEASE_KEYSTORE_BASE64` and `ANDROID_RELEASE_KEYSTORE_PASSWORD` are configured as GitHub Actions repository secrets, it validates and reuses that development keystore; if neither is configured, it falls back to an ephemeral key, and if only one is configured, the build fails. Never commit the keystore or password. This is not a Play Store release-signing setup. Source PDFs, extracted textbook text and page images remain outside the APK build pipeline and are not uploaded as workflow artifacts.
 
 ## Privacy and copyright
 

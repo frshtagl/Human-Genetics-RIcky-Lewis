@@ -1,0 +1,423 @@
+CHAPTER 6 — MATTERS OF SEX
+
+CHAPTER SNAPSHOT
+
+Sex development is a coordinated biological process involving chromosomes, genes, gonads, hormones, receptors and developing tissues. The common 46,XX and 46,XY pathways are useful teaching models, but they are not a complete description of every person. Sex-linked inheritance follows chromosome-specific transmission rules; X inactivation balances X-linked gene dosage in cells with more than one X chromosome; and genomic imprinting makes the expression of selected genes depend on whether they came from the egg or sperm. These mechanisms explain important clinical patterns, including differences of sex development, X-linked disease, mosaic phenotypes, Prader-Willi syndrome and Angelman syndrome.
+
+LEARNING OBJECTIVES
+
+By the end of this chapter, you should be able to:
+• Separate chromosomal, gonadal, internal reproductive, external genital, secondary-sex, gender-identity and sexual-orientation concepts.
+• Explain the SRY–SOX9 pathway and the roles of anti-Müllerian hormone, testosterone, dihydrotestosterone and their receptors.
+• Compare X-linked recessive, X-linked dominant and Y-linked inheritance.
+• Distinguish sex-limited, sex-influenced and sex-linked traits.
+• Explain X inactivation, mosaicism, Barr bodies and skewed X inactivation.
+• Explain genomic imprinting and distinguish it from other parent-of-origin effects.
+• Predict offspring genotypes and phenotypes from sex-linked crosses while stating the assumptions.
+
+PART I — SEX DEVELOPMENT AND SEX CHROMOSOMES
+
+6.1 SEXUAL DEVELOPMENT IS A MULTI-LEVEL PROCESS
+
+6.1.1 Distinguish the biological levels
+
+In the common human pattern, an egg contributes an X chromosome and a sperm contributes either an X or a Y chromosome. The resulting zygote is commonly 46,XX or 46,XY. This chromosomal constitution influences a developmental pathway, but it does not by itself describe every later feature of sexual development.
+
+Several levels must be kept separate:
+
+| Level | What is being described |
+| --- | --- |
+| Chromosomal sex | The sex-chromosome constitution, such as 46,XX or 46,XY; other karyotypes also occur. |
+| Gonadal development | Whether the initially undifferentiated gonadal tissue develops as testes, ovaries or a variation of gonadal tissue. |
+| Internal reproductive anatomy | Development of structures such as the uterus, uterine tubes, epididymides and ductus deferens. |
+| External genital development | Development of external genital structures under the influence of hormones and tissue responsiveness. |
+| Secondary sex characteristics | Changes that emerge particularly at puberty, including body-hair pattern, voice, muscle and breast development. |
+| Gender identity | A person's internal sense of gender; it is not inferred reliably from a karyotype. |
+| Sexual orientation | Patterns of romantic, emotional or sexual attraction; it is not a single-gene Mendelian trait. |
+
+These levels are related but not interchangeable. A chromosome result is not a complete description of gonadal anatomy, hormone action, gender identity or sexual orientation. Variations can occur at different steps because development depends on a network of genes and signals.
+
+6.1.2 The bipotential stage and the SRY–SOX9 pathway
+
+Early embryos contain gonadal tissue capable of developing along more than one pathway. They also have paired internal duct systems: the Müllerian ducts and the Wolffian ducts. The early structures are therefore described as bipotential or undifferentiated.
+
+In the common 46,XY pathway, a functional SRY gene on the Y chromosome is expressed in the developing gonad. SRY encodes a transcription factor. It activates a network that includes SOX9, which promotes testis development and supports the differentiation of Sertoli cells. The pathway is not a one-gene switch: timing, dosage and the activity of several interacting genes matter.
+
+In the common 46,XX pathway, the ovarian-development network is active. Genes and signalling pathways that include WNT4, RSPO1 and FOXL2 help promote ovarian development and oppose testis-promoting signals. Therefore, it is more accurate to describe ovarian development as an actively regulated pathway than as the simple absence of SRY.
+
+6.1.3 Hormones translate gonadal development into anatomy
+
+Once testes develop, different testicular cell types produce signals with distinct targets.
+
+• Sertoli cells produce anti-Müllerian hormone (AMH). AMH causes regression of the Müllerian ducts, which otherwise can develop into the uterus, uterine tubes and upper vagina.
+• Leydig cells produce testosterone. Testosterone supports development of Wolffian-duct structures, including the epididymides, ductus deferens and seminal vesicles.
+• In relevant tissues, the enzyme 5-alpha-reductase type 2 converts testosterone into dihydrotestosterone (DHT). DHT is particularly important for development of external male-typical genital structures and the prostate.
+• Testosterone and DHT act through the androgen receptor. A hormone signal cannot produce its expected effect if the receptor or downstream response is defective.
+
+The causal sequence is therefore: gene-regulatory signals influence gonadal differentiation; gonadal cells produce hormones; hormones bind receptors in target tissues; and the target tissues develop according to the signals they can receive and interpret.
+
+IMPORTANT DISTINCTION
+
+AMH and testosterone do different jobs. AMH suppresses Müllerian-duct development. Testosterone supports Wolffian-duct development. DHT, formed from testosterone by 5-alpha-reductase, is especially important for external genital development. Do not treat these three signals as interchangeable.
+
+6.1.4 Differences of sex development: locate the interrupted step
+
+Differences of sex development (DSD) are congenital variations in chromosomal, gonadal or anatomical sex development. The mechanism is best understood by asking which step is altered: chromosome constitution, gonadal differentiation, hormone synthesis, hormone conversion, receptor function or downstream tissue response. The preferred terminology for an individual should be respectful and, where possible, follow that person's and family's clinical context.
+
+| Condition or mechanism | Main biological interruption | High-yield consequence |
+| --- | --- | --- |
+| SRY loss or non-function | Testis-determining signal is absent or impaired in an XY embryo | Gonadal development may not follow the typical testicular pathway. |
+| SRY translocation | SRY is moved to another chromosome, sometimes the X | An XX individual may develop testicular tissue or male-typical traits. |
+| Complete androgen insensitivity | Androgen receptor function is absent or severely impaired | An XY individual has testes and produces androgens, but target tissues cannot respond normally; external development is typically female-appearing. |
+| 5-alpha-reductase type 2 deficiency | Testosterone-to-DHT conversion is reduced | An XY individual may have undervirilized external genitalia at birth; virilization may become more apparent at puberty. |
+| 21-hydroxylase deficiency (a common cause of congenital adrenal hyperplasia) | Adrenal steroid synthesis is disrupted; androgen production may increase | XX infants may have virilized external genitalia; salt-wasting can make the condition medically urgent. |
+
+In complete androgen insensitivity, the problem is not a lack of testosterone. The body may produce androgens, but the androgen receptor cannot transmit the signal normally. In 5-alpha-reductase type 2 deficiency, the receptor may work, but the conversion of testosterone to DHT is impaired. These are different mechanisms and should not be confused.
+
+Congenital adrenal hyperplasia due to 21-hydroxylase deficiency is an autosomal recessive endocrine condition. Reduced cortisol synthesis increases ACTH stimulation of the adrenal cortex and diverts steroid precursors toward androgen production. In some affected XX individuals, excess prenatal androgens alter external genital development. The condition can also cause life-threatening salt-wasting; it is not merely a cosmetic variation.
+
+A chromosome pattern such as 45,X or 47,XXY can influence gonadal function, hormone levels, fertility and secondary sex development. These karyotypes should be considered separately from a simple comparison of 46,XX and 46,XY pathways.
+
+6.1.5 The X and Y chromosomes
+
+The X chromosome is much larger and contains many more genes than the Y chromosome. In the common 46,XY pattern, most X-linked genes are present in only one copy; the individual is hemizygous for those loci. A person with two X chromosomes usually has two alleles for most X-linked genes, although X inactivation and genes that escape it complicate the dosage picture.
+
+The Y chromosome contains two pseudoautosomal regions (PAR1 and PAR2) near its ends. These regions have corresponding sequences on the X chromosome and can recombine with the X during male meiosis. Most of the remaining Y chromosome is the male-specific region of the Y (MSY), which does not undergo ordinary X–Y recombination across most of its length. It contains genes important for testis development and spermatogenesis.
+
+SRY is important for testis determination. AZF regions contain genes required for sperm production; deletions can cause impaired spermatogenesis or azoospermia. Palindromic and repeated sequences make parts of the Y chromosome structurally unusual and can predispose to rearrangements or deletions.
+
+| Region | Key property | Why it matters |
+| --- | --- | --- |
+| PAR1 and PAR2 | Recombine with corresponding X regions | Support pairing and recombination of X and Y during meiosis; contain genes shared by both sexes. |
+| MSY | Male-specific region, largely non-recombining with X | Contains SRY and genes involved in male fertility. |
+| AZF regions | Spermatogenesis-associated regions within Y | Deletions can cause severe sperm-production defects. |
+
+6.1.6 Gender identity and sexual orientation: avoid genetic determinism
+
+Gender identity and sexual orientation are not diagnosed from a single chromosome result. Research indicates biological contributions to human variation, but complex traits arise from multiple influences and cannot be reduced to a single gene or a simple Mendelian pedigree. Association findings do not establish a person's identity, predict an individual's future, or justify genetic testing for social classification. The appropriate scientific conclusion is that human sexual development and identity involve multiple biological, developmental and social dimensions.
+
+6.1.7 Sex ratio and population consequences
+
+A sex ratio must always specify the age group and denominator. One common convention is:
+
+Sex ratio = (number of males / number of females) × 1,000
+
+A value of 1,000 means equal numbers of males and females under this convention. The primary sex ratio refers to conception, the secondary sex ratio to birth, and the tertiary sex ratio to a later age group. Survival, migration, conflict, health, social practices and selective birth reporting can change the ratio over time. A distorted birth ratio can affect later population structure, marriage patterns, caregiving and the age distribution of a society. The supplied chapter's China one-child-policy case illustrates the long time lag: a sex ratio distorted in one birth cohort can influence marriage markets and the future pool of caregivers decades later. Ending or changing a policy does not immediately remove an imbalance already present in the age structure.
+
+PART II — INHERITANCE ON SEX CHROMOSOMES
+
+6.2 X-LINKED AND Y-LINKED INHERITANCE
+
+6.2.1 The first rule: follow the chromosome
+
+An X-linked allele travels on an X chromosome. A son receives his X chromosome from his mother and his Y chromosome from his father. A daughter receives one X chromosome from each parent. Consequently, an X-linked allele is never passed directly from father to son. A father passes his X chromosome to every daughter and his Y chromosome to every son.
+
+For many X-linked loci, a typical XY male is hemizygous. A recessive allele on his single X chromosome is expressed because there is no second X-linked allele to mask it. A typical XX female can be homozygous or heterozygous at the locus.
+
+6.2.2 X-linked recessive inheritance
+
+A recessive X-linked condition is commonly seen more often in XY individuals because one pathogenic allele on their single X chromosome can be sufficient to produce the phenotype. An XX individual usually needs pathogenic variants in both copies to have the classic fully expressed phenotype, although skewed X inactivation can make a heterozygote symptomatic.
+
+Typical clues:
+• More affected males than females in a pedigree.
+• No father-to-son transmission.
+• An affected son may have an unaffected carrier mother.
+• An affected father passes his altered X chromosome to every daughter, but not to his sons.
+• A daughter with a pathogenic allele from her father will also need a relevant allele from her mother to have a classic recessive phenotype.
+
+Examples include many forms of red-green colour-vision deficiency and haemophilia A or B. A pedigree can suggest X-linked inheritance, but molecular or biochemical testing may be needed to establish the cause and carrier status.
+
+6.2.3 X-linked dominant inheritance
+
+One pathogenic or trait-associated allele on an X chromosome can produce a phenotype in an XX or XY individual. Expression and severity may differ between individuals because of X inactivation, gene dosage and biological context.
+
+For a heterozygous affected mother with an unaffected father, each pregnancy has a 1/2 chance of inheriting the altered maternal X chromosome. This probability applies separately to each pregnancy; it does not mean that exactly half of a small family must be affected.
+
+For an affected father and an unaffected mother, every daughter receives the father's X chromosome and therefore inherits the allele; no son receives that X chromosome. Some X-linked dominant conditions are more severe or lethal in XY individuals, which can produce a striking sex difference in a pedigree.
+
+6.2.4 Y-linked inheritance
+
+A truly Y-linked allele is transmitted from a father to his sons through the Y chromosome. Daughters do not inherit a Y chromosome from their father. Y-linked traits are uncommon because the Y chromosome contains relatively few genes compared with the X chromosome and most autosomes. Infertility-associated Y deletions are clinically important, but a man who cannot produce sperm may not transmit the deletion biologically through that route.
+
+6.2.5 Comparison of sex-chromosome inheritance
+
+| Pattern | Typical pedigree clue | Transmission rule |
+| --- | --- | --- |
+| X-linked recessive | More affected XY individuals; carrier females may be unaffected | No father-to-son transmission; an affected father passes his X allele to every daughter. |
+| X-linked dominant | Affected father can have all affected daughters and no affected sons through that allele | Heterozygous affected mother transmits the allele to 1/2 of children on average. |
+| Y-linked | Affected males in a father-to-son line | A father transmits his Y chromosome to sons, not daughters. |
+| Autosomal | Similar opportunity for transmission in both sexes | Father-to-son transmission is possible. |
+
+6.2.6 A reliable method for solving an X-linked pedigree
+
+1. Identify which individuals are affected and note the sex of each.
+2. Check for father-to-son transmission. If it occurs, the trait is not X-linked.
+3. Write the possible X-linked genotypes for each parent. Use a superscript or clear allele label.
+4. Derive the gametes: an egg carries an X; sperm carry either X or Y.
+5. Combine the gametes and list each offspring genotype.
+6. Translate genotypes into phenotypes using the stated dominance pattern.
+7. State the probability for a child of unspecified sex and, separately, the probability conditional on the child being a son or daughter.
+
+6.3 SEX-LIMITED AND SEX-INFLUENCED TRAITS
+
+A sex-limited trait is expressed only in one sex because the relevant structure or physiological function is present only in that sex or is normally restricted to it. The gene may be autosomal or sex-linked. Milk production is a classic example: males can carry and transmit alleles affecting lactation even though they do not lactate.
+
+A sex-influenced trait is expressed differently in the sexes because the same genotype has different dominance or penetrance in different hormonal contexts. A classic teaching example is pattern hair loss, in which an allele may behave as dominant in one sex and recessive in the other. The underlying gene is not necessarily on a sex chromosome.
+
+| Term | What determines the pattern? | Can the gene be autosomal? |
+| --- | --- | --- |
+| Sex-linked | The gene is physically on X or Y | No; by definition it is on a sex chromosome. |
+| Sex-limited | The trait is expressed only in one sex | Yes. |
+| Sex-influenced | The same genotype has different expression or dominance between sexes | Yes. |
+
+Do not infer X linkage merely because a trait is more common in one sex. The difference may be caused by sex-limited anatomy, hormones, sex-influenced expression, environmental exposures or ascertainment.
+
+PART III — EPIGENETIC DOSAGE AND PARENT-OF-ORIGIN EFFECTS
+
+6.4 X INACTIVATION
+
+6.4.1 Why X inactivation is needed
+
+If every X-linked gene on both X chromosomes were fully active in an XX cell, expression of many X-linked genes would differ substantially from that in a typical XY cell. Mammals use X inactivation as a dosage-compensation mechanism: most genes on one X chromosome are silenced in each somatic cell with more than one X chromosome.
+
+6.4.2 Molecular mechanism
+
+The X-inactivation centre contains the XIST gene. XIST produces a long non-coding RNA that coats the X chromosome from which it is transcribed. This recruits silencing machinery and chromatin modifications that make much of that chromosome transcriptionally inactive. The inactive X becomes condensed heterochromatin and can be visible as a Barr body in an interphase nucleus.
+
+The inactive X is not completely silent. Some genes escape inactivation, and the degree of escape varies by gene and tissue. Therefore, the statement that an XX cell expresses exactly the same amount of every X-linked gene as an XY cell is an oversimplification.
+
+6.4.3 Random inactivation creates cellular mosaicism
+
+In early embryonic development, one X chromosome is usually inactivated in each cell. In many tissues, the choice is initially random: the maternal X is inactive in some cell lineages and the paternal X in others. Once the choice is established, daughter cells generally preserve the same inactive X. The adult therefore contains patches or cell populations that express different parental X chromosomes.
+
+This is mosaicism. It explains why some X-linked phenotypes are patchy. A heterozygous calico or tortoiseshell cat expresses different coat-colour alleles in different skin-cell lineages. In humans, patterns of skin involvement in selected X-linked conditions can also reflect clonal X-inactivation patterns.
+
+6.4.4 Skewed X inactivation and manifesting heterozygotes
+
+Random does not mean exactly 50:50 in every tissue. By chance, or because cells expressing one X chromosome have a growth or survival advantage, most cells may keep the same parental X active. This is called skewed X inactivation. If a heterozygous individual has the normal allele predominantly inactivated in a clinically important tissue, the person may express an X-linked recessive condition. Such a person is sometimes described as a manifesting heterozygote.
+
+The phenotype depends on the tissue involved and whether neighbouring cells can share the missing protein or enzyme. Some enzymes can be supplied to adjacent cells; others act mainly within the cell that produces them. Thus, the same X-inactivation pattern can have different clinical consequences for different genes.
+
+6.4.5 X inactivation changes expression, not DNA sequence
+
+X inactivation is epigenetic. It changes which genes are expressed without changing the nucleotide sequence of the DNA. The silenced state is copied through mitotic cell divisions in a lineage, but the imprint is reset in the germ line so that developing eggs do not simply inherit a permanently inactive parental X.
+
+HIGH-YIELD COUNT
+
+For a cell with n X chromosomes, the simple rule for the number of Barr bodies is usually n − 1. Examples: one X, zero Barr bodies; two X chromosomes, one Barr body; three X chromosomes, two Barr bodies. This is a cytological rule of thumb, not a complete prediction of phenotype.
+
+6.5 GENOMIC IMPRINTING AND OTHER PARENT-OF-ORIGIN EFFECTS
+
+6.5.1 Genomic imprinting
+
+Most autosomal genes are expressed from both parental copies, although expression can vary by tissue and developmental stage. For a subset of genes, expression depends on whether the allele was inherited from the mother or the father. This parent-specific expression is genomic imprinting.
+
+Imprints are established in the germ line through epigenetic marks, including DNA methylation at imprinting control regions. After fertilization, these marks help maintain parent-specific expression in relevant tissues. During formation of the next generation's eggs or sperm, existing imprints are erased and new imprints are established according to the sex of the individual producing the gamete. The imprint therefore records the sex of the transmitting parent in the previous generation, not a permanent label that simply follows a chromosome unchanged.
+
+6.5.2 Prader-Willi and Angelman syndromes: the chromosome 15 comparison
+
+The classic high-yield comparison involves the imprinted region 15q11-q13.
+
+| Condition | Missing or inactive contribution | Key clinical pattern |
+| --- | --- | --- |
+| Prader-Willi syndrome | Loss of expression of normally active paternal genes in the region | Infant hypotonia and feeding difficulty, followed later by hyperphagia, obesity risk, developmental and behavioural features. |
+| Angelman syndrome | Loss of maternal UBE3A expression in relevant neurons | Severe developmental impairment, major speech impairment, movement/balance difficulties and a characteristic behavioural-neurological phenotype. |
+
+These syndromes can arise through more than one molecular route: a deletion of the relevant parental region, uniparental disomy, or an imprinting defect. In Prader-Willi syndrome, the key issue is loss of the normally active paternal contribution. In Angelman syndrome, the key issue is loss of maternal UBE3A expression in neurons, where the paternal copy is normally largely silenced. The clinical pattern is therefore determined by which parent-specific expression is missing, not merely by the presence of a deletion on chromosome 15.
+
+Uniparental disomy (UPD) means that both copies of a chromosome or chromosome segment come from one parent. UPD can cause disease when it removes the only normally active parental copy of an imprinted gene. It can also reveal recessive variants if both copies inherited from one parent are identical by descent.
+
+6.5.3 Parent-of-origin effects are not always imprinting
+
+Some parent-of-origin patterns arise from differences in gamete production rather than parent-specific methylation. For example, certain repeat expansions can become larger during sperm formation because male germ cells undergo repeated divisions across a lifetime. In Huntington disease, a larger CAG repeat expansion is more often associated with paternal transmission and earlier onset. This is related to repeat instability and anticipation, not the same mechanism as genomic imprinting.
+
+IMPORTANT DISTINCTION
+
+Imprinting changes gene expression according to parental origin. Anticipation describes earlier onset or greater severity across generations, often due to repeat expansion. A paternal bias in a pedigree does not automatically prove imprinting.
+
+CLINICAL AND RESEARCH APPLICATION
+
+When a condition appears to be inherited only through the mother or only through the father, consider:
+1. Genomic imprinting and parent-specific expression.
+2. Mitochondrial inheritance if transmission is maternal.
+3. Sex-linked inheritance if the pedigree follows X- or Y-chromosome rules.
+4. Repeat instability or another parent-specific gametogenesis effect.
+5. Ascertainment and small-family chance.
+
+The pedigree alone may suggest a mechanism, but molecular testing is needed to distinguish deletion, UPD, an imprinting defect, a repeat expansion or another cause.
+
+HIGH-YIELD FACTS
+
+• In the common human pattern, the egg contributes X; sperm contributes X or Y.
+• SRY acts as a transcription factor and helps activate the SOX9 testis-development pathway.
+• Sertoli-cell AMH promotes Müllerian-duct regression; Leydig-cell testosterone supports Wolffian-duct development; DHT is important for external genital development.
+• A hormone can be present at normal levels while its effect is absent because its receptor is defective.
+• An XY individual is hemizygous for most X-linked genes.
+• X-linked alleles are not passed from father to son.
+• An affected father passes his X-linked allele to all daughters and none of his sons.
+• A heterozygous mother transmits an X-linked allele to half of her children on average.
+• Sex-limited and sex-influenced traits may be autosomal.
+• X inactivation produces mosaic cell populations and is an epigenetic mechanism.
+• XIST RNA helps silence one X chromosome; some genes escape inactivation.
+• Barr-body number is usually one fewer than the number of X chromosomes.
+• Imprinting is reset during gametogenesis and depends on whether the new gamete is an egg or sperm.
+• Prader-Willi syndrome involves loss of the normally active paternal contribution at 15q11-q13; Angelman syndrome involves loss of maternal UBE3A expression in neurons.
+
+COMMON EXAM TRAPS
+
+• Do not equate chromosomal pattern with every aspect of sex development or gender identity.
+• Do not say that female development is merely the passive absence of SRY; ovarian development has an active gene network.
+• Do not confuse AMH with testosterone or DHT.
+• Do not call every trait that is more common in males X-linked.
+• Do not allow father-to-son transmission in an X-linked pedigree.
+• Do not assume every heterozygous XX individual is clinically unaffected; skewed X inactivation can matter.
+• Do not state that the inactive X has every gene permanently switched off; some genes escape.
+• Do not confuse genomic imprinting with ordinary dominance, mitochondrial inheritance or anticipation.
+
+WORKED PROBLEMS
+
+PROBLEM 1 — X-linked recessive risk
+
+A mother is heterozygous for an X-linked recessive allele and the father is unaffected. What is the probability that a child of unspecified sex is affected, assuming equal probability of sons and daughters and no unusual viability effects?
+
+Solution:
+• A son has a 1/2 chance of inheriting the altered maternal X and being affected.
+• A daughter has a 1/2 chance of inheriting the altered maternal X, but with an unaffected father she also receives a normal paternal X and is usually a carrier rather than affected.
+• Probability of an affected child = probability of a son × probability that the son inherits the allele = 1/2 × 1/2 = 1/4, or 25%.
+• Conditional on the child being a son, the risk is 1/2, or 50%.
+
+PROBLEM 2 — Affected father and unaffected non-carrier mother
+
+An affected father has an X-linked recessive condition; the mother is confirmed not to carry the pathogenic allele. Every daughter receives the father's altered X and the mother's normal X, so all daughters are heterozygous carriers. Every son receives the father's Y and the mother's normal X, so no son inherits the paternal X-linked allele. This illustrates why an affected father cannot transmit an X-linked condition directly to a son.
+
+PROBLEM 3 — Sex ratio
+
+A population contains 48,000 males and 50,000 females in a specified age group. Calculate the sex ratio using males per 1,000 females.
+
+Solution:
+(48,000 / 50,000) × 1,000 = 960 males per 1,000 females.
+
+PROBLEM 4 — Barr bodies
+
+A somatic cell has three X chromosomes. Using the usual Barr-body rule, the expected number is 3 − 1 = 2. Remember that Barr-body counting does not, by itself, predict the full phenotype.
+
+CASE-BASED REASONING
+
+A newborn has a 46,XY karyotype, testes and typical testosterone production, but target tissues do not respond to androgens. Which step is most likely affected? The androgen receptor or its downstream signalling pathway. A defect in testosterone synthesis would not explain normal hormone production, and a defect in 5-alpha-reductase would specifically impair DHT formation rather than all androgen response.
+
+A pedigree shows affected males in several generations, with no father-to-son transmission and affected sons born to unaffected mothers. Which inheritance pattern is most likely? X-linked recessive. Confirm the possible carrier status of mothers and do not infer that every unaffected female is a carrier.
+
+A child has features consistent with Prader-Willi syndrome. The diagnostic question is not simply whether chromosome 15 is present, but whether the normally active paternal contribution is expressed. Testing may need to assess methylation and copy-number or parental-origin mechanisms.
+
+ACTIVE RECALL
+
+1. What are the seven levels of sexual development and identity that must be distinguished?
+2. What is the difference between the roles of AMH, testosterone and DHT?
+3. Why can complete androgen insensitivity occur despite testosterone production?
+4. Why is father-to-son transmission incompatible with X-linked inheritance?
+5. What makes a sex-limited trait different from a sex-influenced trait?
+6. How does XIST participate in X inactivation?
+7. Why can an XX heterozygote express an X-linked recessive phenotype?
+8. How do Prader-Willi and Angelman syndromes illustrate parent-of-origin expression?
+9. How does uniparental disomy differ from a deletion?
+10. Why is paternal anticipation in Huntington disease not automatically genomic imprinting?
+
+MCQ SELF-TEST
+
+1. Which statement best describes SRY?
+A. It encodes AMH.
+B. It encodes a transcription factor that helps initiate testis development.
+C. It converts testosterone into DHT.
+D. It is located in the pseudoautosomal region of the X chromosome.
+
+2. Which hormone causes regression of the Müllerian ducts in typical testis development?
+A. AMH
+B. DHT
+C. Oestrogen
+D. Prolactin
+
+3. A father has an X-linked pathogenic allele. Which offspring inherit his X chromosome?
+A. All sons
+B. Half of sons
+C. All daughters
+D. Half of daughters
+
+4. A heterozygous mother carries an X-linked recessive allele and the father is unaffected. What is the risk that a son is affected?
+A. 0%
+B. 25%
+C. 50%
+D. 100%
+
+5. Which statement about a sex-limited trait is correct?
+A. Its gene must be on the Y chromosome.
+B. It is expressed only in one sex, although the allele may be transmitted by either sex.
+C. It is always recessive in females.
+D. It cannot be autosomal.
+
+6. What is the main function of X inactivation?
+A. To remove one X chromosome from every cell.
+B. To balance expression of many X-linked genes in cells with more than one X.
+C. To change DNA sequence in the inactive X.
+D. To prevent meiosis.
+
+7. The XIST gene is important because it:
+A. encodes a hormone receptor.
+B. produces RNA that helps coat and silence the X chromosome from which it is transcribed.
+C. activates SRY.
+D. repairs Y-chromosome deletions.
+
+8. Prader-Willi syndrome classically results from loss of:
+A. the normally active paternal contribution in the imprinted chromosome 15 region.
+B. the maternal mitochondrial genome.
+C. both X chromosomes.
+D. the Y-chromosome AZF region.
+
+9. Which statement best distinguishes genomic imprinting from anticipation?
+A. Imprinting is caused only by DNA deletion.
+B. Anticipation is parent-specific methylation.
+C. Imprinting changes expression according to parental origin; anticipation often reflects repeat expansion across generations.
+D. They are identical terms.
+
+ANSWER KEY WITH EXPLANATIONS
+
+1. B. SRY encodes a transcription factor that helps initiate the testis-development network, including SOX9. It is not a hormone or steroid-converting enzyme.
+2. A. AMH from Sertoli cells promotes Müllerian-duct regression. Testosterone supports Wolffian-duct development; DHT has an important role in external genital development.
+3. C. A father passes his X chromosome to all daughters and his Y chromosome to all sons.
+4. C. Each son receives his only X chromosome from his mother; a heterozygous mother transmits the altered allele to half of her sons on average.
+5. B. The gene can be autosomal or sex-linked; expression is restricted to a sex-specific structure or function.
+6. B. X inactivation reduces the dosage difference for many X-linked genes. It does not remove the chromosome or change its DNA sequence.
+7. B. XIST is a long non-coding RNA that helps establish silencing across the X chromosome.
+8. A. The syndrome reflects loss of expression of genes that are normally active from the paternal chromosome 15 contribution.
+9. C. Imprinting is parent-of-origin-dependent gene expression. Anticipation is a generational pattern often associated with unstable repeat expansion.
+
+GLOSSARY
+
+Androgen receptor — A receptor protein that binds testosterone or DHT and regulates gene expression in target cells.
+Anticipation — Earlier onset or increased severity of a condition in successive generations, often due to repeat expansion.
+Barr body — The condensed, largely inactive X chromosome visible in some interphase nuclei.
+Bipotential gonad — Early gonadal tissue capable of developing along more than one pathway.
+Dihydrotestosterone (DHT) — An androgen formed from testosterone by 5-alpha-reductase; important in external genital development.
+Genomic imprinting — Parent-of-origin-dependent gene expression mediated by epigenetic marks.
+Hemizygous — Having only one copy of a gene in a region where the other homologous chromosome lacks a corresponding copy, as for most X-linked genes in a typical XY individual.
+Mosaicism — Presence of genetically or epigenetically distinct cell populations within one individual.
+Pseudoautosomal region — A region shared by X and Y chromosomes that can recombine during male meiosis.
+Sex-influenced trait — A trait whose expression or dominance differs between sexes.
+Sex-limited trait — A trait expressed only in one sex, although alleles may be inherited by either sex.
+Uniparental disomy — Inheritance of both copies of a chromosome or region from one parent.
+X inactivation — Epigenetic silencing of most genes on one X chromosome in cells with more than one X.
+X-linked — Located on the X chromosome.
+Y-linked — Located on the Y chromosome.
+
+SELECTED REFERENCES
+
+• Lewis, R. Human Genetics: Concepts and Applications, 13th edition. McGraw Hill, 2021. Chapter 6, Matters of Sex, pp. 111–129. User-provided source chapter; the study notes are original explanations aligned to its learning outcomes and section order.
+• MedlinePlus Genetics. SRY gene. U.S. National Library of Medicine. https://medlineplus.gov/genetics/gene/sry/
+• MedlinePlus Genetics. Androgen insensitivity syndrome. U.S. National Library of Medicine. https://medlineplus.gov/genetics/condition/androgen-insensitivity-syndrome/
+• MedlinePlus Genetics. 5-alpha reductase deficiency. U.S. National Library of Medicine. https://medlineplus.gov/genetics/condition/5-alpha-reductase-deficiency/
+• MedlinePlus Genetics. X chromosome and X inactivation. U.S. National Library of Medicine. https://medlineplus.gov/genetics/chromosome/x/
+• MedlinePlus Genetics. Genomic imprinting and uniparental disomy. U.S. National Library of Medicine. https://medlineplus.gov/genetics/understanding/inheritance/updimprinting/
+• MedlinePlus Genetics. Prader-Willi syndrome and Angelman syndrome. U.S. National Library of Medicine. https://medlineplus.gov/genetics/condition/prader-willi-syndrome/ and https://medlineplus.gov/genetics/condition/angelman-syndrome/
+
+EDITORIAL / LIMITATION NOTE
+
+These notes use the supplied chapter as the primary teaching map while updating terminology and adding explanatory context from authoritative genetics resources. Chromosome patterns, genital anatomy, gender identity and sexual orientation are distinct concepts. The common XX/XY pathways are models, not exhaustive rules for every individual. Clinical diagnosis and counselling require the person's full history, examination, biochemical findings and appropriately selected genetic testing.

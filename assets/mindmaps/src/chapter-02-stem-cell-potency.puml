@@ -1,0 +1,38 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* STEM-CELL POTENCY AND DIFFERENTIATION
+left side
+** Defining properties
+*** Self-renewal: long-term maintenance
+*** Potency: range of cell types produced
+*** Asymmetric division can preserve one stem cell
+** Potency hierarchy
+*** Totipotent: embryonic and extraembryonic lineages
+*** Pluripotent: derivatives of all three germ layers
+*** Multipotent: several related cell types
+*** Unipotent: one principal differentiated lineage
+** Developmental progression
+*** Zygote and early blastomeres
+*** Inner cell mass: pluripotent embryonic cells
+*** Tissue-specific adult stem cells
+right side
+** Niche control
+*** Cell-cell contact and extracellular matrix
+*** Growth factors and cytokines
+*** Oxygen, metabolism and mechanical signals
+*** Quiescence protects long-lived stem-cell pools
+** Experimental platforms
+*** Embryonic stem cells: pluripotent
+*** Induced pluripotent stem cells: reprogrammed somatic cells
+*** Organoids: self-organising 3D tissue models
+** Interpretation and safety
+*** Differentiation is context-dependent
+*** Pluripotency does not mean every cell type forms equally
+*** Genomic stability and tumour risk require monitoring
+*** In-vitro models do not fully reproduce an organ
+@endmindmap

@@ -1,0 +1,40 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* HUMAN GENOME ARCHITECTURE
+left side
+** Genome compartments
+*** Nuclear genome: 23 chromosome pairs in diploid somatic cells
+*** Mitochondrial DNA: small circular genome
+*** Reference genome: coordinate framework, not a universal personal genome
+** Gene architecture
+*** Promoter: helps initiate transcription
+*** Enhancers: can regulate expression at a distance
+*** Exons: retained in mature RNA
+*** Introns: removed by RNA splicing
+** Chromatin packaging
+*** DNA wraps a histone octamer
+*** Nucleosome core: about 147 bp of DNA
+*** Euchromatin: more accessible
+*** Heterochromatin: more compact
+right side
+** Variant classes
+*** SNVs and small insertions/deletions
+*** CNVs: gains or losses of segments
+*** Structural variants: inversions and translocations
+*** Repeat expansions: unstable tandem repeats
+** Molecular consequences
+*** Synonymous, missense and nonsense
+*** Frameshift changes the downstream reading frame
+*** Splice variants alter RNA processing
+*** Regulatory variants alter expression
+** Interpretation
+*** Population frequency and ancestry context
+*** Segregation and phenotype fit
+*** Functional evidence and gene-disease validity
+*** Assay limitations: a variant is not a diagnosis
+@endmindmap

@@ -42,23 +42,33 @@ def normalize_search_text(value: str) -> str:
 
 
 def detect_figures(page: fitz.Page, source_id: str, source_page: int, printed_page):
-    figures = []
-    pattern = re.compile(r"^Figure\s+(\d+(?:\.\d+)?[A-Z]?)\s+([A-Z])", re.IGNORECASE)
+    # Captions are not always the first text in a PDF block. Search within each
+    # block, then keep the longest candidate for each figure number on a page.
+    pattern = re.compile(
+        r"\bFigure\s+(\d+(?:\.\d+)?[A-Z]?)\s+(.+?)(?=\bFigure\s+\d|$)",
+        re.IGNORECASE,
+    )
+    candidates = {}
     for block in page.get_text("blocks"):
-        caption = " ".join((block[4] or "").split())
-        match = pattern.match(caption)
-        if match:
+        block_text = " ".join((block[4] or "").split())
+        for match in pattern.finditer(block_text):
             number = match.group(1)
-            figures.append({
-                "id": f"{source_id}-fig-{number.lower()}",
-                "number": number,
-                "caption": caption[:800],
-                "source_id": source_id,
-                "source_page": source_page,
-                "printed_page": printed_page,
-            })
-    return figures
+            caption = block_text[match.start():match.end()].strip()
+            previous = candidates.get(number)
+            if previous is None or len(caption) > len(previous):
+                candidates[number] = caption
 
+    return [
+        {
+            "id": f"{source_id}-fig-{number.lower()}",
+            "number": number,
+            "caption": caption[:800],
+            "source_id": source_id,
+            "source_page": source_page,
+            "printed_page": printed_page,
+        }
+        for number, caption in candidates.items()
+    ]
 
 def render_page(page: fitz.Page, destination: Path, scale: float, quality: int):
     if Image is None:

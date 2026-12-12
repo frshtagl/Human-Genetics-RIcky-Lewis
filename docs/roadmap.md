@@ -4,16 +4,21 @@
 - [x] Create the Rust + Slint application scaffold.
 - [x] Define the offline-first architecture and public-repository privacy boundary.
 - [x] Add Android backend configuration and CI checks.
+- [x] Add the canonical AI-agent project manifest and separate Draft 2020-12 schema; validate the manifest in GitHub Actions.
 
 ## Phase 1 — First supplied chapters
 - [x] Inspect front matter and Chapters 1–3 supplied by the user.
 - [x] Confirm the first three chapter PDFs contain 70 chapter pages, plus 24 front-matter pages.
 - [x] Inspect the 20-page Chapter 5 PDF; the current supplied source set totals 114 pages including front matter.
 - [x] Create original high-yield text notes for Chapters 1–3.
+- [x] Deepen Chapter 1 into a 13,448-word reference while preserving the supplied chapter's 1.1–1.4 structure; add 12 worked applications, 25 MCQs and current genomic references.
 - [x] Add an expanded, research-checked Chapter 5 study text with worked problems, comparison tables, glossary and MCQ self-test.
 - [x] Integrate Chapter 5 into the offline chapter library and search index.
 - [x] Add Chapter 5 to the optional private-PDF import configuration.
-- [ ] Add Chapter 4 (Single-Gene Inheritance) when its source PDF is supplied.
+- [x] Add an original, independently authored Chapter 4 — Single-Gene Inheritance (7,400+ words, worked problems, pedigree logic, glossary and 20 MCQs).
+- [x] Integrate Chapter 4 into the offline chapter library, search index and chapter-order tests.
+- [x] Define a 36-module master curriculum spanning foundations, molecular genetics, population genetics, clinical genetics, laboratory methods, bioinformatics, research and ethics.
+- [x] Establish a consistent scientific content-authoring and review standard.
 - [x] Add authoritative research references and editorial accuracy rules.
 - [x] Add text-only import mode for users who do not want page images.
 
@@ -25,16 +30,36 @@
 - [x] Add page search and page navigation when a local package is installed.
 - [x] Keep original PDFs, extracted textbook text and page images out of the public repository.
 
-## Phase 3 — Validation and expansion
-- [ ] Verify Rust compilation and tests in GitHub Actions.
-- [ ] Build and install the Android APK on a real device.
+## Current priority — polish the existing chapters and reader
+
+- [x] Standardize the chapter-based numbering across Chapters 1–5.
+- [x] Give Chapters 2 and 3 a logical subsection hierarchy without padding them with filler.
+- [x] Add native reader rendering for parts, sections, subsections, paragraphs and lists.
+- [ ] Cross-check definitions, mechanisms, clinical examples, worked calculations and MCQ answer keys across all five chapters.
+- [ ] Review repeated explanations, heading consistency, terminology and reference quality.
+- [x] Run GitHub Actions Rust checks and unit tests.
+- [x] Build, sign, verify and upload a fresh ARM64 Android APK artifact.
+- [ ] Install the APK on a real Android device and inspect the reader at small and large font sizes.
+
+## Deferred — do not start until the existing material is polished
+
 - [ ] Add a safe in-app import flow for the private page package on Android.
-- [ ] Test the reader with the user's private 114-page package.
-- [ ] Review imported page numbering, headings, tables and figure references.
-- [ ] Add Chapter 4 when supplied, then continue in source order with the same high-yield format.
-- [ ] Expand the study search index with a structured glossary and more practice questions.
+- [ ] Test the reader with the user's private 114-page package and review imported page numbering, headings, tables and figure references.
+- [ ] Reassess whether Chapter 2 or 3 needs further depth after the editorial review; add material only where a verified learning gap remains.
+- [ ] Add Chapter 6 and later modules only after the existing five chapters meet the quality standard.
+- [ ] Consider additional learning tools only when the current reading and reference experience is reliable.
 
 ## Product boundaries
 - Keep the app offline-first and text-first.
 - Preserve original page images only in the user's private local package.
 - Do not add accounts, cloud sync, ads, analytics or an AI tutor unless explicitly requested.
+
+
+## M3 visual study expansion and release hardening
+
+- [x] Add a PlantUML mindmap for every built-in chapter, plus focused maps for stem-cell potency, pedigree risk, DNA repair and sequencing (13 maps total).
+- [x] Add chapter-wise one-liners with at least 30 distinct revision points per chapter (273 total).
+- [x] Add CI validation for one-liner coverage, mindmap source/rendered assets and UI wiring.
+- [x] Preserve the signed AAB workflow and add a regression guard for its build, signing, ARM64 contents and artifact-upload requirements.
+- [ ] Verify the expanded mindmap viewer's pan and zoom behaviour on a physical Android device.
+- [x] Confirm the signed AAB artifact and verify that its signer-certificate SHA-256 matches the persistent upload keystore.

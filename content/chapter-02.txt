@@ -3,147 +3,555 @@ CHAPTER 2 — CELLS
 HIGH-YIELD STUDY NOTES | ORIGINAL EXPLANATIONS
 
 CHAPTER SNAPSHOT
-Cells are the basic structural and functional units of the human body. Nearly all nucleated body cells contain essentially the same inherited genome, yet they look and behave differently because they express different sets of genes. Cell structure, organelles, membranes, cell division, programmed cell death, stem cells and the microbiome all help explain normal development and disease.
+Cells are living, self-regulating systems in which genome, organelles, membranes, signaling networks and the extracellular environment work together. Most nucleated somatic cells carry essentially the same inherited nuclear genome, but differentiation gives them distinct identities. This chapter connects cell structure and chromosome behavior to tissue renewal, stem-cell biology, disease mechanisms and the human microbiome.
 
-1. CELLS, TISSUES AND GENETIC INFORMATION
-A cell is the smallest unit that can perform the essential processes of life. Human tissues are organized groups of cells and extracellular material that work together. The four broad tissue classes are:
+LEARNING OBJECTIVES
+By the end of this chapter, you should be able to:
+• Explain how a shared genome can produce highly specialized cell types.
+• Relate organelle structure to protein synthesis, energy production, transport and cellular quality control.
+• Distinguish diffusion, facilitated diffusion and active transport, and explain how receptors convert signals into cell responses.
+• Follow chromosome and DNA-content changes through the cell cycle without confusing chromosome number with chromatid number.
+• Explain how stem cells self-renew, become lineage-restricted and respond to their niches.
+• Compare embryonic, adult and induced pluripotent stem cells, including their research uses and limitations.
+• Interpret basic chromosome terminology, common numerical and structural abnormalities, and the capabilities of major cytogenetic tests.
+
+
+
+2.1 CELLS, TISSUES AND GENETIC INFORMATION
+2.1.1 The cell as the basic unit of life
+A cell is the smallest unit that can perform the essential processes of life.
+
+2.1.2 Tissue organization
+Human tissues are organized groups of cells and extracellular material that work together. The four broad tissue classes are:
 • Epithelial tissue: covers surfaces and lines organs; it protects, absorbs and secretes.
 • Connective tissue: supports, binds and protects; examples include bone, cartilage, blood and fat.
 • Muscle tissue: contracts to produce movement and force.
 • Nervous tissue: receives and transmits information through neurons, supported by glial cells.
 
+2.1.3 Chromosome complement and ploidy
 Most nucleated somatic cells are diploid: they contain two sets of nuclear chromosomes, one inherited from each parent. In humans this is usually 46 chromosomes. Mature sperm and egg cells are haploid and contain 23. Germline precursor cells are not all haploid; the cells that enter meiosis begin with a diploid chromosome complement. This distinction prevents the common error of calling every cell in the reproductive lineage haploid.
 
+2.1.4 Cell differentiation and genome identity
 Cell differentiation occurs when cells activate different gene-expression programs. A neuron and a liver cell can contain essentially the same inherited DNA but use different subsets of genes, producing different proteins and structures. Differentiation is therefore not usually caused by each cell receiving a completely different genome. Exceptions and special cases exist, including mature red blood cells, which lack a nucleus, and certain immune cells that rearrange DNA during development.
 
-2. PROKARYOTIC AND EUKARYOTIC CELLS
-Prokaryotic cells, such as bacteria and archaea, lack a membrane-bound nucleus. Their DNA occupies a region called the nucleoid, and they do not have the same membrane-bound organelles found in eukaryotes. Eukaryotic cells have a nucleus and specialized organelles. Human cells are eukaryotic.
+2.2 PROKARYOTIC AND EUKARYOTIC CELLS
+2.2.1 Prokaryotic cells
+Prokaryotic cells, such as bacteria and archaea, lack a membrane-bound nucleus. Their DNA occupies a region called the nucleoid, and they do not have the same membrane-bound organelles found in eukaryotes.
 
-All cells use DNA or RNA-based information systems, ribosomes for protein synthesis, a plasma membrane and chemical reactions that capture and use energy. Ribosomes occur in both prokaryotes and eukaryotes; a nucleus is not required for protein synthesis.
+2.2.2 Eukaryotic cells
+Eukaryotic cells have a nucleus and specialized organelles. Human cells are eukaryotic.
 
-3. THE FOUR MAJOR CLASSES OF BIOLOGICAL MACROMOLECULES
+2.2.3 Shared features of cells
+All cellular organisms store hereditary information in DNA. Cells use RNA in gene expression, ribosomes for protein synthesis, a plasma membrane and chemical reactions that capture and use energy. Ribosomes occur in both prokaryotes and eukaryotes; a nucleus is not required for protein synthesis.
+
+2.3 THE FOUR MAJOR CLASSES OF BIOLOGICAL MACROMOLECULES
+2.3.1 Carbohydrates and lipids
 • Carbohydrates provide energy, energy storage and structural components.
 • Lipids form biological membranes, store energy and participate in signaling.
+2.3.2 Proteins and nucleic acids
 • Proteins perform structural, transport, catalytic, regulatory and signaling functions.
 • Nucleic acids (DNA and RNA) store, transmit or help use genetic information.
+2.3.3 Water and enzymes
 Water is the major chemical component of cells and is essential as a solvent and reaction medium. Enzymes, most of which are proteins, speed biochemical reactions by lowering activation energy; they do not change the overall energy balance of a reaction.
 
-4. ORGANELLES — STRUCTURE AND FUNCTION
+2.4 ORGANELLES — STRUCTURE AND FUNCTION
+2.4.1 Nucleus and nucleolus
 Nucleus: houses most cellular DNA and regulates access to genetic information. Nuclear pores control movement of selected molecules between nucleus and cytoplasm.
 Nucleolus: produces ribosomal RNA and helps assemble ribosomal subunits.
+2.4.2 Ribosomes and endoplasmic reticulum
 Ribosomes: translate mRNA into proteins. Free ribosomes usually make proteins used in the cytosol or certain organelles; ribosomes attached to rough ER commonly make proteins destined for secretion, membranes or the endomembrane system.
 Rough endoplasmic reticulum (rough ER): has ribosomes on its surface; supports synthesis, folding and early modification of many secreted and membrane proteins.
 Smooth endoplasmic reticulum (smooth ER): participates in lipid synthesis, detoxification and calcium storage, depending on cell type.
+2.4.3 Golgi apparatus and vesicular trafficking
 Golgi apparatus: modifies, sorts and packages proteins and lipids into vesicles for delivery to their destinations.
 Vesicles: membrane-bound carriers that move materials within the cell or to and from the plasma membrane.
 Endosomes: receive and sort material taken into the cell by endocytosis; some cargo is delivered to lysosomes.
+2.4.4 Lysosomes, peroxisomes and mitochondria
 Lysosomes: contain digestive enzymes that break down cellular material, worn-out components and material taken up from outside the cell.
 Peroxisomes: contain enzymes involved in oxidation reactions, fatty-acid metabolism and detoxification of certain compounds.
 Mitochondria: generate much of the cell's ATP through aerobic metabolism and contain their own small DNA genome.
+2.4.5 The cytoskeleton
 Cytoskeleton: a dynamic network that maintains cell shape, supports movement and helps organize intracellular transport and cell division.
-
-A useful protein-secretion pathway is: ribosome on rough ER → rough ER → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane or destination. The exact route depends on the protein's destination.
-
-5. THE PLASMA MEMBRANE AND CELL COMMUNICATION
-The plasma membrane is a selectively permeable phospholipid bilayer containing proteins, cholesterol and carbohydrate-bearing molecules. The hydrophilic heads of phospholipids face watery environments; the hydrophobic tails face inward. Membrane proteins function as channels, carriers, pumps, receptors, enzymes and adhesion molecules.
-
-Simple diffusion moves substances down a concentration gradient without direct energy input. Facilitated diffusion uses a channel or carrier but still moves down a gradient. Active transport moves substances against a gradient and requires energy, directly or indirectly. Receptors detect signals such as hormones or growth factors and initiate signal-transduction pathways inside the cell. Cell adhesion proteins help cells attach to one another and to extracellular material.
 
 The cytoskeleton has three major filament systems:
 • Microfilaments, made mainly of actin, help with cell shape, contraction and movement.
 • Microtubules, made of tubulin, support intracellular transport, cilia and flagella, and the mitotic spindle.
 • Intermediate filaments, made from different proteins in different tissues, provide mechanical strength.
+2.4.6 Protein synthesis and secretion pathway
+A useful protein-secretion pathway is: ribosome on rough ER → rough ER → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane or destination. The exact route depends on the protein's destination.
 
-6. THE CELL CYCLE, MITOSIS AND CYTOKINESIS
+2.5 THE PLASMA MEMBRANE AND CELL COMMUNICATION
+2.5.1 Membrane structure
+The plasma membrane is a selectively permeable phospholipid bilayer containing proteins, cholesterol and carbohydrate-bearing molecules. The hydrophilic heads of phospholipids face watery environments; the hydrophobic tails face inward. Membrane proteins function as channels, carriers, pumps, receptors, enzymes and adhesion molecules.
+
+2.5.2 Membrane transport
+Simple diffusion moves substances down a concentration gradient without direct energy input. Facilitated diffusion uses a channel or carrier but still moves down a gradient. Active transport moves substances against a gradient and requires energy, directly or indirectly.
+
+2.5.3 Cell signalling and adhesion
+Receptors detect signals such as hormones or growth factors and initiate signal-transduction pathways inside the cell. Cell adhesion proteins help cells attach to one another and to extracellular material.
+
+2.6 THE CELL CYCLE, MITOSIS AND CYTOKINESIS
+2.6.1 Interphase and DNA replication
 The cell cycle describes growth, DNA replication and cell division. Interphase includes:
 • G1: the cell grows, performs normal functions and prepares for DNA replication.
 • S: DNA is replicated; each chromosome becomes two sister chromatids joined at the centromere.
 • G2: the cell continues growing and checks preparation for division.
 M phase includes mitosis, which separates duplicated chromosomes, and cytokinesis, which divides the cytoplasm. Some cells enter G0, a non-dividing state that may be temporary or long-term.
 
+2.6.2 Stages of mitosis
 Mitosis is commonly described in four stages:
 1. Prophase: chromosomes condense; the mitotic spindle begins to form.
 2. Metaphase: chromosomes align near the cell equator.
 3. Anaphase: sister chromatids separate and move toward opposite poles.
 4. Telophase: new nuclear envelopes form and chromosomes begin to decondense.
+2.6.3 Cytokinesis and cell-cycle control
 Cytokinesis divides the cytoplasm and produces two daughter cells. In typical mitosis, the daughter cells receive matching chromosome sets.
 
 Cell-cycle checkpoints help prevent division when DNA is damaged or conditions are unsuitable. Cyclins and cyclin-dependent kinases (CDKs) regulate progression. Growth signals, nutrient availability, cell contact, DNA damage and chromosome attachment all influence whether a cell proceeds. Telomeres are protective chromosome ends; their shortening is associated with limits on repeated division in many somatic cells, although telomere biology differs among cell types.
 
-7. APOPTOSIS, NECROSIS AND AUTOPHAGY
+2.7 APOPTOSIS, NECROSIS AND AUTOPHAGY
+2.7.1 Apoptosis
 Apoptosis is regulated, programmed cell death. Internal or external signals activate pathways that commonly involve caspase enzymes. The cell is dismantled in an organized way and its fragments are cleared, usually with limited inflammation. Apoptosis is important in development, tissue maintenance and removal of damaged cells.
 
+2.7.2 Necrosis
 Necrosis is a form of cell death associated with severe injury and loss of membrane integrity; it commonly provokes inflammation. Do not use apoptosis and necrosis as synonyms.
 
+2.7.3 Autophagy
 Autophagy is a cellular recycling process. The cell encloses damaged components or other material and delivers them for degradation, often through lysosomes. Autophagy helps maintain cell quality and respond to stress; it is not identical to apoptosis.
 
+2.7.4 Cell death, cell-cycle control and cancer
 Cancer can develop when the balance between cell proliferation, DNA repair and cell death becomes disrupted. Uncontrolled cell-cycle progression, failed checkpoints, resistance to apoptosis and accumulated genetic changes can all contribute.
 
-8. STEM CELLS AND CELL POTENCY
-A stem cell is defined by two central properties: self-renewal (the ability to produce more stem cells) and the capacity to generate differentiated descendants. A progenitor cell is usually more developmentally restricted and has a more limited capacity for self-renewal.
+2.8 STEM CELLS AND CELL POTENCY
+2.8.1 What makes a cell a stem cell?
+A stem cell is a cell that can both maintain a stem-cell population through self-renewal and generate differentiated descendants. These are functional properties, not simply a shape seen under a microscope or the presence of one marker protein. A cell may divide rapidly without being a stem cell, and a stem cell may remain quiescent for long periods. Evidence used to identify a stem cell depends on the tissue: investigators may combine marker profiles, lineage tracing, clonal growth, serial transplantation where appropriate, and demonstration of durable tissue contribution.
 
-Potency describes the range of cell types a cell can produce:
-• Totipotent cells can generate embryonic and extraembryonic tissues needed for a complete organism.
-• Pluripotent cells can generate nearly all body cell types, but not a complete organism on their own.
-• Multipotent cells can generate several related cell types within a tissue or lineage.
-• Unipotent cells generate one main differentiated cell type while retaining some self-renewal capacity.
+Self-renewal means that a division produces at least one daughter cell that retains stem-cell identity. Differentiation means that a descendant acquires a more specialized molecular program and function. The two processes must be balanced. If stem cells differentiate without adequate replacement, the pool can become depleted; if self-renewal and proliferation escape normal control, tissue overgrowth and cancer may result.
 
-Major stem-cell sources include embryonic stem cells derived from early embryos, adult or tissue stem cells found in particular tissues, and induced pluripotent stem (iPS) cells made by reprogramming mature cells. These sources differ in potency, practical use, ethical questions and biological risks. A stem cell does not simply turn into any cell type under all conditions; its potential depends on its developmental state and the signals it receives.
+2.8.2 Stem cells, progenitors and mature cells
+A stem cell usually has durable self-renewal and broad developmental potential within its lineage. A progenitor cell is a downstream descendant that is generally more restricted and has a more limited capacity for long-term self-renewal. A transit-amplifying cell may divide rapidly for a limited number of cycles before terminal differentiation. A mature cell performs a specialized function and may divide rarely or not at all under normal conditions.
 
-9. THE HUMAN MICROBIOME
+These categories are functional rather than absolute labels. Some tissues contain intermediate populations, and injury can alter cell behavior. Mature or partially differentiated cells can sometimes regain plasticity in experimental or pathological settings. Do not assume that every tissue follows one identical stem-cell hierarchy.
+
+2.8.3 Symmetric and asymmetric division
+Stem-cell divisions can have different outcomes:
+• Symmetric self-renewal produces two stem cells and can expand the stem-cell pool during growth or repair.
+• Asymmetric division produces one stem cell and one differentiating daughter, helping maintain the pool while supplying new cells.
+• Symmetric commitment produces two daughters that leave the stem-cell state and can contribute to tissue production.
+• Population-level balance can also emerge from different stem cells making different choices over time; an individual stem cell does not have to divide asymmetrically at every division.
+
+The outcome is influenced by intrinsic polarity, the orientation of the mitotic spindle, cell-cell contacts, and signals from the niche. The classical three-outcome model is useful for learning, but real tissues can regulate stem-cell fate through both single-cell decisions and population-level behavior.
+
+TABLE 2.8-A — OUTCOMES OF STEM-CELL DIVISION
+| Division outcome | Daughter cells and biological consequence |
+| --- | --- |
+| Symmetric self-renewal | Two stem cells; expands the stem-cell pool. |
+| Asymmetric division | One stem cell plus one differentiating or progenitor cell; maintains the pool while producing descendants. |
+| Symmetric commitment | Two differentiating descendants; increases tissue output but reduces the stem-cell pool if not balanced. |
+
+2.8.4 Developmental potency: how many fates are possible?
+Potency describes the range of cell types a cell can generate under appropriate developmental conditions. It is not a measure of how quickly a cell divides, how mature it looks, or how useful it is clinically.
+
+TABLE 2.8-B — STEM-CELL POTENCY
+| Potency class | Developmental capacity and typical example |
+| --- | --- |
+| Totipotent | Can generate embryonic and extraembryonic lineages required for development of a complete organism; the zygote and very early blastomeres are standard examples. |
+| Pluripotent | Can generate cell types from ectoderm, mesoderm and endoderm; embryonic stem cells and iPSCs are pluripotent but do not normally form a complete organism alone. |
+| Multipotent | Can generate several related cell types within a tissue or lineage; hematopoietic stem cells generate blood lineages. |
+| Oligopotent | Can generate a small number of related cell types; some lineage-restricted progenitors show this range. |
+| Unipotent | Produces one principal differentiated cell type while retaining self-renewal; some tissue stem-cell populations are highly restricted. |
+
+The potency hierarchy is a useful teaching model, not a claim that every cell moves through a perfectly linear ladder. Development is controlled by transcription factors, signaling, chromatin state and cell history. Potency can narrow during normal differentiation, while experimental reprogramming can restore a pluripotent state to some somatic cells.
+
+2.8.5 Embryonic development and the origin of pluripotent stem cells
+After fertilization, cleavage divisions produce an early embryo. At the blastocyst stage, cells are organized into distinct populations. The inner cell mass gives rise to the embryonic lineage; the trophectoderm contributes to trophoblast and major placental components. Human embryonic stem-cell lines are derived from cells of the inner cell mass of preimplantation blastocysts and can be maintained in culture while retaining pluripotency.
+
+The epiblast, which develops from the inner cell mass, gives rise to the three primary germ layers:
+• Ectoderm contributes to the nervous system and epidermal structures.
+• Mesoderm contributes to muscle, bone, connective tissues, blood and much of the cardiovascular system.
+• Endoderm contributes to the epithelial lining of the gastrointestinal and respiratory tracts and associated organs such as the liver and pancreas.
+
+A pluripotent cell can generate derivatives of all three germ layers. It should not be described as totipotent: pluripotency does not mean that the cell alone can normally organize all embryonic and extraembryonic tissues into a complete organism.
+
+2.8.6 Embryonic stem cells: properties and research value
+Embryonic stem cells (ESCs) are pluripotent cells maintained as laboratory cell lines. Under suitable culture conditions they can proliferate for extended periods while retaining the capacity to differentiate into many specialized cell types. This makes them valuable for studying early human development, gene regulation, cell-fate decisions and disease mechanisms.
+
+Their value depends on careful quality control. A culture that appears undifferentiated is not automatically genetically normal or functionally pluripotent. Researchers assess identity, pluripotency-associated gene and protein expression, differentiation potential, genomic stability, contamination and reproducibility. Pluripotency is supported by a panel of evidence rather than a single marker.
+
+2.8.7 The molecular network that maintains pluripotency
+Pluripotency is maintained by interacting transcription factors and epigenetic systems rather than one master switch. OCT4 (encoded by POU5F1), SOX2 and NANOG are central components of a regulatory network in human pluripotent stem cells. They bind regulatory DNA, influence one another's expression and help maintain a gene-expression state compatible with self-renewal and developmental potential.
+
+The network is dosage-sensitive and context-dependent. Too little or too much activity of a key factor can destabilize cell identity. Chromatin accessibility, DNA methylation, histone modifications, signaling pathways and culture conditions all influence whether a pluripotent cell remains undifferentiated or begins lineage commitment. The same transcription factor can have different effects in different cellular contexts because accessible regulatory regions and partner proteins differ.
+
+2.8.8 Adult or tissue-specific stem cells
+Adult stem cells, also called somatic or tissue stem cells, reside in particular tissues and support maintenance, repair and replacement. They are usually multipotent or more restricted, not pluripotent. Many remain relatively quiescent and divide when tissue maintenance or injury creates demand.
+
+Important examples include:
+• Hematopoietic stem cells in bone marrow, which maintain red blood cells, white blood cells and platelets through a hierarchy of progenitors.
+• Intestinal stem cells near the base of intestinal crypts, which continually replenish absorptive and secretory epithelial lineages.
+• Epidermal and hair-follicle stem cells, which contribute to skin renewal and hair-cycle regeneration.
+• Skeletal-muscle satellite cells, which lie adjacent to muscle fibres and participate in repair after injury.
+• Limbal epithelial stem cells at the corneal edge, which help maintain the corneal surface.
+• Neural stem or progenitor populations in selected regions of the nervous system; their distribution and contribution in adult humans are more limited and context-dependent than in many experimental models.
+
+Adult stem cells are not interchangeable. Each population is adapted to its tissue, niche, turnover rate and repair demands. A stem cell from one tissue does not automatically become a functional cell of every other tissue.
+
+2.8.9 Hematopoietic stem cells: a clinically important model
+Hematopoietic stem cells (HSCs) are multipotent cells that maintain blood production throughout life. They are rare within bone marrow and are identified by a combination of phenotype and functional behavior. Their defining biological capacity is durable production of multiple blood lineages while preserving a self-renewing stem-cell pool.
+
+A simplified hematopoietic framework divides downstream progenitors into myeloid and lymphoid branches. Myeloid differentiation contributes to erythrocytes, megakaryocytes and platelets, granulocytes and monocyte/macrophage lineages. Lymphoid differentiation contributes to B lymphocytes, T lymphocytes and natural killer cells. Modern single-cell studies show that lineage commitment is more continuous and heterogeneous than a rigid tree suggests, but the branching model remains useful for understanding blood-cell families.
+
+HSCs arise during embryonic development at specialized sites, expand in fetal organs and ultimately establish long-term hematopoiesis in bone marrow. In adults, marrow provides the principal environment for lifelong blood-cell production. HSCs can also enter peripheral blood; mobilizing agents such as granulocyte colony-stimulating factor are used in selected transplant settings to increase circulating stem/progenitor cells for collection by apheresis.
+
+2.8.10 The stem-cell niche: why location matters
+A stem-cell niche is the local microenvironment that helps regulate stem-cell survival, quiescence, self-renewal, proliferation and differentiation. It is not simply a physical address. The niche is a dynamic system involving neighboring support cells, extracellular matrix, blood vessels, nerves, immune cells, oxygen tension, metabolites, adhesion molecules, growth factors and cytokines.
+
+In bone marrow, perivascular stromal and endothelial populations provide important HSC-supporting signals. CXCL12 interacting with CXCR4 helps regulate HSC retention and trafficking; stem-cell factor (SCF, also called KIT ligand) signals through the KIT receptor; thrombopoietin and other cytokines contribute to HSC maintenance and lineage output. These signals act together rather than as isolated switches. The historical distinction between endosteal and vascular niches is useful, but modern evidence emphasizes multiple interacting and changing microenvironments.
+
+The intestinal crypt is another instructive niche. Stem cells near the crypt base receive local Wnt-rich signals that support proliferation and maintenance. BMP signaling is generally higher toward differentiating regions and helps restrict stem-cell behavior. Notch signaling influences lineage choices, including absorptive versus secretory differentiation. These are context-dependent tissue programs, not universal instructions that operate identically in every organ.
+
+2.8.11 Signaling pathways that regulate stem-cell fate
+• Wnt/β-catenin signaling often supports proliferation and maintenance of selected stem-cell populations; its role depends on tissue and developmental stage.
+• Notch signaling mediates cell-cell communication and can maintain progenitor states or influence lineage choice, including intestinal secretory versus absorptive fate.
+• BMP and TGF-β family signals often constrain proliferation or promote differentiation in particular niches, although effects vary by cell type.
+• Hedgehog signaling contributes to developmental patterning and maintenance of selected tissue progenitors.
+• FGF and EGF signals can support survival and proliferation in defined culture or tissue contexts.
+• JAK/STAT pathways transmit cytokine signals and regulate survival, proliferation and lineage decisions in several stem/progenitor systems.
+
+No pathway is universally a “stemness switch.” The same pathway may promote self-renewal in one tissue and differentiation, migration or growth restraint in another. The outcome depends on receptor expression, signal strength, duration, neighboring cells and the transcriptional state of the responding cell.
+
+TABLE 2.8-C — SELECTED STEM-CELL SIGNALING SYSTEMS
+| Signaling system | Typical role and important qualification |
+| --- | --- |
+| Wnt/β-catenin | Supports crypt stem-cell maintenance and proliferation in the intestine; persistent activation can contribute to colorectal tumorigenesis. |
+| Notch | Controls cell-fate decisions and neighboring-cell communication; helps regulate intestinal absorptive and secretory lineages. |
+| BMP/TGF-β | Often limits stem-cell expansion or promotes differentiation in selected niches; context determines the response. |
+| Hedgehog | Participates in developmental patterning and selected tissue-renewal programs; inappropriate activation can contribute to tumors. |
+| FGF/EGF | Supports survival, proliferation or lineage-specific expansion in defined tissues and culture systems. |
+| CXCL12/CXCR4 and SCF/KIT | Important components of hematopoietic stem-cell retention, survival and niche interaction. |
+
+2.8.12 Induced pluripotent stem cells: resetting cell identity
+Induced pluripotent stem cells (iPSCs) are generated by reprogramming differentiated somatic cells into a pluripotent-like state. The landmark 2006 mouse study by Takahashi and Yamanaka showed that defined transcription factors could reprogram fibroblasts. The original four-factor combination was OCT4, SOX2, KLF4 and c-MYC, often abbreviated OSKM or the Yamanaka factors. Human iPSC methods followed in 2007 using defined factors.
+
+Reprogramming is not a literal rewind of every developmental event. It is a coordinated change in gene expression and epigenetic state. Somatic-cell programs are suppressed, pluripotency-associated networks are activated, and chromatin and DNA-methylation patterns are extensively remodeled. Reprogramming efficiency is incomplete and varies with cell source, delivery method, donor background and culture conditions.
+
+2.8.13 Why iPSCs changed biomedical research
+Patient-derived iPSCs allow researchers to create living cellular models carrying an individual's genetic background. These cells can be differentiated into selected cell types, allowing study of disease mechanisms in neurons, cardiomyocytes, retinal cells, hepatocyte-like cells and other lineages. Researchers can compare affected and unaffected cell lines, introduce or correct selected variants in controlled experiments, and test candidate drugs in relevant cellular models.
+
+iPSCs can also be used to generate organoids: three-dimensional, self-organizing cell models that reproduce selected structural and functional features of organs. Organoids are powerful but incomplete models. They may lack mature vascular networks, full immune components, systemic hormonal inputs, normal innervation or the complete architecture of an intact organ. A result in an organoid is not automatically proof of clinical benefit.
+
+2.8.14 Reprogramming methods and biological limitations
+Reprogramming factors can be delivered through integrating viral vectors, non-integrating viral systems, episomal plasmids, synthetic RNA or other approaches. The method affects efficiency, genomic safety, residual vector sequences and suitability for downstream use. Integrating methods can introduce insertional changes; non-integrating approaches reduce that specific risk but do not remove all sources of genomic or epigenetic abnormality.
+
+Potential limitations include:
+• Residual epigenetic memory from the original somatic cell, which may bias differentiation.
+• Incomplete reprogramming or heterogeneous cell populations.
+• Acquired mutations, copy-number changes or chromosomal abnormalities during reprogramming and prolonged culture.
+• Variable differentiation efficiency and unwanted cell types.
+• Tumor formation risk if residual undifferentiated pluripotent cells remain in a transplanted product.
+• Immune responses, even with patient-derived cells, because reprogramming, culture or differentiation can alter antigen expression.
+
+Autologous does not mean risk-free or automatically immune-invisible. Each candidate cell product requires product-specific testing and a defined clinical rationale.
+
+2.8.15 Clinical translation: what is established and what remains experimental?
+Hematopoietic stem-cell transplantation is an established cell-based treatment for selected malignant and non-malignant disorders of blood formation and immunity. The cells may be obtained from bone marrow, mobilized peripheral blood or umbilical-cord blood. In autologous transplantation, the patient's own cells are collected and returned after conditioning; in allogeneic transplantation, cells come from a donor and immune compatibility matters.
+
+Allogeneic transplantation can cause graft-versus-host disease, in which donor immune cells attack recipient tissues. Other risks include infection during immune suppression, graft failure, organ toxicity, relapse of the original disease and complications of conditioning. The balance of benefit and risk depends on diagnosis, disease status, donor, cell source and patient factors.
+
+Gene-modified HSC approaches are an important translational area. A patient's own blood-forming stem/progenitor cells may be collected, genetically modified or edited, quality-tested and reinfused after conditioning. This is a specialized, regulated medical pathway, not a general-purpose stem-cell injection. Other regenerative approaches are at different stages of research and clinical evaluation.
+
+2.8.16 Cancer stem-cell models and tumor plasticity
+The cancer stem-cell model proposes that some tumor cells have enhanced capacity to self-renew and regenerate heterogeneous tumor populations. In selected cancers, tumor-initiating activity has been associated with particular cell states or marker-defined populations. These cells may contribute to recurrence if they survive treatment and regenerate tumor growth.
+
+The model is not a universal rule that every cancer contains one fixed, rare stem-cell population at the top of a rigid hierarchy. Tumors are heterogeneous, and non-stem-like cells may acquire stem-like properties through genetic, epigenetic and microenvironmental changes. This plasticity means that cell state can change under therapy, hypoxia, inflammation or altered signaling. Research therefore considers both stable stem-like populations and reversible transitions between cell states.
+
+2.8.17 Safety, quality control and responsible interpretation
+A proposed stem-cell product must be evaluated as a defined biological product, not simply advertised by its source. Important quality questions include:
+• Identity: are the intended cells present and correctly characterized?
+• Purity: what proportion of the product consists of the desired cell population?
+• Viability and potency: do the cells survive and perform the intended biological function?
+• Genomic integrity: are there acquired chromosomal or sequence abnormalities?
+• Differentiation control: are unwanted lineages or residual pluripotent cells present?
+• Safety: is there unacceptable tumorigenicity, immune reaction, infection, thrombosis or ectopic tissue formation?
+• Manufacturing consistency: can the product be reproduced under controlled conditions?
+
+Stem-cell interventions marketed for many unrelated diseases may lack credible evidence of efficacy and safety. A biological rationale or a laboratory result does not establish that a treatment works in people. The ISSCR advises that stem-cell-based interventions should undergo appropriate scientific review, regulated clinical evaluation and transparent communication. Patients should be cautious about commercial claims that promise broad cures without robust evidence or appropriate regulatory oversight.
+
+2.8.18 Ethical and governance considerations
+Stem-cell research raises questions about embryo donation and consent, donor privacy, genetic data, equitable access, ownership and commercialization, animal models, chimeric research, and the translation of experimental products into clinical use. Ethical review is not a substitute for scientific rigor, and scientific promise does not remove the need for consent and oversight. Requirements differ across jurisdictions; a study must follow applicable national law, institutional review and professional standards.
+
+2.8.19 How stem cells are identified in the laboratory
+No single marker establishes stem-cell identity. Investigators use combinations of surface markers, transcriptional profiles, functional assays and evidence of lineage output. For pluripotent cells, tests may include expression of OCT4, SOX2 and NANOG-associated programs, demonstration of differentiation into derivatives of all three germ layers, and assessment of genomic stability. For adult stem cells, assays are tissue-specific and may include colony formation, lineage output, long-term maintenance or transplantation-based function where ethically and scientifically appropriate.
+
+A normal-looking karyotype does not prove that a culture is free of every pathogenic variant, and a normal sequence result does not prove functional potency. Quality assessment combines complementary methods and is repeated during culture and manufacturing.
+
+TABLE 2.8-D — COMPARING MAJOR STEM-CELL SOURCES
+| Cell source | Potency, main advantage and key limitation |
+| --- | --- |
+| Embryonic stem cells | Pluripotent and capable of extensive expansion; raise embryo-related ethical and governance questions and require strict control of differentiation. |
+| Adult or tissue stem cells | Usually tissue-restricted and physiologically relevant; often rare, difficult to expand and limited in developmental range. |
+| Induced pluripotent stem cells | Pluripotent and can be made from somatic cells for patient-specific disease models; reprogramming and culture can introduce genomic or epigenetic variation. |
+| Hematopoietic stem cells | Multipotent blood-forming cells with established transplant applications for selected disorders; transplantation has substantial immunological and conditioning-related risks. |
+
+2.8.20 Stem-cell concepts that must not be confused
+• Self-renewal is the maintenance of stem-cell identity; proliferation merely means an increase in cell number.
+• Potency is developmental range; it is not a measure of clinical usefulness or growth speed.
+• Pluripotent cells can form derivatives of the three embryonic germ layers; totipotent cells have broader embryonic and extraembryonic developmental potential.
+• A progenitor is generally more restricted than a stem cell, but the boundary is defined by function and experimental context.
+• An iPSC is reprogrammed from a somatic cell; it is not an embryonic stem cell and is not genetically identical to a reference ESC line.
+• A stem-cell niche is an active microenvironment, not just a location.
+• A stem-cell-based intervention is not automatically safe, approved or effective because the cells are human-derived.
+
+2.9 THE HUMAN MICROBIOME
+2.9.1 Microbial communities and terminology
 The human body supports communities of microorganisms, including bacteria, archaea, fungi and viruses. The term microbiota usually refers to the organisms themselves; microbiome is often used for the microbial community together with its genes and functional context. Different body sites support different communities because their conditions differ.
 
-Microbes can help digest nutrients, produce useful metabolites, interact with the immune system and resist colonization by pathogens. Microbiome composition is influenced by birth, age, diet, geography, environment, illness, medication and antibiotic exposure. Antibiotics can disrupt microbial communities as well as target pathogens. Probiotics are live microorganisms that may provide a health benefit in specific contexts; effects depend on the strain and the evidence for the intended use. Microbiome research often identifies associations, but association alone does not prove that a microbial change caused a disease.
+2.9.2 Functions of the human microbiota
+Microbes can help digest nutrients, produce useful metabolites, interact with the immune system and resist colonization by pathogens.
+
+2.9.3 Factors shaping the microbiome and interpreting evidence
+Microbiome composition is influenced by birth, age, diet, geography, environment, illness, medication and antibiotic exposure. Antibiotics can disrupt microbial communities as well as target pathogens. Probiotics are live microorganisms that may provide a health benefit in specific contexts; effects depend on the strain and the evidence for the intended use. Microbiome research often identifies associations, but association alone does not prove that a microbial change caused a disease.
+
+2.10 CHROMOSOMES: ARCHITECTURE, REPLICATION AND CLINICAL CYTOGENETICS
+This section develops the cell-level view of chromosomes. Chapter 1 introduces chromosomes as carriers of genome information and chromatin packaging; Chapter 3 explains how homologous chromosomes behave during meiosis. Here the focus is chromosome structure, replication, mitotic segregation and the tests used to detect chromosome abnormalities.
+
+2.10.1 Chromosome, chromatin, chromatid and DNA molecule
+A chromosome is a DNA molecule packaged with proteins. In a typical human nucleated diploid somatic cell, the nuclear genome is organized into 46 chromosomes: 22 pairs of autosomes and one pair of sex chromosomes. Chromatin is the DNA-protein material from which chromosomes are made. During most of interphase, chromatin is distributed through the nucleus in less condensed, dynamically organized states; during mitosis it becomes highly compact so duplicated DNA can be moved accurately.
+
+A chromatid is one of the two DNA-containing copies of a replicated chromosome. After DNA replication, the two sister chromatids remain physically associated, especially around the centromere. Before replication, a chromosome consists of one chromatid; after replication, it consists of two sister chromatids. The chromosome count is based on centromeres, not on the number of DNA molecules.
+
+2.10.2 Chromosome morphology and landmarks
+A typical metaphase chromosome has a short arm called p and a long arm called q. The centromere is the primary constriction that separates the arms and provides the foundation for kinetochore assembly. The telomeres cap the chromosome ends. Some chromosomes also show secondary constrictions and satellite regions.
+
+Centromere position is used to describe chromosome morphology:
+• Metacentric chromosomes have a centromere near the middle and arms of broadly similar length.
+• Submetacentric chromosomes have an off-centre centromere and unequal arms.
+• Acrocentric chromosomes have a centromere close to one end, leaving a very short p arm.
+Human acrocentric chromosomes are 13, 14, 15, 21 and 22. Human chromosomes are not telocentric.
+
+Cytogenetic band labels identify positions along a chromosome. For example, 7q31.2 refers to chromosome 7, long arm q, region 3, band 1, sub-band 2. Band numbering begins near the centromere and proceeds outward toward the telomere. A band address is a map coordinate, not a gene name or a DNA sequence variant description.
+
+2.10.3 Chromatin packaging: from nucleosome to chromosome
+The DNA in a human cell is far longer than the diameter of its nucleus. Packaging makes this DNA physically manageable while preserving regulated access for replication, transcription, repair and recombination. The first major level of eukaryotic packaging is the nucleosome: approximately 147 base pairs of DNA wrap around a histone octamer containing two copies each of histones H2A, H2B, H3 and H4. Linker DNA connects neighboring nucleosomes, and histone H1 helps organize linker DNA and higher-order chromatin.
+
+Nucleosomes are not static beads on a string. Their positions and stability are influenced by DNA sequence, histone variants, histone modifications, ATP-dependent chromatin-remodeling complexes and DNA-binding proteins. Chromatin is folded into loops and larger domains, with proteins such as cohesin and CTCF contributing to selected forms of three-dimensional organization. The old idea of one universal, regular 30-nm chromatin fibre should not be treated as a complete description of chromatin inside living human cells.
+
+Euchromatin is generally more accessible and often enriched for active or potentially active genes. Heterochromatin is generally more compact and often transcriptionally repressed. Constitutive heterochromatin remains relatively compact in many cell types, whereas facultative heterochromatin can change state. The inactive X chromosome in many cells with two X chromosomes is a classic example of facultative heterochromatin. These categories describe tendencies, not absolute rules: chromatin state can vary across cell types, developmental stages and individual genomic regions.
+
+2.10.4 The centromere and kinetochore: how chromosomes attach to the spindle
+The centromere is a specialized chromosome region that helps ensure accurate segregation. In humans, centromeric regions contain repetitive alpha-satellite DNA and specialized chromatin. The histone H3 variant CENP-A is a key component of centromeric chromatin and helps specify the site where the kinetochore assembles.
+
+The kinetochore is a multiprotein structure built on centromeric chromatin. During mitosis, spindle microtubules attach to kinetochores. The attachment allows chromosomes to align and then move toward opposite poles. The centromere is the DNA/chromatin region; the kinetochore is the protein assembly that connects the chromosome to spindle microtubules. They are related but not interchangeable terms.
+
+The spindle-assembly checkpoint delays anaphase while kinetochores are not correctly attached or under appropriate tension. This surveillance reduces the risk of chromosome mis-segregation. Checkpoint failure or persistent attachment errors can generate aneuploid daughter cells, genomic instability and, in some contexts, contribute to tumor evolution.
+
+2.10.5 Sister-chromatid cohesion, condensin and chromosome movement
+Cohesin complexes hold sister chromatids together after DNA replication. Cohesion is especially important around centromeres, where sister kinetochores must attach in a coordinated way to opposite spindle poles. Condensin complexes help organize and compact chromosomes during mitosis. These systems have different jobs: cohesin maintains sister-chromatid association; condensin promotes chromosome architecture and compaction.
+
+At anaphase onset, separase cleaves a key cohesin subunit after the anaphase-promoting complex/cyclosome has triggered the appropriate cell-cycle transition. Sister chromatids can then separate and move toward opposite poles. In meiosis I, centromeric cohesion is protected so homologous chromosomes separate while sister chromatids remain joined; Chapter 3 explains this reductional division in detail.
+
+2.10.6 Telomeres and telomerase
+Telomeres are repetitive DNA-protein structures at the ends of linear chromosomes. In humans, telomeric DNA consists largely of tandem TTAGGG repeats bound by the shelterin protein complex. Telomeres protect chromosome ends from being mistaken for broken DNA and help prevent end-to-end chromosome fusion and inappropriate DNA-repair responses.
+
+The conventional DNA-replication machinery cannot fully copy the extreme ends of linear chromosomes after every round of replication. This end-replication problem contributes to telomere shortening in many somatic cell lineages. Telomerase is a ribonucleoprotein enzyme that can extend telomeric repeats; its catalytic reverse-transcriptase component is TERT and its RNA template component is TERC. Telomerase activity is present in germline cells, selected stem/progenitor populations and many cancers, but is low or tightly regulated in most somatic tissues.
+
+Telomere shortening is associated with replicative senescence in many cell systems, but telomere length is not a simple individual lifespan clock. Telomere dysfunction can activate DNA-damage responses, cell-cycle arrest, apoptosis or chromosome instability. Cancer cells that reactivate telomerase or alternative telomere-maintenance mechanisms can gain replicative capacity, which is one reason telomere biology links normal aging, tissue renewal and cancer.
+
+2.10.7 Chromosome number and DNA content through the cell cycle
+A common examination error is to say that DNA replication doubles the chromosome number. It doubles the amount of DNA and the number of chromatids, but the chromosome number remains based on centromeres until sister chromatids separate.
+
+TABLE 2.10-A — CHROMOSOME COUNT IN A TYPICAL DIPLOID HUMAN CELL
+| Cell-cycle point | Chromosomes, chromatids and DNA content |
+| --- | --- |
+| G1 before DNA replication | 46 chromosomes; 46 chromatids; approximately 2C nuclear DNA content. |
+| S phase | DNA content rises from 2C toward 4C as each chromosome is replicated; chromosome count remains 46. |
+| G2 and metaphase | 46 duplicated chromosomes; 92 sister chromatids; approximately 4C DNA content. |
+| Anaphase after sister separation | 92 individual daughter chromosomes are briefly present in the dividing cell, with 46 moving toward each pole; total DNA is still approximately 4C. |
+| Each daughter cell after cytokinesis | 46 chromosomes; 46 chromatids; approximately 2C DNA content. |
+
+C represents the DNA amount in one haploid genome. The table describes a typical diploid human somatic cell and excludes unusual cell types, polyploid cells, endoreduplication and chromosome abnormalities. During anaphase, the separated chromatids are counted as individual chromosomes because each now has its own centromere.
+
+2.10.8 Ploidy, euploidy and aneuploidy
+Ploidy describes the number of complete chromosome sets. A typical human somatic cell is diploid (2n = 46), while a mature gamete is haploid (n = 23). Euploid cells have complete chromosome sets; polyploidy means more than two complete sets, such as triploidy (3n) or tetraploidy (4n). Aneuploidy means gain or loss of one or more individual chromosomes rather than an entire set.
+
+Examples include monosomy, in which one chromosome from a pair is missing, and trisomy, in which one chromosome is present in three copies. Aneuploidy can arise through nondisjunction, when chromosomes or chromatids fail to separate properly, or through anaphase lag, when a chromosome is delayed and may be excluded from a daughter nucleus. Errors can occur in meiosis or mitosis and have different consequences depending on when they arise.
+
+2.10.9 Mosaicism and chromosome rescue
+Mosaicism means that an individual has two or more genetically distinct cell populations derived from one zygote. A post-zygotic mitotic error can create a mixture of cells with different chromosome complements. The proportion of each cell line may vary among tissues, so a result from blood does not necessarily represent every organ.
+
+Some mosaic states arise through rescue events. For example, a trisomic conceptus may lose one chromosome in a subset of cells, producing a disomic cell line. If both retained homologues came from one parent, uniparental disomy can result. The clinical consequence depends on the chromosome, the genes involved, imprinting, tissue distribution and the proportion of abnormal cells. Mosaicism is therefore not a single diagnosis with one predictable phenotype.
+
+2.10.10 Structural chromosome abnormalities
+Structural abnormalities arise when chromosome material is broken and rejoined, copied, deleted or rearranged. Their effect depends on whether DNA is lost or gained, which genes and regulatory regions are disrupted, the breakpoint position, and whether the rearrangement is balanced.
+
+TABLE 2.10-B — MAJOR STRUCTURAL CHROMOSOME CHANGES
+| Structural change | Mechanism and possible consequence |
+| --- | --- |
+| Deletion | A segment is lost; dosage of genes in the deleted region falls. Effects depend on size, gene content and breakpoint. |
+| Duplication | A segment is present in extra copy; increased gene dosage may alter development or physiology. |
+| Inversion | A segment is reversed within the chromosome; paracentric inversions do not include the centromere, while pericentric inversions do. |
+| Reciprocal translocation | Segments exchange between nonhomologous chromosomes; a balanced carrier may be unaffected but can produce unbalanced gametes. |
+| Robertsonian translocation | Long arms of two acrocentric chromosomes fuse; a balanced carrier may have 45 chromosomes but retain most essential genetic material. |
+| Insertion | A chromosome segment is inserted into another location; breakpoints can disrupt genes or create dosage imbalance. |
+| Ring chromosome | Chromosome ends are lost or rearranged and the remaining ends join to form a ring; instability and mosaicism may occur. |
+| Isochromosome | One arm is lost and the other is duplicated, producing a chromosome with two copies of the same arm. |
+
+A balanced rearrangement has no obvious net gain or loss of chromosome material at the resolution of the test, but it is not automatically harmless. Breakpoints may interrupt a gene or alter its regulatory environment. A carrier of a balanced reciprocal or Robertsonian translocation may produce gametes with unbalanced chromosome content, which can affect fertility, pregnancy outcome or the chromosome complement of offspring.
+
+An unbalanced rearrangement changes the amount of genetic material. A deletion or duplication may be too small to see on a conventional karyotype but detectable by chromosomal microarray. A balanced translocation may be visible by karyotype but not detected by a copy-number-only microarray. This is why method selection depends on the clinical question.
+
+2.10.11 Reading a basic human karyotype
+A karyotype is an arranged display of chromosomes, usually prepared from metaphase cells and ordered by size, centromere position and banding pattern. A typical karyotype is written as 46,XX or 46,XY. The first number gives the total chromosome count; the letters describe the sex-chromosome complement. These are common reference patterns, not a complete description of every possible sex-chromosome or developmental variation.
+
+Examples of simplified cytogenetic descriptions:
+• 47,XX,+21: a female karyotype with an extra chromosome 21.
+• 47,XY,+18: a male karyotype with an extra chromosome 18.
+• 45,X: monosomy X, the common cytogenetic pattern associated with Turner syndrome.
+• 47,XXY: an additional X chromosome in a person with a Y chromosome, commonly associated with Klinefelter syndrome.
+• 46,XX,t(9;22): a female karyotype with a reciprocal translocation involving chromosomes 9 and 22; a more complete clinical report includes band-level breakpoints.
+
+Cytogenetic descriptions use standardized international nomenclature. A complete report may include the number of cells examined, the number of cells with each cell line, chromosome bands and breakpoints. The examples above are teaching shorthand, not a substitute for a complete ISCN-formatted laboratory result.
+
+2.10.12 Laboratory methods: which chromosome test answers which question?
+No single chromosome test detects every class of genetic change. The test should be chosen according to the suspected abnormality, specimen, clinical context and resolution required.
+
+TABLE 2.10-C — COMPARING COMMON CYTOGENETIC TESTS
+| Method | What it detects well and its main limitation |
+| --- | --- |
+| Conventional karyotype with banding | Genome-wide chromosome number and large structural rearrangements, including balanced translocations; requires dividing cells and has limited resolution for small copy-number changes. |
+| Fluorescence in situ hybridization (FISH) | A fluorescent probe tests a selected DNA region or rearrangement; useful for targeted questions and interphase cells, but it does not survey the entire genome unless many probes are used. |
+| Chromosomal microarray (CMA) | Detects genome-wide gains and losses, including many submicroscopic copy-number variants; generally does not detect balanced translocations or inversions and does not identify the physical location of duplicated material. |
+| QF-PCR or targeted rapid aneuploidy assay | Rapidly evaluates selected chromosome dosage, commonly chromosomes 13, 18, 21, X and Y; it is targeted and does not replace comprehensive chromosome analysis. |
+| Exome or genome sequencing | Primarily evaluates DNA sequence variants; some platforms and pipelines detect selected copy-number or structural variants, but performance is assay-dependent and should not be assumed to replace cytogenetic testing. |
+
+Karyotype resolution depends on chromosome preparation and banding quality. FISH is only as informative as the probe design and the region selected. Microarray results may identify a copy-number change without showing whether the material is on the expected chromosome or inserted elsewhere. A negative result from one method excludes only the abnormalities that method can reliably detect.
+
+2.10.13 Clinical examples that connect mechanism to testing
+Down syndrome can result from a full extra chromosome 21, a Robertsonian translocation involving chromosome 21, or mosaicism. The clinical label alone does not identify the mechanism. Karyotyping can distinguish a free trisomy from a translocation-associated form and can therefore inform evaluation of parental chromosome rearrangements and recurrence counselling. A screening result, including cell-free DNA screening, is not the same as a diagnostic chromosome result.
+
+A 22q11.2 deletion is a copy-number loss that may be too small for conventional karyotyping. Chromosomal microarray can detect the deletion across the genome; a targeted FISH probe can detect the region when the clinical question is specific and the correct probe is used. The methods answer different questions and have different blind spots.
+
+The Philadelphia chromosome is a characteristic acquired rearrangement in many cases of chronic myeloid leukemia. It results from a translocation between chromosomes 9 and 22 that creates the BCR::ABL1 fusion gene. The fusion protein has abnormal tyrosine-kinase activity and drives leukemic cell growth. Karyotyping can show the chromosome rearrangement; FISH or molecular testing can detect the fusion in appropriate specimens. This is a somatic cancer-associated change, not usually an inherited constitutional chromosome abnormality.
+
+2.10.14 A practical framework for interpreting a chromosome result
+Before interpreting a report, ask:
+1. Is the finding numerical, structural or a copy-number change?
+2. Is it constitutional (present from early development) or acquired in a tissue such as a tumor?
+3. Is the result balanced or unbalanced at the resolution of the assay?
+4. Which genes or regulatory regions are involved?
+5. Does the assay detect the class and size of change being considered?
+6. Could mosaicism, tissue distribution or sample quality affect the result?
+7. Does the finding explain the phenotype, or is it uncertain or incidental?
+8. What additional parental, family or orthogonal testing is needed?
+
+A chromosome result must be interpreted with phenotype, family history, inheritance, laboratory method and technical limitations. A copy-number change is not automatically pathogenic, and a normal karyotype does not exclude single-gene variants or small copy-number changes.
+
+2.10.15 Common chromosome misconceptions
+• DNA replication doubles DNA content and chromatids, not the chromosome count before sister chromatids separate.
+• Homologous chromosomes are the maternal and paternal versions of the same chromosome type; sister chromatids are replicated copies of one chromosome.
+• A centromere is a chromosome region; a kinetochore is a protein complex assembled there.
+• Chromatin is present throughout interphase; a chromosome does not disappear when it is decondensed.
+• A balanced rearrangement may still disrupt a gene or create reproductive risk.
+• Karyotype, FISH, microarray and sequencing are complementary methods, not interchangeable tests.
+• A normal chromosome test does not rule out every genetic disorder.
 
 HIGH-YIELD FACTS TO MEMORIZE
 • The four major tissue classes are epithelial, connective, muscle and nervous.
-• Most nucleated somatic cells are diploid (46 chromosomes); mature gametes are haploid (23).
+• Most nucleated somatic cells are diploid (46 nuclear chromosomes); mature gametes are haploid (23).
 • Prokaryotes lack a membrane-bound nucleus; eukaryotes have one.
 • Ribosomes occur in both prokaryotic and eukaryotic cells.
-• Rough ER is associated with many proteins destined for secretion or membranes.
-• Smooth ER is important in lipid synthesis, detoxification and calcium storage.
-• Golgi modifies, sorts and packages cellular products.
-• Lysosomes digest; peroxisomes carry out oxidation reactions; mitochondria generate much ATP.
+• Rough ER supports synthesis and early processing of many secreted and membrane proteins.
+• Smooth ER supports lipid synthesis, detoxification and calcium storage in a tissue-dependent manner.
+• The Golgi apparatus modifies, sorts and packages cellular products.
+• Lysosomes digest cellular material; peroxisomes carry out oxidation reactions; mitochondria generate much ATP.
 • The plasma membrane is a selectively permeable phospholipid bilayer.
-• S phase is when DNA is replicated.
+• S phase is when DNA is replicated; chromosome number remains constant until sister chromatids separate.
 • Mitosis separates sister chromatids; cytokinesis divides the cytoplasm.
 • Apoptosis is regulated cell death; autophagy is cellular recycling.
-• Stem cells self-renew and produce differentiated descendants.
-• Totipotent > pluripotent > multipotent > unipotent in developmental potential.
-• Microbiome composition is influenced by both biology and environment.
+• Stem cells combine self-renewal with the ability to produce differentiated descendants.
+• Totipotent cells have broader developmental potential than pluripotent cells.
+• HSCs maintain blood production; the marrow niche regulates their quiescence, retention and differentiation.
+• OCT4, SOX2 and NANOG are central components of the pluripotency network; OSKM are the classic reprogramming factors.
+• iPSCs support patient-derived disease models but require genomic and differentiation quality control.
+• Chromatin is DNA plus associated proteins; the nucleosome is its basic repeating unit.
+• A replicated human somatic cell in G2 has 46 chromosomes and 92 sister chromatids.
+• Centromeres organize kinetochores; telomeres protect chromosome ends.
+• Telomerase can extend telomeres but is not a simple lifespan switch.
+• Aneuploidy is gain or loss of individual chromosomes; polyploidy is gain of complete chromosome sets.
+• Karyotype detects large-scale chromosome changes; CMA detects many smaller copy-number changes; FISH is targeted.
+• Chromosome-test interpretation must account for mosaicism, balanced rearrangements and assay limitations.
 
 COMMON EXAM CONFUSIONS
 Mitosis versus cytokinesis: mitosis separates chromosomes; cytokinesis divides the cytoplasm.
-Apoptosis versus autophagy: apoptosis removes a cell; autophagy recycles cellular components.
-Rough ER versus smooth ER: rough ER has ribosomes and is central to many protein pathways; smooth ER lacks ribosomes and supports lipid synthesis and other functions.
-Stem cell versus progenitor: stem cells self-renew more extensively; progenitors are usually more restricted.
-Totipotent versus pluripotent: totipotent cells can contribute to all tissues needed for a complete organism; pluripotent cells can make nearly all body cell types but not a complete organism alone.
-Microbiota versus microbiome: microbiota refers to organisms; microbiome often includes their genetic and functional context.
+Apoptosis versus autophagy: apoptosis removes a cell through regulated death; autophagy recycles cellular components.
+Rough ER versus smooth ER: rough ER has ribosomes and supports many secreted/membrane protein pathways; smooth ER lacks ribosomes and supports lipid synthesis and other functions.
+Stem cell versus progenitor: stem cells have durable self-renewal; progenitors are generally more restricted and have limited long-term self-renewal.
+Totipotent versus pluripotent: totipotent cells can generate embryonic and extraembryonic lineages; pluripotent cells generate the body's cell types from all three germ layers but not a complete organism alone.
+Microbiota versus microbiome: microbiota refers to the organisms; microbiome often includes their genetic and functional context.
+Homologous chromosomes versus sister chromatids: homologues are maternal and paternal versions of the same chromosome type; sister chromatids are replicated copies of one chromosome.
+Chromosome versus chromatid: chromosome number is counted by centromeres; after replication each chromosome contains two sister chromatids.
+Balanced versus unbalanced rearrangement: balanced describes no obvious net dosage change at test resolution, not guaranteed absence of clinical effect.
+Karyotype versus microarray: karyotype can show large balanced rearrangements; microarray detects many smaller gains and losses but usually cannot identify balanced rearrangements.
 
 SELF-TEST — ANSWER BEFORE READING THE EXPLANATION
 1. Why can a neuron and a liver cell have the same genome but different functions?
-Answer: They express different subsets of genes and therefore produce different proteins and cellular structures.
-Why it matters: Cell differentiation is largely a matter of regulated gene expression.
+Answer: They express different subsets of genes and maintain different regulatory, chromatin and protein states.
+Why it matters: Differentiation is largely a change in gene-expression programs, not wholesale replacement of the inherited genome.
 
 2. In which phase is DNA replicated?
 Answer: S phase of interphase.
-Why it matters: Replication occurs before mitosis so each daughter cell can receive a complete genome.
+Why it matters: Replication occurs before chromosome segregation so each daughter cell can receive a complete genome.
 
 3. Which organelle modifies, sorts and packages many proteins?
 Answer: The Golgi apparatus.
-Why it matters: Protein synthesis, processing and delivery are separate but connected stages.
+Why it matters: Protein synthesis, processing and delivery are connected but distinct stages.
 
 4. How does apoptosis differ from necrosis?
-Answer: Apoptosis is regulated cell death with organized dismantling and usually limited inflammation; necrosis is associated with injury and commonly causes inflammation.
-Why it matters: The two processes have different biological triggers and consequences.
+Answer: Apoptosis is regulated cell death with organized dismantling and usually limited inflammation; necrosis is associated with injury and commonly provokes inflammation.
+Why it matters: The triggers and tissue consequences differ.
 
 5. Which stem-cell category has the broadest developmental potential?
 Answer: Totipotent.
-Why it matters: Potency categories describe developmental range, not simply how quickly a cell divides.
+Why it matters: Potency describes developmental range, not simply how quickly a cell divides.
 
-6. Does an association between a microbiome pattern and a disease prove causation?
-Answer: No. The pattern may contribute to disease, result from disease, or be associated through another factor.
-Why it matters: Correlation must be tested with appropriate experimental and clinical evidence.
+6. Why is a progenitor not automatically equivalent to a stem cell?
+Answer: Progenitors are usually more lineage-restricted and have more limited long-term self-renewal.
+Why it matters: Stem-cell identity is defined by function, not by the label alone.
+
+7. Name the classic four Yamanaka reprogramming factors.
+Answer: OCT4, SOX2, KLF4 and c-MYC.
+Why it matters: The factors can reset a somatic-cell regulatory network toward pluripotency, but reprogramming requires quality control.
+
+8. What is a stem-cell niche?
+Answer: The local cellular, extracellular and biochemical microenvironment that regulates stem-cell behavior.
+Why it matters: Cell fate depends on both intrinsic programs and external signals.
+
+9. How many chromosomes and chromatids are present in a typical diploid human cell at metaphase?
+Answer: 46 duplicated chromosomes and 92 sister chromatids.
+Why it matters: Chromosome count is based on centromeres, not DNA molecule count.
+
+10. What is the difference between aneuploidy and polyploidy?
+Answer: Aneuploidy is gain or loss of individual chromosomes; polyploidy is gain of complete chromosome sets.
+Why it matters: The underlying mechanisms and biological consequences differ.
+
+11. Which chromosome test is best suited to identify a balanced reciprocal translocation at genome scale?
+Answer: Conventional karyotyping is a standard genome-wide cytogenetic method for large balanced rearrangements; targeted FISH can investigate a suspected rearrangement.
+Why it matters: Copy-number microarray usually cannot detect a balanced exchange when no DNA is gained or lost.
+
+12. Why can a normal karyotype not exclude all genetic disease?
+Answer: Karyotyping has limited resolution and does not detect most single-nucleotide variants or many small copy-number changes.
+Why it matters: A test result is informative only within the detection limits of the method used.
+
+SELECTED REFERENCES
+1. National Institutes of Health. Stem Cell Basics. Stem Cell Information. https://stemcells.nih.gov/info/basics/stc-basics/
+2. International Society for Stem Cell Research. Guidelines for Stem Cell Research and Clinical Translation, Version 1.2, August 2025. https://www.isscr.org/resources/guidelines-for-stem-cell-research
+3. Arai F, Suda T. Quiescent stem cells in the niche. StemBook. https://www.ncbi.nlm.nih.gov/books/NBK27036/
+4. Takahashi K, Yamanaka S. Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. Cell. 2006. doi:10.1016/j.cell.2006.07.024.
+5. Alberts B, et al. Molecular Biology of the Cell: Chromosomal DNA and Its Packaging in the Chromatin Fiber. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK26834/
+6. Cooper GM. The Cell: A Molecular Approach: Chromosomes and Chromatin. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK9863/
+7. Chauhan PR, Tanaka J. Genetics, Chromosome Abnormalities. StatPearls. Updated April 2026. https://www.ncbi.nlm.nih.gov/books/NBK557691/
+8. MedlinePlus Genetics. Can changes in the structure of chromosomes affect health and development? https://medlineplus.gov/genetics/understanding/mutationsanddisorders/structuralchanges/
+9. Society for Maternal-Fetal Medicine. Consult Series #41: The use of chromosomal microarray for prenatal diagnosis. Reaffirmed 2024. https://publications.smfm.org/publications/584-society-for-maternal-fetal-medicine-consult-series-41/
 
 FURTHER READING
-NCBI Bookshelf — Cell Biology; NCBI Bookshelf — Cell Membranes; NHGRI Genetics Glossary; MedlinePlus Genetics. Full source list: docs/research-sources.md.
+For cell structure and membrane biology, see NCBI Bookshelf, Cell Biology and Cell Membranes. For stem-cell definitions, laboratory evaluation and translation, see NIH Stem Cell Basics and the ISSCR Guidelines (Version 1.2, August 2025). For chromosome architecture and cytogenetic methods, see Molecular Biology of the Cell, StatPearls Genetics: Chromosome Abnormalities, MedlinePlus Genetics and SMFM Consult Series #41. Full source list and editorial notes: docs/research-sources.md.

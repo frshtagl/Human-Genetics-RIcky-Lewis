@@ -23,7 +23,7 @@ pub fn chapters() -> Vec<StudyChapter> {
             id: "study-ch01",
             number: 1,
             title: "The Information in a Human Genome",
-            subtitle: "DNA, genes, variation, genomics and the uses of genetic information",
+            subtitle: "DNA chemistry, genome architecture, gene expression, variation, applications and genomics",
             body: include_str!("../content/chapter-01.txt"),
         },
         StudyChapter {
@@ -41,11 +41,46 @@ pub fn chapters() -> Vec<StudyChapter> {
             body: include_str!("../content/chapter-03.txt"),
         },
         StudyChapter {
+            id: "study-ch04",
+            number: 4,
+            title: "Single-Gene Inheritance",
+            subtitle: "Mendelian segregation, probability, pedigrees, recurrence risk and molecular mechanisms",
+            body: include_str!("../content/chapter-04.txt"),
+        },
+        StudyChapter {
             id: "study-ch05",
             number: 5,
             title: "Beyond Mendel's Laws",
             subtitle: "Gene interactions, penetrance, mitochondrial inheritance, heteroplasmy and linkage",
             body: include_str!("../content/chapter-05.txt"),
+        },
+        StudyChapter {
+            id: "study-ch06",
+            number: 6,
+            title: "Matters of Sex",
+            subtitle: "Sex development, sex-linked inheritance, X inactivation and genomic imprinting",
+            body: include_str!("../content/chapter-06.txt"),
+        },
+        StudyChapter {
+            id: "study-ch07",
+            number: 7,
+            title: "Complex Traits",
+            subtitle: "Gene–environment interplay, polygenic traits, heritability, GWAS and body weight",
+            body: include_str!("../content/chapter-07.txt"),
+        },
+        StudyChapter {
+            id: "study-ch08",
+            number: 8,
+            title: "Genetics of Behavior",
+            subtitle: "Neurogenetics, sleep, intelligence, addiction, mood disorders, schizophrenia and autism",
+            body: include_str!("../content/chapter-08.txt"),
+        },
+        StudyChapter {
+            id: "study-ch09",
+            number: 9,
+            title: "DNA Structure and Replication",
+            subtitle: "Genetic material, DNA structure, replication, PCR and sequencing",
+            body: include_str!("../content/chapter-09.txt"),
         },
     ]
 }
@@ -89,21 +124,343 @@ pub fn search_documents(chapters: &[StudyChapter]) -> Vec<StudyDocument> {
         .collect()
 }
 
+
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct ContentBlock {
+    /// 0 paragraph, 2 major heading, 3 section heading, 4 subsection heading,
+    /// 5 bullet, 6 numbered or lettered list item, 7 table header, 8 table row.
+    pub kind: i32,
+    pub text: String,
+    pub detail: String,
+}
+
+fn numbered_heading_depth(line: &str) -> Option<usize> {
+    let token = line.split_whitespace().next()?;
+    let parts: Vec<&str> = token.split('.').collect();
+    if parts.len() < 2
+        || parts.iter().any(|part| {
+            part.is_empty() || !part.chars().all(|character| character.is_ascii_digit())
+        })
+    {
+        return None;
+    }
+    Some(parts.len())
+}
+
+fn is_major_heading(line: &str) -> bool {
+    [
+        "CHAPTER PURPOSE",
+        "CHAPTER SNAPSHOT",
+        "LEARNING OUTCOMES",
+        "LEARNING OBJECTIVES",
+        "CHAPTER MAP",
+        "CHAPTER STRUCTURE",
+        "HIGH-YIELD FACTS",
+        "COMMON EXAM",
+        "SELF-TEST",
+        "SHORT-ANSWER QUESTIONS",
+        "MCQ SELF-TEST",
+        "ANSWER KEY",
+        "GLOSSARY",
+        "SELECTED REFERENCES",
+        "FURTHER READING",
+        "EDITORIAL",
+        "RESEARCH AND ACCURACY NOTES",
+        "WORKED APPLICATIONS",
+        "WORKED PROBLEMS",
+        "ACTIVE RECALL",
+        "CASE-BASED REASONING",
+        "HOW TO USE THIS CHAPTER",
+    ]
+    .iter()
+    .any(|prefix| line.starts_with(prefix))
+}
+
+fn is_all_caps_heading(line: &str) -> bool {
+    let letters = line.chars().filter(|character| character.is_ascii_alphabetic()).count();
+    letters >= 3
+        && line.len() <= 110
+        && line == line.to_uppercase()
+        && !line.ends_with('.')
+        && !line.starts_with("A =")
+        && !line.starts_with("B =")
+}
+
+fn table_row_cells(line: &str) -> Option<Vec<String>> {
+    if !line.starts_with('|') || !line.ends_with('|') { return None; }
+    let cells: Vec<String> = line.trim_matches('|').split('|').map(|cell| cell.trim().to_string()).collect();
+    (cells.len() >= 2).then_some(cells)
+}
+
+fn is_table_separator(line: &str) -> bool {
+    table_row_cells(line).is_some_and(|cells| cells.iter().all(|cell| {
+        cell.contains('-') && cell.chars().all(|ch| matches!(ch, '-' | ':' | ' ' | '\t'))
+    }))
+}
+
+pub fn format_study_body(body: &str) -> Vec<ContentBlock> {
+    let chapter_number = body.lines().find_map(|line| line.strip_prefix("CHAPTER "))
+        .and_then(|line| line.split_whitespace().next())
+        .and_then(|number| number.parse::<u32>().ok()).unwrap_or(0);
+    let mut blocks = Vec::new();
+    let mut paragraph = String::new();
+    let mut paragraph_break = false;
+    let mut last_list_kind: Option<i32> = None;
+    let mut table_active = false;
+
+    for raw_line in body.lines() {
+        let line = raw_line.trim();
+        if line.is_empty() {
+            if !paragraph.is_empty() { paragraph_break = true; }
+            table_active = false;
+            last_list_kind = None;
+            continue;
+        }
+        if is_table_separator(line) {
+            if !paragraph.is_empty() {
+                blocks.push(ContentBlock { kind: 0, text: std::mem::take(&mut paragraph), detail: String::new() });
+            }
+            paragraph_break = false;
+            table_active = true;
+            last_list_kind = None;
+            continue;
+        }
+        if let Some(cells) = table_row_cells(line) {
+            if !paragraph.is_empty() {
+                blocks.push(ContentBlock { kind: 0, text: std::mem::take(&mut paragraph), detail: String::new() });
+            }
+            let mut cells = cells.into_iter();
+            let text = cells.next().unwrap_or_default();
+            let detail = cells.collect::<Vec<_>>().join(" · ");
+            blocks.push(ContentBlock { kind: if table_active { 8 } else { 7 }, text, detail });
+            paragraph_break = false;
+            table_active = true;
+            last_list_kind = None;
+            continue;
+        }
+        table_active = false;
+        let is_chapter_title = line.strip_prefix("CHAPTER ").and_then(|rest| rest.chars().next())
+            .is_some_and(|first| first.is_ascii_digit()) && line.contains('—');
+        let is_metadata = line.to_uppercase().contains("ORIGINAL EXPLANATIONS") && line.contains('|');
+        if line == "HUMAN GENETICS READER" || is_chapter_title
+            || line.contains("HIGH-YIELD STUDY NOTES") || is_metadata { continue; }
+
+        let kind = if line.starts_with("PART ") || is_major_heading(line) { 2 }
+        else if let Some(depth) = numbered_heading_depth(line) {
+            if depth == 2 || (chapter_number == 1 && depth == 3) { 3 } else { 4 }
+        } else if line.starts_with("REVIEW ") || line.starts_with("PROBLEM ") { 3 }
+        else if is_all_caps_heading(line) { 4 }
+        else if line.starts_with('•') || line.starts_with("- ") || line.starts_with("– ") { 5 }
+        else if line.split_once(". ").is_some_and(|(prefix, _)| !prefix.is_empty()
+            && prefix.chars().all(|ch| ch.is_ascii_digit()))
+            || line.split_once(". ").is_some_and(|(prefix, _)| prefix.len() == 1
+                && prefix.chars().all(|ch| ch.is_ascii_uppercase())) { 6 }
+        else { 0 };
+
+        let text = if kind == 5 {
+            line.trim_start_matches(|ch| matches!(ch, '•' | '-' | '–')).trim().to_string()
+        } else { line.to_string() };
+
+        if kind == 0 {
+            last_list_kind = None;
+            if !paragraph.is_empty() {
+                if paragraph_break { paragraph.push_str("\n\n"); } else { paragraph.push(' '); }
+            }
+            paragraph.push_str(&text);
+            paragraph_break = false;
+            continue;
+        }
+        if !paragraph.is_empty() {
+            blocks.push(ContentBlock { kind: 0, text: std::mem::take(&mut paragraph), detail: String::new() });
+        }
+        paragraph_break = false;
+        if kind == 5 || kind == 6 {
+            if last_list_kind == Some(kind) {
+                if let Some(previous) = blocks.last_mut() {
+                    previous.text.push('\n');
+                    if kind == 5 { previous.text.push_str("• "); }
+                    previous.text.push_str(&text);
+                }
+            } else {
+                blocks.push(ContentBlock { kind, text, detail: String::new() });
+                last_list_kind = Some(kind);
+            }
+        } else {
+            blocks.push(ContentBlock { kind, text, detail: String::new() });
+            last_list_kind = None;
+        }
+    }
+    if !paragraph.is_empty() {
+        blocks.push(ContentBlock { kind: 0, text: paragraph, detail: String::new() });
+    }
+    blocks
+}
+
 #[cfg(test)]
 mod tests {
-    use super::{chapters, one_liners, search_documents};
+    #[test]
+    fn formatter_recognizes_sections_subsections_and_lists() {
+        let blocks = super::format_study_body(
+            "HUMAN GENETICS READER\nCHAPTER 2 — CELLS\nPART I — CELL BIOLOGY\n2.1 CELL STRUCTURE\n2.1.1 The plasma membrane\nA selectively permeable barrier.\n• Lipid bilayer\n1. First item\n",
+        );
+        let kinds: Vec<i32> = blocks.iter().map(|block| block.kind).collect();
+        assert_eq!(kinds, vec![2, 3, 4, 0, 5, 6]);
+        assert_eq!(blocks[2].text, "2.1.1 The plasma membrane");
+    }
+
+    #[test]
+    fn formatter_groups_paragraphs_and_list_items_to_keep_the_reader_lightweight() {
+        let blocks = super::format_study_body(
+            "CHAPTER 2 — CELLS\n2.1 CELL STRUCTURE\nFirst paragraph.\n\nSecond paragraph.\n• First item\n• Second item\n",
+        );
+        assert_eq!(blocks.len(), 3);
+        assert_eq!(blocks[1].text, "First paragraph.\n\nSecond paragraph.");
+        assert_eq!(blocks[2].text, "First item\n• Second item");
+    }
+
+    #[test]
+    fn formatter_hides_duplicate_masthead_and_chapter_title() {
+        let blocks = super::format_study_body(
+            "HUMAN GENETICS READER\nCHAPTER 3 — MEIOSIS\nHIGH-YIELD STUDY NOTES | ORIGINAL EXPLANATIONS\nCHAPTER SNAPSHOT\nA concise overview.\n",
+        );
+        assert_eq!(blocks.len(), 2);
+        assert_eq!(blocks[0].text, "CHAPTER SNAPSHOT");
+        assert_eq!(blocks[1].text, "A concise overview.");
+
+        let chapter_map = super::format_study_body(
+            "CHAPTER 1 — GENOME\nCHAPTER MAP — THE CENTRAL IDEA\nThe chapter map remains visible.\n",
+        );
+        assert_eq!(chapter_map[0].text, "CHAPTER MAP — THE CENTRAL IDEA");
+    }
+
+    #[test]
+    fn chapters_two_and_three_have_explicit_subsection_hierarchies() {
+        let chapters = super::chapters();
+        let chapter_one = chapters.iter().find(|chapter| chapter.number == 1).unwrap();
+        let chapter_two = chapters.iter().find(|chapter| chapter.number == 2).unwrap();
+        let chapter_three = chapters.iter().find(|chapter| chapter.number == 3).unwrap();
+        let chapter_four = chapters.iter().find(|chapter| chapter.number == 4).unwrap();
+        let chapter_five = chapters.iter().find(|chapter| chapter.number == 5).unwrap();
+
+        for heading in ["1.1.1", "1.4.4"] {
+            assert!(chapter_one.body.contains(heading), "Chapter 1 missing {heading}");
+        }
+        for heading in ["2.1.1", "2.4.5", "2.6.3", "2.8.20", "2.9.3", "2.10.15"] {
+            assert!(chapter_two.body.contains(heading), "Chapter 2 missing {heading}");
+        }
+        assert!(chapter_two.body.contains("| Totipotent |"), "Chapter 2 is missing the stem-cell potency table");
+        assert!(chapter_two.body.contains("| Conventional karyotype with banding |"), "Chapter 2 is missing the cytogenetic methods table");
+        for heading in ["3.1.1", "3.2.2", "3.5.3", "3.6.4", "3.8.4"] {
+            assert!(chapter_three.body.contains(heading), "Chapter 3 missing {heading}");
+        }
+        for heading in ["4.1", "4.34"] {
+            assert!(chapter_four.body.contains(heading), "Chapter 4 missing {heading}");
+        }
+        for heading in ["5.1", "5.26"] {
+            assert!(chapter_five.body.contains(heading), "Chapter 5 missing {heading}");
+        }
+    }
+
+    use super::chapters;
+
+    #[test]
+    fn formatter_parses_two_column_tables_into_native_rows() {
+        let blocks = super::format_study_body(
+            "CHAPTER 2 — CELLS\n| Category | Developmental range |\n| --- | --- |\n| Totipotent | Embryonic and extraembryonic lineages |\n",
+        );
+        let rows: Vec<_> = blocks.iter().filter(|block| block.kind == 7 || block.kind == 8).collect();
+        assert_eq!(rows.len(), 2);
+        assert_eq!(rows[0].kind, 7);
+        assert_eq!(rows[0].detail, "Developmental range");
+        assert_eq!(rows[1].kind, 8);
+        assert_eq!(rows[1].detail, "Embryonic and extraembryonic lineages");
+    }
 
     #[test]
     fn supplied_study_chapters_are_embedded_in_book_order() {
         let chapters = chapters();
         let numbers: Vec<u32> = chapters.iter().map(|chapter| chapter.number).collect();
-        assert_eq!(numbers, vec![1, 2, 3, 5]);
-        assert!(chapters.iter().all(|chapter| !chapter.body.trim().is_empty()));
+        assert_eq!(numbers, vec![1, 2, 3, 4, 5, 6, 7, 8, 9]);
     }
 
     #[test]
-    fn one_liners_cover_every_supplied_chapter_with_depth() {
-        let lines = one_liners();
+    fn chapters_six_through_nine_cover_high_yield_topics_and_revision() {
+        let checks: [(u32, &[&str]); 4] = [
+            (6, &["SRY", "SOX9", "XIST", "Prader-Willi", "MCQ SELF-TEST", "SELECTED REFERENCES"]),
+            (7, &["polygenic", "heritability", "GWAS", "polygenic risk score", "MCQ SELF-TEST"]),
+            (8, &["orexin", "C4A", "neurexins", "trio sequencing", "MCQ SELF-TEST"]),
+            (9, &["semiconservative", "Okazaki", "PCR", "Sanger sequencing", "next-generation sequencing"]),
+        ];
+
+        let chapters = super::chapters();
+        for (number, required_terms) in checks {
+            let chapter = chapters
+                .iter()
+                .find(|chapter| chapter.number == number)
+                .unwrap_or_else(|| panic!("Chapter {number} is not embedded"));
+            for term in required_terms {
+                assert!(
+                    chapter.body.contains(term),
+                    "Chapter {number} is missing required topic: {term}"
+                );
+            }
+            assert!(chapter.body.contains("ACTIVE RECALL"));
+            assert!(chapter.body.contains("SELECTED REFERENCES"));
+        }
+    }
+
+    #[test]
+    fn chapter_one_covers_genome_architecture_and_modern_genomics() {
+        let chapter = chapters()
+            .into_iter()
+            .find(|chapter| chapter.number == 1)
+            .expect("Chapter 1 is embedded");
+
+        for topic in [
+            "1.1 INTRODUCING GENES AND GENOMES",
+            "1.2 LEVELS OF GENETICS AND GENOMICS",
+            "1.3 APPLICATIONS OF GENETICS AND GENOMICS",
+            "1.4 A GLOBAL PERSPECTIVE ON GENOMES",
+            "Pangenome",
+            "METAGENOMICS",
+            "MCQ SELF-TEST",
+            "ANSWER KEY QUICK LIST",
+            "PROBLEM 12",
+        ] {
+            assert!(chapter.body.contains(topic), "Chapter 1 is missing: {topic}");
+        }
+    }
+
+    #[test]
+    fn chapter_four_covers_single_gene_inheritance_and_risk_reasoning() {
+        let chapter = chapters()
+            .into_iter()
+            .find(|chapter| chapter.number == 4)
+            .expect("Chapter 4 is embedded");
+
+        assert!(chapter.body.contains("HAPLOINSUFFICIENCY"));
+        assert!(chapter.body.contains("GERMLINE MOSAICISM"));
+        assert!(chapter.body.contains("MCQ SELF-TEST"));
+        assert!(chapter.body.contains("2/3"));
+    }
+
+    #[test]
+    fn chapter_five_contains_advanced_genetics_topics_and_revision() {
+        let chapter = chapters()
+            .into_iter()
+            .find(|chapter| chapter.number == 5)
+            .expect("Chapter 5 is embedded");
+
+        assert!(chapter.body.contains("MITOCHONDRIAL BOTTLENECK"));
+        assert!(chapter.body.contains("LINKAGE DISEQUILIBRIUM"));
+        assert!(chapter.body.contains("MCQ SELF-TEST"));
+        assert!(chapter.body.contains("LOD score"));
+    }
+
+    #[test]
+    fn one_liners_cover_all_nine_chapters_with_high_yield_depth() {
+        let lines = super::one_liners();
         let mut counts = std::collections::BTreeMap::<u32, usize>::new();
         for line in &lines {
             *counts.entry(line.chapter_number).or_default() += 1;
@@ -113,16 +470,15 @@ mod tests {
         }
         assert_eq!(
             counts.keys().copied().collect::<Vec<_>>(),
-            vec![1, 2, 3, 5, 6, 7, 8, 9]
+            vec![1, 2, 3, 4, 5, 6, 7, 8, 9]
         );
         assert!(counts.values().all(|count| *count >= 15));
     }
 
     #[test]
-    fn one_liners_are_included_in_the_study_search_index() {
-        let chapters = chapters();
-        let documents = search_documents(&chapters);
-        let chapter_two = documents.iter().find(|doc| doc.chapter_number == 2).unwrap();
-        assert!(chapter_two.content.contains("Stem-cell potency"));
+    fn one_liners_are_included_in_the_search_index() {
+        let documents = super::search_documents(&chapters());
+        let chapter_eight = documents.iter().find(|doc| doc.chapter_number == 8).unwrap();
+        assert!(chapter_eight.content.contains("Complement and synaptic pruning"));
     }
 }

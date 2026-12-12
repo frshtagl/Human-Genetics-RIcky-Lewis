@@ -2,14 +2,33 @@ name: Rust checks
 
 on:
   push:
-    branches: [main]
+    branches: [main, "agent/**", "genetics-depth-foundation"]
   pull_request:
+    branches: [main]
+  workflow_dispatch:
 
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Render PlantUML mindmaps
+        run: bash scripts/render-mindmaps.sh
+
+      - name: Validate chapter mindmaps and one-liners
+        run: python3 scripts/validate-study-assets.py
+
+      - name: Validate Android AAB release contract
+        run: python3 scripts/validate-release-contract.py
+
+      - name: Fetch and verify open-licensed web figures
+        run: bash scripts/fetch-web-figures.sh
 
       - uses: dtolnay/rust-toolchain@stable
 
@@ -36,6 +55,21 @@ jobs:
 
       - name: Run tests
         run: cargo test
+
+      - name: Validate project manifest against its JSON Schema
+        run: |
+          python -m pip install --disable-pip-version-check jsonschema==4.26.0
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from jsonschema import Draft202012Validator, FormatChecker
+
+          schema = json.loads(Path("EMPIRE_MANIFEST.schema.json").read_text())
+          manifest = json.loads(Path("EMPIRE_MANIFEST.json").read_text())
+          Draft202012Validator.check_schema(schema)
+          Draft202012Validator(schema, format_checker=FormatChecker()).validate(manifest)
+          print("EMPIRE_MANIFEST.json passes Draft 2020-12 validation.")
+          PY
 
       - name: Validate PDF importer syntax
         run: python -m py_compile tools/import_pdf.py
