@@ -27,9 +27,9 @@ The centromere divides a chromosome into a short p arm and a long q arm. Based o
 • Acrocentric: centromere near one end; one arm is very short.
 
 13.2 DETECTING CHROMOSOMES
-Chromosome analysis often begins with cells that can be cultured or prepared for examination. Cells are arrested in metaphase, when chromosomes are condensed and easier to distinguish. They are treated to spread chromosomes, stained to produce banding patterns and photographed. A karyotype arranges chromosomes into homologous pairs by size, banding pattern and centromere position.
+Chromosome analysis can use cultured cells from blood or fetal-support tissues. Amniocentesis samples fetal cells in amniotic fluid; chorionic villus sampling (CVS) samples placental tissue. For a conventional karyotype, cells are cultured when needed, arrested in metaphase, spread, stained to produce banding patterns and photographed. A karyotype arranges chromosomes into homologous pairs by size, banding pattern and centromere position.
 
-G-banding reveals characteristic light and dark bands. Fluorescence in situ hybridisation (FISH) uses fluorescent DNA probes to identify selected chromosome regions, copy numbers or rearrangements. Chromosomal microarray detects gains and losses of DNA across the genome but generally does not identify balanced rearrangements that do not change DNA dosage. Each method has different resolution and scope.
+G-banding reveals characteristic light and dark bands. Fluorescence in situ hybridisation (FISH) uses fluorescent DNA probes to identify selected chromosome regions, copy numbers or rearrangements. Chromosomal microarray detects gains and losses of DNA across the genome but generally does not identify balanced rearrangements that do not change DNA dosage. Cell-free fetal DNA testing analyses DNA fragments in maternal blood and detects overrepresentation of fragments from extra chromosomes; it is a screening approach, not the same as directly karyotyping fetal cells. Each method has different resolution and scope.
 
 13.3 ATYPICAL CHROMOSOME NUMBER
 Aneuploidy is an abnormal number of individual chromosomes, usually caused by nondisjunction or anaphase lag. Nondisjunction occurs when homologous chromosomes fail to separate in meiosis I or sister chromatids fail to separate in meiosis II. Errors after fertilisation can produce mosaic individuals with more than one chromosome complement.
@@ -37,7 +37,7 @@ Aneuploidy is an abnormal number of individual chromosomes, usually caused by no
 Polyploidy is the presence of extra complete chromosome sets, such as triploidy (three sets) or tetraploidy (four sets). It can arise through abnormal fertilisation or formation of a diploid gamete. Aneuploidy and polyploidy are not interchangeable: the first affects individual chromosomes; the second affects whole chromosome sets.
 
 13.3.1 Specific aneuploid conditions
-Commonly discussed viable autosomal trisomies include trisomy 21 (Down syndrome), trisomy 18 (Edwards syndrome) and trisomy 13 (Patau syndrome). Sex-chromosome aneuploidies include 45,X; 47,XXY; 47,XXX; and 47,XYY. Clinical features vary among individuals and can be influenced by mosaicism, chromosome structure and gene dosage.
+Commonly discussed viable autosomal trisomies include trisomy 21 (Down syndrome), trisomy 18 (Edwards syndrome) and trisomy 13 (Patau syndrome). Sex-chromosome aneuploidies include 45,X; 47,XXY; 47,XXX; and 47,XYY. Clinical features vary among individuals and can be influenced by mosaicism, chromosome structure and gene dosage. In general, monosomies are often more harmful than trisomies, and sex-chromosome aneuploidies are often less severe than autosomal aneuploidies; most autosomal aneuploid embryos do not continue developing.
 
 13.4 ATYPICAL CHROMOSOME STRUCTURE
 Balanced rearrangements have no net gain or loss of genetic material at the resolution of the test, whereas unbalanced rearrangements include extra or missing material. A balanced rearrangement can still cause symptoms if a breakpoint interrupts a gene or alters regulation. It can also affect reproduction if meiosis produces unbalanced gametes.
@@ -46,7 +46,7 @@ Balanced rearrangements have no net gain or loss of genetic material at the reso
 A deletion removes a chromosome segment; a duplication creates an additional copy. They can arise through unequal crossing over, abnormal recombination or chromosome breakage and repair. Consequences depend on the genes and regulatory elements involved and the size and location of the segment.
 
 13.4.2 Translocations
-A reciprocal translocation exchanges segments between two nonhomologous chromosomes. A Robertsonian translocation involves fusion of the long arms of two acrocentric chromosomes, with loss of their short arms. A carrier may be phenotypically unaffected if balanced, but can produce gametes with unbalanced chromosome content.
+A reciprocal translocation exchanges segments between two nonhomologous chromosomes. An insertional translocation moves a DNA segment from one chromosome into a nonhomologous chromosome. A Robertsonian translocation occurs when the short arms of two acrocentric chromosomes break and their long arms fuse. A carrier may be phenotypically unaffected if balanced, but can produce gametes with unbalanced chromosome content.
 
 13.4.3 Inversions
 An inversion occurs when a chromosome segment breaks, rotates and reinserts in reverse orientation. A paracentric inversion does not include the centromere. A pericentric inversion includes the centromere. Inversions can be balanced, but breakpoints can disrupt genes, and crossing over within an inversion loop can produce unbalanced recombinant chromosomes.
@@ -54,12 +54,12 @@ An inversion occurs when a chromosome segment breaks, rotates and reinserts in r
 13.4.4 Isochromosomes and ring chromosomes
 An isochromosome contains two copies of one chromosome arm and lacks the other arm. This duplicates genetic material from one arm and loses material from the other, altering gene dosage.
 
-A ring chromosome forms when chromosome ends break and the remaining ends join. Genetic material near the ends may be lost. Ring chromosomes can be unstable during cell division, producing mosaic cell populations with different chromosome complements.
+A ring chromosome forms when telomeres are lost, leaving chromosome ends that can adhere and form a circle. Genes near the ends may be lost or disrupted, and ring chromosomes can be unstable during cell division.
 
 13.5 UNIPARENTAL DISOMY — A DOUBLE DOSE FROM ONE PARENT
-Uniparental disomy (UPD) occurs when both copies of a chromosome or segment are inherited from one parent rather than one from each parent. Heterodisomy means two different homologues from one parent are inherited; isodisomy means two copies of the same parental homologue are inherited. UPD can arise through mechanisms such as trisomy rescue.
+Uniparental disomy (UPD) occurs when both copies of a chromosome or segment are inherited from one parent rather than one from each parent. Heterodisomy means two different homologues from one parent are inherited; isodisomy means two copies of the same parental homologue are inherited. UPD can arise when nondisjunction occurs in both gametes or when a trisomic embryo loses one chromosome in some cells (trisomy rescue).
 
-UPD can affect health in two main ways. First, it can alter expression of imprinted genes because both copies carry the same parental imprint. Second, isodisomy can make a recessive pathogenic variant homozygous if the parent transmitted a chromosome carrying that variant. The effect depends on chromosome, region, imprinting pattern and variant.
+UPD can affect health in two main ways. First, it can alter expression of imprinted genes because both copies carry the same parental imprint. Second, isodisomy can make a recessive pathogenic variant homozygous if the parent transmitted a chromosome carrying that variant. The effect depends on chromosome, region, imprinting pattern and variant. The textbook examples include Prader-Willi syndrome and Angelman syndrome, in which parent-of-origin effects at chromosome 15 are important.
 
 HIGH-YIELD COMPARISON
 | Method or change | What it detects or describes | Key limitation |
