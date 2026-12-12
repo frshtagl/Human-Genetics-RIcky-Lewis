@@ -206,7 +206,9 @@ A typical PCR cycle contains three stages:
 2. Annealing: cooling allows primers to bind complementary sequences at the target boundaries.
 3. Extension: the polymerase extends from each primer, synthesising new DNA.
 
-The cycle repeats. Typical teaching conditions are approximately 94–98°C for denaturation, an annealing temperature often around 50–65°C selected according to primer melting temperature, and about 72°C for Taq-polymerase extension. Exact temperatures and times depend on the primer pair, polymerase and assay.\n\nIn an idealised reaction with 100% efficiency, each cycle doubles the number of target molecules:
+The cycle repeats. Typical teaching conditions are approximately 94–98°C for denaturation, an annealing temperature often around 50–65°C selected according to primer melting temperature, and about 72°C for Taq-polymerase extension. Exact temperatures and times depend on the primer pair, polymerase and assay.
+
+In an idealised reaction with 100% efficiency, each cycle doubles the number of target molecules:
 Copies after n cycles = starting copies × 2ⁿ
 
 Starting with one target molecule, 10 ideal cycles yield 1,024 copies; 20 cycles yield 1,048,576; 30 cycles yield about 1.07 billion. Real reactions do not maintain perfect doubling indefinitely because reagents become limiting, products re-anneal and enzyme activity declines. Amplification eventually reaches a plateau.
@@ -218,7 +220,9 @@ Starting with one target molecule, 10 ideal cycles yield 1,024 copies; 20 cycles
 • Quantitative PCR (qPCR) measures product accumulation during amplification using fluorescence.
 • RT-qPCR combines reverse transcription with real-time quantitative PCR to measure RNA-derived targets.
 
-PCR is used in pathogen detection, forensic analysis, genotyping, cloning, research and conservation genetics. Primer design matters: the target sequence must be known well enough to design primers, and contamination can produce false-positive results.\n\nThe source chapter's elephant-forensics example shows how DNA can support wildlife-crime investigations. Researchers can compare short tandem-repeat (STR) profiles from reference samples, such as dung collected across geographic regions, with DNA recovered from seized ivory. A match can help infer the likely source region of the ivory; the strength of the inference depends on reference-sample coverage and population structure.
+PCR is used in pathogen detection, forensic analysis, genotyping, cloning, research and conservation genetics. Primer design matters: the target sequence must be known well enough to design primers, and contamination can produce false-positive results.
+
+The source chapter's elephant-forensics example shows how DNA can support wildlife-crime investigations. Researchers can compare short tandem-repeat (STR) profiles from reference samples, such as dung collected across geographic regions, with DNA recovered from seized ivory. A match can help infer the likely source region of the ivory; the strength of the inference depends on reference-sample coverage and population structure.
 
 9.4 SEQUENCING DNA
 
@@ -267,6 +271,59 @@ A 30× average genome coverage means that, on average, each position is represen
 9.4.6 Short-read and long-read sequencing: an advanced distinction
 
 Many NGS platforms generate short reads, which are highly useful but can be difficult to map uniquely in repetitive regions or across complex structural variants. Long-read technologies produce much longer DNA reads and can help resolve repeats, structural rearrangements, haplotypes and difficult genomic regions. Each platform has its own accuracy, cost, sample and computational trade-offs. No single sequencing method detects every possible type of genetic variation.
+
+PART V — DNA DAMAGE, REPAIR AND GENOME STABILITY
+
+9.5 DNA DAMAGE AND REPAIR — PRESERVING THE GENOME
+
+DNA is continually exposed to damage from normal metabolism, spontaneous chemical reactions, ultraviolet radiation, ionising radiation and environmental mutagens. If a lesion is not repaired or bypassed accurately before replication, it can become a permanent mutation. Repair pathways are specialised according to lesion type, cell-cycle stage and availability of an undamaged template.
+
+9.5.1 Common forms of DNA damage
+
+• Deamination changes base identity; cytosine can be converted to uracil.
+• Oxidation can alter guanine and promote mispairing.
+• Depurination removes a purine and leaves an abasic site.
+• UV radiation can produce cyclobutane pyrimidine dimers and other bulky photoproducts.
+• Replication errors can leave mismatched bases or small insertion/deletion loops.
+• Ionising radiation and chemicals can cause single- or double-strand breaks and DNA crosslinks.
+
+9.5.2 Match the lesion to the repair pathway
+
+| Pathway | Main target and core action |
+| --- | --- |
+| Base excision repair (BER) | Repairs small, chemically altered bases and abasic sites; a DNA glycosylase removes the damaged base, followed by gap processing, synthesis and ligation. |
+| Nucleotide excision repair (NER) | Removes bulky, helix-distorting lesions such as UV photoproducts; a short damaged DNA segment is excised and resynthesised. |
+| Mismatch repair (MMR) | Corrects base mismatches and small insertion/deletion loops that escape DNA-polymerase proofreading. |
+| Homologous recombination (HR) | Repairs double-strand breaks using a homologous template, usually the sister chromatid; most available in S and G2. |
+| Nonhomologous end joining (NHEJ) | Rejoins double-strand-break ends without long sequence homology; can introduce small insertions or deletions. |
+| Fanconi-anemia pathway | Coordinates repair of interstrand DNA crosslinks that block strand separation and replication. |
+
+BER is useful for small base lesions that do not greatly distort the helix. NER recognises larger distortions, including UV-induced photoproducts. MMR is a post-replication correction system, not the same as polymerase proofreading. HR and NHEJ both repair double-strand breaks but use different strategies and have different error profiles.
+
+9.5.3 Double-strand breaks: HR versus NHEJ
+
+In homologous recombination, the broken end is processed and repaired using an intact homologous template, most often the sister chromatid in S or G2. This generally allows high-fidelity restoration. BRCA1 and BRCA2 are important components of the HR network; pathogenic variants can impair repair and contribute to hereditary cancer susceptibility.
+
+NHEJ directly brings and ligates broken DNA ends. It does not require a sister-chromatid template and can create small insertions or deletions when end processing is needed. NHEJ also participates in V(D)J recombination during immune-cell development.
+
+9.5.4 Damage tolerance and cell-cycle checkpoints
+
+Translesion synthesis allows specialised DNA polymerases to copy across a damaged template when ordinary replication stalls. This is damage tolerance, not lesion removal. DNA polymerase eta, encoded by POLH, can bypass certain UV-induced lesions. In xeroderma pigmentosum variant (XP-V), POLH is defective even though the core NER pathway is intact; most other major XP groups involve NER defects.
+
+ATM signalling is prominent in the response to double-strand breaks, while ATR signalling is important at stalled replication forks and exposed single-stranded DNA. These pathways coordinate cell-cycle arrest, repair and replication control, and may contribute to apoptosis or senescence when damage is severe.
+
+9.5.5 Clinical examples
+
+• Xeroderma pigmentosum (XP): usually an autosomal-recessive disorder caused by NER-gene defects; affected individuals are highly UV-sensitive and have greatly increased skin-cancer risk. XP-V is the exception involving POLH-related translesion synthesis with intact NER.
+• Lynch syndrome: inherited pathogenic variants affecting mismatch-repair genes such as MLH1, MSH2, MSH6 or PMS2, or a relevant 3′ EPCAM deletion, increase colorectal and other cancer risks.
+• BRCA1/BRCA2-associated cancer susceptibility: impaired HR contributes to inherited breast, ovarian and other cancer risks.
+• Fanconi anaemia: defects in the interstrand-crosslink repair network cause chromosome instability and a multisystem inherited disorder.
+
+These are pathway examples, not stand-alone diagnostic rules. A variant in a repair gene must be assessed for technical validity, classification, inheritance, gene-disease relationship and fit with phenotype and family history.
+
+9.5.6 High-yield pathway selection
+
+Small oxidised or deaminated base: BER. Bulky UV lesion or pyrimidine dimer: NER. Replication mismatch or short insertion/deletion loop: MMR. Double-strand break: compare HR with NHEJ. Interstrand crosslink: consider the Fanconi pathway. Polymerase bypass without lesion removal: translesion synthesis.
 
 HIGH-YIELD FACTS
 
@@ -365,6 +422,28 @@ ACTIVE RECALL
 13. What are the three stages of PCR?
 14. Why does Sanger sequencing stop DNA-chain extension?
 15. What does 30× sequencing coverage mean?
+
+ACTIVE RECALL — DNA REPAIR
+
+1. Which pathway repairs many small oxidised or deaminated bases?
+Answer: Base excision repair (BER).
+Why it matters: BER removes a damaged base and restores the local DNA segment.
+
+2. Which pathway removes bulky UV-induced pyrimidine dimers?
+Answer: Nucleotide excision repair (NER).
+Why it matters: NER removes a short damaged DNA segment.
+
+3. Which pathway corrects replication mismatches that escape proofreading?
+Answer: Mismatch repair (MMR).
+Why it matters: MMR defects are central to Lynch syndrome.
+
+4. How do HR and NHEJ differ?
+Answer: HR uses a homologous DNA template, usually a sister chromatid in S/G2; NHEJ directly rejoins broken ends and can introduce small insertions or deletions.
+Why it matters: Both repair double-strand breaks but use different strategies.
+
+5. Why is XP-V different from most forms of xeroderma pigmentosum?
+Answer: XP-V involves defective POLH-encoded DNA polymerase eta and translesion synthesis; the core NER pathway is intact.
+Why it matters: It distinguishes damage tolerance from excision repair.
 
 MCQ SELF-TEST
 
@@ -474,7 +553,17 @@ Semiconservative replication — Replication in which each daughter DNA molecule
 Sequencing coverage — Number of reads representing a genomic position or region.
 Sanger sequencing — Chain-termination sequencing using dideoxynucleotides.
 
+Base excision repair — Removes many small chemically altered DNA bases.
+Homologous recombination — Double-strand-break repair using a homologous DNA template.
+Mismatch repair — Post-replication correction of mismatches and short insertion/deletion loops.
+Nonhomologous end joining — Double-strand-break repair that rejoins DNA ends without long homology.
+Nucleotide excision repair — Removes bulky, helix-distorting DNA lesions.
+Translesion synthesis — Damage tolerance by specialised polymerases copying across a lesion.
 SELECTED REFERENCES
+
+• Alberts B, et al. Molecular Biology of the Cell. NCBI Bookshelf: DNA Repair. https://www.ncbi.nlm.nih.gov/books/NBK26879/
+• GeneReviews. Xeroderma Pigmentosum. https://www.ncbi.nlm.nih.gov/books/NBK1397/
+• GeneReviews. Lynch Syndrome. Last update 17 September 2026. https://www.ncbi.nlm.nih.gov/books/NBK1211/
 
 • Lewis, R. Human Genetics: Concepts and Applications, 13th edition. McGraw Hill, 2021. Chapter 9, DNA Structure and Replication, pp. 165–181. User-provided source chapter; these notes are original explanations aligned to its learning outcomes and section order.
 • Chaudhry, R. and Khaddour, K. Biochemistry: DNA Replication. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK482125/

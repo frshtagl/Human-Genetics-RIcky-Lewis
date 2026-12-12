@@ -272,3 +272,95 @@
 9|Replication fork proteins|Fork protein roles|Helicase unwinds DNA, single-strand binding proteins stabilise exposed templates and topoisomerase relieves torsional strain ahead of the fork.
 9|Leading and lagging strands|Strand synthesis pattern|The leading strand is synthesised continuously toward the replication fork, whereas the lagging strand is made discontinuously as Okazaki fragments.
 9|Sanger chain termination|Sequencing chemistry|Sanger sequencing uses dideoxynucleotides that lack a 3-prime hydroxyl group, terminating DNA-chain extension at incorporated bases.
+
+# Cross-checked high-yield additions — 12 December 2026
+1|Mitochondrial genome|Pangenome evidence scope|A pangenome represents multiple haplotypes and sequence paths, but it does not capture every human genome or eliminate reference bias.
+1|Mitochondrial genome|HPRC2 evidence status|The 2026 HPRC2 report is a bioRxiv preprint; its cohort-specific common-variant coverage must not be generalised to all global human diversity.
+1|Mitochondrial genome|Reference bias|Mapping reads only to one linear reference can under-detect alternate sequences and structural variation absent from that reference.
+1|Mitochondrial genome|Enhancer looping|Enhancers can regulate distant promoters through transcription-factor binding and three-dimensional chromatin contacts.
+1|Mitochondrial genome|Promoter methylation|Promoter CpG methylation often reduces transcription, although effects depend on genomic location and cellular context.
+1|Mitochondrial genome|Alternative splicing|Alternative splicing allows one gene to produce multiple RNA and protein isoforms.
+1|Mitochondrial genome|Somatic mosaicism|A postzygotic variant may occur in only a subset of cells, so detection depends on tissue and assay sensitivity.
+1|Mitochondrial genome|Structural-variant scale|Structural variants include deletions, duplications, inversions, translocations and repeat expansions, not only single-base changes.
+1|Mitochondrial genome|Gene-disease validity|A rare variant is not automatically causal; the gene must have a credible phenotype and inheritance relationship.
+1|Mitochondrial genome|Variant reclassification|Variant classifications can change when population, segregation, functional or clinical evidence improves.
+2|Niche signalling|Spindle assembly checkpoint|The spindle-assembly checkpoint delays anaphase until chromosomes achieve appropriate kinetochore attachment.
+2|Niche signalling|G1/S checkpoint|The G1/S checkpoint integrates growth and DNA-damage signals before DNA replication.
+2|Niche signalling|Cyclin-CDK transitions|Cyclin-dependent kinase activity changes across the cell cycle to coordinate DNA replication, mitosis and checkpoints.
+2|Niche signalling|Chromosome arms|The short chromosome arm is p and the long arm is q; cytogenetic bands are numbered outward from the centromere.
+2|Niche signalling|Karyotype resolution|A conventional karyotype detects many large chromosome changes but usually misses small sequence variants and CNVs.
+2|Niche signalling|FISH limitation|FISH is targeted to the probes used; a normal result excludes only abnormalities those probes can detect.
+2|Niche signalling|Microarray limitation|Chromosomal microarray detects many copy-number changes but generally not balanced translocations or inversions.
+2|Niche signalling|Balanced rearrangement|A balanced rearrangement can disrupt a gene, alter regulation or create reproductive risk despite little net dosage change.
+2|Niche signalling|Mosaicism assay sensitivity|Mosaic detection depends on tissue, sample size, assay design and laboratory threshold.
+2|Niche signalling|Residual pluripotent cells|Residual undifferentiated pluripotent cells in a cell product can create tumour risk, so identity and purity testing matter.
+3|Germ-layer derivatives|Synaptonemal complex|The synaptonemal complex aligns homologous chromosomes during prophase I and supports orderly recombination.
+3|Germ-layer derivatives|Chiasmata|Chiasmata are crossover-associated connections that help maintain homolog pairing until meiosis I segregation.
+3|Germ-layer derivatives|Meiosis I nondisjunction|In the simple model, meiosis I nondisjunction produces four abnormal gametes because homologs fail to separate.
+3|Germ-layer derivatives|Meiosis II nondisjunction|In the simple model, meiosis II nondisjunction produces two normal and two abnormal gametes because sister chromatids fail to separate in one cell.
+3|Germ-layer derivatives|Postzygotic mosaicism|A mitotic chromosome error after fertilisation can produce genetically distinct cell lines within one individual.
+3|Germ-layer derivatives|cfDNA biological source|The pregnancy-associated cfDNA fraction in maternal blood is derived mainly from placental trophoblast cells.
+3|Germ-layer derivatives|cfDNA screening status|cfDNA is screening for selected aneuploidies, not a diagnostic fetal-cell test.
+3|Germ-layer derivatives|Positive cfDNA follow-up|A positive cfDNA result should prompt genetic counselling and discussion of confirmatory diagnostic testing.
+3|Germ-layer derivatives|Confined placental mosaicism|Confined placental mosaicism can make placental screening or CVS results differ from fetal chromosome status.
+3|Germ-layer derivatives|Oocyte cohesin aging|Age-related loss of cohesin and altered spindle function can weaken chromosome segregation in long-arrested oocytes.
+4|Reduced penetrance|Product rule|For independent events that must both occur, multiply probabilities; linked loci require a recombination-aware model.
+4|Reduced penetrance|Sum rule|For mutually exclusive alternative outcomes, add their probabilities.
+4|Reduced penetrance|Bayesian update|Bayesian reasoning updates a prior probability using the likelihood of new family, laboratory or phenotype evidence.
+4|Reduced penetrance|2/3 conditional carrier risk|An unaffected sibling has a 2/3 carrier probability only under standard assumptions of two carrier parents and full penetrance.
+4|Reduced penetrance|Penetrance-adjusted risk|Transmission probability and clinical risk differ when penetrance is incomplete or age-dependent.
+4|Reduced penetrance|Pseudodominance|An autosomal-recessive condition can appear in successive generations when an affected person has children with a carrier partner.
+4|Reduced penetrance|Germline mosaicism recurrence|A negative blood test in a parent cannot exclude germline mosaicism, which can explain recurrence of an apparently de novo variant.
+4|Reduced penetrance|VUS clinical use|A variant of uncertain significance is not a positive molecular diagnosis and should not alone guide irreversible decisions.
+4|Reduced penetrance|Assay detection limits|A negative genetic test reduces risk only for variant classes and genomic regions the assay reliably detects.
+4|Reduced penetrance|Posterior probability|A test result changes disease probability according to pretest probability, sensitivity and specificity; it does not replace clinical assessment.
+5|Complementation test|Semidominant gene dosage|Familial hypercholesterolaemia can show autosomal-dominant or semidominant gene-dosage effects; biallelic disease is often more severe.
+5|Complementation test|Mitochondrial gene count|Human mitochondrial DNA encodes 37 genes: 13 proteins, 22 tRNAs and 2 rRNAs.
+5|Complementation test|Nuclear-encoded mitochondrial proteins|Most mitochondrial proteins are encoded by nuclear genes, synthesised in the cytosol and imported into mitochondria.
+5|Complementation test|Heteroplasmy threshold|A mitochondrial phenotype often appears when mutant mtDNA exceeds a tissue-specific functional threshold.
+5|Complementation test|Oocyte mitochondrial bottleneck|Random partitioning and replication of mtDNA during germline development can shift heteroplasmy between a mother and her children.
+5|Complementation test|Recombination fraction formula|Recombination fraction equals recombinant offspring divided by all informative offspring in a suitable linkage cross.
+5|Complementation test|50 percent recombination ceiling|A recombination fraction near 50% shows no detectable linkage and cannot distinguish unlinked from very distant loci.
+5|Complementation test|LOD likelihood ratio|A LOD score is a base-10 logarithm of a likelihood ratio; +3 corresponds to 1000:1 evidence under the tested model.
+5|Complementation test|Linkage versus disequilibrium|Linkage measures family co-segregation; linkage disequilibrium measures non-random allele association in populations.
+5|Complementation test|Marker versus causal variant|A linked or associated marker can tag a nearby causal variant without itself altering phenotype.
+6|Imprinting reset|AMH source and action|Sertoli-cell anti-Müllerian hormone promotes Müllerian-duct regression in typical testicular development.
+6|Imprinting reset|Testosterone target|Leydig-cell testosterone supports Wolffian-duct development through androgen-receptor signalling.
+6|Imprinting reset|DHT target|Dihydrotestosterone, formed by 5-alpha-reductase, is especially important for external genital and prostate development.
+6|Imprinting reset|Androgen receptor mechanism|Complete androgen insensitivity reflects impaired androgen-receptor response despite androgen production.
+6|Imprinting reset|CAIS mechanism|In complete androgen insensitivity, testes and AMH are present, but target tissues cannot respond normally to testosterone or DHT.
+6|Imprinting reset|5α-reductase mechanism|5-alpha-reductase type 2 deficiency reduces DHT formation while testosterone production and androgen-receptor function may be preserved.
+6|Imprinting reset|21-hydroxylase mechanism|21-hydroxylase deficiency can increase adrenal androgen production and virilise external genitalia in some 46,XX infants.
+6|Imprinting reset|Barr body rule|The usual cytological rule is approximately one Barr body fewer than the number of X chromosomes, with biological exceptions.
+6|Imprinting reset|X-inactivation reactivation|The inactive X is reactivated during female germ-cell development; X inactivation is not a permanent maternal imprint.
+6|Imprinting reset|Imprinting reset|Genomic imprints are erased and re-established during gametogenesis according to the sex of the gamete producer.
+7|Sources of missing heritability|Heritability equation|Broad-sense heritability is V(G)/V(P), whereas narrow-sense heritability is V(A)/V(P) under the specified model.
+7|Sources of missing heritability|Heritability is not destiny|Heritability describes population variance in a defined environment, not an individual's genetic percentage or immutability.
+7|Sources of missing heritability|GWAS genome-wide threshold|A conventional GWAS threshold is often P < 5 × 10⁻⁸, but study design and analysis determine the appropriate threshold.
+7|Sources of missing heritability|Population stratification control|Ancestry-related structure can create spurious GWAS associations unless design and statistics account for it.
+7|Sources of missing heritability|Linkage disequilibrium tagging|A GWAS marker may tag a causal variant through linkage disequilibrium rather than being causal itself.
+7|Sources of missing heritability|Posterior fine-mapping|Fine-mapping combines association evidence and variant correlations to assign probabilities to candidate causal variants.
+7|Sources of missing heritability|PRS calibration|A polygenic risk score needs validation and calibration in the population and clinical context where it will be used.
+7|Sources of missing heritability|Gene-environment correlation|Gene-environment correlation occurs when genetic differences are statistically related to environments people experience or select.
+7|Sources of missing heritability|Equal environments assumption|Twin-study estimates depend partly on assumptions about environmental similarity and sampling, not only genetic relatedness.
+7|Sources of missing heritability|Threshold liability|A threshold trait can appear categorical despite many genetic and environmental influences on continuous liability.
+8|De novo variants in trios|Concordance interpretation|Higher MZ than DZ concordance can support genetic influence but does not identify one causal gene or prove determinism.
+8|De novo variants in trios|G×E interaction model|A gene-environment interaction occurs when a genetic effect differs across environments or an exposure effect differs by genotype.
+8|De novo variants in trios|Gene-environment correlation|Gene-environment correlation means genetic differences can influence or correlate with environments people encounter.
+8|De novo variants in trios|Circadian entrainment|Light reaching retinal pathways helps entrain the suprachiasmatic nucleus, the central circadian pacemaker.
+8|De novo variants in trios|PER2 phenotype specificity|Rare PER2 variants can alter circadian timing in familial advanced sleep phase but do not explain every morning-type preference.
+8|De novo variants in trios|Orexin wake stability|Orexin/hypocretin signalling helps stabilise wakefulness; its loss is central to narcolepsy type 1 biology.
+8|De novo variants in trios|Psychiatric polygenicity|Common psychiatric conditions usually involve many small-effect variants plus developmental and environmental influences.
+8|De novo variants in trios|Trio sequencing inference|Trio sequencing compares a child with both biological parents to identify de novo and inherited variants; de novo does not prove causation.
+8|De novo variants in trios|C4A evidence level|C4A-related complement activity is a leading model of synaptic pruning in schizophrenia, not a complete explanation.
+8|De novo variants in trios|Behavioural genetic determinism|Behavioural genetic associations do not determine an individual's identity, conduct, potential or future.
+9|Sanger chain termination|Mismatch repair|Mismatch repair corrects base mismatches and small insertion/deletion loops that escape DNA-polymerase proofreading.
+9|Sanger chain termination|Base excision repair|Base excision repair removes many small chemically altered bases and abasic sites.
+9|Sanger chain termination|Nucleotide excision repair|Nucleotide excision repair removes bulky helix-distorting lesions such as UV-induced pyrimidine dimers.
+9|Sanger chain termination|Homologous recombination|Homologous recombination repairs double-strand breaks using a homologous template, usually a sister chromatid in S/G2.
+9|Sanger chain termination|Nonhomologous end joining|Nonhomologous end joining directly rejoins double-strand-break ends and can introduce small insertions or deletions.
+9|Sanger chain termination|Lynch syndrome mechanism|Lynch syndrome is associated with inherited defects in mismatch-repair genes including MLH1, MSH2, MSH6 and PMS2.
+9|Sanger chain termination|Xeroderma pigmentosum|Most XP groups involve nucleotide-excision repair defects; XP-V instead involves POLH-related translesion synthesis.
+9|Sanger chain termination|Fanconi pathway|The Fanconi-anemia network coordinates repair of interstrand DNA crosslinks that block replication and strand separation.
+9|Sanger chain termination|Translesion synthesis|Translesion synthesis lets specialised polymerases bypass DNA lesions; it is damage tolerance, not lesion excision.
+9|Sanger chain termination|ATM ATR checkpoints|ATM signalling is prominent after double-strand breaks; ATR signalling is important at stalled forks and exposed single-stranded DNA.
