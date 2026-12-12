@@ -204,7 +204,13 @@ The \`-r\` flag reinstalls the app while preserving its local app data, includin
 │       ├── src/
 │       │   └── chapter-09-dna-structure-replication.puml
 │       └── rendered/
+│           ├── chapter-04-single-gene-inheritance.svg
 │           └── chapter-09-dna-structure-replication.svg
+│   └── diagrams/
+│       ├── pedigrees/
+│       │   └── chapter-04-autosomal-patterns.svg
+│       └── punnett/
+│           └── chapter-04-autosomal-recessive-cross.svg
 ├── android/
 │   ├── app/
 │   │   ├── build.gradle.kts
@@ -250,7 +256,7 @@ The \`-r\` flag reinstalls the app while preserving its local app data, includin
 
 ## PlantUML mindmaps
 
-Chapter mindmaps are authored as `.puml` files under `assets/mindmaps/src/` and bundled as SVGs under `assets/mindmaps/rendered/`. GitHub Actions regenerates the SVGs with the checksum-pinned PlantUML renderer before compiling the native app. The Slint reader displays each map inside its chapter with two-axis panning; the SVG is bundled locally, so it works offline.
+Chapter mindmaps are authored as `.puml` files under `assets/mindmaps/src/` and bundled as SVGs under `assets/mindmaps/rendered/`. GitHub Actions regenerates the SVGs with the checksum-pinned PlantUML renderer before compiling the native app. The Slint reader displays each map inside its chapter with two-axis panning; the SVG is bundled locally, so it works offline. Original pedigree and Punnett-square diagrams are stored in `assets/diagrams/` and displayed only in the chapters where they teach a specific inheritance pattern or probability calculation.
 
 To render after editing a mindmap on Ubuntu (Java 17+ and curl required):
 

@@ -108,3 +108,22 @@ Authoring rules:
 - GitHub Actions renders the source files before Rust, APK and AAB builds. The app uses the bundled SVGs and makes no runtime network request.
 
 The committed SVG is a build-safe preview; CI replaces it with the rendered PlantUML output before compiling the application.
+
+
+## Pedigree and Punnett-square diagrams
+
+Original, chapter-specific SVG diagrams are stored under `assets/diagrams/pedigrees/` and `assets/diagrams/punnett/`. Keep each diagram self-contained, legible at phone width, and accompanied by a concise caption that states the inheritance model and assumptions.
+
+For pedigree diagrams:
+- Include a legend for affected, unaffected and carrier symbols.
+- Use square/circle conventions consistently and label generations.
+- Show only the relationships needed to teach the pattern.
+- Treat vertical or horizontal clustering as suggestive, not diagnostic; penetrance, age, de novo variants, mosaicism and incomplete family information can mislead.
+
+For Punnett squares:
+- Label each parent's gametes and every offspring genotype.
+- State the genotype and phenotype assumptions explicitly.
+- Keep genotype ratios separate from phenotype ratios.
+- Add conditional-risk notes only where they teach a common exam distinction (for example, the 2/3 carrier probability for an unaffected sibling in a standard autosomal-recessive family).
+
+External textbook or web figures should be used only when they add information that an original diagram cannot provide. Record source, attribution and reuse terms alongside each external asset.

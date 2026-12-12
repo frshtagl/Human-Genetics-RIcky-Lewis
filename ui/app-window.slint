@@ -467,6 +467,129 @@ export component AppWindow inherits Window {
                         }
                     }
                 }
+                if root.study-chapter-number == 4 : Rectangle {
+                    background: root.surface-color;
+                    border-radius: 12px;
+                    border-width: 1px;
+                    border-color: root.border-color;
+                    VerticalBox {
+                        padding: 10px;
+                        spacing: 6px;
+                        HorizontalBox {
+                            spacing: 8px;
+                            Text {
+                                text: "CHAPTER MINDMAP";
+                                color: root.accent-color;
+                                font-size: 10px;
+                                font-weight: 800;
+                            }
+                            Rectangle { horizontal-stretch: 1; }
+                            Text {
+                                text: "4 · INHERITANCE";
+                                color: root.muted-color;
+                                font-size: 9px;
+                                font-weight: 800;
+                            }
+                        }
+                        Text {
+                            text: "Alleles → segregation → probability → inheritance patterns → pedigree";
+                            color: root.body-color;
+                            font-size: 11px;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        ScrollView {
+                            width: 100%;
+                            height: 360px;
+                            content-width: 2185px;
+                            content-height: 1894px;
+                            horizontal-scrollbar-policy: as-needed;
+                            vertical-scrollbar-policy: as-needed;
+                            Image {
+                                width: 2185px;
+                                height: 1894px;
+                                source: @image-url("../assets/mindmaps/rendered/chapter-04-single-gene-inheritance.svg");
+                                image-fit: contain;
+                                accessible-label: "Chapter 4 PlantUML mindmap: single-gene inheritance";
+                            }
+                        }
+                        Text {
+                            text: "Swipe or drag to explore the full-size vector map.";
+                            color: root.muted-color;
+                            font-size: 9px;
+                            width: 100%;
+                        }
+                    }
+                }
+                if root.study-chapter-number == 4 : Rectangle {
+                    background: root.surface-color;
+                    border-radius: 12px;
+                    border-width: 1px;
+                    border-color: root.border-color;
+                    VerticalBox {
+                        padding: 12px;
+                        spacing: 7px;
+                        Text {
+                            text: "PUNNETT SQUARE · Aa × Aa";
+                            color: root.accent-color;
+                            font-size: 11px;
+                            font-weight: 800;
+                        }
+                        Image {
+                            source: @image-url("../assets/diagrams/punnett/chapter-04-autosomal-recessive-cross.svg");
+                            width: 100%;
+                            height: 270px;
+                            image-fit: contain;
+                            accessible-label: "Punnett square showing AA, Aa, Aa and aa outcomes";
+                        }
+                        Text {
+                            text: "1 AA : 2 Aa : 1 aa. Under a fully penetrant autosomal-recessive model: 25% affected, 50% carriers and 25% non-carriers.";
+                            color: root.body-color;
+                            font-size: 10px;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        Text {
+                            text: "Exam trap: an unaffected sibling of an affected child in this family has a 2/3 carrier probability, not 1/2.";
+                            color: root.muted-color;
+                            font-size: 10px;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                    }
+                }
+                if root.study-chapter-number == 4 : Rectangle {
+                    background: root.surface-color;
+                    border-radius: 12px;
+                    border-width: 1px;
+                    border-color: root.border-color;
+                    VerticalBox {
+                        padding: 12px;
+                        spacing: 7px;
+                        Text {
+                            text: "PEDIGREE RECOGNITION · AUTOSOMAL PATTERNS";
+                            color: root.accent-color;
+                            font-size: 11px;
+                            font-weight: 800;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        Image {
+                            source: @image-url("../assets/diagrams/pedigrees/chapter-04-autosomal-patterns.svg");
+                            width: 100%;
+                            height: 390px;
+                            image-fit: contain;
+                            accessible-label: "Comparison of autosomal dominant and autosomal recessive pedigrees";
+                        }
+                        Text {
+                            text: "AD: vertical transmission; father-to-son is possible. AR: affected siblings may have unaffected carrier parents. These are clues, not proof.";
+                            color: root.body-color;
+                            font-size: 10px;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                    }
+                }
                 HorizontalBox {
                     alignment: center;
                     VerticalBox {
