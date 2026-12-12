@@ -4,12 +4,14 @@ component ActionButton inherits Rectangle {
     in property<string> label;
     in property<bool> primary: false;
     in property<bool> dark-mode: false;
+    in property<color> accent-color: #087e8b;
+    in property<color> accent-soft-color: #e3f3f5;
     callback clicked();
     height: 40px;
-    background: root.primary ? (root.dark-mode ? #0b9ba7 : #087e8b) : (root.dark-mode ? #26394a : #edf4f7);
+    background: root.primary ? root.accent-color : (root.dark-mode ? #26394a : root.accent-soft-color);
     border-radius: 11px;
     border-width: root.primary ? 0px : 1px;
-    border-color: root.dark-mode ? #3b5264 : #d6e3e9;
+    border-color: root.dark-mode ? #3b5264 : root.accent-soft-color;
     Text {
         text: root.label;
         color: root.primary ? #ffffff : (root.dark-mode ? #dce7ef : #164657);
@@ -31,13 +33,15 @@ component NavItem inherits Rectangle {
     in property<string> label;
     in property<bool> selected: false;
     in property<bool> dark-mode: false;
+    in property<color> accent-color: #087e8b;
+    in property<color> accent-soft-color: #e3f3f5;
     callback clicked();
     height: 46px;
-    background: root.selected ? (root.dark-mode ? #1b3b45 : #e3f3f5) : transparent;
+    background: root.selected ? root.accent-soft-color : transparent;
     border-radius: 11px;
     Text {
         text: root.label;
-        color: root.selected ? (root.dark-mode ? #50c5cf : #087e8b) : (root.dark-mode ? #a4b5c4 : #718096);
+        color: root.selected ? root.accent-color : (root.dark-mode ? #a4b5c4 : #718096);
         font-size: 11px;
         font-weight: root.selected ? 750 : 600;
         horizontal-alignment: center;
@@ -55,6 +59,8 @@ component NavItem inherits Rectangle {
 component FontSizeControl inherits HorizontalBox {
     in property<int> font-size: 16;
     in property<bool> dark-mode: false;
+    in property<color> accent-color: #087e8b;
+    in property<color> accent-soft-color: #e3f3f5;
     callback changed(int);
     spacing: 6px;
     Text {
@@ -67,6 +73,8 @@ component FontSizeControl inherits HorizontalBox {
     ActionButton {
         label: "A−";
         dark-mode: root.dark-mode;
+        accent-color: root.accent-color;
+        accent-soft-color: root.accent-soft-color;
         width: 40px;
         height: 40px;
         clicked => { root.changed(root.font-size > 12 ? root.font-size - 1 : 12); }
@@ -74,6 +82,8 @@ component FontSizeControl inherits HorizontalBox {
     ActionButton {
         label: "A+";
         dark-mode: root.dark-mode;
+        accent-color: root.accent-color;
+        accent-soft-color: root.accent-soft-color;
         width: 40px;
         height: 40px;
         clicked => { root.changed(root.font-size < 24 ? root.font-size + 1 : 24); }
@@ -93,6 +103,7 @@ component MindmapViewer inherits Rectangle {
     in property<color> body-color: #26384a;
     in property<color> muted-color: #647589;
     in property<color> accent-color: #087e8b;
+    in property<color> accent-soft-color: #e3f3f5;
     in property<bool> dark-mode: false;
     in-out property<int> zoom: 50;
     callback open-requested(image, string, string, int, int, string);
@@ -141,24 +152,32 @@ component MindmapViewer inherits Rectangle {
                 label: "−";
                 width: 38px;
                 dark-mode: root.dark-mode;
+                accent-color: root.accent-color;
+                accent-soft-color: root.accent-soft-color;
                 clicked => { root.zoom = root.zoom > 30 ? root.zoom - 10 : 20; }
             }
             ActionButton {
                 label: "FIT";
                 width: 46px;
                 dark-mode: root.dark-mode;
+                accent-color: root.accent-color;
+                accent-soft-color: root.accent-soft-color;
                 clicked => { root.zoom = 20; }
             }
             ActionButton {
                 label: "+";
                 width: 38px;
                 dark-mode: root.dark-mode;
+                accent-color: root.accent-color;
+                accent-soft-color: root.accent-soft-color;
                 clicked => { root.zoom = root.zoom < 150 ? root.zoom + 10 : 150; }
             }
             ActionButton {
                 label: "OPEN IMAGE";
                 width: 96px;
                 dark-mode: root.dark-mode;
+                accent-color: root.accent-color;
+                accent-soft-color: root.accent-soft-color;
                 clicked => { root.open-requested(root.map-image, root.map-title, root.map-summary, root.map-width, root.map-height, root.map-alt); }
             }
         }
@@ -184,6 +203,195 @@ component MindmapViewer inherits Rectangle {
             color: root.muted-color;
             font-size: 9px;
             width: 100%;
+        }
+    }
+}
+
+component McqOption inherits Rectangle {
+    in property<string> label;
+    in property<bool> selected: false;
+    in property<bool> correct: false;
+    in property<bool> revealed: false;
+    in property<bool> dark-mode: false;
+    in property<color> surface-color: #ffffff;
+    in property<color> border-color: #e0e8ef;
+    in property<color> body-color: #26384a;
+    in property<color> accent-color: #087e8b;
+    in property<color> accent-soft-color: #e3f3f5;
+    callback clicked();
+    height: 48px;
+    background: root.revealed && root.correct
+        ? (root.dark-mode ? #173e32 : #e5f7ec)
+        : (root.revealed && root.selected
+            ? (root.dark-mode ? #4b2830 : #fff0f1)
+            : (root.selected ? root.accent-soft-color : root.surface-color));
+    border-radius: 9px;
+    border-width: 1px;
+    border-color: root.revealed && root.correct
+        ? (root.dark-mode ? #3e8b68 : #86cda2)
+        : (root.selected ? root.accent-color : root.border-color);
+    Text {
+        text: root.label;
+        color: root.revealed && root.correct
+            ? (root.dark-mode ? #b9f6d4 : #166534)
+            : (root.selected ? root.accent-color : root.body-color);
+        font-size: 11px;
+        font-weight: root.selected || (root.revealed && root.correct) ? 750 : 550;
+        wrap: word-wrap;
+        vertical-alignment: center;
+        width: 100%;
+        height: 100%;
+        x: 10px;
+    }
+    TouchArea {
+        width: 100%;
+        height: 100%;
+        clicked => { root.clicked(); }
+    }
+}
+
+component McqCard inherits Rectangle {
+    in property<string> chapter-label;
+    in property<string> topic;
+    in property<string> question;
+    in property<string> option-a;
+    in property<string> option-b;
+    in property<string> option-c;
+    in property<string> option-d;
+    in property<int> correct-option;
+    in property<string> correct-answer;
+    in property<string> explanation;
+    in property<bool> dark-mode: false;
+    in property<color> surface-color: #ffffff;
+    in property<color> border-color: #e0e8ef;
+    in property<color> text-color: #142638;
+    in property<color> body-color: #26384a;
+    in property<color> muted-color: #647589;
+    in property<color> accent-color: #087e8b;
+    in property<color> accent-soft-color: #e3f3f5;
+    in-out property<int> selected-option: -1;
+    in-out property<bool> answer-visible: false;
+    width: 100%;
+    height: 500px;
+    background: root.surface-color;
+    border-radius: 14px;
+    border-width: 1px;
+    border-color: root.border-color;
+    VerticalBox {
+        padding: 14px;
+        spacing: 8px;
+        Text {
+            text: root.chapter-label + " · " + root.topic;
+            color: root.accent-color;
+            font-size: 10px;
+            font-weight: 800;
+            width: 100%;
+            wrap: word-wrap;
+        }
+        Text {
+            text: root.question;
+            color: root.text-color;
+            font-size: 13px;
+            font-weight: 700;
+            width: 100%;
+            wrap: word-wrap;
+        }
+        McqOption {
+            label: "A  " + root.option-a;
+            selected: root.selected-option == 0;
+            correct: root.correct-option == 0;
+            revealed: root.answer-visible;
+            dark-mode: root.dark-mode;
+            surface-color: root.surface-color;
+            border-color: root.border-color;
+            body-color: root.body-color;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            clicked => { root.selected-option = 0; root.answer-visible = true; }
+        }
+        McqOption {
+            label: "B  " + root.option-b;
+            selected: root.selected-option == 1;
+            correct: root.correct-option == 1;
+            revealed: root.answer-visible;
+            dark-mode: root.dark-mode;
+            surface-color: root.surface-color;
+            border-color: root.border-color;
+            body-color: root.body-color;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            clicked => { root.selected-option = 1; root.answer-visible = true; }
+        }
+        McqOption {
+            label: "C  " + root.option-c;
+            selected: root.selected-option == 2;
+            correct: root.correct-option == 2;
+            revealed: root.answer-visible;
+            dark-mode: root.dark-mode;
+            surface-color: root.surface-color;
+            border-color: root.border-color;
+            body-color: root.body-color;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            clicked => { root.selected-option = 2; root.answer-visible = true; }
+        }
+        McqOption {
+            label: "D  " + root.option-d;
+            selected: root.selected-option == 3;
+            correct: root.correct-option == 3;
+            revealed: root.answer-visible;
+            dark-mode: root.dark-mode;
+            surface-color: root.surface-color;
+            border-color: root.border-color;
+            body-color: root.body-color;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            clicked => { root.selected-option = 3; root.answer-visible = true; }
+        }
+        if root.answer-visible : Rectangle {
+            width: 100%;
+            background: root.selected-option == root.correct-option
+                ? (root.dark-mode ? #173e32 : #e5f7ec)
+                : (root.dark-mode ? #4b2830 : #fff0f1);
+            border-radius: 9px;
+            VerticalBox {
+                padding: 10px;
+                spacing: 5px;
+                Text {
+                    text: root.selected-option == root.correct-option ? "CORRECT" : "NOT QUITE";
+                    color: root.selected-option == root.correct-option ? (root.dark-mode ? #b9f6d4 : #166534) : (root.dark-mode ? #fecdd3 : #9f1239);
+                    font-size: 10px;
+                    font-weight: 800;
+                }
+                Text {
+                    text: "Correct answer: " + root.correct-answer;
+                    color: root.text-color;
+                    font-size: 11px;
+                    font-weight: 700;
+                    width: 100%;
+                    wrap: word-wrap;
+                }
+                Text {
+                    text: root.explanation;
+                    color: root.body-color;
+                    font-size: 10px;
+                    width: 100%;
+                    wrap: word-wrap;
+                }
+            }
+        }
+        HorizontalBox {
+            spacing: 8px;
+            Rectangle { horizontal-stretch: 1; }
+            ActionButton {
+                label: "RESET";
+                width: 64px;
+                height: 34px;
+                dark-mode: root.dark-mode;
+                accent-color: root.accent-color;
+                accent-soft-color: root.accent-soft-color;
+                clicked => { root.selected-option = -1; root.answer-visible = false; }
+            }
         }
     }
 }
@@ -222,6 +430,20 @@ export struct OneLinerGroup {
     lines: [OneLinerRow],
 }
 
+export struct McqRow {
+    chapter_number: int,
+    chapter_label: string,
+    topic: string,
+    question: string,
+    option_a: string,
+    option_b: string,
+    option_c: string,
+    option_d: string,
+    correct_option: int,
+    correct_answer: string,
+    explanation: string,
+}
+
 export struct StudyBlock {
     kind: int,
     text: string,
@@ -239,6 +461,7 @@ export component AppWindow inherits Window {
 
     in-out property<bool> dark-mode: false;
     in-out property<int> reading-font-size: 16;
+    in-out property<int> color-palette: 0;
     out property<color> canvas-color: root.dark-mode ? #101a24 : #f3f6fa;
     out property<color> surface-color: root.dark-mode ? #1b2a38 : #ffffff;
     out property<color> subtle-surface-color: root.dark-mode ? #233544 : #eaf0f5;
@@ -246,8 +469,12 @@ export component AppWindow inherits Window {
     out property<color> text-color: root.dark-mode ? #edf3f8 : #142638;
     out property<color> body-color: root.dark-mode ? #d2dee8 : #26384a;
     out property<color> muted-color: root.dark-mode ? #a4b5c4 : #647589;
-    out property<color> accent-color: root.dark-mode ? #50c5cf : #087e8b;
-    out property<color> accent-soft-color: root.dark-mode ? #1b3b45 : #e3f3f5;
+    out property<color> accent-color: root.color-palette == 1
+        ? (root.dark-mode ? #a5b4fc : #4f46e5)
+        : (root.color-palette == 2 ? (root.dark-mode ? #6ee7b7 : #047857) : (root.dark-mode ? #50c5cf : #087e8b));
+    out property<color> accent-soft-color: root.color-palette == 1
+        ? (root.dark-mode ? #262b53 : #eef2ff)
+        : (root.color-palette == 2 ? (root.dark-mode ? #174437 : #ecfdf5) : (root.dark-mode ? #1b3b45 : #e3f3f5));
     out property<color> hero-color: root.dark-mode ? #0d1a27 : #142d40;
     out property<color> hero-muted-color: root.dark-mode ? #b5c5d2 : #c2d1dc;
 
@@ -260,6 +487,12 @@ export component AppWindow inherits Window {
     in-out property<[StudyBlock]> study-blocks: [];
     in-out property<[OneLinerGroup]> one-liner-groups: [];
     in-out property<int> one-liner-filter: 0;
+    in-out property<[McqRow]> mcq-questions: [];
+    in-out property<int> mcq-filter: 0;
+    in-out property<[McqRow]> mcq-questions: [];
+    in-out property<int> mcq-filter: 0;
+    in-out property<[McqRow]> mcq-questions: [];
+    in-out property<int> mcq-filter: 0;
     in-out property<[SearchRow]> search-results: [];
     in-out property<[BookmarkRow]> bookmark-items: [];
     in-out property<string> page-label: "Original textbook reader";
@@ -278,6 +511,7 @@ export component AppWindow inherits Window {
     callback navigate(string);
     callback navigate-back();
     callback dark-mode-changed(bool);
+    callback palette-changed(int);
     callback font-size-changed(int);
     callback select-chapter(int);
     callback search-request(string);
@@ -317,8 +551,8 @@ export component AppWindow inherits Window {
             height: 56px;
             background: root.dark-mode ? #0c1722 : #142638;
             HorizontalBox {
-                padding: 10px;
-                spacing: 8px;
+                padding: 8px;
+                spacing: 6px;
                 if root.active-view != "home" : ActionButton {
                     label: "‹ BACK";
                     width: 58px;
@@ -333,7 +567,7 @@ export component AppWindow inherits Window {
                     accessible-label: "Human Genetics DNA helix icon";
                 }
                 VerticalBox {
-                    width: 144px;
+                    width: 120px;
                     spacing: 1px;
                     Text {
                         text: "HUMAN GENETICS";
@@ -351,8 +585,22 @@ export component AppWindow inherits Window {
                 Rectangle { horizontal-stretch: 1; }
                 ActionButton {
                     dark-mode: root.dark-mode;
+                    accent-color: root.accent-color;
+                    accent-soft-color: root.accent-soft-color;
+                    label: root.color-palette == 0 ? "TEAL" : (root.color-palette == 1 ? "IND" : "EMR");
+                    width: 46px;
+                    height: 40px;
+                    clicked => {
+                        root.color-palette = root.color-palette == 0 ? 1 : (root.color-palette == 1 ? 2 : 0);
+                        root.palette-changed(root.color-palette);
+                    }
+                }
+                ActionButton {
+                    dark-mode: root.dark-mode;
+                    accent-color: root.accent-color;
+                    accent-soft-color: root.accent-soft-color;
                     label: root.dark-mode ? "LIGHT" : "DARK";
-                    width: 52px;
+                    width: 48px;
                     height: 40px;
                     clicked => {
                         root.dark-mode = !root.dark-mode;
@@ -401,6 +649,8 @@ export component AppWindow inherits Window {
                         }
                         ActionButton {
                             dark-mode: root.dark-mode;
+                            accent-color: root.accent-color;
+                            accent-soft-color: root.accent-soft-color;
                             label: "OPEN";
                             primary: true;
                             width: 64px;
@@ -458,6 +708,8 @@ export component AppWindow inherits Window {
                         ActionButton {
 
                             dark-mode: root.dark-mode;
+                            accent-color: root.accent-color;
+                            accent-soft-color: root.accent-soft-color;
                             label: "OPEN";
                             width: 64px;
                             height: 40px;
@@ -489,6 +741,8 @@ export component AppWindow inherits Window {
                             ActionButton {
 
                                 dark-mode: root.dark-mode;
+                                accent-color: root.accent-color;
+                                accent-soft-color: root.accent-soft-color;
                                 label: "OPEN READER";
                                 primary: true;
                                 width: 116px;
@@ -497,6 +751,8 @@ export component AppWindow inherits Window {
                             ActionButton {
 
                                 dark-mode: root.dark-mode;
+                                accent-color: root.accent-color;
+                                accent-soft-color: root.accent-soft-color;
                                 label: "RESUME PAGE";
                                 width: 112px;
                                 clicked => { root.resume-reading(); }
@@ -531,6 +787,8 @@ export component AppWindow inherits Window {
                     spacing: 8px;
                     ActionButton {
                         dark-mode: root.dark-mode;
+                        accent-color: root.accent-color;
+                        accent-soft-color: root.accent-soft-color;
                         label: "SAVE";
                         width: 88px;
                         height: 40px;
@@ -540,6 +798,8 @@ export component AppWindow inherits Window {
                     FontSizeControl {
                         font-size: root.reading-font-size;
                         dark-mode: root.dark-mode;
+                        accent-color: root.accent-color;
+                        accent-soft-color: root.accent-soft-color;
                         changed(value) => {
                             root.reading-font-size = value;
                             root.font-size-changed(value);
@@ -911,6 +1171,158 @@ export component AppWindow inherits Window {
                 root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
             }
 }
+        if root.study-chapter-number == 10 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-10-gene-action.svg");
+            map-title: "CHAPTER 10 · GENE ACTION";
+            map-summary: "Amino acids → transcription → RNA processing → translation → protein folding.";
+            map-alt: "Gene action, transcription, RNA processing, translation and protein folding.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            dark-mode: root.dark-mode;
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+        }
+        if root.study-chapter-number == 10 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-10-translation-protein-folding.svg");
+            map-title: "CHAPTER 10 · TRANSLATION AND FOLDING";
+            map-summary: "Genetic code → initiation → elongation → termination → folding and quality control.";
+            map-alt: "Translation and protein folding.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            dark-mode: root.dark-mode;
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+        }
+        if root.study-chapter-number == 11 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-11-expression-time-tissue.svg");
+            map-title: "CHAPTER 11 · EXPRESSION THROUGH TIME AND TISSUE";
+            map-summary: "Cell identity → transcriptome → placenta → globin switching → organ development.";
+            map-alt: "Gene expression through time and tissue.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            dark-mode: root.dark-mode;
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+        }
+        if root.study-chapter-number == 11 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-11-epigenetic-control-genome.svg");
+            map-title: "CHAPTER 11 · EPIGENETIC CONTROL";
+            map-summary: "Chromatin → histone marks → microRNA → alternative splicing → noncoding genome.";
+            map-alt: "Epigenetic regulation and genome information.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            dark-mode: root.dark-mode;
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+        }
+        if root.study-chapter-number == 12 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-12-mutation-types.svg");
+            map-title: "CHAPTER 12 · MUTATION TYPES";
+            map-summary: "Origins → point variants → splice changes → indels → repeats → phenotype.";
+            map-alt: "Gene mutation types and phenotypic effects.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            dark-mode: root.dark-mode;
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+        }
+        if root.study-chapter-number == 12 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-12-dna-repair.svg");
+            map-title: "CHAPTER 12 · DNA REPAIR";
+            map-summary: "Damage → proofreading → NER → BER → MMR → damage tolerance.";
+            map-alt: "DNA damage and repair pathways.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            dark-mode: root.dark-mode;
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+        }
+        if root.study-chapter-number == 13 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-13-chromosome-detection-number.svg");
+            map-title: "CHAPTER 13 · CHROMOSOME TESTING AND NUMBER";
+            map-summary: "Chromosome architecture → karyotype/FISH/microarray → aneuploidy and polyploidy.";
+            map-alt: "Chromosome structure, detection and number abnormalities.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            dark-mode: root.dark-mode;
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+        }
+        if root.study-chapter-number == 13 : MindmapViewer {
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-13-structural-variants-upd.svg");
+            map-title: "CHAPTER 13 · REARRANGEMENTS AND UPD";
+            map-summary: "Copy-number changes → translocations → inversions → rings → UPD.";
+            map-alt: "Chromosome structural rearrangements and uniparental disomy.";
+            map-width: 1800;
+            map-height: 1400;
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            dark-mode: root.dark-mode;
+            open-requested(image_value, title_value, summary_value, width_value, height_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, width_value, height_value, alt_value);
+            }
+        }
         if root.study-chapter-number == 1 : MindmapViewer {
             map-image: @image-url("../assets/mindmaps/rendered/chapter-01-gene-expression-regulation.svg");
             map-title: "GENE EXPRESSION & REGULATION";
@@ -1276,7 +1688,7 @@ export component AppWindow inherits Window {
                     font-weight: 800;
                 }
                 Text {
-                    text: "273 high-yield revision points across all nine chapters, with at least 30 per chapter. Filter by chapter to focus.";
+                    text: "526 high-yield revision points across all thirteen chapters, with at least 40 per chapter. Filter by chapter to focus.";
                     color: root.muted-color;
                     font-size: 12px;
                     wrap: word-wrap;
@@ -1295,7 +1707,11 @@ export component AppWindow inherits Window {
                         "Chapter 6",
                         "Chapter 7",
                         "Chapter 8",
-                        "Chapter 9"
+                        "Chapter 9",
+                        "Chapter 10",
+                        "Chapter 11",
+                        "Chapter 12",
+                        "Chapter 13"
                     ];
                     current-index <=> root.one-liner-filter;
                 }
@@ -1374,6 +1790,67 @@ export component AppWindow inherits Window {
                             }
                         }
                     }
+                }
+            }
+        }
+
+        if root.active-view == "mcqs" : ScrollView {
+            vertical-stretch: 1;
+            VerticalBox {
+                padding: 18px;
+                spacing: 12px;
+                Text {
+                    text: "PRACTICE AND RETENTION";
+                    color: root.accent-color;
+                    font-size: 10px;
+                    font-weight: 800;
+                }
+                Text {
+                    text: "MCQ practice";
+                    color: root.text-color;
+                    font-size: 24px;
+                    font-weight: 800;
+                }
+                Text {
+                    text: "50 explained questions from Chapters 9–13. Choose an answer to reveal the correct option and explanation.";
+                    color: root.muted-color;
+                    font-size: 12px;
+                    wrap: word-wrap;
+                    width: 100%;
+                }
+                ComboBox {
+                    width: 100%;
+                    height: 40px;
+                    model: [
+                        "All chapters",
+                        "Chapter 9",
+                        "Chapter 10",
+                        "Chapter 11",
+                        "Chapter 12",
+                        "Chapter 13"
+                    ];
+                    current-index <=> root.mcq-filter;
+                }
+                for question in root.mcq-questions : McqCard {
+                    visible: root.mcq-filter == 0 || root.mcq-filter == question.chapter_number - 8;
+                    chapter-label: question.chapter_label;
+                    topic: question.topic;
+                    question: question.question;
+                    option-a: question.option_a;
+                    option-b: question.option_b;
+                    option-c: question.option_c;
+                    option-d: question.option_d;
+                    correct-option: question.correct_option;
+                    correct-answer: question.correct_answer;
+                    explanation: question.explanation;
+                    dark-mode: root.dark-mode;
+                    surface-color: root.surface-color;
+                    border-color: root.border-color;
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    accent-soft-color: root.accent-soft-color;
                 }
             }
         }
@@ -1458,6 +1935,8 @@ export component AppWindow inherits Window {
                                 ActionButton {
 
                                     dark-mode: root.dark-mode;
+                                    accent-color: root.accent-color;
+                                    accent-soft-color: root.accent-soft-color;
                                     label: "OPEN RESULT";
                                     width: 112px;
                                     height: 40px;
@@ -1547,6 +2026,8 @@ export component AppWindow inherits Window {
                         ActionButton {
 
                             dark-mode: root.dark-mode;
+                            accent-color: root.accent-color;
+                            accent-soft-color: root.accent-soft-color;
                             label: "OPEN";
                             width: 60px;
                             height: 40px;
@@ -1581,6 +2062,8 @@ export component AppWindow inherits Window {
                     ActionButton {
 
                         dark-mode: root.dark-mode;
+                        accent-color: root.accent-color;
+                        accent-soft-color: root.accent-soft-color;
                         label: "PREVIOUS";
                         width: 88px;
                         height: 40px;
@@ -1589,6 +2072,8 @@ export component AppWindow inherits Window {
                     ActionButton {
 
                         dark-mode: root.dark-mode;
+                        accent-color: root.accent-color;
+                        accent-soft-color: root.accent-soft-color;
                         label: "SAVE PAGE";
                         width: 88px;
                         height: 40px;
@@ -1597,6 +2082,8 @@ export component AppWindow inherits Window {
                     ActionButton {
 
                         dark-mode: root.dark-mode;
+                        accent-color: root.accent-color;
+                        accent-soft-color: root.accent-soft-color;
                         label: "NEXT";
                         primary: true;
                         width: 70px;
@@ -1666,6 +2153,8 @@ export component AppWindow inherits Window {
                 spacing: 5px;
                 NavItem {
                     dark-mode: root.dark-mode;
+                    accent-color: root.accent-color;
+                    accent-soft-color: root.accent-soft-color;
                     horizontal-stretch: 1;
                     label: "Home";
                     selected: root.active-view == "home" || root.active-view == "study";
@@ -1673,6 +2162,8 @@ export component AppWindow inherits Window {
                 }
                 NavItem {
                     dark-mode: root.dark-mode;
+                    accent-color: root.accent-color;
+                    accent-soft-color: root.accent-soft-color;
                     horizontal-stretch: 1;
                     label: "1-Liners";
                     selected: root.active-view == "one-liners";
@@ -1680,6 +2171,17 @@ export component AppWindow inherits Window {
                 }
                 NavItem {
                     dark-mode: root.dark-mode;
+                    accent-color: root.accent-color;
+                    accent-soft-color: root.accent-soft-color;
+                    horizontal-stretch: 1;
+                    label: "MCQs";
+                    selected: root.active-view == "mcqs";
+                    clicked => { root.navigate("mcqs"); }
+                }
+                NavItem {
+                    dark-mode: root.dark-mode;
+                    accent-color: root.accent-color;
+                    accent-soft-color: root.accent-soft-color;
                     horizontal-stretch: 1;
                     label: "Search";
                     selected: root.active-view == "search";
@@ -1687,6 +2189,8 @@ export component AppWindow inherits Window {
                 }
                 NavItem {
                     dark-mode: root.dark-mode;
+                    accent-color: root.accent-color;
+                    accent-soft-color: root.accent-soft-color;
                     horizontal-stretch: 1;
                     label: "Saved";
                     selected: root.active-view == "bookmarks";
@@ -1694,6 +2198,8 @@ export component AppWindow inherits Window {
                 }
                 NavItem {
                     dark-mode: root.dark-mode;
+                    accent-color: root.accent-color;
+                    accent-soft-color: root.accent-soft-color;
                     horizontal-stretch: 1;
                     label: "Reader";
                     selected: root.active-view == "reader";
