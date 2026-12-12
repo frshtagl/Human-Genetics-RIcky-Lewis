@@ -1,0 +1,121 @@
+CHAPTER 10 — GENE ACTION: FROM DNA TO PROTEIN
+
+CHAPTER SNAPSHOT
+Genes provide instructions for RNA and protein products. Gene expression links genotype to phenotype: DNA is transcribed into RNA, and selected RNA molecules guide protein synthesis. Proteins are amino-acid chains whose three-dimensional conformations enable their functions.
+
+LEARNING OUTCOMES
+1. Explain the relationship between proteins and amino acids.
+2. Explain the relationship between genes and proteins.
+3. List the major types of RNA molecules and their functions.
+4. Explain the importance of transcription factors.
+5. List the steps of transcription.
+6. Discuss how researchers deduced the genetic code.
+7. List the steps of protein synthesis.
+8. Define the four components of a protein's shape.
+9. Explain the importance of protein folding.
+
+10.1 THE IMPORTANCE OF PROTEINS
+Amino acids are the building blocks of proteins. Each common amino acid has a central carbon attached to an amino group, a carboxyl group, hydrogen and a distinctive R group. The R group determines properties such as charge, polarity and hydrophobicity. Nine amino acids are essential in the human diet because the body cannot synthesise enough of them.
+
+Amino acids join through peptide bonds to form polypeptide chains. Genes provide information determining amino-acid order. Dietary proteins are digested into amino acids; intact dietary proteins do not simply become the same proteins in the consumer's tissues. Proteins perform structural, transport, signalling, immune, contractile and catalytic roles.
+
+10.2 TRANSCRIPTION COPIES THE INFORMATION IN DNA
+Transcription synthesises RNA using one DNA strand as a template. RNA polymerase reads the template 3′→5′ and synthesises RNA 5′→3′. RNA resembles the coding DNA strand except uracil replaces thymine.
+
+Major RNA types:
+• Messenger RNA (mRNA) carries coding information to ribosomes.
+• Transfer RNA (tRNA) carries amino acids and uses an anticodon to recognise mRNA codons.
+• Ribosomal RNA (rRNA) is a structural and catalytic component of ribosomes.
+• Small nuclear RNA (snRNA) participates in pre-mRNA splicing.
+• MicroRNA (miRNA) and other noncoding RNAs regulate gene expression.
+
+Transcription factors bind particular DNA sequences and regulate transcription. Activators increase transcription in appropriate contexts; repressors reduce it. Promoters help position transcription machinery. Enhancers can influence transcription from a distance through regulatory proteins and chromatin contacts.
+
+10.2.1 STEPS OF TRANSCRIPTION
+1. Initiation: RNA polymerase and required transcription factors assemble at a promoter; DNA locally opens.
+2. Elongation: RNA polymerase moves along the template and adds complementary ribonucleotides.
+3. Termination: transcription ends and the RNA transcript is released.
+
+Eukaryotic pre-mRNA is processed: a 5′ cap is added, introns are removed and exons joined by splicing, and a poly-A tail is added at the 3′ end. These modifications support stability, export and translation. Alternative splicing retains different exon combinations in mature transcripts.
+
+10.3 TRANSLATION OF A PROTEIN
+Translation converts mRNA nucleotide sequence into an amino-acid sequence. The genetic code is read in triplets called codons. There are 64 possible codons: 61 specify amino acids and three signal termination. AUG is the usual start codon and encodes methionine; UAA, UAG and UGA are stop codons.
+
+Researchers deciphered the code using cell-free protein-synthesis systems, synthetic RNA molecules and experiments linking RNA sequences to amino acids incorporated into proteins.
+
+10.3.1 STEPS OF PROTEIN SYNTHESIS
+1. Initiation: the small ribosomal subunit associates with mRNA and initiator tRNA; the large subunit joins.
+2. Elongation: aminoacyl-tRNAs enter the ribosome, codon–anticodon pairing is checked, peptide bonds form and the ribosome moves along mRNA.
+3. Termination: a stop codon is reached; a release factor promotes release of the completed polypeptide.
+
+The ribosome reads mRNA 5′→3′. The polypeptide grows from its amino (N) terminus toward its carboxyl (C) terminus. A coding insertion or deletion not divisible by three can alter the reading frame.
+
+10.4 PROCESSING A PROTEIN
+A protein's shape is described at four levels:
+• Primary structure: linear amino-acid sequence.
+• Secondary structure: local patterns, especially alpha helices and beta sheets.
+• Tertiary structure: overall three-dimensional conformation of one polypeptide.
+• Quaternary structure: association of two or more polypeptide subunits. Not all proteins have quaternary structure.
+
+Protein folding is essential because conformation determines interactions and function. Hydrophobic interactions, hydrogen bonds, ionic interactions, van der Waals forces and disulfide bonds can contribute. Molecular chaperones assist folding and reduce aggregation, but do not specify amino-acid sequence. Proteins may undergo cleavage, phosphorylation, glycosylation or assembly with other subunits. Signal sequences and transport systems direct proteins to cellular destinations; misfolded proteins may be retained or degraded.
+
+HIGH-YIELD COMPARISON
+| Process | Main event | Product |
+| --- | --- | --- |
+| Transcription | DNA template is copied | RNA |
+| RNA processing | Capping, splicing and polyadenylation | Mature mRNA |
+| Translation | mRNA codons direct amino-acid order | Polypeptide |
+| Protein folding | Polypeptide acquires conformation | Functional or partly folded protein |
+
+COMMON EXAM TRAPS
+• RNA polymerase synthesises RNA 5′→3′.
+• The coding DNA strand resembles RNA but contains T rather than U.
+• Introns are removed and exons joined during splicing.
+• AUG is the usual start; UAA, UAG and UGA are stops.
+• Stop codons recruit release factors, not tRNAs.
+• Not every protein has quaternary structure.
+• Gene expression can change without DNA-sequence mutation.
+
+ACTIVE RECALL
+1. What distinguishes common amino acids? Answer: Their R groups.
+2. Which RNA carries amino acids to ribosomes? Answer: tRNA.
+3. What do transcription factors do? Answer: Bind regulatory DNA and influence transcription.
+4. Name the stages of transcription. Answer: Initiation, elongation and termination.
+5. Name four protein-structure levels. Answer: Primary, secondary, tertiary and quaternary.
+6. Why is folding important? Answer: Conformation determines molecular interactions and function.
+
+MCQ SELF-TEST
+1. Which component distinguishes one common amino acid from another? A. Central carbon B. R group C. Amino group D. Peptide bond
+Answer: B. The R group varies among amino acids and determines many chemical properties.
+2. Which RNA carries an amino acid? A. mRNA B. rRNA C. tRNA D. miRNA
+Answer: C. tRNA carries an amino acid and pairs its anticodon with an mRNA codon.
+3. RNA polymerase synthesises RNA: A. 3′→5′ B. 5′→3′ C. Both directions D. N-to-C
+Answer: B. Nucleotides are added to the 3′ end of the growing RNA.
+4. Which event removes introns? A. Translation B. Splicing C. Replication D. Glycosylation
+Answer: B. Splicing removes introns and joins exons.
+5. Which is a stop codon? A. AUG B. UGG C. UAA D. GCA
+Answer: C. UAA is one of the three standard stop codons.
+6. Which level describes amino-acid sequence? A. Primary B. Secondary C. Tertiary D. Quaternary
+Answer: A. Primary structure is the linear amino-acid sequence.
+7. What is the main role of a molecular chaperone? A. Encode amino acids B. Assist folding C. Replicate DNA D. Cut introns
+Answer: B. Chaperones assist folding and limit aggregation.
+8. Which statement about the genetic code is correct? A. Codons encode several amino acids B. It is read in triplets C. It has 20 codons D. Stop codons encode methionine
+Answer: B. Codons are triplets; the standard code has 61 sense codons and three stops.
+
+GLOSSARY
+Amino acid — Organic molecule used as a protein building block.
+Peptide bond — Covalent bond joining amino acids.
+Transcription factor — Protein that binds DNA and regulates transcription.
+Codon — Three-base mRNA sequence specifying an amino acid or stop.
+Anticodon — Three-base tRNA sequence pairing with a codon.
+Polypeptide — Chain of amino acids.
+Conformation — Three-dimensional shape of a protein.
+Molecular chaperone — Protein assisting folding and reducing aggregation.
+
+SELECTED REFERENCES
+• Supplied Human Genetics textbook, Chapter 10, “Gene Action: From DNA to Protein,” sections 10.1–10.4.
+• NHGRI, Talking Glossary: https://www.genome.gov/genetics-glossary
+• Alberts et al., Molecular Biology of the Cell: https://www.ncbi.nlm.nih.gov/books/NBK26887/
+
+EDITORIAL NOTE
+The section sequence and learning outcomes follow the supplied Chapter 10. The original textbook remains the primary source for its full examples and figures.

@@ -1,0 +1,119 @@
+CHAPTER 11 — GENE EXPRESSION AND EPIGENETICS
+
+CHAPTER SNAPSHOT
+Gene expression changes across tissues and over time. Epigenetic mechanisms influence which parts of the genome are accessible without changing the DNA base sequence. Alternative RNA processing, noncoding RNAs and the large non-protein-coding portion of the genome further expand how genetic information is used.
+
+LEARNING OUTCOMES
+1. Define epigenetic.
+2. Explain how placenta development, globin-chain switching, organ development and changing cellular proteins illustrate gene expression.
+3. Explain how small molecules binding histone proteins control gene expression by remodelling chromatin.
+4. Explain how microRNAs and microproteins control transcription.
+5. Explain how division of genes into exons and introns maximises encoded proteins.
+6. Discuss how viral DNA, noncoding RNAs and repeated DNA sequences account for large proportions of the human genome.
+
+11.1 GENE EXPRESSION THROUGH TIME AND TISSUE
+Gene expression is the use of information in a gene to produce a functional RNA or protein. The collection of RNA molecules present in a cell or tissue at a particular time is its transcriptome. Different tissues express different suites of genes, and a tissue can alter expression as an organism develops, ages or responds to its environment.
+
+Housekeeping genes support basic cellular functions and are expressed in many cell types. Other genes are tissue-specific, developmental-stage-specific or responsive to internal and external signals. Gene expression is dynamic rather than fixed.
+
+11.1.1 Placenta development
+The placenta contains specialised cell populations. Gene-expression patterns help explain how placental cells invade the uterine lining, establish blood supply, produce hormones and modulate maternal immune responses. Single-cell transcriptomics distinguishes expression profiles of different placental cell types and follows their changing roles.
+
+11.1.2 Globin-chain switching
+Haemoglobin contains globin polypeptide chains. The types of globin chains expressed change during development: embryonic, fetal and adult haemoglobins have different globin-chain compositions. The switch illustrates how genes in a family are activated or reduced at particular stages. Protein composition changes without a change in the DNA sequence of the globin genes.
+
+11.1.3 Organ development and cell specialisation
+As organs develop, cells acquire specialised functions by turning selected genes on or off. A collagen-producing cell expresses a different gene set from a muscle cell that produces contractile proteins. Similar specialised cell fates can arise through different sequences and timing of gene expression.
+
+11.2 CONTROL OF GENE EXPRESSION
+Gene expression is regulated by chromatin structure, transcription factors, RNA processing and RNA stability. DNA associates with histone proteins to form chromatin. Chemical groups attached to histones influence DNA packaging and accessibility to transcription machinery.
+
+11.2.1 Histone modification and chromatin remodelling
+Histones can be modified by small chemical groups, including acetyl, methyl and phosphate groups. These modifications alter interactions among histones, DNA and regulatory proteins. Histone acetylation is often associated with more open chromatin and greater access for transcription factors. Histone methylation can be associated with activation or repression depending on residue and context; it is not uniformly activating or silencing.
+
+Chromatin-remodelling complexes reposition or restructure nucleosomes, changing DNA accessibility. Epigenetic changes do not alter the DNA base sequence. Many are reversible and can be maintained through cell division; transmission through multiple generations is more limited and locus-dependent.
+
+11.2.2 MicroRNAs and microproteins
+MicroRNAs are short noncoding RNAs that associate with protein complexes and bind target RNAs. They can reduce translation or promote degradation of target transcripts, lowering production of particular proteins.
+
+Microproteins are small proteins that can influence the activity of larger proteins or protein complexes, including components of gene-expression pathways. Do not confuse microproteins with microRNAs: one is a small protein, the other is a short RNA.
+
+11.3 MAXIMISING GENETIC INFORMATION
+Many eukaryotic genes contain exons and introns. Exons are retained in mature RNA, while introns are removed during splicing. Alternative splicing combines exons in different ways, allowing one gene to produce multiple mRNA transcripts and potentially different protein products. The number and function of products depend on transcript stability, translation and tissue context.
+
+Alternative splicing can involve exon skipping, alternative 5′ or 3′ splice sites and intron retention. A change in splicing can alter a protein sequence, remove a functional domain or change whether an RNA is translated.
+
+11.4 MOST OF THE HUMAN GENOME DOES NOT ENCODE PROTEIN
+Only a small fraction of the human genome directly encodes protein. The remaining DNA includes introns, regulatory sequences, structural regions, repeated sequences, remnants of ancient viral insertions and genes that produce functional noncoding RNAs.
+
+11.4.1 Viral DNA
+Endogenous retroviral sequences are remnants of viral DNA that became integrated into ancestral germline genomes and were inherited. Most no longer form infectious viruses, although some sequences have been co-opted for biological functions or can influence gene regulation.
+
+11.4.2 Noncoding RNAs
+Noncoding RNA genes produce RNA molecules that are not translated into proteins. Examples include rRNA, tRNA, snRNA, miRNA and long noncoding RNA. These molecules participate in protein synthesis, RNA processing, gene regulation and chromatin organisation. Non-protein-coding DNA is therefore not simply “junk.”
+
+11.4.3 Repeated DNA sequences
+Repeated DNA occurs in many forms, including tandem and interspersed repeats. Some repeats contribute to chromosome structure, genome organisation and gene regulation. Repeat copy number can vary among individuals and influence phenotype or genomic stability. Repeated sequences can also provide substrates for recombination and mutation.
+
+HIGH-YIELD COMPARISON
+| Concept | Main point | Example |
+| --- | --- | --- |
+| Tissue-specific expression | Different cell types express different genes | Collagen-producing versus muscle cells |
+| Developmental expression | Expression changes with stage | Globin-chain switching |
+| Epigenetic regulation | Gene activity changes without DNA sequence change | Histone modification |
+| Alternative splicing | Exon combinations vary | Different isoforms from one gene |
+| Noncoding RNA | RNA functions without protein translation | miRNA, rRNA, tRNA |
+| Repeated DNA | Repeated sequences occur throughout genome | Tandem and interspersed repeats |
+
+COMMON EXAM TRAPS
+• Gene-expression changes do not necessarily indicate DNA mutation.
+• Transcriptome means RNA present in a cell or tissue at a particular time.
+• Histone methylation is context-dependent.
+• MicroRNA is RNA; a microprotein is a small protein.
+• Introns are removed; exons are retained in mature RNA.
+• Alternative splicing can increase transcript and protein diversity.
+• Noncoding DNA includes functional regulatory and RNA-producing sequences.
+• Endogenous viral remnants are not automatically infectious viruses.
+
+ACTIVE RECALL
+1. What is the transcriptome? Answer: RNA molecules present in a cell or tissue at a particular time.
+2. What does globin-chain switching demonstrate? Answer: Developmental gene-expression changes alter haemoglobin composition.
+3. How can histone modifications influence transcription? Answer: They alter chromatin interactions and DNA accessibility.
+4. How do microRNAs reduce protein production? Answer: They bind target RNAs and reduce translation or promote RNA degradation.
+5. How can one gene produce multiple transcripts? Answer: Alternative splicing combines exons in different ways.
+6. Name three non-protein-coding genome components. Answer: Introns, regulatory sequences and noncoding RNA genes; repeats and endogenous viral sequences are further examples.
+
+MCQ SELF-TEST
+1. The transcriptome is: A. All DNA B. RNA present in a cell at a given time C. All proteins in blood D. All chromosome bands
+Answer: B. The transcriptome is the collection of RNA molecules expressed in a defined cell or tissue at a particular time.
+2. Globin-chain switching is: A. DNA deletion B. Developmental gene-expression change C. Nondisjunction D. Protein digestion
+Answer: B. Different globin genes are expressed at different developmental stages.
+3. Which histone modification is often associated with more accessible chromatin? A. Acetylation B. Every methylation mark C. DNA deletion D. Translocation
+Answer: A. Histone acetylation is commonly associated with more open chromatin, although context matters.
+4. A microRNA is: A. A small protein B. A short noncoding RNA C. A chromosome D. A DNA polymerase
+Answer: B. MicroRNAs regulate target RNA stability and translation.
+5. Alternative splicing involves: A. DNA replication B. Different exon combinations C. Chromosome duplication D. Protein degradation only
+Answer: B. Alternative splicing produces different mature transcripts from a pre-mRNA.
+6. Which statement is correct? A. All noncoding DNA is useless B. Noncoding DNA includes regulatory sequences and RNA genes C. All repeats are viral D. Introns encode all proteins
+Answer: B. Noncoding regions include functional elements.
+7. Endogenous retroviral sequences are: A. Always infectious viruses B. Ancient viral-derived sequences integrated in inherited genomes C. Mitochondrial ribosomes D. Histones
+Answer: B. They are remnants of ancestral viral insertions; most are not infectious viruses.
+8. Which comparison is correct? A. miRNA is a protein B. Microprotein is a small protein C. Introns remain in all mature mRNA D. Exons are always removed
+Answer: B. Microproteins are small proteins; miRNAs are noncoding RNAs.
+
+GLOSSARY
+Gene expression — Use of genetic information to produce functional RNA or protein.
+Transcriptome — RNA molecules present in a cell or tissue at a particular time.
+Epigenetic — Gene-activity regulation without changing DNA base sequence.
+Histone modification — Chemical alteration of histones that can affect chromatin and transcription.
+MicroRNA — Short noncoding RNA regulating target RNA.
+Microprotein — Small protein influencing cellular regulatory processes.
+Alternative splicing — Different mature RNA transcripts produced by varying exon inclusion.
+Endogenous retroviral sequence — Inherited genomic sequence derived from an ancestral retroviral insertion.
+
+SELECTED REFERENCES
+• Supplied Human Genetics textbook, Chapter 11, “Gene Expression and Epigenetics,” sections 11.1–11.4.
+• NHGRI, Epigenomics Fact Sheet: https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet
+
+EDITORIAL NOTE
+The learning outcomes and section order follow the supplied Chapter 11. Examples are summarised for revision; the source chapter contains the full developmental and genomic examples.

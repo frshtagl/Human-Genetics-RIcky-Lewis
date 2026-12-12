@@ -1,0 +1,141 @@
+CHAPTER 12 — GENE MUTATION
+
+CHAPTER SNAPSHOT
+DNA sequence variants arise spontaneously or after exposure to mutagens. Their effects depend on type, position, gene, cell lineage and environment. DNA repair limits damage. A variant can be neutral, disease-causing or protective; not every DNA difference is a disease mutation.
+
+LEARNING OUTCOMES
+1. Distinguish mutation and mutant.
+2. Define polymorphism.
+3. Distinguish germline and somatic mutations.
+4. Describe mutations in beta-globin and collagen genes.
+5. Explain how mutations in one gene can cause more than one illness.
+6. Explain spontaneous and induced mutations.
+7. Describe the two types of single-base mutations.
+8. Explain consequences of splice-site mutations.
+9. Discuss mutations that add, remove or move DNA nucleotides.
+10. Describe how pseudogenes and transposons can cause mutations.
+11. Give examples of how mutation location affects phenotype.
+12. Describe a conditional mutation.
+13. List types of damage repaired by DNA repair mechanisms.
+14. Describe types of DNA repair.
+
+12.1 THE NATURE OF GENE VARIANTS
+A mutation is a change in genetic material; a mutant is an organism, cell or allele carrying a mutation. A polymorphism is a relatively common DNA variant, traditionally often defined using a population frequency threshold around 1%. Frequency alone does not prove that a variant is harmless. “Variant” is a broad term for DNA differences, including benign, uncertain and disease-associated changes.
+
+Germline mutations occur in cells that contribute to eggs or sperm and can be transmitted to offspring. Somatic mutations arise in non-reproductive cells and are generally not inherited by offspring, although they can contribute to mosaicism, cancer or tissue-specific disease. Gonadal mosaicism occurs when only a subset of reproductive cells carries a variant, creating recurrence risk even when the variant is not detected in parental blood.
+
+12.2 A CLOSER LOOK AT TWO MUTATIONS
+12.2.1 Beta-globin variants
+The beta-globin gene encodes a haemoglobin chain. A single-base substitution can change an amino acid and cause sickle-cell disease; altered haemoglobin can polymerise under low-oxygen conditions and distort red blood cells. Other beta-globin variants reduce or prevent production of a beta-globin chain and contribute to beta-thalassaemia. Variants in the same gene can therefore have different molecular effects and clinical consequences.
+
+12.2.2 Collagen variants
+Collagen genes encode proteins that provide strength and structure to connective tissues. Variants can alter collagen quantity, amino-acid sequence, processing or assembly. Depending on gene and position, collagen variants can cause distinct disorders affecting bone, skin, joints, blood vessels or other tissues.
+
+12.3 ALLELIC DISEASES
+Allelic diseases are different disorders caused by different variants in the same gene. The effect may depend on whether the variant changes protein amount, structure, processing or function. A single gene can therefore be associated with more than one phenotype. Genetically heterogeneous disorders can also arise from variants in different genes affecting the same pathway.
+
+12.4 CAUSES OF MUTATION
+Spontaneous mutations can arise from DNA replication errors or chemical changes to DNA bases, including deamination, depurination and oxidative damage. Mutation rates vary among genes and genomic contexts; repeated DNA sequences can be prone to some replication errors.
+
+Induced mutations arise after exposure to mutagens such as ultraviolet radiation, ionising radiation and certain chemicals. Mutagens can damage bases, create abnormal bonds, generate crosslinks or cause strand breaks. A DNA lesion is not necessarily a permanent mutation: repair may restore the original sequence. A stable mutation can arise if damage is copied or repaired inaccurately.
+
+12.5 TYPES OF MUTATIONS
+12.5.1 Single-base substitutions
+A transition substitutes one purine for another purine (A and G) or one pyrimidine for another (C and T). A transversion substitutes a purine for a pyrimidine or vice versa. A substitution can be synonymous, missense or nonsense in a coding region, depending on its effect on the encoded amino acid or stop signal.
+
+12.5.2 Splice-site mutations
+Splice-site variants disrupt recognition of intron boundaries or regulatory elements needed for correct RNA splicing. Outcomes include exon skipping, intron retention or use of an abnormal splice site. The resulting transcript may encode an altered protein or be degraded.
+
+12.5.3 Insertions, deletions and movement of nucleotides
+Insertions add DNA bases and deletions remove them. In coding sequence, an insertion or deletion not divisible by three can shift the reading frame; changes divisible by three preserve the downstream frame but add or remove amino acids. Larger changes can affect regulatory elements or gene dosage.
+
+Translocations and other rearrangements move DNA segments to new locations. A rearrangement can interrupt a gene, change its regulatory environment or bring it near a different promoter. Copy-number variants include deletions and duplications that alter the number of copies of a genomic segment.
+
+12.5.4 Pseudogenes and transposons
+Pseudogenes resemble functional genes but have lost some or all ability to encode a normal functional product. Their sequences can contribute to mutations through recombination with related functional genes or by disrupting genomic organisation.
+
+Transposons are mobile DNA elements. Their insertion into a gene or regulatory region can disrupt normal function or alter expression. Some transposable elements move through an RNA intermediate; others move as DNA.
+
+12.6 THE IMPORTANCE OF POSITION
+A mutation's consequence depends on where it occurs. A coding variant can change an amino acid, create a stop codon or alter splicing. A regulatory variant can change amount, timing or tissue distribution of expression. A variant in a region with little measurable function may have no detectable effect. Different positions in one gene can therefore produce different phenotypes.
+
+A conditional mutation produces an observable effect only under particular environmental or physiological conditions. A temperature-sensitive variant, for example, may impair protein function at one temperature but not another.
+
+12.7 DNA REPAIR
+DNA is damaged by replication errors, spontaneous chemical reactions, ultraviolet light, ionising radiation and other exposures. Repair systems recognise different classes of damage:
+• Direct reversal: some lesions can be chemically reversed without removing a stretch of DNA. Humans lack photoreactivation that uses light to split UV-induced pyrimidine dimers.
+• Base excision repair (BER): removes small chemically altered bases; DNA glycosylases recognise damaged bases, and the site is processed and replaced.
+• Nucleotide excision repair (NER): removes a short DNA segment containing bulky, helix-distorting lesions, including UV photoproducts.
+• Mismatch repair (MMR): corrects mispaired bases and small insertion/deletion loops that escape replication proofreading.
+• Double-strand break repair: homologous recombination uses a homologous DNA template; nonhomologous end joining rejoins broken ends and can introduce small sequence changes.
+
+DNA repair reduces mutation accumulation but is not perfect. A defect in a repair pathway can increase susceptibility to particular mutation types and disease.
+
+HIGH-YIELD COMPARISON
+| Concept | Definition or consequence |
+| --- | --- |
+| Mutation | Change in genetic material |
+| Mutant | Cell or organism carrying a mutation |
+| Polymorphism | Relatively common DNA variant |
+| Germline mutation | Can be transmitted to offspring |
+| Somatic mutation | Arises in non-reproductive cell lineage |
+| Transition | Purine↔purine or pyrimidine↔pyrimidine substitution |
+| Transversion | Purine↔pyrimidine substitution |
+| Frameshift | Reading-frame change caused by non-triplet coding indel |
+| Conditional mutation | Phenotypic effect appears under specific conditions |
+
+COMMON EXAM TRAPS
+• Mutation is the DNA change; mutant describes the carrier.
+• A common polymorphism is not automatically harmless.
+• Gonadal mosaicism can create recurrence risk even if parental blood is negative.
+• Sickle-cell disease and beta-thalassaemia involve different beta-globin variant mechanisms.
+• Splice-site variants alter RNA processing.
+• Pseudogenes can contribute to mutation through recombination.
+• Transposons can disrupt genes or regulatory regions.
+• Mutation effects depend on position and environment.
+• Humans do not use photoreactivation to repair UV pyrimidine dimers.
+
+ACTIVE RECALL
+1. Mutation versus mutant? Answer: Mutation is the genetic change; a mutant is the carrier.
+2. What is gonadal mosaicism? Answer: A subset of reproductive cells carries a variant.
+3. Name the two substitution classes. Answer: Transition and transversion.
+4. How can a transposon cause mutation? Answer: Insertion can interrupt coding or regulatory DNA.
+5. What is a conditional mutation? Answer: Its effect appears only under particular conditions.
+6. Which pathway removes bulky UV lesions? Answer: Nucleotide excision repair.
+
+MCQ SELF-TEST
+1. A mutant is: A. The DNA change itself B. A cell or organism carrying a mutation C. A repair enzyme D. A chromosome stain
+Answer: B. Mutation names the change; mutant names the carrier.
+2. A transition is: A. A↔G B. A↔C C. G↔T D. C↔A
+Answer: A. A and G are purines; C↔T is also a transition because both are pyrimidines.
+3. Gonadal mosaicism means: A. Every somatic cell has a variant B. Only some reproductive cells carry a variant C. Both parents are affected D. A chromosome is missing
+Answer: B. A subset of reproductive cells can carry a variant absent from parental blood.
+4. A splice-site mutation can cause: A. Exon skipping B. More chromosomes C. Polyploidy D. Protein digestion
+Answer: A. Abnormal splice recognition can cause exon skipping or intron retention.
+5. Which mobile element can disrupt a gene by insertion? A. Histone B. Transposon C. Ribosome D. Centromere
+Answer: B. A transposon can insert into coding or regulatory DNA.
+6. A conditional mutation has an effect that: A. Is always lethal B. Appears under specific conditions C. Cannot be inherited D. Changes every chromosome
+Answer: B. The phenotype depends on an environmental or physiological condition.
+7. Which repair pathway removes bulky helix-distorting lesions? A. NER B. MMR C. Translation D. NHEJ only
+Answer: A. Nucleotide excision repair removes a segment containing the lesion.
+8. Which beta-globin statement is correct? A. All variants cause identical disease B. Different variants can cause sickle-cell disease or beta-thalassaemia C. It is mitochondrial D. It encodes collagen
+Answer: B. Variants can alter chain structure or production.
+
+GLOSSARY
+Mutation — Change in DNA sequence or genetic material.
+Mutant — Organism, cell or allele carrying a mutation.
+Polymorphism — Relatively common DNA variant.
+Gonadal mosaicism — Variant present in a subset of germ cells.
+Transition — Substitution within purine or pyrimidine class.
+Transversion — Substitution between purine and pyrimidine classes.
+Transposon — Mobile DNA element capable of changing genomic position.
+Conditional mutation — Variant whose effect depends on specific conditions.
+
+SELECTED REFERENCES
+• Supplied Human Genetics textbook, Chapter 12, “Gene Mutation,” sections 12.1–12.7.
+• GeneReviews, Lynch Syndrome: https://www.ncbi.nlm.nih.gov/books/NBK1211/
+• GeneReviews, Xeroderma Pigmentosum: https://www.ncbi.nlm.nih.gov/books/NBK1397/
+• Alberts et al., Molecular Biology of the Cell, DNA Repair: https://www.ncbi.nlm.nih.gov/books/NBK26879/
+
+EDITORIAL NOTE
+The learning outcomes and section order follow the supplied Chapter 12. “Polymorphism” is presented in its traditional population-frequency sense; clinical interpretation requires more than frequency alone.

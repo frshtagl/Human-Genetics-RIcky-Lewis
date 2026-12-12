@@ -1,0 +1,131 @@
+CHAPTER 13 — CHROMOSOMES
+
+CHAPTER SNAPSHOT
+Chromosomes package DNA and transmit groups of genes during cell division and inheritance. Abnormalities can involve number or structure. Their consequences depend on the amount and identity of genetic material affected, breakpoint location, mosaicism and parent-of-origin effects. Cytogenetic methods provide complementary ways to detect chromosome changes.
+
+LEARNING OUTCOMES
+1. List the major parts of a chromosome.
+2. List chromosome types based on centromere position.
+3. Describe how chromosomes are obtained, prepared, detected and depicted.
+4. Explain how atypical chromosome numbers arise.
+5. Distinguish polyploidy from aneuploidy.
+6. Describe specific aneuploid conditions.
+7. Distinguish consequences of balanced versus unbalanced chromosomes.
+8. Describe deletions, duplications and two major types of translocation.
+9. Distinguish two types of inversion.
+10. Describe consequences of an isochromosome.
+11. Describe consequences of a ring chromosome.
+12. Explain how both copies of a DNA sequence can be inherited from one parent.
+13. Describe how uniparental inheritance can affect health.
+
+13.1 PORTRAIT OF A CHROMOSOME
+A chromosome is a DNA molecule associated with proteins. In a replicated chromosome, two sister chromatids are joined at the centromere. The centromere is the major constriction and provides the site for kinetochore assembly, enabling spindle attachment. Telomeres protect chromosome ends. Chromatin includes euchromatin, generally less condensed and often gene-rich, and heterochromatin, more condensed and often enriched in repetitive sequences.
+
+The centromere divides a chromosome into a short p arm and a long q arm. Based on centromere position:
+• Metacentric: centromere near the middle; arms are similar in length.
+• Submetacentric: centromere off-centre; arms differ in length.
+• Acrocentric: centromere near one end; one arm is very short.
+
+13.2 DETECTING CHROMOSOMES
+Chromosome analysis often begins with cells that can be cultured or prepared for examination. Cells are arrested in metaphase, when chromosomes are condensed and easier to distinguish. They are treated to spread chromosomes, stained to produce banding patterns and photographed. A karyotype arranges chromosomes into homologous pairs by size, banding pattern and centromere position.
+
+G-banding reveals characteristic light and dark bands. Fluorescence in situ hybridisation (FISH) uses fluorescent DNA probes to identify selected chromosome regions, copy numbers or rearrangements. Chromosomal microarray detects gains and losses of DNA across the genome but generally does not identify balanced rearrangements that do not change DNA dosage. Each method has different resolution and scope.
+
+13.3 ATYPICAL CHROMOSOME NUMBER
+Aneuploidy is an abnormal number of individual chromosomes, usually caused by nondisjunction or anaphase lag. Nondisjunction occurs when homologous chromosomes fail to separate in meiosis I or sister chromatids fail to separate in meiosis II. Errors after fertilisation can produce mosaic individuals with more than one chromosome complement.
+
+Polyploidy is the presence of extra complete chromosome sets, such as triploidy (three sets) or tetraploidy (four sets). It can arise through abnormal fertilisation or formation of a diploid gamete. Aneuploidy and polyploidy are not interchangeable: the first affects individual chromosomes; the second affects whole chromosome sets.
+
+13.3.1 Specific aneuploid conditions
+Commonly discussed viable autosomal trisomies include trisomy 21 (Down syndrome), trisomy 18 (Edwards syndrome) and trisomy 13 (Patau syndrome). Sex-chromosome aneuploidies include 45,X; 47,XXY; 47,XXX; and 47,XYY. Clinical features vary among individuals and can be influenced by mosaicism, chromosome structure and gene dosage.
+
+13.4 ATYPICAL CHROMOSOME STRUCTURE
+Balanced rearrangements have no net gain or loss of genetic material at the resolution of the test, whereas unbalanced rearrangements include extra or missing material. A balanced rearrangement can still cause symptoms if a breakpoint interrupts a gene or alters regulation. It can also affect reproduction if meiosis produces unbalanced gametes.
+
+13.4.1 Deletions and duplications
+A deletion removes a chromosome segment; a duplication creates an additional copy. They can arise through unequal crossing over, abnormal recombination or chromosome breakage and repair. Consequences depend on the genes and regulatory elements involved and the size and location of the segment.
+
+13.4.2 Translocations
+A reciprocal translocation exchanges segments between two nonhomologous chromosomes. A Robertsonian translocation involves fusion of the long arms of two acrocentric chromosomes, with loss of their short arms. A carrier may be phenotypically unaffected if balanced, but can produce gametes with unbalanced chromosome content.
+
+13.4.3 Inversions
+An inversion occurs when a chromosome segment breaks, rotates and reinserts in reverse orientation. A paracentric inversion does not include the centromere. A pericentric inversion includes the centromere. Inversions can be balanced, but breakpoints can disrupt genes, and crossing over within an inversion loop can produce unbalanced recombinant chromosomes.
+
+13.4.4 Isochromosomes and ring chromosomes
+An isochromosome contains two copies of one chromosome arm and lacks the other arm. This duplicates genetic material from one arm and loses material from the other, altering gene dosage.
+
+A ring chromosome forms when chromosome ends break and the remaining ends join. Genetic material near the ends may be lost. Ring chromosomes can be unstable during cell division, producing mosaic cell populations with different chromosome complements.
+
+13.5 UNIPARENTAL DISOMY — A DOUBLE DOSE FROM ONE PARENT
+Uniparental disomy (UPD) occurs when both copies of a chromosome or segment are inherited from one parent rather than one from each parent. Heterodisomy means two different homologues from one parent are inherited; isodisomy means two copies of the same parental homologue are inherited. UPD can arise through mechanisms such as trisomy rescue.
+
+UPD can affect health in two main ways. First, it can alter expression of imprinted genes because both copies carry the same parental imprint. Second, isodisomy can make a recessive pathogenic variant homozygous if the parent transmitted a chromosome carrying that variant. The effect depends on chromosome, region, imprinting pattern and variant.
+
+HIGH-YIELD COMPARISON
+| Method or change | What it detects or describes | Key limitation |
+| --- | --- | --- |
+| Karyotype | Chromosome number and large structural changes | Limited resolution for small variants |
+| G-banding | Characteristic chromosome band patterns | Requires suitable chromosome preparations |
+| FISH | Targeted chromosome regions or rearrangements | Only regions tested by probes |
+| Chromosomal microarray | Many copy-number gains and losses | Usually misses balanced rearrangements |
+| Aneuploidy | Gain or loss of individual chromosomes | Not a whole extra chromosome set |
+| Polyploidy | Extra complete chromosome sets | Not the same as trisomy |
+| Balanced rearrangement | No net dosage change at test resolution | Breakpoints can still disrupt genes |
+| UPD | Both copies inherited from one parent | Can alter imprinting or expose recessive alleles |
+
+COMMON EXAM TRAPS
+• The centromere is the major constriction; telomeres protect chromosome ends.
+• p is the short arm; q is the long arm.
+• Aneuploidy changes individual chromosome number; polyploidy changes complete sets.
+• Meiosis I nondisjunction involves homologues; meiosis II involves sister chromatids.
+• Microarray detects copy-number changes but generally misses balanced translocations.
+• Balanced rearrangements can still disrupt genes or affect reproduction.
+• Paracentric inversions exclude the centromere; pericentric inversions include it.
+• Isochromosomes duplicate one arm and lose the other.
+• Ring chromosomes can be mitotically unstable.
+• UPD can affect imprinted expression or expose a recessive variant.
+
+ACTIVE RECALL
+1. What are chromosome landmarks? Answer: Sister chromatids, centromere, kinetochore, p and q arms, telomeres and chromatin regions.
+2. What distinguishes metacentric, submetacentric and acrocentric chromosomes? Answer: Centromere position.
+3. Why are metaphase chromosomes used for karyotyping? Answer: They are condensed and easier to distinguish.
+4. Aneuploidy versus polyploidy? Answer: Individual chromosome gain/loss versus extra complete sets.
+5. What is the difference between reciprocal and Robertsonian translocation? Answer: Reciprocal exchanges segments between nonhomologous chromosomes; Robertsonian fusion involves long arms of acrocentric chromosomes.
+6. What is UPD? Answer: Both copies of a chromosome or segment are inherited from one parent.
+
+MCQ SELF-TEST
+1. The short arm of a chromosome is: A. q B. p C. t D. c
+Answer: B. p is the short arm; q is the long arm.
+2. A chromosome with a centromere near the middle is: A. Acrocentric B. Metacentric C. Telocentric D. Ring
+Answer: B. Metacentric chromosomes have arms of roughly similar length.
+3. Which method arranges metaphase chromosomes into pairs? A. Karyotyping B. PCR C. Western blot D. ELISA
+Answer: A. Karyotyping depicts chromosome number and large structural features.
+4. Polyploidy refers to: A. Loss of one chromosome B. Extra complete chromosome sets C. Single-base substitution D. Balanced inversion
+Answer: B. Polyploidy changes whole chromosome-set number.
+5. Which method is generally unable to detect a balanced translocation without copy-number change? A. Karyotype B. FISH with suitable probes C. Chromosomal microarray D. Breakpoint sequencing
+Answer: C. Microarray measures dosage and generally does not reveal balanced exchanges.
+6. A pericentric inversion: A. Excludes centromere B. Includes centromere C. Always deletes p arm D. Is aneuploidy
+Answer: B. Pericentric inversion includes the centromere.
+7. A ring chromosome can be unstable because: A. It has no DNA B. It may mis-segregate during cell division C. It is always polyploid D. It cannot replicate
+Answer: B. Ring chromosomes may segregate irregularly, producing mosaicism.
+8. UPD can cause a disorder when: A. Both copies derive from one parent and imprinting or recessive alleles are affected B. A chromosome is always absent C. Every gene is deleted D. DNA becomes RNA
+Answer: A. Parent-of-origin imprinting and isodisomy-related homozygosity are key mechanisms.
+
+GLOSSARY
+Centromere — Chromosome region where the kinetochore assembles.
+Telomere — Protective chromosome-end structure.
+Metacentric — Chromosome with centromere near the middle.
+Aneuploidy — Gain or loss of individual chromosomes.
+Polyploidy — Presence of extra complete chromosome sets.
+Translocation — Movement or exchange of chromosome segments.
+Inversion — Reversal of a chromosome segment's orientation.
+Isochromosome — Chromosome with two copies of one arm and loss of the other.
+Uniparental disomy — Inheritance of both chromosome copies from one parent.
+
+SELECTED REFERENCES
+• Supplied Human Genetics textbook, Chapter 13, “Chromosomes,” sections 13.1–13.5.
+• MedlinePlus Genetics, Chromosome Abnormalities: https://medlineplus.gov/genetics/understanding/mutationsanddisorders/chromosomalconditions/
+• NCBI Bookshelf, Chromosomal Variation: https://www.ncbi.nlm.nih.gov/books/NBK115561/
+
+EDITORIAL NOTE
+The learning outcomes and section sequence follow the supplied Chapter 13. Detection limits depend on assay resolution, sample quality and mosaic fraction.
