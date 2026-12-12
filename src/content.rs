@@ -117,7 +117,7 @@ mod tests {
         }
         assert_eq!(
             counts.keys().copied().collect::<Vec<_>>(),
-            vec![1, 2, 3, 5, 6, 7, 8, 9]
+            vec![1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13]
         );
         assert!(counts.values().all(|count| *count >= 15));
     }
