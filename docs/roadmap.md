@@ -62,4 +62,4 @@
 - [x] Add CI validation for one-liner coverage, mindmap source/rendered assets and UI wiring.
 - [x] Preserve the signed AAB workflow and add a regression guard for its build, signing, ARM64 contents and artifact-upload requirements.
 - [ ] Verify the expanded mindmap viewer's pan and zoom behaviour on a physical Android device.
-- [ ] Confirm the new signed AAB artifact and signer-certificate fingerprint after these content changes.
+- [x] Confirm the signed AAB artifact and verify that its signer-certificate SHA-256 matches the persistent upload keystore.
