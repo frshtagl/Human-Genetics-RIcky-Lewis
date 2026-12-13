@@ -572,6 +572,7 @@ export struct OneLinerGroup {
 }
 
 export struct QuizRow {
+    index: int,
     chapter: string,
     chapter_number: int,
     question_label: string,
@@ -685,12 +686,19 @@ export component AppWindow inherits Window {
     in-out property<[QuizRow]> quiz-questions: [];
     in-out property<int> quiz-chapter-filter: 0;
     in-out property<int> quiz-reset-token: 0;
+    in-out property<int> quiz-current-question-index: -1;
+    in-out property<int> quiz-current-position: 0;
+    in-out property<int> quiz-question-count: 0;
+    in-out property<string> quiz-progress-label: "";
     in-out property<string> quiz-score-label: "0 correct · 0 answered";
     callback quiz-question-answered(bool);
     callback quiz-reset-requested();
+    callback quiz-filter-changed(int);
+    callback quiz-step-requested(int);
     changed quiz-chapter-filter => {
         root.quiz-reset-token += 1;
         root.quiz-reset-requested();
+        root.quiz-filter-changed(root.quiz-chapter-filter);
     }
     in-out property<[SearchRow]> search-results: [];
     in-out property<string> search-query: "";
@@ -2078,6 +2086,7 @@ export component AppWindow inherits Window {
                             clicked => {
                                 root.quiz-reset-token += 1;
                                 root.quiz-reset-requested();
+                                root.quiz-filter-changed(root.quiz-chapter-filter);
                             }
                         }
                     }
@@ -2106,7 +2115,7 @@ export component AppWindow inherits Window {
                     }
                 }
                 for item in root.quiz-questions : QuizQuestionCard {
-                    visible: root.quiz-chapter-filter == 0 || root.quiz-chapter-filter == item.chapter_number;
+                    visible: root.quiz-current-question-index == item.index;
                     chapter-label: item.chapter;
                     question-label: item.question_label;
                     stem: item.stem;
@@ -2127,6 +2136,36 @@ export component AppWindow inherits Window {
                     accent-soft-color: root.accent-soft-color;
                     accent-text-color: root.accent-text-color;
                     answered(correct) => { root.quiz-question-answered(correct); }
+                }
+                if root.quiz-question-count > 0 : HorizontalBox {
+                    width: 100%;
+                    spacing: 8px;
+                    if root.quiz-current-position > 0 : ActionButton {
+                        label: "PREVIOUS";
+                        width: 92px;
+                        height: 44px;
+                        dark-mode: root.dark-mode;
+                        clicked => { root.quiz-step-requested(-1); }
+                    }
+                    Rectangle { horizontal-stretch: 1px; }
+                    Text {
+                        text: root.quiz-progress-label;
+                        color: root.muted-color;
+                        font-size: 11px;
+                        font-weight: 750;
+                        vertical-alignment: center;
+                    }
+                    Rectangle { horizontal-stretch: 1px; }
+                    if root.quiz-current-position + 1 < root.quiz-question-count : ActionButton {
+                        label: "NEXT";
+                        width: 76px;
+                        height: 44px;
+                        dark-mode: root.dark-mode;
+                        primary: true;
+                        accent-color: root.accent-color;
+                        accent-text-color: root.accent-text-color;
+                        clicked => { root.quiz-step-requested(1); }
+                    }
                 }
             }
         }

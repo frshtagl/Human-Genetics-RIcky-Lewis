@@ -34,6 +34,9 @@ struct AppState {
     view_history: Vec<String>,
     storage_warning: Option<String>,
     book_package_warning: Option<String>,
+    quiz_questions: Vec<content::QuizQuestion>,
+    quiz_visible_indices: Vec<usize>,
+    quiz_current_position: usize,
 }
 
 fn open_store(
@@ -141,26 +144,103 @@ fn one_liner_groups() -> ModelRc<OneLinerGroup> {
     )
 }
 
-fn quiz_question_rows() -> ModelRc<QuizRow> {
+fn quiz_question_rows(questions: &[content::QuizQuestion]) -> ModelRc<QuizRow> {
     model(
-        all_quiz_questions()
-            .into_iter()
-            .map(|question| QuizRow {
+        questions
+            .iter()
+            .enumerate()
+            .map(|(index, question)| QuizRow {
+                index: index as i32,
                 chapter: format!("CHAPTER {}", question.chapter_number).into(),
                 chapter_number: question.chapter_number as i32,
                 question_label: format!("QUESTION {}", question.question_number).into(),
-                question: question.question.into(),
-                stem: question.stem.into(),
+                question: question.question.clone().into(),
+                stem: question.stem.clone().into(),
                 option_a: question.options[0].clone().into(),
                 option_b: question.options[1].clone().into(),
                 option_c: question.options[2].clone().into(),
                 option_d: question.options[3].clone().into(),
                 correct_option: question.correct_option as i32,
-                explanation: question.explanation.into(),
-                answer: question.answer.into(),
+                explanation: question.explanation.clone().into(),
+                answer: question.answer.clone().into(),
             })
             .collect(),
     )
+}
+
+fn quiz_indices_for_filter(
+    questions: &[content::QuizQuestion],
+    chapter_filter: i32,
+) -> Vec<usize> {
+    questions
+        .iter()
+        .enumerate()
+        .filter_map(|(index, question)| {
+            (chapter_filter == 0 || question.chapter_number as i32 == chapter_filter)
+                .then_some(index)
+        })
+        .collect()
+}
+
+fn bounded_quiz_position(current: usize, count: usize, direction: i32) -> usize {
+    if count == 0 {
+        return 0;
+    }
+    let current = current.min(count - 1);
+    if direction < 0 {
+        current.saturating_sub(1)
+    } else {
+        current.saturating_add(1).min(count - 1)
+    }
+}
+
+fn set_quiz_filter(
+    ui: &AppWindow,
+    state: &Rc<RefCell<AppState>>,
+    chapter_filter: i32,
+) {
+    let (first_index, count) = {
+        let mut state_ref = state.borrow_mut();
+        state_ref.quiz_visible_indices =
+            quiz_indices_for_filter(&state_ref.quiz_questions, chapter_filter);
+        state_ref.quiz_current_position = 0;
+        (
+            state_ref.quiz_visible_indices.first().copied(),
+            state_ref.quiz_visible_indices.len(),
+        )
+    };
+
+    ui.set_quiz_current_question_index(first_index.map(|index| index as i32).unwrap_or(-1));
+    ui.set_quiz_current_position(0);
+    ui.set_quiz_question_count(count as i32);
+    let progress = if count == 0 {
+        "No MCQs in this chapter".to_string()
+    } else {
+        format!("QUESTION 1 OF {count}")
+    };
+    ui.set_quiz_progress_label(progress.into());
+}
+
+fn step_quiz_question(
+    ui: &AppWindow,
+    state: &Rc<RefCell<AppState>>,
+    direction: i32,
+) {
+    let (global_index, position, count) = {
+        let mut state_ref = state.borrow_mut();
+        let count = state_ref.quiz_visible_indices.len();
+        if count == 0 {
+            return;
+        }
+        let position =
+            bounded_quiz_position(state_ref.quiz_current_position, count, direction);
+        state_ref.quiz_current_position = position;
+        (state_ref.quiz_visible_indices[position], position, count)
+    };
+
+    ui.set_quiz_current_question_index(global_index as i32);
+    ui.set_quiz_current_position(position as i32);
+    ui.set_quiz_progress_label(format!("QUESTION {} OF {count}", position + 1).into());
 }
 
 fn source_label(manifest: &BookManifest, source_id: &str) -> String {
@@ -689,6 +769,10 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
         }
     };
 
+    let quiz_questions = all_quiz_questions();
+    let quiz_question_model = quiz_question_rows(&quiz_questions);
+    let quiz_visible_indices = (0..quiz_questions.len()).collect::<Vec<_>>();
+
     let status = if let Some(manifest) = manifest.as_ref() {
         format!(
             "Offline · {} study chapters · {} original pages",
@@ -717,6 +801,9 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
         view_history: Vec::new(),
         storage_warning,
         book_package_warning,
+        quiz_questions,
+        quiz_visible_indices,
+        quiz_current_position: 0,
     }));
 
     let ui = AppWindow::new()?;
@@ -747,7 +834,12 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
             one_liners().len()
         ).into()
     );
-    ui.set_quiz_questions(quiz_question_rows());
+    let initial_quiz_count = state.borrow().quiz_visible_indices.len();
+    ui.set_quiz_questions(quiz_question_model);
+    ui.set_quiz_current_question_index(0);
+    ui.set_quiz_current_position(0);
+    ui.set_quiz_question_count(initial_quiz_count as i32);
+    ui.set_quiz_progress_label(format!("QUESTION 1 OF {initial_quiz_count}").into());
     ui.set_quiz_score_label("0 correct · 0 answered".into());
 
     let quiz_score = Rc::new(RefCell::new((0usize, 0usize)));
@@ -777,6 +869,23 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
             ui.set_quiz_score_label("0 correct · 0 answered".into());
         }
     });
+
+    let weak = ui.as_weak();
+    let state_for_quiz_filter = state.clone();
+    ui.on_quiz_filter_changed(move |chapter_filter| {
+        if let Some(ui) = weak.upgrade() {
+            set_quiz_filter(&ui, &state_for_quiz_filter, chapter_filter);
+        }
+    });
+
+    let weak = ui.as_weak();
+    let state_for_quiz_step = state.clone();
+    ui.on_quiz_step_requested(move |direction| {
+        if let Some(ui) = weak.upgrade() {
+            step_quiz_question(&ui, &state_for_quiz_step, direction);
+        }
+    });
+
     set_app_status(&ui, &state, &status);
     ui.set_search_results(model(Vec::<SearchRow>::new()));
     ui.set_search_query("".into());
@@ -1019,6 +1128,34 @@ mod chapter_navigation_tests {
         ));
         std::fs::create_dir_all(&path).expect("create temporary test directory");
         path
+    }
+
+    #[test]
+    fn quiz_filter_keeps_all_questions_in_order_and_excludes_short_answer_chapters() {
+        let questions = all_quiz_questions();
+        let all = quiz_indices_for_filter(&questions, 0);
+        assert_eq!(all, (0..questions.len()).collect::<Vec<_>>());
+
+        for chapter in [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] {
+            let filtered = quiz_indices_for_filter(&questions, chapter);
+            assert!(!filtered.is_empty(), "chapter {chapter} should have MCQs");
+            assert!(
+                filtered
+                    .iter()
+                    .all(|index| questions[*index].chapter_number as i32 == chapter)
+            );
+        }
+        assert!(quiz_indices_for_filter(&questions, 2).is_empty());
+        assert!(quiz_indices_for_filter(&questions, 3).is_empty());
+    }
+
+    #[test]
+    fn quiz_navigation_clamps_at_first_and_last_question() {
+        assert_eq!(bounded_quiz_position(0, 4, -1), 0);
+        assert_eq!(bounded_quiz_position(0, 4, 1), 1);
+        assert_eq!(bounded_quiz_position(3, 4, 1), 3);
+        assert_eq!(bounded_quiz_position(9, 4, -1), 2);
+        assert_eq!(bounded_quiz_position(0, 0, 1), 0);
     }
 
     #[test]
