@@ -5,6 +5,7 @@ component ActionButton inherits Rectangle {
     in property<bool> primary: false;
     in property<bool> dark-mode: false;
     in property<color> accent-color: #006b75;
+    in property<color> accent-text-color: #ffffff;
     callback clicked();
     height: 40px;
     background: root.primary ? root.accent-color : (root.dark-mode ? #26394a : #edf4f7);
@@ -13,7 +14,7 @@ component ActionButton inherits Rectangle {
     border-color: root.dark-mode ? #3b5264 : #d6e3e9;
     Text {
         text: root.label;
-        color: root.primary ? #ffffff : (root.dark-mode ? #dce7ef : #164657);
+        color: root.primary ? root.accent-text-color : (root.dark-mode ? #dce7ef : #164657);
         font-size: 12px;
         font-weight: 700;
         horizontal-alignment: center;
@@ -255,6 +256,7 @@ component QuizQuestionCard inherits Rectangle {
     in property<color> muted-color: #647589;
     in property<color> accent-color: #006b75;
     in property<color> accent-soft-color: #e3f3f5;
+    in property<color> accent-text-color: #ffffff;
     in-out property<int> selected-option: -1;
     in-out property<bool> submitted: false;
     callback answered(bool);
@@ -342,6 +344,7 @@ component QuizQuestionCard inherits Rectangle {
             primary: true;
             dark-mode: root.dark-mode;
             accent-color: root.accent-color;
+            accent-text-color: root.accent-text-color;
             width: 142px;
             clicked => {
                 root.submitted = true;
@@ -635,6 +638,9 @@ export component AppWindow inherits Window {
     out property<color> muted-color: root.dark-mode
         ? (root.color-scheme == 1 ? #b2a5c9 : root.color-scheme == 2 ? #bca58b : #a4b5c4)
         : (root.color-scheme == 1 ? #766d88 : root.color-scheme == 2 ? #81705d : #647589);
+    out property<color> accent-text-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #171322 : root.color-scheme == 2 ? #1e1711 : #101a24)
+        : #ffffff;
     out property<color> accent-color: root.color-scheme == 1
         ? (root.dark-mode ? #b8a2ff : #7051c5)
         : root.color-scheme == 2
@@ -829,6 +835,7 @@ export component AppWindow inherits Window {
                             label: "OPEN";
                             primary: true;
                             accent-color: root.accent-color;
+                            accent-text-color: root.accent-text-color;
                             width: 64px;
                             height: 40px;
                             clicked => { root.select-chapter(0); }
@@ -918,6 +925,7 @@ export component AppWindow inherits Window {
                                 label: "OPEN READER";
                                 primary: true;
                                 accent-color: root.accent-color;
+                                accent-text-color: root.accent-text-color;
                                 width: 116px;
                                 clicked => { root.navigate("reader"); }
                             }
@@ -2055,6 +2063,7 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     accent-soft-color: root.accent-soft-color;
+                    accent-text-color: root.accent-text-color;
                     answered(correct) => { root.quiz-question-answered(correct); }
                 }
             }
@@ -2298,6 +2307,7 @@ export component AppWindow inherits Window {
                         label: "NEXT";
                         primary: true;
                         accent-color: root.accent-color;
+                        accent-text-color: root.accent-text-color;
                         width: 70px;
                         height: 40px;
                         clicked => { root.next-page(); }
