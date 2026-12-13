@@ -161,6 +161,7 @@ component PaletteOption inherits Rectangle {
     in property<bool> selected: false;
     in property<color> swatch-color: #087e8b;
     in property<color> surface-color: #ffffff;
+    in property<color> normal-border-color: #d6e3e9;
     in property<color> text-color: #26384a;
     in property<color> accent-soft-color: #e3f3f5;
     callback clicked();
@@ -169,7 +170,7 @@ component PaletteOption inherits Rectangle {
     height: 40px;
     background: root.selected ? root.accent-soft-color : root.surface-color;
     border-width: root.selected ? 2px : 1px;
-    border-color: root.selected ? root.swatch-color : root.border-color;
+    border-color: root.selected ? root.swatch-color : root.normal-border-color;
     border-radius: 8px;
 
     HorizontalBox {
@@ -2476,7 +2477,7 @@ export component AppWindow inherits Window {
                                     selected: root.color-scheme == 0;
                                     swatch-color: root.dark-mode ? #50c5cf : #087e8b;
                                     surface-color: root.surface-color;
-                                    border-color: root.border-color;
+                                    normal-border-color: root.border-color;
                                     text-color: root.text-color;
                                     accent-soft-color: root.accent-soft-color;
                                     clicked => {
@@ -2489,7 +2490,7 @@ export component AppWindow inherits Window {
                                     selected: root.color-scheme == 1;
                                     swatch-color: root.dark-mode ? #b8a2ff : #7051c5;
                                     surface-color: root.surface-color;
-                                    border-color: root.border-color;
+                                    normal-border-color: root.border-color;
                                     text-color: root.text-color;
                                     accent-soft-color: root.accent-soft-color;
                                     clicked => {
@@ -2502,7 +2503,7 @@ export component AppWindow inherits Window {
                                     selected: root.color-scheme == 2;
                                     swatch-color: root.dark-mode ? #ffbd75 : #a85b18;
                                     surface-color: root.surface-color;
-                                    border-color: root.border-color;
+                                    normal-border-color: root.border-color;
                                     text-color: root.text-color;
                                     accent-soft-color: root.accent-soft-color;
                                     clicked => {
