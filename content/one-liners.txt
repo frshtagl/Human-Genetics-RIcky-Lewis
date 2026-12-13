@@ -169,7 +169,7 @@
 9|DNA Structure and Replication|DNA bond types|Phosphodiester bonds form the covalent sugar-phosphate backbone, whereas hydrogen bonds connect complementary bases across the two strands.
 9|DNA Structure and Replication|CTCF and cohesin — Chromatin loop domains|CTCF and cohesin help organise chromatin loop domains that bring distant DNA regions into proximity and influence gene regulation.
 9|DNA Structure and Replication|Semiconservative replication|Semiconservative replication produces daughter DNA molecules that each contain one parental strand and one newly synthesized strand.
-9|DNA Structure and Replication|Replication initiation|Replication begins at origins where helicase unwinds DNA, topoisomerases relieve torsional strain and single-strand-binding proteins stabilize exposed templates.
+9|DNA Structure and Replication|Origin recognition — Replication initiation|Origin-recognition proteins bind replication origins and recruit the machinery that licenses and activates DNA synthesis.
 9|DNA Structure and Replication|Primer requirement|Primase synthesizes short RNA primers because DNA polymerases cannot begin a new strand de novo and require an existing 3-prime hydroxyl group.
 9|DNA Structure and Replication|Polymerase direction|DNA polymerase adds nucleotides only to a 3-prime end, so new DNA is synthesized in the 5-prime to 3-prime direction while the template is read 3-prime to 5-prime.
 9|DNA Structure and Replication|Leading strand|The leading strand is synthesized continuously toward the replication fork because its template orientation permits ongoing 5-prime to 3-prime extension.
