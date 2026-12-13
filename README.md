@@ -8,7 +8,7 @@ An offline-first human genetics study companion and optional original-page reade
 
 The project has three independent content layers:
 
-1. **Built-in high-yield study guide.** Original, expanded explanations for all thirteen built-in chapters are compiled into the application. Chapter 1 is now a 13,448-word foundation covering DNA chemistry, genome architecture, gene expression, variation, reference genomes, pangenomes, clinical applications, metagenomics and bioethics. Chapter 4 is an independently authored 7,444-word module on single-gene inheritance; it does not reconstruct an unavailable textbook chapter. Chapters 6–9 now add original, high-yield modules on sex development, complex traits, behavioural genetics, and DNA structure, replication and sequencing. This layer works without images, PDFs, an account or an internet connection.
+1. **Built-in high-yield study guide.** Original, expanded explanations for all thirteen built-in chapters are compiled into the application. Chapter 1 is a broad foundation covering DNA chemistry, genome architecture, gene expression, variation, reference genomes, pangenomes, clinical applications, metagenomics and bioethics. Chapter 4 is independently authored single-gene inheritance material; it does not reconstruct an unavailable textbook chapter. Chapters 6–9 cover sex development, complex traits, behavioural genetics, and DNA structure, replication and sequencing. Chapters 10–13 follow the supplied textbook learning outcomes and section sequence, with original explanations and revision material. This layer works without images, PDFs, an account or an internet connection.
 2. **Chapter-wise One-liners.** 780 mechanism-rich, exam-focused statements provide exactly 60 revision points for each of the thirteen chapters, covering core concepts, mechanisms, inheritance, clinical correlations, laboratory interpretation, comparisons and common exam traps. A chapter filter keeps revision focused.
 3. **Optional private textbook package.** Run the local importer on your own PDFs to add the original page images and extracted page text. This package remains on your device and is not committed to this public repository.
 
@@ -292,6 +292,6 @@ No account, analytics, advertising or cloud sync is used. Search indexes, bookma
 
 ## New study tools
 
-- **MCQ Practice:** a dedicated tab with 32 textbook-aligned questions from Chapters 10–13; answers and explanations remain hidden until revealed.
+- **MCQ Practice:** a dedicated interactive tab containing all 138 existing MCQs from Chapters 1 and 4–13. Learners can filter by chapter, select one of four options, check answers, read explanations, track a session score and reset a session. Chapters 2 and 3 retain their distinct short-answer exercises; no MCQs or answers were invented for them.
 - **Reader palettes:** switch between teal, violet and amber accents while retaining light/dark mode.
-- **Mindmaps:** four additional PlantUML maps for Chapters 10–13, rendered as offline SVGs and opened in the existing full-screen zoom/pan viewer.
+- **Mindmaps:** 25 PlantUML maps cover all thirteen chapters. They are rendered as offline SVGs and open in the existing full-screen zoom/pan viewer.
