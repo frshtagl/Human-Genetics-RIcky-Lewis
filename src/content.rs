@@ -883,8 +883,8 @@ mod tests {
             .find(|question| question.chapter_number == 1 && question.question_number == 1)
             .expect("Chapter 1 question 1 is parsed");
         assert_eq!(chapter_one.stem, "The monomeric building block of DNA is:");
-        assert_eq!(chapter_one.options[1], "Nucleotide");
-        assert_eq!(chapter_one.correct_option, 1);
+        assert_eq!(chapter_one.options[0], "Nucleotide");
+        assert_eq!(chapter_one.correct_option, 0);
 
         let chapter_six = questions.iter()
             .find(|question| question.chapter_number == 6 && question.question_number == 1)
@@ -1004,7 +1004,7 @@ mod tests {
         ] {
             assert!(body.contains(&term.to_lowercase()), "Chapter 3 is missing glossary term: {term}");
         }
-        assert!(body.contains("How does confined placental mosaicism affect interpretation"));
+        assert!(body.contains("How do gestational age and post-fertilization age differ?"));
         assert_eq!(
             body.matches("Distinguish CVS from amniocentesis.").count(),
             1,
