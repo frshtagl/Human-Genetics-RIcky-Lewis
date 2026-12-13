@@ -4,7 +4,7 @@ component ActionButton inherits Rectangle {
     in property<string> label;
     in property<bool> primary: false;
     in property<bool> dark-mode: false;
-    in property<color> accent-color: #087e8b;
+    in property<color> accent-color: #006b75;
     callback clicked();
     height: 40px;
     background: root.primary ? root.accent-color : (root.dark-mode ? #26394a : #edf4f7);
@@ -35,7 +35,7 @@ component StudySectionHeading inherits VerticalBox {
     in property<int> jump-target: -1;
     in property<int> jump-request: 0;
     in property<color> text-color: #142638;
-    in property<color> accent-color: #087e8b;
+    in property<color> accent-color: #006b75;
 
     width: 100%;
     spacing: 0px;
@@ -73,7 +73,7 @@ component SectionNavRow inherits Rectangle {
     in property<bool> dark-mode: false;
     in property<color> text-color: #142638;
     in property<color> body-color: #26384a;
-    in property<color> accent-color: #087e8b;
+    in property<color> accent-color: #006b75;
     in property<color> accent-soft-color: #e3f3f5;
     in property<color> subtle-surface-color: #eaf0f5;
     callback selected();
@@ -130,7 +130,7 @@ component DrawerNavItem inherits Rectangle {
     in property<string> label;
     in property<bool> selected: false;
     in property<color> text-color: #26384a;
-    in property<color> accent-color: #087e8b;
+    in property<color> accent-color: #006b75;
     in property<color> selected-background: #e3f3f5;
     callback clicked();
 
@@ -159,7 +159,7 @@ component DrawerNavItem inherits Rectangle {
 component PaletteOption inherits Rectangle {
     in property<string> label;
     in property<bool> selected: false;
-    in property<color> swatch-color: #087e8b;
+    in property<color> swatch-color: #006b75;
     in property<color> surface-color: #ffffff;
     in property<color> normal-border-color: #d6e3e9;
     in property<color> text-color: #26384a;
@@ -204,7 +204,7 @@ component QuizOption inherits Rectangle {
     in property<string> label;
     in property<bool> selected: false;
     in property<bool> dark-mode: false;
-    in property<color> accent-color: #087e8b;
+    in property<color> accent-color: #006b75;
     in property<color> accent-soft-color: #e3f3f5;
     in property<color> outline-color: #e0e8ef;
     in property<color> text-color: #142638;
@@ -253,7 +253,7 @@ component QuizQuestionCard inherits Rectangle {
     in property<color> text-color: #142638;
     in property<color> body-color: #26384a;
     in property<color> muted-color: #647589;
-    in property<color> accent-color: #087e8b;
+    in property<color> accent-color: #006b75;
     in property<color> accent-soft-color: #e3f3f5;
     in-out property<int> selected-option: -1;
     in-out property<bool> submitted: false;
@@ -430,7 +430,7 @@ component MindmapViewer inherits Rectangle {
     in property<color> text-color: #142638;
     in property<color> body-color: #26384a;
     in property<color> muted-color: #647589;
-    in property<color> accent-color: #087e8b;
+    in property<color> accent-color: #006b75;
     in property<bool> dark-mode: false;
     in-out property<int> zoom: 50;
     callback open-requested(image, string, string, int, int, string);
@@ -638,12 +638,12 @@ export component AppWindow inherits Window {
     out property<color> accent-color: root.color-scheme == 1
         ? (root.dark-mode ? #b8a2ff : #7051c5)
         : root.color-scheme == 2
-            ? (root.dark-mode ? #ffbd75 : #a85b18)
-            : (root.dark-mode ? #50c5cf : #087e8b);
+            ? (root.dark-mode ? #ffbd75 : #984d10)
+            : (root.dark-mode ? #50c5cf : #006b75);
     out property<color> accent-soft-color: root.color-scheme == 1
         ? (root.dark-mode ? #30294a : #eee9ff)
         : root.color-scheme == 2
-            ? (root.dark-mode ? #493321 : #fbeBDD)
+            ? (root.dark-mode ? #493321 : #FBEBDD)
             : (root.dark-mode ? #1b3b45 : #e3f3f5);
     out property<color> hero-color: root.dark-mode
         ? (root.color-scheme == 1 ? #171125 : root.color-scheme == 2 ? #1c140d : #0d1a27)
@@ -2475,7 +2475,7 @@ export component AppWindow inherits Window {
                                 PaletteOption {
                                     label: "OCEAN";
                                     selected: root.color-scheme == 0;
-                                    swatch-color: root.dark-mode ? #50c5cf : #087e8b;
+                                    swatch-color: root.dark-mode ? #50c5cf : #006b75;
                                     surface-color: root.surface-color;
                                     normal-border-color: root.border-color;
                                     text-color: root.text-color;
@@ -2501,7 +2501,7 @@ export component AppWindow inherits Window {
                                 PaletteOption {
                                     label: "AMBER";
                                     selected: root.color-scheme == 2;
-                                    swatch-color: root.dark-mode ? #ffbd75 : #a85b18;
+                                    swatch-color: root.dark-mode ? #ffbd75 : #984d10;
                                     surface-color: root.surface-color;
                                     normal-border-color: root.border-color;
                                     text-color: root.text-color;
