@@ -7,7 +7,7 @@ LEARNING OUTCOMES
 1. Define epigenetic.
 2. Explain how placenta development, globin-chain switching, organ development and changing cellular proteins illustrate gene expression.
 3. Explain how small molecules binding histone proteins control gene expression by remodelling chromatin.
-4. Explain how microRNAs and microproteins control transcription and protein activity.
+4. Explain how microRNAs regulate gene expression after transcription and how microproteins modulate protein activity.
 5. Explain how division of genes into exons and introns maximises encoded products.
 6. Discuss how viral DNA, noncoding RNAs and repeated DNA sequences account for large proportions of the human genome.
 
@@ -190,6 +190,8 @@ SELECTED REFERENCES
 • Supplied Human Genetics textbook, Chapter 11, “Gene Expression and Epigenetics,” sections 11.1–11.4.
 • National Human Genome Research Institute, Epigenomics Fact Sheet: https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet
 • Rolls W, Wilson MD, Sproul D. Using human disease mutations to understand de novo DNA methyltransferase function. Biochemical Society Transactions. 2024. https://doi.org/10.1042/BST20231017
+• TET (Ten-eleven translocation) family proteins: structure, biological functions and applications. Signal Transduction and Targeted Therapy. 2023. https://doi.org/10.1038/s41392-023-01537-x
+• Histone methylation: a dynamic mark in health, disease and inheritance. https://pmc.ncbi.nlm.nih.gov/articles/PMC4073795/
 • Kim H, Lee YY, Kim VN. The biogenesis and regulation of animal microRNAs. Nature Reviews Molecular Cell Biology. 2025;26:276–296. https://doi.org/10.1038/s41580-024-00805-0
 • Jaunbocus N, Ebenki V, Su H, Slavoff SA. Eukaryotic Microproteins. Annual Review of Biochemistry. 2025;94:1–28. https://doi.org/10.1146/annurev-biochem-080124-012840
 • NHGRI, Talking Glossary of Genomic and Genetic Terms: https://www.genome.gov/genetics-glossary
