@@ -878,7 +878,7 @@ mod tests {
             (6, &["SRY", "SOX9", "XIST", "Prader-Willi", "MCQ SELF-TEST", "SELECTED REFERENCES"]),
             (7, &["polygenic", "heritability", "GWAS", "polygenic risk score", "MCQ SELF-TEST"]),
             (8, &["orexin", "C4A", "neurexins", "trio sequencing", "MCQ SELF-TEST"]),
-            (9, &["semiconservative", "Okazaki", "PCR", "Sanger sequencing", "next-generation sequencing", "DNA DAMAGE AND GENOME STABILITY", "Mismatch repair", "Lynch syndrome", "Xeroderma pigmentosum"]),
+            (9, &["semiconservative", "Okazaki", "PCR", "Sanger sequencing", "next-generation sequencing", "DNA DAMAGE AND GENOME STABILITY", "Mismatch repair", "Lynch syndrome", "xeroderma pigmentosum"]),
         ];
 
         let chapters = super::chapters();
