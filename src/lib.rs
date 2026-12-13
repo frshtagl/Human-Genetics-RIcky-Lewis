@@ -65,8 +65,8 @@ fn set_app_status(
     let warnings = {
         let state_ref = state.borrow();
         [
-            state_ref.storage_warning.as_deref(),
-            state_ref.book_package_warning.as_deref(),
+            state_ref.storage_warning.clone(),
+            state_ref.book_package_warning.clone(),
         ]
         .into_iter()
         .flatten()
