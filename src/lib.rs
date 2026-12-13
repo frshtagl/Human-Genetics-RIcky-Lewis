@@ -80,7 +80,7 @@ fn set_app_status(
     } else {
         format!("{message} · {}", warnings.join(" · "))
     };
-    set_app_status(&ui, &state, &status);
+    ui.set_app_status(status.into());
 }
 
 fn model<T: Clone + 'static>(items: Vec<T>) -> ModelRc<T> {
@@ -777,7 +777,7 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
             ui.set_quiz_score_label("0 correct · 0 answered".into());
         }
     });
-    ui.set_app_status(status.into());
+    set_app_status(&ui, &state, &status);
     ui.set_search_results(model(Vec::<SearchRow>::new()));
     ui.set_search_query("".into());
     ui.set_bookmark_items(model(Vec::<BookmarkRow>::new()));
