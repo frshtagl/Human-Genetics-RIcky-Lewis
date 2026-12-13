@@ -952,6 +952,29 @@ mod tests {
     }
 
     #[test]
+    fn chapter_three_has_distinct_prenatal_self_test_and_core_glossary() {
+        let chapter = super::chapters().into_iter()
+            .find(|chapter| chapter.number == 3)
+            .expect("Chapter 3 is embedded");
+        let body = chapter.body.to_lowercase();
+        for term in [
+            "confined placental mosaicism",
+            "chorionic villus sampling (cvs)",
+            "cell-free dna (cfdna) screening",
+            "nondisjunction",
+            "independent assortment",
+        ] {
+            assert!(body.contains(&term.to_lowercase()), "Chapter 3 is missing glossary term: {term}");
+        }
+        assert!(body.contains("How does confined placental mosaicism affect interpretation"));
+        assert_eq!(
+            body.matches("How do CVS and amniocentesis differ?").count(),
+            0,
+            "The duplicated CVS question should remain removed"
+        );
+    }
+
+    #[test]
     fn chapter_four_covers_single_gene_inheritance_and_risk_reasoning() {
         let chapter = chapters()
             .into_iter()

@@ -250,13 +250,32 @@ Why it matters: A positive result needs counselling and confirmatory diagnostic 
 Answer: A chromosome-abnormal cell line is present in placenta but absent or present at a different proportion in the fetus.
 Why it matters: Placental sampling and cfDNA results may not perfectly reflect fetal chromosome status.
 
-10. How do CVS and amniocentesis differ?
-Answer: CVS samples chorionic villi from placenta; amniocentesis samples amniotic fluid containing fetal cells.
-Why it matters: Sample origin influences interpretation of mosaic results.
+10. How does confined placental mosaicism affect interpretation of a prenatal result?
+Answer: A chromosome-abnormal cell line may be present in the placenta but absent or present at a different proportion in the fetus.
+Why it matters: CVS and cfDNA primarily reflect placental tissue, so discordant results may require follow-up with amniocentesis and clinical interpretation.
 
 11. Why does advanced maternal age increase oocyte aneuploidy risk?
 Answer: Long-arrested oocytes can develop deterioration in cohesin, chiasma stability, spindle organisation and chromosome-segregation control.
 Why it matters: The risk is biological and probabilistic, not a prediction for an individual pregnancy.
+
+
+GLOSSARY
+
+Aneuploidy — Gain or loss of one or more individual chromosomes rather than a complete chromosome set.
+Blastocyst — Preimplantation embryo with an inner cell mass, trophoblast and fluid-filled cavity.
+Chorionic villus sampling (CVS) — Prenatal diagnostic procedure that samples placental chorionic villi.
+Cohesin — Protein complex that holds sister chromatids together and helps maintain chromosome structure.
+Crossing over — Reciprocal exchange of DNA between nonsister chromatids of homologous chromosomes during meiosis I.
+Gastrulation — Developmental process that establishes the three primary germ layers.
+Independent assortment — Random orientation and segregation of homologous chromosome pairs during meiosis I.
+Nondisjunction — Failure of homologous chromosomes or sister chromatids to separate properly.
+Oogenesis — Formation and maturation of female gametes, involving unequal cytoplasmic divisions.
+Spermatogenesis — Production of sperm cells from germ-cell precursors in the seminiferous tubules.
+Trophoblast — Outer cell layer of the blastocyst that contributes to the placenta.
+Teratogen — Environmental agent or exposure capable of disrupting prenatal development.
+Confined placental mosaicism — Chromosomally distinct cell line restricted to placental tissue rather than the fetus.
+Cell-free DNA (cfDNA) screening — Prenatal screening of circulating DNA fragments, largely derived from placental trophoblast, to estimate risk of selected fetal chromosome conditions.
+
 
 SELECTED REFERENCES
 
