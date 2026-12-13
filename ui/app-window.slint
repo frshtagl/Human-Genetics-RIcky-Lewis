@@ -87,7 +87,6 @@ component SectionNavRow inherits Rectangle {
         ? row-label.preferred-height + 16px
         : 52px;
     height: root.shown ? root.measured-height : 0px;
-    min-height: root.shown ? root.measured-height : 0px;
     visible: root.shown;
     background: root.active ? root.accent-soft-color : (root.level == 1 ? root.subtle-surface-color : transparent);
     border-radius: 8px;
