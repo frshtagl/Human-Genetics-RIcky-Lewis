@@ -307,7 +307,7 @@ DNA replication is protected by complementary base selection, polymerase proofre
 | Nonhomologous end joining (NHEJ) | Direct rejoining of double-strand-break ends |
 | Fanconi-anemia network | Interstrand crosslinks that block strand separation and replication |
 
-The pathways are not interchangeable: lesion size, helix distortion, strand-break type, cell-cycle stage and availability of a template influence which process is used. Chapter 12, Section 12.7, explains the repair steps, associated genes and inherited repair disorders in more detail. Here, the emphasis is on how DNA damage threatens replication and genome stability.
+The pathways are not interchangeable: lesion size, helix distortion, strand-break type, cell-cycle stage and availability of a template influence which process is used. See Chapter 12, Section 12.7 for the detailed repair steps, associated genes and inherited repair disorders. Here, the emphasis is on how DNA damage threatens replication and genome stability.
 
 9.5.3 Replication stress and checkpoints
 
