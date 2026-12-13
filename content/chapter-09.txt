@@ -285,6 +285,8 @@ PART V — REPLICATION FIDELITY AND GENOME STABILITY
 
 9.5 REPLICATION FIDELITY, DNA DAMAGE AND GENOME STABILITY
 
+DNA DAMAGE AND REPAIR — OVERVIEW
+
 DNA replication is protected by complementary base selection, polymerase proofreading and post-replication mismatch repair. DNA is also exposed to spontaneous chemical changes, normal metabolic by-products, ultraviolet radiation, ionising radiation and environmental mutagens. If damage is not repaired or bypassed accurately before replication, it can become a permanent mutation.
 
 9.5.1 Common forms of DNA damage
