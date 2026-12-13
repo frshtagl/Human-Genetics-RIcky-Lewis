@@ -2,21 +2,25 @@
 
 ## Product direction
 
-The reader has three separate content layers:
+Human Genetics is a native Rust + Slint, offline-first study reader for Android and desktop. The app is deliberately text-first: core study material, search, bookmarks and visual learning work without an internet connection. The optional original-page package is private and remains on the user's device.
 
-- **Built-in study companion:** original, expanded high-yield notes for Chapters 1–5 are compiled into the Rust application. Chapter 4 is an original single-gene inheritance module and does not depend on a supplied textbook PDF. It is searchable and works offline without the source book files.
-- **Chapter-wise One-liners:** 179 original, mechanism-rich revision statements cover all nine chapters. The Slint tab groups them by chapter, provides a chapter filter and works offline.
-- **Optional original-page package:** the user's own PDFs are processed locally into page images, extracted text and navigation metadata. This package is not stored in the public repository.
+## Content layers
 
-This separation keeps the public project lightweight and avoids uploading copyrighted source material.
+- **Built-in study library:** thirteen embedded chapter files (Chapters 1–13). Chapter 4 is independently authored single-gene inheritance material; it does not reconstruct an unavailable source-textbook chapter.
+- **Chapter-wise One-liners:** 780 original, exam-focused revision statements, exactly 60 per chapter. The dedicated tab groups them by chapter and supports a chapter filter.
+- **Visual learning:** 25 PlantUML mindmap sources cover all thirteen chapters. The build script renders the SVG assets locally during CI. Two additional inheritance diagrams (Punnett square and pedigree patterns) and three Chapter 9 reference figures are bundled for offline use.
+- **MCQ practice:** the current parser extracts 32 answered questions from Chapters 10–13. The UI currently reveals answers and explanations together; selectable options, per-question feedback, scoring and full 13-chapter coverage remain future work within the current study-workflow milestone.
+- **Optional original-page package:** the user's own PDFs can be processed locally into page images, extracted text and navigation metadata. This package is not stored in the public repository.
+
+This separation keeps the public project lightweight, offline-capable and respectful of source-textbook copyright.
 
 ## Components
 
-- **UI (Slint):** Android-first navy/teal interface with persistent touch navigation, chapter library, chapter-filtered One-liners tab, typography-led study view, search, bookmarks and optional original-page reader. See docs/ui-design.md for the visual system and layout rules.
-- **Branding:** one teal-and-gold DNA-helix icon is shared by the masthead, desktop window, README and Android launcher.
-- **Core (Rust):** embedded study content, manifest loading, chapter/page navigation and callback wiring.
-- **Search (SQLite FTS5):** separate full-text indexes for study notes and imported page text.
-- **Local state (SQLite):** bookmarks and last reading position.
+- **UI (Slint):** Android-first interface with Home, 1-Liners, Quiz, Search, Saved and Reader destinations; chapter navigation; collapsible visual resources; adjustable reading typography; light/dark mode; teal/violet/amber accent palettes; search, bookmarks and optional original-page reading. See docs/ui-design.md.
+- **Core (Rust):** embedded chapter metadata and content, text parsing, table parsing, section/subsection navigation, search-document preparation and UI callback orchestration.
+- **Search (SQLite FTS5):** full-text indexes for all thirteen built-in study chapters and optional imported page text.
+- **Local state (SQLite):** bookmarks, search indexes and last reading position.
+- **Visual asset pipeline:** PlantUML source files live in assets/mindmaps/src; scripts/render-mindmaps.sh creates local SVGs for validation and packaging. Do not mistake uncommitted generated SVGs for missing source maps.
 - **Local book package:** optional page images, extracted page text, sections, figures and source metadata.
 - **Importer (Python):** PyMuPDF extracts page text and optionally renders WebP page images. It is a developer-side preparation tool; the Android application remains Rust.
 
@@ -24,42 +28,31 @@ This separation keeps the public project lightweight and avoids uploading copyri
 
 Search queries are normalized into FTS5 prefix terms. Study-note hits and imported-page hits are combined in the results list. Each result retains its target type:
 
-- a study-note hit opens its chapter;
+- a study-note hit opens the matching chapter;
 - a page hit opens the corresponding original source page.
 
-The built-in study chapters (1–9) are indexed on app startup, with their chapter-wise one-liners appended to the corresponding search documents. The master curriculum and content-authoring standard define the planned expansion across 36 genetics modules. If a local manifest exists, its page text is indexed as well.
+All thirteen built-in chapters are indexed on app startup, with chapter-wise One-liners appended to the corresponding search documents. If a private local manifest exists, its page text is indexed as well.
 
-## Page rendering
+## Chapter navigation and visual learning
 
-When an imported page has an image path and the image exists, Slint displays the original page image. If the package is text-only, or a page image is absent, the extracted page text remains available. This makes image rendering optional rather than a dependency of the app.
+The Rust content layer parses numbered headings and subsections into stable block indices. The Slint contents panel uses those indices to jump to the matching reader block; preserve existing chapter IDs, section labels, block-index relationships and callbacks.
 
-## Android storage
+Each chapter's visual resources are shown in a collapsible section so the chapter text remains immediately accessible. Opening a mindmap launches the existing full-screen viewer with zoom and scroll-based panning. The visual assets are local; no network request is required at runtime.
 
-The Android build uses Slint's Android activity backend. Built-in study notes are compiled into the application. An optional local page package is searched for in the application's private data directory at book-package/. The current UI does not yet include a document-picker import flow.
+## Page rendering and Android storage
 
-## AI-agent operating contract
-
-The repository-root `EMPIRE_MANIFEST.json` records the approved project direction, active development branch, current milestone, architecture boundaries, and handoff rules. Validate it against `EMPIRE_MANIFEST.schema.json` before relying on it.
-
-The manifest records intent and verified checkpoints; GitHub remains authoritative for live branch heads, pull-request state, commits, workflow runs, artifacts, and repository settings. If those sources disagree, verify the live state and reconcile the manifest rather than following stale instructions.
-
-The active development branch is `genetics-depth-foundation`; PR #1 targets `main`. Do not use the older `agent/android-apk-builder` branch unless the user explicitly changes direction. The Rust checks workflow validates the manifest schema. Project policy prohibits direct commits to `main`, but repository branch-protection enforcement has not been fully verified through the current integration.
+When an imported page has an image path and the image exists, Slint displays the original page image. If the package is text-only, or an image is absent, extracted page text remains available. Built-in study notes are compiled into the application. An optional page package is searched for in the app's private data directory at book-package/. The current UI does not yet include a document-picker import flow.
 
 ## Android build pipeline
 
-The Android build is reproducible through \`.github/workflows/android-apk.yml\` and the local \`scripts/run-android-build.sh\` helper.
+The app ID remains com.frst.humangeneticsreader. The native target is aarch64-linux-android / arm64-v8a, minimum Android API 26 and target API 35. GitHub Actions builds the APK and signed AAB; the AAB workflow verifies the upload-key certificate identity. Do not change the application ID, signing identity, build targets or workflows without an explicit reason and regression checks.
 
-- **Target:** \`aarch64-linux-android\` / \`arm64-v8a\`, Android API 26 minimum and API 35 target.
-- **Toolchain:** Java 17, Rust stable, Android platform 35, build tools 35.0.0, NDK 30.0.16248370 and cargo-apk2 1.5.0.
-- **Build checks:** \`cargo check --all-targets\`, \`cargo test\`, Python importer syntax and example book-config validation.
-- **Packaging:** \`cargo apk2 build --target aarch64-linux-android --lib --release\`. Android package metadata in Cargo.toml declares the app ID, activity, target, and shared C++ runtime packaging required by the Slint Android renderer.
-- **Verification:** the workflow checks for the ARM64 native library and verifies the APK signature with Android build-tools \`apksigner\`.
-- **Artifact:** \`human-genetics-reader-arm64.apk\` is uploaded as \`Human-Genetics-Reader-Android-APK\` and retained for 30 days.
+## AI-agent operating contract
 
-The workflow supports manual \`workflow_dispatch\` builds. It also runs on pushes to main, the Android-builder branches and the active \`genetics-depth-foundation\` development branch, plus pull requests targeting main. The local script can build directly to \`dist/\`, or push the current branch, wait for Actions and download the artifact when requested.
+Read EMPIRE_MANIFEST.json, EMPIRE_MANIFEST.schema.json, docs/MASTER_PLAN.md and docs/AI_HANDOFF.md before changing the project. The manifest records intent and guardrails; GitHub is authoritative for live branch heads, PR state, commits, workflow runs and artifacts.
 
-By default, the workflow generates an ephemeral development keystore. If both `ANDROID_RELEASE_KEYSTORE_BASE64` and `ANDROID_RELEASE_KEYSTORE_PASSWORD` are configured as GitHub Actions repository secrets, it validates and reuses that development keystore; if neither is configured, it falls back to an ephemeral key, and if only one is configured, the build fails. Never commit the keystore or password. This is not a Play Store release-signing setup. Source PDFs, extracted textbook text and page images remain outside the APK build pipeline and are not uploaded as workflow artifacts.
+The approved active development branch is genetics-depth-foundation. PR #1 targets main and must not be merged, retargeted or replaced without user authorization. At the latest audit, main and the development branch had diverged; reconcile their changes deliberately before attempting integration. Never commit directly to main, force-push or rewrite shared history.
 
 ## Privacy and copyright
 
-The public repository must not contain source textbook PDFs, extracted textbook page text or page images. Those files remain in the ignored local .local-book/ directory or another private location selected through HGR_BOOK_DIR.
+The public repository must not contain source textbook PDFs, extracted textbook page text, original page images, private local book packages, signing keystores, passwords or tokens. Keep .local-book/ and local import configuration private and untracked. Public content may include original explanatory notes, app source code and bibliographic references.

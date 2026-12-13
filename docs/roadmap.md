@@ -1,65 +1,72 @@
 # Roadmap
 
-## Phase 0 — Foundation
-- [x] Create the Rust + Slint application scaffold.
-- [x] Define the offline-first architecture and public-repository privacy boundary.
-- [x] Add Android backend configuration and CI checks.
-- [x] Add the canonical AI-agent project manifest and separate Draft 2020-12 schema; validate the manifest in GitHub Actions.
+## Product guardrails
 
-## Phase 1 — First supplied chapters
-- [x] Inspect front matter and Chapters 1–3 supplied by the user.
-- [x] Confirm the first three chapter PDFs contain 70 chapter pages, plus 24 front-matter pages.
-- [x] Inspect the 20-page Chapter 5 PDF; the current supplied source set totals 114 pages including front matter.
-- [x] Create original high-yield text notes for Chapters 1–3.
-- [x] Deepen Chapter 1 into a 13,448-word reference while preserving the supplied chapter's 1.1–1.4 structure; add 12 worked applications, 25 MCQs and current genomic references.
-- [x] Add an expanded, research-checked Chapter 5 study text with worked problems, comparison tables, glossary and MCQ self-test.
-- [x] Integrate Chapter 5 into the offline chapter library and search index.
-- [x] Add Chapter 5 to the optional private-PDF import configuration.
-- [x] Add an original, independently authored Chapter 4 — Single-Gene Inheritance (7,400+ words, worked problems, pedigree logic, glossary and 20 MCQs).
-- [x] Integrate Chapter 4 into the offline chapter library, search index and chapter-order tests.
-- [x] Define a 36-module master curriculum spanning foundations, molecular genetics, population genetics, clinical genetics, laboratory methods, bioinformatics, research and ethics.
-- [x] Establish a consistent scientific content-authoring and review standard.
-- [x] Add authoritative research references and editorial accuracy rules.
-- [x] Add text-only import mode for users who do not want page images.
+- Keep the app native Rust + Slint, offline-first and text-first.
+- Preserve all thirteen existing chapter files, chapter IDs, section anchors, search targets, navigation callbacks and study material.
+- Keep the stable Android application ID: com.frst.humangeneticsreader.
+- Do not add, upgrade or remove Cargo dependencies without explicit approval.
+- Never commit private textbook PDFs, extracted source pages, page images, local book packages or signing secrets.
+- Do not add accounts, cloud sync, ads, analytics, telemetry or remote AI services.
 
-## Phase 2 — Reader foundations
-- [x] Build a native Slint overview and chapter study view.
-- [x] Add study-note full-text search.
-- [x] Add local bookmarks for study chapters.
-- [x] Add optional original-page image/text rendering.
-- [x] Add page search and page navigation when a local package is installed.
-- [x] Keep original PDFs, extracted textbook text and page images out of the public repository.
+## Completed foundation
 
-## Current milestone — M3: complete the nine-chapter Human Genetics study library
+- [x] Rust + Slint application for Android and desktop.
+- [x] SQLite FTS5 search, local bookmarks and reading-state storage.
+- [x] Optional private local book-package importer and text-only mode.
+- [x] Thirteen built-in study chapters (1–13), including the independently authored Chapter 4.
+- [x] Chapter-wise hierarchical contents navigation and direct jumps for all thirteen chapters.
+- [x] 780 One-liners: exactly 60 revision statements per chapter.
+- [x] Twenty-five PlantUML mindmap sources covering all thirteen chapters.
+- [x] Two additional inheritance diagrams and three Chapter 9 educational figures.
+- [x] Full-screen mindmap viewer with zoom and scroll-based panning.
+- [x] Native comparison-table rendering.
+- [x] Light/dark mode and teal, violet and amber accent palettes.
+- [x] GitHub Actions for Rust checks, Android ARM64 APK and signed AAB builds.
+- [x] Regression validation for mindmap wiring, One-liner coverage, release signing and ARM64 package contents.
 
-- [x] Expand original, offline-first study notes across all nine built-in chapters.
-- [x] Add chapter-wise PlantUML coverage and focused maps for dense mechanisms (21 maps total).
-- [x] Add a dedicated full-screen image viewer with zoom and scroll/swipe/drag panning.
-- [x] Expand the One-liners bank to 363 distinct revision statements (at least 40 per chapter).
-- [x] Expand Chapter 3 with meiotic segregation errors, mosaicism, cfDNA screening, diagnostic testing and age-related oocyte aneuploidy.
-- [x] Add DNA damage and repair pathways, clinical examples and pathway-selection practice to Chapter 9.
-- [x] Correct cross-chapter references, source status, guideline scope, section numbering and escaped-newline formatting found during editorial review.
-- [ ] Complete the scientific/editorial audit of all nine chapters, including worked calculations, MCQ explanations and reference quality.
-- [ ] Install the current APK on a physical Android device and inspect navigation, dark mode, font sizes, tables, mindmap touch-pan and zoom.
-- [ ] Run final Rust checks, tests, manifest validation, PlantUML rendering and signed APK/AAB builds after the editorial pass.
+## Current milestone — M3: visual quality, study workflow and final verification
 
-## Deferred until M3 is complete
+### Visual refinement
 
-- [ ] Add a safe in-app import flow for the user's private page package on Android.
-- [ ] Test the reader with the private source package and review page numbering, headings, tables and figure references.
-- [ ] Consider further study systems or standalone apps only after the current reader and content library are stable and the user approves the next phase.
+- [x] Audit the current Slint layout, navigation, typography, map wiring and mobile constraints.
+- [x] Make the masthead title flexible and reduce fixed-width controls for narrow phones.
+- [x] Raise the smallest interface text sizes for readability.
+- [x] Collapse the Visual Learning resources by default; keep every map and figure available on demand.
+- [x] Reduce inline map-preview height while retaining the full-screen zoom/pan viewer.
+- [ ] Inspect the new layout on a physical Android device at narrow and standard phone widths.
+- [ ] Verify light/dark mode and all three accent palettes for contrast and clipping.
+- [ ] Verify the six bottom-navigation destinations and system-bar safe areas on the target device.
 
-## Product boundaries
-- Keep the app offline-first and text-first.
-- Preserve original page images only in the user's private local package.
-- Do not add accounts, cloud sync, ads, analytics or an AI tutor unless explicitly requested.
+### Study workflow
 
+- [ ] Upgrade MCQ practice from reveal-all answers to selectable options, per-question feedback and a score summary.
+- [ ] Extend question coverage beyond the current 32 questions from Chapters 10–13, using chapter-aligned content and explanations.
+- [ ] Preserve the existing 780 One-liners and add no duplicate or low-value filler.
+- [ ] Verify all 25 mindmaps open correctly, remain legible at phone scale and pan/zoom without clipping.
+- [ ] Review tables, long scientific terms, section navigation and reader font-size controls on-device.
 
-## M3 visual study expansion and release hardening
+### Scientific and editorial quality
 
-- [x] Add a PlantUML mindmap for every built-in chapter, plus focused maps for stem-cell potency, pedigree risk, DNA repair and sequencing (21 maps total).
-- [x] Add chapter-wise one-liners with at least 30 distinct revision points per chapter (363 total).
-- [x] Add CI validation for one-liner coverage, mindmap source/rendered assets and UI wiring.
-- [x] Preserve the signed AAB workflow and add a regression guard for its build, signing, ARM64 contents and artifact-upload requirements.
-- [ ] Verify the expanded mindmap viewer's pan and zoom behaviour on a physical Android device.
-- [x] Confirm the signed AAB artifact and verify that its signer-certificate SHA-256 matches the persistent upload keystore.
+- [ ] Review every chapter against its learning outcomes and cited sources; correct only demonstrable errors.
+- [ ] Investigate structural differences in Chapters 2, 3 and 5 (including recall/self-test and reference-section conventions) before changing content.
+- [ ] Review the relative depth of Chapters 10–13 without expanding them merely to increase word count.
+- [ ] Check all MCQ answers, explanations, references, terminology, calculations and cross-chapter links.
+- [ ] Keep citations and uncertainty/caveats attached to claims where needed.
+
+### Branch and release integrity
+
+- [ ] Reconcile the nine main-branch commits with the richer development branch without overwriting either side.
+- [ ] Resolve the current main-branch Slint parse failure on the correct integration path; do not copy its malformed UI file into the development branch.
+- [ ] Keep PR #1 open until the owner authorizes merge/replacement and conflicts are resolved.
+- [ ] Run Rust checks, unit tests, manifest schema validation, study-asset validation and release-contract validation on the final integration commit.
+- [ ] Confirm APK/AAB workflows and signing checks on the final release candidate.
+- [ ] Complete physical-device installation, navigation, reading, table and visual-resource QA.
+
+## Deferred
+
+- Android in-app import of the user's private original-page package.
+- Further standalone study systems, simulations, spaced repetition or AI features.
+- Any chapter beyond Chapter 13.
+
+These remain deferred until M3 is stable and the owner approves the next phase.

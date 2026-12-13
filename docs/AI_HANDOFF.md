@@ -1,0 +1,108 @@
+# Human Genetics — AI Handoff / Resume Instructions
+
+This file exists so another GPT can continue the project without asking the owner to repeat the history. Treat it as a snapshot, not live authority: check GitHub before every new work session.
+
+## 1. Read these files first
+
+1. EMPIRE_MANIFEST.json
+2. EMPIRE_MANIFEST.schema.json
+3. docs/MASTER_PLAN.md
+4. docs/architecture.md
+5. docs/ui-design.md
+6. docs/content-authoring-standard.md
+7. docs/roadmap.md
+
+Then verify the live repository state through GitHub.
+
+## 2. Repository and branch
+
+- Repository: frshtagl/Human-Genetics-RIcky-Lewis
+- Default branch: main
+- Approved development branch: genetics-depth-foundation
+- Open PR: #1, “Polish genetics chapters and native reading experience”
+- PR base: main
+- PR head: genetics-depth-foundation
+- At the last audit, PR #1 was open and GitHub reported mergeable=false.
+- At the last audit, main was 9 commits ahead and genetics-depth-foundation was 93 commits ahead of their common ancestor.
+
+Do not commit directly to main. Do not force-push, reset shared history, merge/close/retarget PR #1 or replace the development branch without explicit owner authorization. Work on genetics-depth-foundation unless the owner changes direction.
+
+## 3. Verified baseline before the visual-refinement commit
+
+Baseline development commit: 07796d155f3de4f6e4c28ad90c480e914c73c0bc.
+
+All three baseline workflows passed on that commit:
+
+- Rust checks: run 49066041577.
+- Android APK Builder: run 49066041559; artifact 16656066715; 12,728,946 bytes; scheduled expiry 2027-01-12.
+- Android AAB Builder: run 49066041531; artifact 16655773819; 21,593,127 bytes; scheduled expiry 2027-01-12.
+
+The AAB workflow verified the upload-key signer. These results apply to the baseline commit only. The visual-refinement commit that adds this handoff and master plan must be checked independently. Do not claim it passed until its own workflow runs report success.
+
+Latest main-branch failure at the last audit:
+
+- Rust-check run 49041304860 failed in Check all targets.
+- Slint parse error: ui/app-window.slint line 23, where a literal escaped newline sequence follows an exported struct declaration.
+- The development branch's UI file is the working version; do not replace it with main's malformed file.
+
+## 4. Protected project facts
+
+- Native application: Rust 2024 + Slint 1.19.
+- Database: SQLite / FTS5.
+- Android application ID: com.frst.humangeneticsreader.
+- Android target: arm64-v8a; minimum API 26; target API 35.
+- Built-in chapters: 1–13.
+- One-liners: 780 total, exactly 60 per chapter.
+- PlantUML mindmaps: 25 source files covering all thirteen chapters.
+- Additional visuals: two inheritance diagrams and three Chapter 9 reference figures.
+- Current MCQ bank: 32 answered questions from Chapters 10–13; the existing UI reveals answers together rather than collecting a choice and score.
+- The optional private textbook package is local-only. Never upload its PDFs, extracted pages or page images to the public repository.
+
+Preserve all chapter IDs, section anchors, content, one-liners, search targets, block indices, callbacks, maps and existing offline features. No new Cargo dependencies without explicit owner approval. Do not add Chapter 14 or unrelated systems.
+
+## 5. Current visual-refinement work
+
+The source audit found:
+- a fixed masthead title width and fixed controls that could crowd the 360 px minimum phone width;
+- many supporting labels at 8–10 px;
+- 25 map viewers, two inheritance diagrams and three figures placed before the chapter body;
+- six bottom-navigation destinations, while the older UI design document described five;
+- a full-screen map viewer already supports zoom and scroll-based panning.
+
+The visual-refinement commit makes the masthead title flexible, slightly raises the small UI type scale, makes the Visual Learning section collapsed by default, and reduces inline map-preview height. All maps and figures must remain present and openable. Physical-device verification is still required.
+
+## 6. Immediate next steps
+
+1. Fetch the live development branch head and verify PR #1 before editing.
+2. Check the new visual-refinement commit's Rust-check workflow and inspect logs if it fails.
+3. Do not block progress waiting for APK/AAB completion unless the owner explicitly asks; the owner prefers continuing work while those builds run. Never report an unverified build as successful.
+4. Ask for or inspect a real Android screenshot when doing visual QA. Static Slint source review is not proof of device appearance.
+5. Test 360 px and standard phone widths, all six navigation destinations, Back, theme and accent controls, text sizes, TOC jumps, tables, bookmarks, search, Reader and map full-screen zoom/pan.
+6. After visual QA, improve MCQ practice: one question at a time, selectable answers, per-question feedback, explanation, score summary and coverage across all thirteen chapters. Verify the source answer key; do not invent options or answers.
+7. Audit Chapters 2, 3 and 5 for structural consistency and review Chapters 10–13 for depth. Read the actual content and references before editing.
+8. Reconcile the nine main-branch commits with the richer development branch only after reviewing each changed file and obtaining owner authorization for the integration action.
+9. Update this handoff, MASTER_PLAN, roadmap and manifest when verified state changes.
+
+## 7. Safe verification commands
+
+Run from the repository root when a local checkout is available:
+
+- cargo check --all-targets
+- cargo test
+- bash scripts/render-mindmaps.sh
+- python3 scripts/validate-study-assets.py
+- python3 scripts/validate-release-contract.py
+- python3 -m json.tool EMPIRE_MANIFEST.json
+- python3 -m json.tool book-config.example.json
+
+The GitHub Rust-check workflow also validates the manifest against EMPIRE_MANIFEST.schema.json. Android workflows build the ARM64 APK and signed AAB. Never commit generated private book-package output or signing material.
+
+## 8. Copy/paste prompt for the next GPT
+
+~~~~text
+Continue my Human Genetics Android app project. Repository: frshtagl/Human-Genetics-RIcky-Lewis. Read EMPIRE_MANIFEST.json, EMPIRE_MANIFEST.schema.json, docs/MASTER_PLAN.md and docs/AI_HANDOFF.md first. Then check the live GitHub branch heads, PR #1 and Actions runs; do not assume the handoff snapshot is still current.
+
+Work only on the approved development branch genetics-depth-foundation unless I explicitly change it. Do not commit directly to main, force-push, reset history, merge/close/retarget PR #1 or replace branches without asking me. Preserve all thirteen chapters, IDs, anchors, 780 One-liners, 25 mindmaps, diagrams, search, bookmarks, offline operation, Android application ID and signing identity. Do not add Cargo dependencies or commit private textbook files/secrets.
+
+Continue the master plan step by step. Make small tested changes, update the handoff and project docs, and report the exact commit and CI evidence. Do not wait for APK/AAB builds unless I ask, but never claim success before the workflow reports it. If GitHub access is unavailable, do not guess repository contents; tell me exactly what access or files you need.
+~~~~

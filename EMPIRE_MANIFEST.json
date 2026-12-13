@@ -2,9 +2,9 @@
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
   "last_updated": "2026-12-13",
-  "last_verified_at": "2026-12-13T03:52:31Z",
-  "last_verified_commit": "b7793a091dfddffaed6bc9c7002e34eed71e91c0",
-  "last_commit_summary": "Expanded the chapter-wise One-liners bank to 780 original exam-focused statements, with exactly 60 per chapter. Added deeper mechanisms, clinical correlations, inheritance and quantitative reasoning, laboratory limitations and common exam distinctions; normalized chapter titles, made the UI count data-driven and raised Rust and CI coverage gates to 60 per chapter. Validation of this new commit is pending.",
+  "last_verified_at": "2026-12-13T04:24:27Z",
+  "last_verified_commit": "07796d155f3de4f6e4c28ad90c480e914c73c0bc",
+  "last_commit_summary": "Expanded the chapter-wise One-liners bank to 780 original exam-focused statements (60 per chapter); Rust checks, Android APK and signed AAB workflows passed on this verified baseline.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -24,7 +24,7 @@
       "base": "main",
       "head": "genetics-depth-foundation",
       "status": "open",
-      "mergeable_at_verification": true
+      "mergeable_at_verification": false
     }
   },
   "vision": {
@@ -114,7 +114,7 @@
       "Verify live PR head, base, state, and mergeability before each work session.",
       "Require relevant CI checks to pass before recommending merge."
     ],
-    "handoff": "Update the manifest when verified project state, milestone, branch, PR, CI evidence, or approved constraints materially change. Prefer the same commit as the corresponding code change. Never create a meaningless end-of-session commit. The current session accidentally created commit 945dce839e93ca457b5e896bc3c7fb0c4bd66c7c directly on main before reading this policy; do not force-rewrite shared history. The same feature is being integrated on the approved active branch genetics-depth-foundation."
+    "handoff": "Update the manifest when verified project state, milestone, branch, PR, CI evidence, or approved constraints materially change. GitHub remains authoritative. At the 2026-12-13 audit, main and genetics-depth-foundation had diverged (main 9 commits ahead; development 93 commits ahead of the common ancestor); PR #1 was open and not mergeable. The latest main Rust-check run failed on a malformed escaped newline in ui/app-window.slint line 23. The approved development branch passed Rust, APK and AAB workflows on baseline 07796d155f3de4f6e4c28ad90c480e914c73c0bc. Reconcile branches deliberately; never force-rewrite shared history or merge PR #1 without owner authorization."
   },
   "ci_pipeline": {
     "provider": "GitHub Actions",
@@ -137,8 +137,8 @@
         "Chapter mindmap and one-liner coverage validation",
         "Android AAB release-contract regression validation"
       ],
-      "latest_verified_run_id": 49063302819,
-      "latest_verified_commit": "b7793a091dfddffaed6bc9c7002e34eed71e91c0"
+      "latest_verified_run_id": 49066041577,
+      "latest_verified_commit": "07796d155f3de4f6e4c28ad90c480e914c73c0bc"
     },
     "android_apk": {
       "path": ".github/workflows/android-apk.yml",
@@ -162,11 +162,11 @@
         "name": "Human-Genetics-Android-APK",
         "filename": "human-genetics-arm64.apk",
         "retention_days": 30,
-        "verified_run_id": 49006218017,
-        "verified_commit": "e9b8b9fea0177cbe1f05e0323486c3201646e116",
-        "verified_artifact_id": 16630258468,
-        "verified_size_bytes": 12408883,
-        "expires_at": "2027-01-12T03:51:49Z"
+        "verified_run_id": 49066041559,
+        "verified_commit": "07796d155f3de4f6e4c28ad90c480e914c73c0bc",
+        "verified_artifact_id": 16656066715,
+        "verified_size_bytes": 12728946,
+        "expires_at": "2027-01-12T04:23:40Z"
       },
       "signing": {
         "mode": "persistent_development_key_if_secrets_configured_else_ephemeral",
@@ -180,10 +180,10 @@
         "never_commit_secrets": true,
         "upgrade_note": "The latest verified workflow used the ephemeral fallback (runner environment showed the temporary keystore and default development password). To keep signing identity between builds, configure both repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD. If neither is configured, each build uses a temporary key; if only one is configured, the build fails. Switching from an old ephemeral-signed install to a persistent key requires one uninstall/reinstall."
       },
-      "verified_run_id": 49063302757,
-      "verified_commit": "b7793a091dfddffaed6bc9c7002e34eed71e91c0",
-      "verified_artifact_id": 16654374268,
-      "verified_size_bytes": 12709635
+      "verified_run_id": 49066041559,
+      "verified_commit": "07796d155f3de4f6e4c28ad90c480e914c73c0bc",
+      "verified_artifact_id": 16656066715,
+      "verified_size_bytes": 12728946
     },
     "android_aab": {
       "path": ".github/workflows/android-aab.yml",
@@ -222,13 +222,13 @@
         "never_commit_secrets": true,
         "description": "The persistent owner-managed Play upload keystore is configured and has signed the latest AAB successfully. CI verified the JAR signature and confirmed that the AAB signer certificate SHA-256 matches the public certificate exported from that keystore. Google Play App Signing enrollment and Play Console registration remain unverified."
       },
-      "latest_verified_run_id": 49063302756,
+      "latest_verified_run_id": 49066041531,
       "latest_verified_pr_run_id": 49006221994,
-      "latest_verified_commit": "b7793a091dfddffaed6bc9c7002e34eed71e91c0",
-      "latest_verified_at": "2026-12-13T03:52:31Z",
-      "latest_verified_artifact_id": 16654389411,
-      "latest_verified_artifact_size_bytes": 21554924,
-      "latest_verified_artifact_expires_at": "2027-01-12T03:52:31Z",
+      "latest_verified_commit": "07796d155f3de4f6e4c28ad90c480e914c73c0bc",
+      "latest_verified_at": "2026-12-13T04:24:27Z",
+      "latest_verified_artifact_id": 16655773819,
+      "latest_verified_artifact_size_bytes": 21593127,
+      "latest_verified_artifact_expires_at": "2027-01-12T04:24:19Z",
       "latest_signer_certificate_match": true
     }
   },
@@ -246,7 +246,9 @@
     "docs/": "Architecture, content standards, references, UI rules, and roadmap.",
     "content/one-liners.txt": "Chapter-indexed high-yield revision statements, one record per line: chapter number, chapter title, topic and statement.",
     "assets/human-genetics-icon.png": "Shared icon asset used by the Slint masthead/window and Android raster launcher fallback.",
-    "android/": "Gradle Android application module and NativeActivity manifest; packages the Rust shared library produced by cargo-ndk into a signed Play Store App Bundle."
+    "android/": "Gradle Android application module and NativeActivity manifest; packages the Rust shared library produced by cargo-ndk into a signed Play Store App Bundle.",
+    "docs/MASTER_PLAN.md": "Master visual, content-quality, study-workflow, integration and release plan.",
+    "docs/AI_HANDOFF.md": "Durable continuation instructions and verified repository snapshot for future GPT sessions."
   },
   "privacy_rules": [
     "Never commit source textbook PDFs, extracted source-book text, page images, private local book packages, or user-specific source documents.",
@@ -306,7 +308,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Expanded the chapter-wise One-liners bank to 780 original exam-focused statements, with exactly 60 per chapter. Added deeper mechanisms, clinical correlations, inheritance and quantitative reasoning, laboratory limitations and common exam distinctions; normalized chapter titles, made the UI count data-driven and raised Rust and CI coverage gates to 60 per chapter. Validation of this new commit is pending.",
+    "last_commit_summary": "The 780-point One-liners bank (60 per chapter) is verified; baseline Rust, APK and AAB workflows passed. Current work is visual refinement and final device/editorial QA.",
     "checklist": [
       {
         "step": 1,
@@ -357,6 +359,26 @@
         "step": 10,
         "task": "Expand the One-liners bank to 780 exam-focused points (60 per chapter), normalize chapter titles, make the displayed total data-driven, and enforce the minimum in Rust tests and CI.",
         "status": "completed"
+      },
+      {
+        "step": 11,
+        "task": "Refine the Android masthead and supporting typography for narrow screens; collapse visual-learning resources by default while preserving all map and figure wiring.",
+        "status": "in_progress"
+      },
+      {
+        "step": 12,
+        "task": "Verify the revised interface, all six navigation destinations, themes, tables, section jumps and mindmap pan/zoom on a physical Android device.",
+        "status": "pending"
+      },
+      {
+        "step": 13,
+        "task": "Review chapter structure and scientific/editorial consistency, especially Chapters 2, 3, 5 and 10–13, against their actual content and references.",
+        "status": "pending"
+      },
+      {
+        "step": 14,
+        "task": "Upgrade the current 32-question answer-reveal screen into a selectable MCQ workflow and plan verified coverage across all thirteen chapters.",
+        "status": "pending"
       }
     ],
     "definition_of_done": [
@@ -369,7 +391,9 @@
       "Manifest validation, Rust checks and tests, signed ARM64 APK build and signed AAB build pass on the final commit.",
       "Physical-device interaction QA verifies navigation, anchors, font sizing, theme palette, quiz and mindmap pan/zoom.",
       "All thirteen chapters expose a generated table of contents with verified main-section/subsection relationships and direct scroll-to-heading navigation.",
-      "The One-liners bank contains at least 60 distinct exam-focused points per chapter, with a data-driven total and automated Rust and CI coverage checks."
+      "The One-liners bank contains at least 60 distinct exam-focused points per chapter, with a data-driven total and automated Rust and CI coverage checks.",
+      "The chapter reader presents its main text without forcing users through a stack of visual resources; all maps and figures remain available in an expandable section.",
+      "The masthead and six navigation destinations fit narrow Android viewports without clipping, and physical-device QA verifies touch behaviour."
     ],
     "scope_limits": [
       "Chapters 10–13 were explicitly supplied and approved by the project owner on 2026-12-13; they are in the active scope.",
@@ -401,13 +425,17 @@
   ],
   "agent_bootstrap_instructions": [
     "Read EMPIRE_MANIFEST.json and EMPIRE_MANIFEST.schema.json.",
-    "Verify repository, default branch, active branch head, PR #1 state/head SHA, and latest workflow runs directly through GitHub.",
+    "Read docs/MASTER_PLAN.md and docs/AI_HANDOFF.md, then docs/architecture.md, docs/ui-design.md, docs/content-authoring-standard.md and docs/roadmap.md.",
+    "Verify the live repository, default branch, active branch head, PR #1 state/head SHA, branch comparison and latest workflow runs directly through GitHub.",
     "Confirm the next unfinished active_milestone item before making changes.",
-    "Do not work on agent/android-apk-builder unless the user explicitly changes the active branch.",
+    "Do not work on agent/android-apk-builder unless the owner explicitly changes the active branch.",
     "Make the smallest coherent change; avoid speculative refactors and unrelated features.",
-    "Run relevant Rust tests and CI validation; Android-facing changes require the Android APK workflow to pass.",
-    "Update the manifest and roadmap in the same commit when milestone status or verified state changes.",
-    "Report branch, commit, CI result, artifact link, and remaining device-only checks. Never claim physical-device QA without evidence."
+    "Preserve all thirteen chapter files, chapter IDs, anchors, 780 One-liners, mindmap source files, diagram references, app ID, offline boundaries and signing identity.",
+    "Do not add, upgrade or remove Cargo dependencies without explicit approval.",
+    "Run relevant Rust tests and CI validation; do not claim success without checking the actual run.",
+    "The owner prefers not to block progress waiting for APK/AAB workflows unless requested; continue other work while they run, but report their status accurately.",
+    "Update the manifest, master plan and handoff when verified project state or approved scope changes.",
+    "Report branch, commit, CI result, artifact link when requested, and remaining device-only checks. Never claim physical-device QA without evidence."
   ],
   "owner_setup_required": [
     "If in-place test APK upgrades are wanted, configure both GitHub Actions repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD with a single-key development keystore. Do not send the keystore or password in chat.",

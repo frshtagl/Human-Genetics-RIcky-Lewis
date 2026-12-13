@@ -2,12 +2,13 @@
 
 ## Product direction
 
-Human Genetics is a private, offline-first scientific reading app. The Android launcher label and desktop window title are both Human Genetics; the Android application ID remains stable for in-place upgrades. The interface should feel like a well-designed reference book, not a dashboard, social app or generic collection of cards.
+Human Genetics is a private, offline-first scientific reading app. The interface should feel like a polished reference book, not a dashboard, social app or generic collection of decorative cards. The study text is the primary content; navigation and visual learning support it.
 
 ## App identity
 
-- Use the custom teal-and-gold double-helix mark on a deep-navy field for the launcher and desktop window, with a small 36px identity mark in the masthead; never use it as a large decorative reading image.
+- Use the custom teal-and-gold double-helix mark on a deep-navy field for the launcher and desktop window, with a small masthead mark.
 - Keep the academic byline (Dr. Usman · UHS Lahore) small and secondary to the app name.
+- Preserve the stable Android application ID and existing signing identity.
 
 ## Visual language
 
@@ -18,64 +19,73 @@ Human Genetics is a private, offline-first scientific reading app. The Android l
 - Text: deep blue-black #142638; secondary text #647589.
 - Surfaces: white #FFFFFF with restrained blue-grey borders #E0E8EF.
 - Dark mode uses the existing deep navy/blue-grey palette.
-- Avoid decorative graphics, gradients, fake statistics, redundant title blocks and placeholder images.
+- Retain teal, violet and amber accent choices.
+- Avoid decorative gradients, fake statistics, redundant title blocks, placeholder images and unnecessary motion.
 
 ## Android-first layout
 
-- Respect Android status-bar and navigation-bar safe areas. The masthead must begin below the status bar; bottom navigation must sit above the system navigation area.
-- Keep a compact masthead with one app title, the supplied academic byline (Dr. Usman · UHS Lahore), an in-app Back action on secondary screens and a compact light/dark toggle.
-- Use a consistent button system: controls are 40 logical pixels high, restrained 10–12 px corner radii, and widths that fit the label rather than oversized pills.
-- Bottom navigation has five destinations: Home, 1-Liners, Search, Saved and Reader. Use readable text labels rather than unsupported font-glyph icons; keep all five touch targets equal and readable on narrow phones.
-- Keep navigation visible and reachable on small Android screens. Labels must be explicit; do not rely on icons alone.
+- Respect Android status-bar and navigation-bar safe areas; verify the reserved areas on a real device with gesture and three-button navigation.
+- Keep a compact masthead with one app title, the small academic byline, a Back action on secondary screens, a light/dark control and the accent-palette control.
+- The masthead title must use flexible width. Fixed controls must fit a 360-logical-pixel viewport without clipping or horizontal scrolling.
+- Use consistent controls around 40 logical pixels high, restrained 10–12 px corner radii and widths that fit their labels.
+- Bottom navigation has six destinations: Home, 1-Liners, Quiz, Search, Saved and Reader. Keep all six labels explicit, equal-width and readable on narrow phones.
+- Keep navigation visible and reachable; do not rely on unsupported icon-font glyphs.
 
 ## Home
 
-- Remove the repeated large “Human Genetics” hero title and generic promotional sentence.
-- Show one compact start/continue card, then the study-chapter list.
-- Chapter cards use consistent padding, a short title, a concise subtitle and one compact Open action.
-- Keep the original textbook reader entry as a secondary action, not a second hero.
-- Do not display fake progress or a chapter-completion percentage.
+- Show one compact start/continue card, then the chapter list.
+- Chapter cards use consistent padding, a clear chapter title, a concise subtitle and one compact Open action.
+- Keep the original textbook reader entry secondary to the built-in study chapters.
+- Do not display fake progress or chapter-completion percentages.
 
 ## Study reader
 
 - The study content gets the largest visual area.
-- Do not repeat a “Study Chapter” kicker when the title already identifies the screen.
 - Keep the chapter title and subtitle compact. Place Save and text-size controls on one aligned action row.
-- Body text remains serif, high-contrast, left-aligned and adjustable from 12–24 px, with a comfortable line-height near 1.3; headings remain sans-serif with clear section/subsection hierarchy. The native Slint Text element does not provide full paragraph justification, so do not simulate it by inserting variable spaces.
-- Center the reading column and cap it at approximately 760 logical pixels on wider windows; on phones use available width without horizontal scrolling.
+- Body text remains serif, high-contrast and left-aligned. The default reader size is 16 px and remains adjustable from 12–24 px, with line-height near 1.35.
+- Headings remain sans-serif with a clear chapter/section/subsection hierarchy.
+- Center the reading column and cap it near 760 logical pixels on wider windows; on phones use available width without horizontal scrolling.
 - Render paragraphs, bullets, numbered items and native two-column comparison tables as text, never as screenshots.
 - Tables must remain legible on phones: short first column, explanatory second column, wrapped cell text, subtle borders and no horizontal scrolling.
-- Do not wrap the whole chapter in a decorative card or repeat navigation actions already provided by Back.
+- Do not wrap the entire chapter in a decorative card or repeat navigation actions already provided by Back.
+- Keep the chapter contents panel available for direct jumps; preserve its existing IDs, block-index relationships and callbacks.
 
-## One-liners revision tab
+## Visual learning
 
-- Provide a dedicated 1-Liners destination in bottom navigation, separate from the full chapter reader.
-- Group statements by chapter and provide one compact chapter filter; default to All chapters.
+- Keep the visual-resource section collapsed by default so the chapter text appears without a long stack of diagrams.
+- The section contains the 25 PlantUML mindmaps, two inheritance diagrams and three Chapter 9 reference figures.
+- Preserve the inline map preview, Open Image action, full-screen viewer, zoom controls and scroll-based panning.
+- All visual resources must be local and work offline. Never replace a missing figure with a fake placeholder.
+- Test the image viewer on a physical Android device; do not claim pinch-zoom unless it is implemented and verified.
+
+## One-liners
+
+- Provide a dedicated 1-Liners destination, separate from the full chapter reader.
+- Group the 780 statements by chapter and provide one compact chapter filter, defaulting to All chapters.
 - Keep each point as one mechanism-rich sentence with a short topic cue and sequence number.
-- Use restrained chapter grouping and clear text hierarchy; do not create a separate decorative card for every fact.
-- Preserve the user's current filter while navigating away and back.
+- Use restrained chapter grouping; do not create a separate decorative card for every fact.
+- Preserve all existing statements and the user's chapter filter when navigating away and back.
+
+## Quiz
+
+- The current bank contains 32 answered questions extracted from Chapters 10–13.
+- The current UI reveals answers and explanations together; this is a known limitation, not a fully interactive multiple-choice engine.
+- The planned upgrade is selectable answer options, per-question feedback, score summary and chapter filtering, with explanations retained.
+- Do not invent answer keys or remove the source explanations.
 
 ## Search, saved items and original reader
 
-- Search results show the matching chapter/page, a short excerpt and one clear open action.
-- Empty states explain what is missing and what the user can do next.
-- Preserve original page image and extracted-text reading only when a real local image exists; otherwise show extracted text without a fake image placeholder.
-- Preserve previous/next page navigation, resume-reading and local bookmarks.
+- Search results show the matching chapter/page, a short excerpt and one clear Open action.
+- Preserve search across all thirteen study chapters and imported textbook pages.
+- Preserve local bookmarks, previous/next page navigation, resume-reading and extracted-text reading.
+- Display original page images only when a real local image exists; otherwise show extracted text without a fake image placeholder.
+- Keep the private .local-book package on-device.
 
-## Existing functionality to preserve
+## Typography and accessibility
 
-- Offline built-in study chapters.
-- Full-text search across study content and imported source pages.
-- Bookmarks for chapters and original pages.
-- Original page image and extracted-text reader.
-- Previous/next page navigation and resume-reading callback.
-- Private local .local-book package remains on device; do not upload textbook PDFs, extracted source text or page images to the public repository.
-- Theme and reading-size preferences persist locally.
-
-## Accessibility and readability
-
-- Maintain high contrast for body and secondary text in both themes.
+- Avoid tiny interface labels: target at least 10–11 px for secondary labels and 12–14 px for supporting text where space permits; licensing attribution may remain smaller.
+- Main reader text remains adjustable from 12–24 px.
+- Maintain high contrast in both themes and all accent palettes.
 - Use touch targets around 40–54 px high where possible.
-- Keep labels explicit and text wrapped for long scientific terms and chapter titles.
-- Do not depend on unsupported icon-font glyphs.
-- Ensure system status and navigation bars never obscure app controls.
+- Wrap long scientific terms and chapter titles.
+- Ensure system status and navigation bars never obscure controls.

@@ -1,0 +1,122 @@
+# Human Genetics — Master Upgrade Plan
+
+Status snapshot: 13 December 2026. This document describes the verified development baseline and the next controlled upgrade steps. Always refresh live GitHub state before acting.
+
+## 1. Target product
+
+A polished, high-density, low-bloat Human Genetics reference and exam-revision app built with Rust + Slint. It must run offline, remain fast on Android, preserve the existing study library and make dense scientific material easier to navigate.
+
+The goal is not to decorate every screen. The goal is better hierarchy, legibility, navigation and visual learning with minimal extra runtime cost.
+
+## 2. Verified development baseline
+
+Repository: frshtagl/Human-Genetics-RIcky-Lewis  
+Default branch: main  
+Approved development branch: genetics-depth-foundation  
+Stable Android application ID: com.frst.humangeneticsreader  
+Technology: Rust 2024, Slint 1.19, SQLite FTS5, Android ARM64.
+
+Verified at baseline commit 07796d155f3de4f6e4c28ad90c480e914c73c0bc:
+
+- Thirteen built-in chapter files, Chapters 1–13.
+- 780 One-liners, exactly 60 per chapter.
+- Twenty-five PlantUML mindmap sources covering all thirteen chapters.
+- Two additional inheritance diagrams and three Chapter 9 reference figures.
+- Chapter-wise hierarchical contents navigation and direct jumps.
+- Native text/table rendering, adjustable reading font size, bookmarks and FTS5 search.
+- Light/dark mode and teal, violet and amber accent palettes.
+- Full-screen mindmap image viewer with zoom and scroll-based panning.
+- MCQ tab with 32 answered questions extracted from Chapters 10–13.
+- Optional private local textbook package; private PDFs and extracted pages remain outside the public repository.
+
+Baseline GitHub Actions evidence:
+
+- Rust checks: run 49066041577 — passed.
+- Android APK Builder: run 49066041559 — passed; artifact 16656066715, approximately 12.7 MB.
+- Android AAB Builder: run 49066041531 — passed; artifact 16655773819, approximately 21.6 MB.
+- Both Android artifacts were created on 13 December 2026 and were scheduled to expire on 12 January 2027.
+
+These are baseline results, not proof that later commits pass. Check current workflow runs before claiming a new commit is verified.
+
+## 3. Repository integrity warning
+
+The branches have diverged. At the last audit, main was 9 commits ahead of the common ancestor and genetics-depth-foundation was 93 commits ahead. PR #1 is open and GitHub reported it as not mergeable.
+
+The latest main Rust-check run (49041304860) failed during Slint parsing at ui/app-window.slint line 23 because a literal escaped newline sequence was embedded after a struct declaration. The development branch's Rust, APK and AAB workflows passed at the baseline above.
+
+Do not merge, reset, force-push, close or retarget PR #1 without owner authorization. Do not copy the malformed main UI file over the working development UI. Reconcile the nine main-branch commits deliberately after reviewing their actual diffs.
+
+## 4. Static UI audit
+
+The development Slint interface is approximately 2,141 lines. The following are source-level findings; real device appearance and touch behaviour still require physical-device QA.
+
+1. Several supporting labels were only 8–10 px, which is unnecessarily small on phones.
+2. The masthead used a fixed-width title plus fixed controls and a Back button, creating a potential overflow risk at the 360 px minimum viewport.
+3. Twenty-five map viewers, two inheritance diagrams and three figures were placed inline before the chapter body. This can force users to scroll through a long visual stack before reaching the text.
+4. The map viewer already supports an Open Image flow, full-screen display, zoom and scroll-based panning. Preserve it.
+5. The bottom navigation has six destinations, while the older design guide described five.
+6. The current Quiz screen contains 32 questions from Chapters 10–13 and reveals all answers together. It is not yet a per-question selectable-answer quiz with scoring.
+7. The architecture and roadmap documents lag behind the live thirteen-chapter, 780-One-liner state.
+8. Structural review flags to investigate (not automatic proof of missing content): Chapters 2 and 3 do not use the same ACTIVE RECALL / MCQ SELF-TEST markers as most other chapters, and Chapter 5 does not use the same SELECTED REFERENCES marker. Review the actual chapter text before changing it.
+
+## 5. Execution plan
+
+### Phase A — Preserve and document the project
+
+- [x] Identify the real repository, approved development branch and open PR.
+- [x] Compare main and development branch heads.
+- [x] Verify all thirteen chapter files and the 780 One-liners.
+- [x] Count mindmap sources and inspect the viewer wiring.
+- [x] Verify baseline Rust, APK and AAB workflow results.
+- [x] Add this master plan and a durable AI handoff document.
+- [x] Correct stale architecture, roadmap and UI design documentation.
+
+### Phase B — Visual refinement without content loss
+
+- [x] Make the masthead title flexible and reduce fixed-width controls for narrow phones.
+- [x] Raise the smallest interface font sizes while retaining the adjustable chapter-reading size.
+- [x] Collapse the Visual Learning resources by default; keep every map and figure available on demand.
+- [x] Reduce inline map-preview height while retaining the full-screen zoom/pan viewer.
+- [ ] Verify header, bottom navigation, status/navigation-bar spacing and touch targets on a physical Android device.
+- [ ] Inspect light/dark mode and teal/violet/amber palettes on-device.
+- [ ] Verify long titles, tables, TOC rows and all visual assets at 360 px and standard phone widths.
+
+### Phase C — Improve the study workflow
+
+- [ ] Convert the current answer-reveal list into a real per-question MCQ flow with selectable options, feedback, explanations and score summary.
+- [ ] Expand MCQ coverage across all thirteen chapters, using verified answer keys.
+- [ ] Retain all 780 existing One-liners and improve only through evidence-based additions or corrections.
+- [ ] Test chapter filters, search, bookmarks and navigation state for regressions.
+
+### Phase D — Scientific and editorial quality
+
+- [ ] Review all thirteen chapters against their learning outcomes and cited sources.
+- [ ] Review Chapters 2, 3 and 5 structural conventions before making edits.
+- [ ] Check Chapters 10–13 for adequate mechanism depth without padding word count.
+- [ ] Verify clinical caveats, calculations, MCQ explanations, terminology, references and cross-chapter links.
+- [ ] Preserve original meaning, existing anchors and source distinctions.
+
+### Phase E — Integration and release
+
+- [ ] Reconcile main's nine commits with the richer development branch without overwriting either side.
+- [ ] Resolve the main-branch Slint syntax failure on the correct integration path.
+- [ ] Keep PR #1 open until the owner authorizes integration and conflicts are resolved.
+- [ ] Run Rust checks, unit tests, manifest schema validation, study-asset validation and release-contract validation on the final candidate.
+- [ ] Verify APK/AAB workflows and signing when the release candidate is ready.
+- [ ] Complete physical-device install, navigation, reading, tables, maps and upgrade QA.
+
+## 6. Non-negotiable preservation rules
+
+- Never delete or silently rewrite any of the thirteen chapter files.
+- Preserve chapter IDs, section anchors, block-index relationships, search targets and Rust/Slint callbacks.
+- Preserve all 780 One-liners unless a specific correction is justified and tested.
+- Preserve all 25 mindmap sources, their local SVG generation, the two inheritance diagrams and the three Chapter 9 figures.
+- Keep Rust + Slint, SQLite FTS5 and the offline-first model.
+- Do not add Cargo dependencies without explicit user approval.
+- Do not change the Android application ID, package signing identity or build toolchain casually.
+- Do not commit private PDFs, extracted source pages, page images, private book packages or secrets.
+- Do not wait for APK/AAB completion as a blocker unless the owner asks; never claim a build passed before GitHub reports success.
+
+## 7. Definition of done
+
+The app is ready when all thirteen chapters and their navigation remain intact; the 780 One-liners and visual assets are preserved; the interface is readable and unclipped on real Android devices; visual resources do not obstruct the reading flow; quiz interactions are useful and accurate; offline operation remains intact; scientific content has been reviewed; and required CI and device checks pass.
