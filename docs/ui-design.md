@@ -101,7 +101,7 @@ Human Genetics is a private, offline-first scientific reading app. The interface
 ## Mobile rendering correction — 13 December 2026
 
 - Text-first screen ScrollViews must explicitly constrain `content-width` to their own viewport width and set their primary VerticalBox to `width: 100%`. Do not let wide conditional figure content determine the width of the entire reading page.
-- The chapter drawer must render only matching rows using a source-ordered `for` with a conditional `if`; do not create zero-height placeholder rectangles for unrelated sections.
+- The chapter drawer must use one source-ordered `SectionNavRow` per section-index entry. A `shown` property collapses unrelated rows to zero height; do not add a second wrapper rectangle.
 - Size each chapter/section/subsection row from its wrapped label's measured `preferred-height + 16px`, with a 52px minimum. Do not hard-code 62–64px row heights or force wrapped `Text` to `height: 100%`.
 - Keep the 44px expand/collapse action vertically centred and independently clickable.
 - Keep the Appearance controls in the fixed drawer header area, outside the chapter ScrollView, so dark mode and palette selection remain discoverable regardless of scroll position.

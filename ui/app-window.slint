@@ -71,6 +71,7 @@ component SectionNavRow inherits Rectangle {
     in property<bool> has-children: false;
     in property<bool> expanded: false;
     in property<bool> active: false;
+    in property<bool> shown: true;
     in property<bool> dark-mode: false;
     in property<color> text-color: #142638;
     in property<color> body-color: #26384a;
@@ -81,10 +82,13 @@ component SectionNavRow inherits Rectangle {
     callback toggled();
 
     width: 100%;
-    // Measure wrapped labels instead of clipping them inside a fixed-height row.
-    min-height: row-label.preferred-height + 16px > 52px
+    // Measure wrapped labels; keep a 52px minimum touch target and 8px vertical padding.
+    out property<length> measured-height: row-label.preferred-height + 16px > 52px
         ? row-label.preferred-height + 16px
         : 52px;
+    height: root.shown ? root.measured-height : 0px;
+    min-height: root.shown ? root.measured-height : 0px;
+    visible: root.shown;
     background: root.active ? root.accent-soft-color : (root.level == 1 ? root.subtle-surface-color : transparent);
     border-radius: 8px;
 
@@ -2658,11 +2662,11 @@ export component AppWindow inherits Window {
                                 if root.drawer-expanded-chapter == chapter.index : VerticalBox {
                                     width: 100%;
                                     spacing: 0px;
-                                    // Render only the current chapter's visible rows; no zero-height placeholders.
-                                    for section in root.drawer-sections :
-                                        if section.chapter_index == chapter.index
+                                    // Keep source order; non-matching rows collapse to zero height.
+                                    for section in root.drawer-sections : SectionNavRow {
+                                        shown: section.chapter_index == chapter.index
                                             && (section.level == 1
-                                                || (section.level == 2 && root.drawer-expanded-section == section.parent_index)) : SectionNavRow {
+                                                || (section.level == 2 && root.drawer-expanded-section == section.parent_index));
                                         label: section.label;
                                         level: section.level == 1 ? 2 : 3;
                                         has-children: section.level == 1 && section.child_count > 0;

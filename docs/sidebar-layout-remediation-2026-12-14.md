@@ -32,8 +32,7 @@ Repair the Android Study Library drawer so every chapter, section, and subsectio
 
 ### Step 2 — Remove the second fixed-height constraint
 
-- Replace the wrapper Rectangle that reserves 62–64px for every section with a source-ordered `for` plus conditional `if`.
-- Instantiate only rows belonging to the expanded chapter and currently visible hierarchy level.
+- Keep the source-ordered section loop, but remove the extra wrapper Rectangle. Pass a `shown` property to each `SectionNavRow`; hidden rows must have zero height and be invisible, while visible rows use their measured content height.
 - Preserve the original `chapter_index`, `block_index`, `parent_index`, hierarchy, selection callbacks, and original reader anchors.
 
 ### Step 3 — Make appearance controls responsive
@@ -87,7 +86,7 @@ A successful compile or package is not a substitute for these screenshots.
 
 - [x] Repository and active branch verified.
 - [x] Source of the clipping and palette overflow identified.
-- [x] Layout correction committed in this change.
+- [x] Content-aware row sizing and responsive palette correction committed.
 - [ ] Rust/APK/AAB CI rechecked on the correction commit.
 - [ ] Physical-device screenshots reviewed.
 - [ ] Only then consider marking PR #4 ready for review.

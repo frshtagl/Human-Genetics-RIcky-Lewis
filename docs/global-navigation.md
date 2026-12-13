@@ -55,8 +55,8 @@ The first device screenshots exposed five runtime issues despite successful comp
 5. The three palette choices only changed accent colours and the selected palette was not persisted.
 
 Correction pass:
-- Keep one source-ordered section index, but instantiate only matching rows with a conditional `if` inside the `for` loop; do not create zero-height placeholder rectangles.
-- Derive each row's minimum height from the wrapped label (`preferred-height + 16 px`) with a 52 px minimum. Remove fixed row heights and explicit `Text height: 100%`.
+- Keep one source-ordered section index and use one `SectionNavRow` per entry. A `shown` property hides/collapses unrelated rows to zero height; do not add a second wrapper rectangle.
+- Derive each visible row's height from the wrapped label (`preferred-height + 16 px`) with a 52 px minimum. Remove fixed row heights and explicit `Text height: 100%`.
 - Set main text-first ScrollViews' content width to their viewport width and their content VerticalBoxes to 100% width; disable horizontal scrolling on those screens.
 - Keep the appearance card fixed above the independently scrolling chapter list.
 - Add complete Ocean, Violet and Amber light/dark palettes, explicit selected swatches, and persist the palette through the existing preferences table.
@@ -70,6 +70,6 @@ Validation must include Rust tests, signed APK/AAB builds, and fresh Android scr
 
 The latest screenshots still show the first and last lines of wrapped chapter/section labels clipped. The code review confirms that both `SectionNavRow` and the per-section wrapper rectangle still impose fixed heights, so increasing only the inner row height cannot solve the issue. The Appearance palette row also extends beyond its card on the narrow phone width.
 
-The follow-up implementation removes both fixed-height constraints, measures each wrapped label to size its row, renders only the matching section rows, and makes the palette buttons share the available width. Chapter data, block indices, navigation callbacks, theme persistence, reader content, and offline boundaries remain unchanged.
+The follow-up implementation removes both fixed-height constraints, measures each wrapped label to size its row, collapses unrelated source-ordered rows to zero height without an extra wrapper, and makes the palette buttons share the available width. Chapter data, block indices, navigation callbacks, theme persistence, reader content, and offline boundaries remain unchanged.
 
 Physical-device verification remains a release gate; green compile/package checks alone do not prove the visual fix.
