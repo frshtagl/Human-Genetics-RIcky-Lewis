@@ -96,3 +96,13 @@ Human Genetics is a private, offline-first scientific reading app. The interface
 - Use touch targets around 40–54 px high where possible.
 - Wrap long scientific terms and chapter titles.
 - Ensure system status and navigation bars never obscure controls.
+
+
+## Mobile rendering correction — 13 December 2026
+
+- Text-first screen ScrollViews must explicitly constrain `content-width` to their own viewport width and set their primary VerticalBox to `width: 100%`. Do not let wide conditional figure content determine the width of the entire reading page.
+- The chapter drawer must not create an empty nested VerticalBox for every unrelated section row. Use a flat source-ordered list with zero-height non-matching entries (or a pre-filtered model) and no spacing between hidden entries.
+- Chapter/section/subsection rows must allow wrapped labels to occupy at least 62–64 logical pixels. A 44–48 px fixed row is too short for two or three lines on Android.
+- Keep the Appearance controls in the fixed drawer header area, outside the chapter ScrollView, so dark mode and palette selection remain discoverable regardless of scroll position.
+- Ocean, Violet and Amber are full light/dark palettes, not accent-only variations. Save the selected palette in the existing local preferences table.
+- Keep text size controls compact on 360 dp screens. Test at 360 dp width and verify that the SAVE and font-size controls remain fully visible.
