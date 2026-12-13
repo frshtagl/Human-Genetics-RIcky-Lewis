@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - "codex/**"
       - genetics-depth-foundation
   pull_request:
     branches:
