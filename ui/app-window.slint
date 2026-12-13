@@ -94,6 +94,7 @@ component SectionNavRow inherits Rectangle {
     HorizontalBox {
         width: 100%;
         height: 100%;
+        padding: 0px;
         spacing: 4px;
 
         Rectangle {
@@ -128,6 +129,7 @@ component SectionNavRow inherits Rectangle {
             dark-mode: root.dark-mode;
             width: 44px;
             height: 44px;
+            cross-axis-self-alignment: center;
             clicked => { root.toggled(); }
         }
     }

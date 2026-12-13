@@ -27,7 +27,7 @@ Repair the Android Study Library drawer so every chapter, section, and subsectio
 - Give the label a stable element ID and let it wrap naturally.
 - Remove the explicit `Text height: 100%`.
 - Calculate a measured row height from the wrapped label's `preferred-height + 16px`, with a 52px minimum touch target; bind the row's height to that measurement.
-- Keep the expand/collapse button at 44×44px and preserve its independent click target.
+- Set the row's outer HorizontalBox padding to zero so theme-default padding cannot steal measured text space. Keep the expand/collapse button at 44×44px, vertically centred, with an independent click target.
 - Do not reduce the label font to hide the defect.
 
 ### Step 2 — Remove the second fixed-height constraint
