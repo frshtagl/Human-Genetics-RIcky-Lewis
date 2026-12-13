@@ -1,12 +1,12 @@
 # chapter|chapter title|topic|high-yield one-liner
 # Cross-checked high-yield additions — 12 December 2026
 # Supplied textbook chapters 10–13: high-yield revision facts
-1|The Information in a Human Genome|Genome scale|The haploid human nuclear genome contains 23 chromosomes and about 3.2 billion base pairs; most nucleated somatic cells are diploid with 46 chromosomes.
+1|The Information in a Human Genome|Genome scale|The haploid human nuclear genome contains 23 chromosomes and approximately 3.1–3.2 billion base pairs, depending on the reference assembly and sequence counted; most nucleated somatic cells are diploid with 46 chromosomes.
 1|The Information in a Human Genome|Coding and noncoding DNA|Only a small fraction of the human genome directly encodes protein, while noncoding regions include essential regulatory elements, introns, structural sequences and genes for functional RNAs.
 1|The Information in a Human Genome|Gene structure|A typical protein-coding gene contains exons and introns plus regulatory DNA; mature RNA processing removes introns and joins retained exons.
 1|The Information in a Human Genome|Genome expression|Nearly all nucleated cells share essentially the same genome, but cell identity arises because different genes are regulated and expressed in different cell types.
 1|The Information in a Human Genome|Central dogma|Transcription copies information from DNA into RNA, and translation reads messenger-RNA codons to assemble a polypeptide at a ribosome.
-1|The Information in a Human Genome|Genetic code|A codon is a three-nucleotide mRNA sequence; the genetic code is degenerate because several codons can specify the same amino acid, but each codon has only one usual meaning.
+1|The Information in a Human Genome|Genetic code|A codon is a three-nucleotide mRNA sequence; the code is degenerate, and each codon has one defined meaning within a specified genetic code, although mitochondrial and some microbial codes differ from the standard code.
 1|The Information in a Human Genome|Alleles and loci|A locus is a gene or genomic position, whereas alleles are alternative DNA sequence versions at that locus; a diploid person usually carries two autosomal alleles.
 1|The Information in a Human Genome|Genotype and phenotype|Genotype describes the genetic constitution being considered, while phenotype is the observable outcome produced by genotype interacting with development and environment.
 1|The Information in a Human Genome|Sequence variation|A single-nucleotide variant changes one DNA base, whereas a copy-number variant changes the number of copies of a larger DNA segment.
@@ -274,16 +274,16 @@
 9|DNA Structure and Replication|Replication licensing — MCM helicase loading|Eukaryotic origins are licensed before S phase by loading MCM2–7 helicase; origin firing is restricted so each DNA segment is copied once per cell cycle.
 9|DNA Structure and Replication|Replication bubble convergence — Bidirectional forks|Replication bubbles expand bidirectionally from origins, and neighbouring forks converge to complete chromosome replication.
 9|DNA Structure and Replication|Sanger capillary electrophoresis — Fragment readout|Capillary electrophoresis separates fluorescently labelled Sanger fragments by length, and the terminal dye identifies the final base in each fragment.
-1|The Information in a Human Genome|Mitochondrial genome — Pangenome evidence scope|A pangenome represents multiple haplotypes and sequence paths, but it does not capture every human genome or eliminate reference bias.
-1|The Information in a Human Genome|Mitochondrial genome — HPRC2 evidence status|The 2026 HPRC2 report is a bioRxiv preprint; its cohort-specific common-variant coverage must not be generalised to all global human diversity.
-1|The Information in a Human Genome|Mitochondrial genome — Reference bias|Mapping reads only to one linear reference can under-detect alternate sequences and structural variation absent from that reference.
-1|The Information in a Human Genome|Mitochondrial genome — Enhancer looping|Enhancers can regulate distant promoters through transcription-factor binding and three-dimensional chromatin contacts.
-1|The Information in a Human Genome|Mitochondrial genome — Promoter methylation|Promoter CpG methylation often reduces transcription, although effects depend on genomic location and cellular context.
-1|The Information in a Human Genome|Mitochondrial genome — Alternative splicing|Alternative splicing allows one gene to produce multiple RNA and protein isoforms.
-1|The Information in a Human Genome|Mitochondrial genome — Somatic mosaicism|A postzygotic variant may occur in only a subset of cells, so detection depends on tissue and assay sensitivity.
-1|The Information in a Human Genome|Mitochondrial genome — Structural-variant scale|Structural variants include deletions, duplications, inversions, translocations and repeat expansions, not only single-base changes.
-1|The Information in a Human Genome|Mitochondrial genome — Gene-disease validity|A rare variant is not automatically causal; the gene must have a credible phenotype and inheritance relationship.
-1|The Information in a Human Genome|Mitochondrial genome — Variant reclassification|Variant classifications can change when population, segregation, functional or clinical evidence improves.
+1|The Information in a Human Genome|Pangenome reference — Representation scope|A pangenome represents multiple haplotypes and alternative sequence paths, improving representation of variation that a single linear reference may not capture.
+1|The Information in a Human Genome|T2T-CHM13 — Near-complete assembly|The T2T-CHM13 assembly resolved many previously incomplete regions, including centromeric and acrocentric sequences, but it is not a universal representation of human diversity.
+1|The Information in a Human Genome|Reference bias — Linear-reference limitation|Mapping reads only to one linear reference can under-represent alternate sequences and structural variants that are absent from that reference.
+1|The Information in a Human Genome|Enhancer looping — Three-dimensional regulation|Enhancers can influence distant promoters through transcription-factor binding and three-dimensional chromatin contacts.
+1|The Information in a Human Genome|Promoter CpG methylation — Context-dependent regulation|Promoter CpG methylation is often associated with reduced transcription, but its effect depends on genomic location and cellular context.
+1|The Information in a Human Genome|Mitochondrial inheritance — Maternal transmission|Human mitochondrial DNA is usually transmitted through the maternal line, although rare exceptions and complex inheritance patterns require careful interpretation.
+1|The Information in a Human Genome|Somatic mosaicism — Tissue distribution|A postzygotic variant may occur in only a subset of cells, so detection depends on tissue distribution and assay sensitivity.
+1|The Information in a Human Genome|Structural variants — Genome-scale changes|Structural variants include larger deletions, duplications, inversions, insertions and translocations; repeat expansions are often treated as a distinct repeat-length variant class.
+1|The Information in a Human Genome|Gene–disease validity — Causal interpretation|A rare variant is not automatically causal; the gene must have a credible disease association and the patient's phenotype and inheritance pattern must fit.
+1|The Information in a Human Genome|Variant reclassification — Evidence updates|Variant classifications can change when population, segregation, functional or clinical evidence improves.
 2|Cells|Niche signalling — Spindle assembly checkpoint|The spindle-assembly checkpoint delays anaphase until chromosomes achieve appropriate kinetochore attachment.
 2|Cells|Niche signalling — G1/S checkpoint|The G1/S checkpoint integrates growth and DNA-damage signals before DNA replication.
 2|Cells|Niche signalling — Cyclin-CDK transitions|Cyclin-dependent kinase activity changes across the cell cycle to coordinate DNA replication, mitosis and checkpoints.
@@ -468,10 +468,10 @@
 13|Chromosomes|Ring chromosome|A ring chromosome forms when broken chromosome ends join.
 13|Chromosomes|UPD|Uniparental disomy is inheritance of both copies of a chromosome or segment from one parent.
 1|The Information in a Human Genome|Nuclear chromosome complement|Most human nucleated somatic cells carry 22 pairs of autosomes plus one pair of sex chromosomes, whereas mature red blood cells lack a nucleus.
-1|The Information in a Human Genome|Mitochondrial gene set|Human mitochondrial DNA is a small circular genome encoding 13 oxidative-phosphorylation proteins, 22 tRNAs and 2 rRNAs.
-1|The Information in a Human Genome|Pseudogene|A pseudogene resembles a functional gene but has lost or lacks a normal coding function, although some pseudogenes can still influence gene regulation.
-1|The Information in a Human Genome|Haplotype|A haplotype is a set of nearby alleles or variants on one chromosome that tend to be inherited together.
-1|The Information in a Human Genome|Haplotype phasing|Phasing determines which variants lie on the same parental chromosome, helping distinguish variants in cis from variants in trans.
+1|The Information in a Human Genome|Mitochondrial heteroplasmy — Tissue threshold|Heteroplasmy is the coexistence of different mitochondrial DNA sequence types in a cell or tissue; the proportion can vary among tissues and influence phenotype.
+1|The Information in a Human Genome|Penetrance and expressivity — Phenotypic variability|Penetrance is the proportion of people with a genotype who express the associated phenotype; variable expressivity describes differences in features or severity among affected people.
+1|The Information in a Human Genome|Gene–environment interaction — Context dependence|A gene–environment interaction occurs when the effect of a genetic variant differs across environmental contexts, or an exposure has different effects across genotypes.
+1|The Information in a Human Genome|Haplotype phasing — Cis versus trans|Phasing determines which variants lie on the same chromosome homolog; parental testing can help assign parent-of-origin and distinguish variants in cis from variants in trans.
 1|The Information in a Human Genome|Untranslated regions|The 5′ and 3′ untranslated regions are transcribed but not translated, and variants in them can alter RNA stability, localization or translation efficiency.
 1|The Information in a Human Genome|CpG island|CpG islands are regions enriched for CpG dinucleotides, often near gene promoters, where methylation state can influence transcription.
 1|The Information in a Human Genome|Cis-regulatory element|A cis-regulatory element is a DNA sequence, such as an enhancer or silencer, that regulates a gene on the same DNA molecule.

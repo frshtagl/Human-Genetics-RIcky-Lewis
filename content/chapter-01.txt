@@ -157,7 +157,7 @@ A genome is the complete set of genetic information in a cell or organism. In hu
 1. The nuclear genome, organized into chromosomes in the nucleus.
 2. The mitochondrial genome, a small circular DNA molecule present in multiple copies within mitochondria.
 
-The haploid human nuclear genome contains approximately 3.1 billion base pairs. A typical diploid nucleated somatic cell has two nuclear chromosome sets, one inherited from each biological parent. Mature gametes are haploid and carry one set. The mitochondrial genome is separate from the 23 nuclear chromosome pairs and is present in multiple copies per cell; the number varies greatly among cell types and energy demands.
+The haploid human nuclear genome contains approximately 3.1–3.2 billion base pairs, depending on the reference assembly and which sequence regions are included in the count. A typical diploid nucleated somatic cell has two nuclear chromosome sets, one inherited from each biological parent. Mature gametes are haploid and carry one set. The mitochondrial genome is separate from the 23 nuclear chromosome pairs and is present in multiple copies per cell; the number varies greatly among cell types and energy demands.
 
 The nuclear genome includes:
 • Protein-coding genes.
@@ -283,7 +283,7 @@ The Human Genome Project (HGP) was an international effort conducted from 1990 t
 
 In 2022, the Telomere-to-Telomere Consortium published the T2T-CHM13 assembly, which resolved major gaps in the previously incomplete human reference and introduced nearly 200 million base pairs of previously unresolved sequence. The original study also reported 238 Mbp of sequence added or corrected that does not align colinearly to GRCh38 over a 1-Mbp interval; this figure is not the same as 238 Mbp of wholly new sequence. The assembly resolved difficult regions including centromeric satellite arrays, segmental duplications and the short arms of acrocentric chromosomes. It was derived from a nearly homozygous cell line and is a major technical achievement, not a universal representation of all human diversity.
 
-The Human Pangenome Reference Consortium has developed a broader approach. Its first draft in 2023 included 47 phased diploid genome assemblies, representing 94 haplotypes from genetically diverse individuals. The expanded HPRC Data Release 2, announced in 2025, includes high-quality phased genomes from more than 200 individuals and 460 haplotypes. A 2026 HPRC2 analysis reporting near-complete coverage of common variants observed in the All of Us Research Program cohort v8 is a bioRxiv preprint dated 22 July 2026 and had not been peer-reviewed at the time of review. Its greater-than-99% figure is specific to common variants observed in that cohort; it is not coverage of more than 99% of all human genetic diversity worldwide. The 47-assembly figure is therefore the historical first-release count, not the current size of the resource. A pangenome aims to represent multiple sequence paths and structural differences rather than forcing all human variation onto a single linear sequence. This can improve variant discovery in regions where a single reference is incomplete or less representative.
+The Human Pangenome Reference Consortium (HPRC) has developed a broader approach. Its first draft in 2023 included 47 phased diploid genome assemblies, representing 94 haplotypes from genetically diverse individuals. The expanded HPRC Data Release 2, announced in 2025, includes high-quality phased genomes from more than 200 individuals and 460 haplotypes. A pangenome reference represents multiple haplotypes and alternative sequence paths rather than forcing all human variation onto one linear sequence. Graph-based pangenome representations can encode these alternative paths and structural differences, improving read alignment and variant discovery in regions that are difficult to represent with a single linear reference. Pangenomes still do not capture every human genome, eliminate reference bias or guarantee equitable sampling; diversity of data must be accompanied by fair research participation and governance.
 
 Practical rule for genetics and bioinformatics: always record the reference assembly or genome build, chromosome, coordinate, reference allele, alternate allele and transcript when describing a variant. A coordinate without its reference system can be ambiguous.
 
@@ -483,6 +483,8 @@ Complex traits may involve:
 • Gene–environment interactions.
 • Developmental and age-related effects.
 • Behavioural, social and structural determinants of health.
+
+A gene–environment interaction occurs when the effect of a genetic variant on a trait changes across environmental contexts, or when the effect of an exposure differs according to genotype. It does not mean that genes and environment act independently; both operate within a developmental, social and biological context.
 
 A polygenic risk score combines information from many variants to estimate relative genetic susceptibility for a defined outcome. It is not a diagnosis or a deterministic forecast. Performance depends on the discovery data, ancestry composition, phenotype definition, age, environment and calibration in the population where it is used.
 
