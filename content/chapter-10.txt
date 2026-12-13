@@ -164,8 +164,8 @@ ACTIVE RECALL
 10. Why can CFTR p.Phe508del reduce cell-surface CFTR? Answer: The variant destabilises folding, leading to ER retention and degradation.
 
 MCQ SELF-TEST
-1. Which strand does RNA polymerase read during transcription? A. DNA template 5′→3′ B. DNA template 3′→5′ C. mRNA 5′→3′ D. tRNA anticodon
-Answer: B. RNA polymerase reads the template strand 3′→5′ while synthesising RNA 5′→3′.
+1. Which component distinguishes one common amino acid from another? A. Central carbon B. R group C. Amino group D. Peptide bond
+Answer: B. The R group varies among amino acids and determines many of their chemical properties.
 
 2. Which nuclear RNA polymerase produces most eukaryotic pre-mRNA? A. RNA polymerase I B. RNA polymerase II C. RNA polymerase III D. DNA polymerase
 Answer: B. RNA polymerase II transcribes protein-coding genes into pre-mRNA and also produces some noncoding RNAs.
