@@ -631,7 +631,7 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     }));
 
     let ui = AppWindow::new()?;
-    let (saved_dark_mode, saved_font_size) = {
+    let (saved_dark_mode, saved_font_size, saved_color_scheme) = {
         let state_ref = state.borrow();
         let dark_mode = state_ref.store.preference("dark_mode").ok().flatten()
             .as_deref() == Some("true");
@@ -639,10 +639,15 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
             .and_then(|value| value.parse::<i32>().ok())
             .filter(|value| (12..=24).contains(value))
             .unwrap_or(16);
-        (dark_mode, font_size)
+        let color_scheme = state_ref.store.preference("color_scheme").ok().flatten()
+            .and_then(|value| value.parse::<i32>().ok())
+            .filter(|value| (0..=2).contains(value))
+            .unwrap_or(0);
+        (dark_mode, font_size, color_scheme)
     };
     ui.set_dark_mode(saved_dark_mode);
     ui.set_reading_font_size(saved_font_size);
+    ui.set_color_scheme(saved_color_scheme);
     let chapter_list = state.borrow().chapters.clone();
     ui.set_chapters(chapter_rows(&chapter_list));
     ui.set_drawer_sections(model(drawer_section_rows(&chapter_list)));
@@ -718,6 +723,15 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
         let _ = state_for_theme.borrow().store.set_preference(
             "dark_mode",
             if enabled { "true" } else { "false" },
+        );
+    });
+
+    let state_for_palette = state.clone();
+    ui.on_color_scheme_changed(move |scheme| {
+        let safe_scheme = scheme.clamp(0, 2);
+        let _ = state_for_palette.borrow().store.set_preference(
+            "color_scheme",
+            &safe_scheme.to_string(),
         );
     });
 
