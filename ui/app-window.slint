@@ -152,7 +152,7 @@ component QuizOption inherits Rectangle {
     in property<bool> dark-mode: false;
     in property<color> accent-color: #087e8b;
     in property<color> accent-soft-color: #e3f3f5;
-    in property<color> border-color: #e0e8ef;
+    in property<color> outline-color: #e0e8ef;
     in property<color> text-color: #142638;
     callback clicked();
 
@@ -161,7 +161,7 @@ component QuizOption inherits Rectangle {
     background: root.selected ? root.accent-soft-color : (root.dark-mode ? #1b2a38 : #f7fafc);
     border-radius: 10px;
     border-width: 1px;
-    border-color: root.selected ? root.accent-color : root.border-color;
+    border-color: root.selected ? root.accent-color : root.outline-color;
 
     HorizontalBox {
         padding: 10px;
@@ -195,7 +195,7 @@ component QuizQuestionCard inherits Rectangle {
     in property<int> reset-token: 0;
     in property<bool> dark-mode: false;
     in property<color> surface-color: #ffffff;
-    in property<color> border-color: #e0e8ef;
+    in property<color> outline-color: #e0e8ef;
     in property<color> text-color: #142638;
     in property<color> body-color: #26384a;
     in property<color> muted-color: #647589;
@@ -209,7 +209,7 @@ component QuizQuestionCard inherits Rectangle {
     background: root.surface-color;
     border-radius: 12px;
     border-width: 1px;
-    border-color: root.border-color;
+    border-color: root.outline-color;
 
     changed reset-token => {
         root.selected-option = -1;
@@ -249,7 +249,7 @@ component QuizQuestionCard inherits Rectangle {
             dark-mode: root.dark-mode;
             accent-color: root.accent-color;
             accent-soft-color: root.accent-soft-color;
-            border-color: root.border-color;
+            border-color: root.outline-color;
             text-color: root.body-color;
             clicked => { if !root.submitted { root.selected-option = 0; } }
         }
@@ -259,7 +259,7 @@ component QuizQuestionCard inherits Rectangle {
             dark-mode: root.dark-mode;
             accent-color: root.accent-color;
             accent-soft-color: root.accent-soft-color;
-            border-color: root.border-color;
+            border-color: root.outline-color;
             text-color: root.body-color;
             clicked => { if !root.submitted { root.selected-option = 1; } }
         }
@@ -269,7 +269,7 @@ component QuizQuestionCard inherits Rectangle {
             dark-mode: root.dark-mode;
             accent-color: root.accent-color;
             accent-soft-color: root.accent-soft-color;
-            border-color: root.border-color;
+            border-color: root.outline-color;
             text-color: root.body-color;
             clicked => { if !root.submitted { root.selected-option = 2; } }
         }
@@ -279,7 +279,7 @@ component QuizQuestionCard inherits Rectangle {
             dark-mode: root.dark-mode;
             accent-color: root.accent-color;
             accent-soft-color: root.accent-soft-color;
-            border-color: root.border-color;
+            border-color: root.outline-color;
             text-color: root.body-color;
             clicked => { if !root.submitted { root.selected-option = 3; } }
         }
@@ -1978,7 +1978,7 @@ export component AppWindow inherits Window {
                     background: root.surface-color;
                     border-radius: 12px;
                     border-width: 1px;
-                    border-color: root.border-color;
+                    outline-color: root.border-color;
                     HorizontalBox {
                         padding: 12px;
                         spacing: 8px;
@@ -2013,7 +2013,7 @@ export component AppWindow inherits Window {
                     background: root.surface-color;
                     border-radius: 12px;
                     border-width: 1px;
-                    border-color: root.border-color;
+                    outline-color: root.border-color;
                     VerticalBox {
                         padding: 14px;
                         spacing: 6px;
@@ -2046,7 +2046,7 @@ export component AppWindow inherits Window {
                     reset-token: root.quiz-reset-token;
                     dark-mode: root.dark-mode;
                     surface-color: root.surface-color;
-                    border-color: root.border-color;
+                    outline-color: root.border-color;
                     text-color: root.text-color;
                     body-color: root.body-color;
                     muted-color: root.muted-color;
