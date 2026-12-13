@@ -849,14 +849,19 @@ mod tests {
     #[test]
     fn quiz_bank_extracts_answered_questions_from_new_chapters() {
         let questions = super::quiz_questions();
-        assert_eq!(questions.len(), 32);
-        for chapter in 10..=13 {
+        assert_eq!(questions.len(), 54);
+        for chapter in 10..=12 {
             assert_eq!(
                 questions.iter().filter(|question| question.chapter_number == chapter).count(),
                 8,
                 "Unexpected quiz count for chapter {chapter}"
             );
         }
+        assert_eq!(
+            questions.iter().filter(|question| question.chapter_number == 13).count(),
+            30,
+            "Chapter 13 should expose its expanded 30-question quiz bank"
+        );
         assert!(questions.iter().all(|question| {
             !question.question.is_empty()
                 && !question.answer.is_empty()
@@ -878,17 +883,17 @@ mod tests {
                 question.stem
             );
         }
-        assert_eq!(distribution, [35, 35, 34, 34]);
+        assert_eq!(distribution, [40, 40, 40, 40]);
     }
 
     #[test]
     fn all_existing_mcqs_are_parsed_with_four_options_and_verified_answers() {
         let questions = super::all_quiz_questions();
-        assert_eq!(questions.len(), 138, "The existing chapter files should yield 138 distinct MCQs");
+        assert_eq!(questions.len(), 160, "The chapter files should yield 160 distinct MCQs");
 
         let expected_counts = [
             (1, 25), (4, 20), (5, 20), (6, 9), (7, 10), (8, 10), (9, 12),
-            (10, 8), (11, 8), (12, 8), (13, 8),
+            (10, 8), (11, 8), (12, 8), (13, 30),
         ];
         for (chapter, expected) in expected_counts {
             assert_eq!(

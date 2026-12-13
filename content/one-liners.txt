@@ -754,16 +754,16 @@
 13|Chromosomes|Human acrocentric chromosomes|The human acrocentric autosomes are chromosomes 13, 14, 15, 21 and 22, which contain nucleolar-organizer regions on their short arms.
 13|Chromosomes|CENP-A|CENP-A is a histone H3 variant that marks centromeric chromatin and helps specify kinetochore assembly.
 13|Chromosomes|Karyotype notation|Standard cytogenetic notation reports chromosome number, sex-chromosome complement and detected structural changes using internationally agreed conventions.
-13|Chromosomes|G-banding — advanced exam distinction|G-banding produces reproducible light and dark chromosome bands that help identify individual chromosomes and large structural abnormalities.
-13|Chromosomes|Fluorescence in situ hybridization|FISH uses fluorescently labelled probes to detect selected DNA sequences or chromosome regions in cells or tissue.
-13|Chromosomes|Chromosomal microarray — advanced exam distinction|Chromosomal microarray detects genome-wide gains and losses of DNA and is commonly used to investigate copy-number changes.
+13|Chromosomes|Telomerase and telomere maintenance|Telomerase uses TERT and an RNA template to extend telomeric repeats; it is active in germ cells and many cancers.
+13|Chromosomes|Barr body rule|The usual number of Barr bodies in a somatic cell is one fewer than the number of X chromosomes.
+13|Chromosomes|SNP-array regions of homozygosity|Long regions of homozygosity on SNP arrays can suggest isodisomy but require parental and clinical context.
 13|Chromosomes|Microarray blind spot|A conventional chromosomal microarray generally cannot identify a balanced translocation or inversion because no net DNA gain or loss is present.
 13|Chromosomes|Targeted FISH limitation|FISH answers a targeted question defined by the selected probe and can miss abnormalities outside the probe's genomic target.
 13|Chromosomes|Karyotype resolution|Karyotype detects large chromosome-level changes but usually has lower resolution for small copy-number variants than chromosomal microarray.
 13|Chromosomes|Mosaicism detection|Detection of chromosome mosaicism depends on the proportion of abnormal cells sampled, tissue source, number of cells examined and assay sensitivity.
 13|Chromosomes|Trisomy and monosomy|Trisomy is the presence of three copies of one chromosome, whereas monosomy is the presence of only one copy of that chromosome.
-13|Chromosomes|Polyploidy — advanced exam distinction|Polyploidy is the presence of more than two complete chromosome sets, such as triploidy, rather than gain or loss of one chromosome.
-13|Chromosomes|Meiotic nondisjunction timing|A meiosis I nondisjunction error involves homologous chromosomes, whereas a meiosis II error involves sister chromatids.
+13|Chromosomes|2n versus 4C|A diploid G2 cell remains 2n with 46 chromosomes despite having 4C DNA and 92 chromatids.
+13|Chromosomes|Anaphase lag|Anaphase lag can exclude a chromosome from one daughter nucleus and create mosaic cell lines.
 13|Chromosomes|Mosaic trisomy|Mosaic trisomy arises after fertilization when some cell lineages acquire an extra chromosome, so phenotype depends partly on tissue distribution.
 13|Chromosomes|Turner syndrome|Turner syndrome is associated with complete or partial absence of one sex chromosome in a phenotypic female and has variable clinical expression.
 13|Chromosomes|Klinefelter syndrome|Klinefelter syndrome most commonly involves a 47,XXY karyotype and can affect testicular function, fertility and androgen levels.
@@ -771,12 +771,12 @@
 13|Chromosomes|Trisomy 13 and 18|Trisomy 13 and trisomy 18 are major autosomal aneuploidies that commonly cause severe congenital anomalies and high prenatal or early-life mortality.
 13|Chromosomes|Translocation Down syndrome|Translocation Down syndrome results from extra chromosome 21 material attached to another chromosome rather than a separate third chromosome 21.
 13|Chromosomes|Reciprocal translocation|A reciprocal translocation exchanges segments between two non-homologous chromosomes and may be balanced in the carrier but produce unbalanced gametes.
-13|Chromosomes|Robertsonian translocation — advanced exam distinction|A Robertsonian translocation joins the long arms of two acrocentric chromosomes, often leaving a carrier with 45 chromosomes but no major dosage loss.
+13|Chromosomes|Alternate translocation segregation|Alternate segregation of a reciprocal-translocation quadrivalent usually produces balanced gametes.
 13|Chromosomes|Balanced-carrier reproductive risk|A balanced translocation carrier can be clinically unaffected yet have increased risk of infertility, miscarriage or offspring with an unbalanced chromosome complement.
 13|Chromosomes|Inversion crossover risk|Crossing over within an inversion loop can generate recombinant chromatids with duplications or deletions, especially for pericentric inversions.
-13|Chromosomes|Paracentric and pericentric inversions|A paracentric inversion excludes the centromere, whereas a pericentric inversion includes the centromere and changes the relative lengths of chromosome arms.
-13|Chromosomes|Isochromosome formation|An isochromosome contains two copies of one chromosome arm and lacks the other arm, producing partial monosomy and partial trisomy.
-13|Chromosomes|Ring chromosome formation|A ring chromosome can form after terminal chromosome breaks and end joining, and may be unstable during cell division.
+13|Chromosomes|Paracentric inversion crossover|A crossover within a paracentric inversion loop can produce a dicentric chromatid and an acentric fragment.
+13|Chromosomes|Haploinsufficiency|A deletion can cause disease when one remaining functional gene copy cannot provide enough gene product.
+13|Chromosomes|Philadelphia chromosome|The acquired t(9;22)(q34;q11.2) rearrangement creates BCR::ABL1 in chronic myeloid leukaemia.
 13|Chromosomes|Uniparental heterodisomy|Uniparental heterodisomy occurs when both homologous chromosome copies are inherited from one parent and can disrupt imprinted gene expression.
 13|Chromosomes|Uniparental isodisomy|Uniparental isodisomy occurs when both copies are duplicates of one parental homolog and can reveal a recessive pathogenic variant.
 13|Chromosomes|Trisomy rescue|Trisomy rescue can restore a two-copy chromosome state by loss of one chromosome, but may leave uniparental disomy in the surviving cell line.
