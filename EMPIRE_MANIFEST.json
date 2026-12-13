@@ -269,7 +269,8 @@
     "Use repository-relative paths and runner environment variables; do not hardcode machine-specific absolute paths.",
     "Never claim tests, reviews, builds, or milestones are complete without checking evidence.",
     "The Android AAB workflow signs release bundles with a private upload key; do not add pull_request triggers or expose signing secrets to untrusted pull-request code.",
-    "The owner explicitly approved chapter-wide PlantUML mindmaps, an image-style open/zoom/pan viewer and expanded chapter-wise One-liners. These are in scope; do not add chapters beyond Chapter 13 or unrelated study systems without approval."
+    "The owner explicitly approved chapter-wide PlantUML mindmaps, an image-style open/zoom/pan viewer and expanded chapter-wise One-liners. These are in scope; do not add chapters beyond Chapter 13 or unrelated study systems without approval.",
+    "When expanding Quiz, parse the existing MCQ formats in Chapters 1 and 4–13, verify every option and answer key, and retain explanations. Do not misclassify the short-answer self-tests in Chapters 2 and 3 or invent answers."
   ],
   "verified_milestones": [
     {
@@ -377,7 +378,7 @@
       },
       {
         "step": 14,
-        "task": "Upgrade the current 32-question answer-reveal screen into a selectable MCQ workflow and plan verified coverage across all thirteen chapters.",
+        "task": "Integrate the 138 existing MCQs from Chapters 1 and 4–13 (only 32 are currently wired); parse separate option rows, inline choices and both answer-key formats, while preserving Chapters 2–3 short-answer self-tests.",
         "status": "pending"
       }
     ],
@@ -386,7 +387,7 @@
       "Chapters 10–13 follow the supplied textbook learning outcomes and section structure, with explanations, revision material and explained MCQs.",
       "All thirteen chapters appear in the chapter-filtered One-liners tab with at least 60 distinct, exam-focused revision points per chapter.",
       "At least one PlantUML mindmap covers each of the thirteen chapters; new maps render to local SVG and open in the existing zoom/pan viewer.",
-      "A dedicated MCQ Practice tab presents the 32 new chapter questions and reveals answers with explanations.",
+      "The Quiz integrates the 138 existing MCQs from Chapters 1 and 4–13 with verified options, answer keys and explanations; Chapters 2 and 3 retain their separate short-answer self-tests.",
       "Teal, violet and amber accent palettes work alongside the existing light/dark mode.",
       "Manifest validation, Rust checks and tests, signed ARM64 APK build and signed AAB build pass on the final commit.",
       "Physical-device interaction QA verifies navigation, anchors, font sizing, theme palette, quiz and mindmap pan/zoom.",
@@ -400,7 +401,8 @@
       "Do not add Chapter 14 or later until the project owner approves another expansion.",
       "Preserve existing chapter IDs, numbering, section anchors, navigation callbacks, Android application ID and signing identity.",
       "Keep study content text-first and uncluttered; do not add fake image placeholders or decorative dashboard elements.",
-      "Do not add unrelated study systems, simulations or AI features during this milestone."
+      "Do not add unrelated study systems, simulations or AI features during this milestone.",
+      "Use the existing 138 MCQs as the first source for Quiz expansion; do not generate duplicate or unsupported answer keys. Keep Chapters 2 and 3 short-answer self-tests distinct."
     ]
   },
   "future_roadmap": [

@@ -55,7 +55,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 3. Twenty-five map viewers, two inheritance diagrams and three figures were placed inline before the chapter body. This can force users to scroll through a long visual stack before reaching the text.
 4. The map viewer already supports an Open Image flow, full-screen display, zoom and scroll-based panning. Preserve it.
 5. The bottom navigation has six destinations, while the older design guide described five.
-6. The current Quiz screen contains 32 questions from Chapters 10–13 and reveals all answers together. It is not yet a per-question selectable-answer quiz with scoring.
+6. The chapter files contain 138 distinct MCQs across Chapters 1 and 4–13, but the Quiz parser exposes only 32 from Chapters 10–13. Chapters 2 and 3 have short-answer self-tests. The UI reveals answers together and has no selectable-answer scoring yet.
 7. The architecture and roadmap documents lag behind the live thirteen-chapter, 780-One-liner state.
 8. Structural review flags to investigate (not automatic proof of missing content): Chapters 2 and 3 do not use the same ACTIVE RECALL / MCQ SELF-TEST markers as most other chapters, and Chapter 5 does not use the same SELECTED REFERENCES marker. Review the actual chapter text before changing it.
 
@@ -84,7 +84,8 @@ The development Slint interface is approximately 2,141 lines. The following are 
 ### Phase C — Improve the study workflow
 
 - [ ] Convert the current answer-reveal list into a real per-question MCQ flow with selectable options, feedback, explanations and score summary.
-- [ ] Expand MCQ coverage across all thirteen chapters, using verified answer keys.
+- [ ] Integrate the 138 existing MCQs from Chapters 1 and 4–13 (only 32 are currently wired); preserve the distinct short-answer self-tests in Chapters 2 and 3.
+- [ ] Parse the three existing question layouts and both answer-key layouts with unit tests; use only verified source options and explanations.
 - [ ] Retain all 780 existing One-liners and improve only through evidence-based additions or corrections.
 - [ ] Test chapter filters, search, bookmarks and navigation state for regressions.
 

@@ -40,8 +40,9 @@
 
 ### Study workflow
 
-- [ ] Upgrade MCQ practice from reveal-all answers to selectable options, per-question feedback and a score summary.
-- [ ] Extend question coverage beyond the current 32 questions from Chapters 10–13, using chapter-aligned content and explanations.
+- [ ] Upgrade the Quiz from answer-reveal mode to selectable options, per-question feedback, explanations and a score summary.
+- [ ] Integrate the 138 existing MCQs from Chapters 1 and 4–13; the current UI exposes only 32 from Chapters 10–13, leaving 106 existing questions unwired.
+- [ ] Parse all existing option/answer formats safely; retain the separate short-answer self-tests in Chapters 2 and 3 rather than misclassifying them as MCQs.
 - [ ] Preserve the existing 780 One-liners and add no duplicate or low-value filler.
 - [ ] Verify all 25 mindmaps open correctly, remain legible at phone scale and pan/zoom without clipping.
 - [ ] Review tables, long scientific terms, section navigation and reader font-size controls on-device.
