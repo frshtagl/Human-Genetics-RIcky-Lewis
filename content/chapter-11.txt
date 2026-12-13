@@ -40,21 +40,21 @@ Gene expression is regulated at several stages, including chromatin accessibilit
 11.2.1 Histone modification and chromatin remodelling
 Histones are not merely spools for DNA. Their chemical modifications can create binding sites for proteins that activate, repress or otherwise regulate gene expression. Enzymes that add marks are often called writers; proteins that recognise them are readers; enzymes that remove them are erasers. The effect depends on the histone, the amino-acid residue, the modification and the surrounding chromatin context.
 
-11.2.1.1 Histone acetylation, methylation and phosphorylation
+HISTONE ACETYLATION, METHYLATION AND PHOSPHORYLATION
 Histone acetyltransferases add acetyl groups, commonly to lysine residues in histone tails. Acetylation reduces the positive charge on lysine and is generally associated with more accessible chromatin and active regulatory regions. Bromodomain-containing proteins can recognise acetylated lysines and help recruit transcriptional machinery. Histone deacetylases remove acetyl groups and can contribute to transcriptional repression.
 
 Histone methylation is not a universal off-switch. Its effect depends on the residue and the number of methyl groups. H3K4 trimethylation (H3K4me3) is commonly associated with active promoters, whereas H3K27 trimethylation (H3K27me3) and H3K9 trimethylation (H3K9me3) are commonly associated with repressed chromatin. These are useful patterns, not absolute rules for every gene or cell type. Histone phosphorylation is also context-dependent and can participate in transcriptional regulation, chromosome condensation and DNA-damage responses.
 
 ATP-dependent chromatin-remodelling complexes use energy to slide, eject or restructure nucleosomes. This changes DNA accessibility without changing the underlying DNA sequence. Histone modification and nucleosome remodelling work together, but they are distinct mechanisms.
 
-11.2.1.2 DNA methylation
+DNA METHYLATION
 In mammalian cells, DNA methylation commonly involves addition of a methyl group to the fifth carbon of cytosine, producing 5-methylcytosine (5mC), most often at cytosines followed by guanine (CpG sites). Regions rich in CpG sites are called CpG islands; many occur near gene promoters. Methylation of a promoter-associated CpG island is often associated with reduced transcription. It can interfere with transcription-factor binding and recruit methyl-CpG-binding proteins and other repressive complexes.
 
 DNA methylation is context-dependent. Promoter methylation is often repressive, but methylation within gene bodies does not have the same simple relationship with transcription. A methylated site should therefore not be interpreted as proof that an entire gene is switched off.
 
 DNA methyltransferases establish and maintain methylation patterns. DNMT3A and DNMT3B are major de novo methyltransferases: they establish methylation at previously unmethylated sites. DNMT1 preferentially recognises hemi-methylated DNA after replication and helps copy the pattern onto the newly synthesised strand. TET enzymes can oxidise 5mC through modified intermediates; further processing, including base-excision repair, can restore unmodified cytosine. Methylation can also be diluted over cell divisions if maintenance does not occur.
 
-11.2.1.3 Epigenetic memory and inheritance
+EPIGENETIC MEMORY AND INHERITANCE
 Epigenetic regulation changes gene activity or chromatin state without changing the DNA base sequence. Some cell-specific patterns are maintained through mitosis, helping daughter cells preserve their identity. This is not the same as saying that every epigenetic mark is permanent or is passed to offspring.
 
 Many epigenetic marks are extensively reset during germ-cell development and early embryogenesis. Some specialised regions escape or undergo controlled re-establishment. Genomic imprinting is a parent-of-origin pattern in which selected genes are expressed differently depending on whether the allele came from the mother or father. X-chromosome inactivation is another major example of stable, chromosome-wide gene silencing in cells with more than one X chromosome. The long noncoding RNA XIST participates in initiating X inactivation. See Chapter 6 for the inheritance and clinical consequences of imprinting and X-linked dosage compensation.
