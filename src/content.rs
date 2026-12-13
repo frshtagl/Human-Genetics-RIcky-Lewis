@@ -832,7 +832,7 @@ mod tests {
 
     #[test]
     fn mcq_answer_positions_are_balanced_and_question_stems_are_unique() {
-        let questions = all_quiz_questions();
+        let questions = super::all_quiz_questions();
         let mut distribution = [0usize; 4];
         let mut stems = std::collections::BTreeSet::new();
         for question in &questions {
