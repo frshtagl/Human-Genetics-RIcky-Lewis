@@ -55,7 +55,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 3. Twenty-five map viewers, two inheritance diagrams and three figures were placed inline before the chapter body. This can force users to scroll through a long visual stack before reaching the text.
 4. The map viewer already supports an Open Image flow, full-screen display, zoom and scroll-based panning. Preserve it.
 5. The bottom navigation has six destinations, while the older design guide described five.
-6. The chapter files contain 138 distinct MCQs across Chapters 1 and 4–13, but the Quiz parser exposes only 32 from Chapters 10–13. Chapters 2 and 3 have short-answer self-tests. The UI reveals answers together and has no selectable-answer scoring yet.
+6. The chapter files contain 138 distinct MCQs across Chapters 1 and 4–13. A new Rust parser now extracts all 138 with structured options and explanations, but the current Quiz UI still displays only 32 from Chapters 10–13. Chapters 2 and 3 have short-answer self-tests. The UI reveals answers together and has no selectable-answer scoring yet.
 7. The architecture and roadmap documents lag behind the live thirteen-chapter, 780-One-liner state.
 8. Structural review flags to investigate (not automatic proof of missing content): Chapters 2 and 3 do not use the same ACTIVE RECALL / MCQ SELF-TEST markers as most other chapters, and Chapter 5 does not use the same SELECTED REFERENCES marker. Review the actual chapter text before changing it.
 
@@ -83,9 +83,10 @@ The development Slint interface is approximately 2,141 lines. The following are 
 
 ### Phase C — Improve the study workflow
 
-- [ ] Convert the current answer-reveal list into a real per-question MCQ flow with selectable options, feedback, explanations and score summary.
-- [ ] Integrate the 138 existing MCQs from Chapters 1 and 4–13 (only 32 are currently wired); preserve the distinct short-answer self-tests in Chapters 2 and 3.
-- [ ] Parse the three existing question layouts and both answer-key layouts with unit tests; use only verified source options and explanations.
+- [x] Implement and test a format-aware Rust parser for all 138 existing MCQs, including four options, correct-option indices and explanations.
+- [ ] Wire the structured 138-question bank into the Quiz UI; the visible screen currently remains limited to 32 questions from Chapters 10–13.
+- [ ] Build per-question selection, feedback, explanation reveal, chapter filtering, session reset and score summary.
+- [ ] Preserve the distinct short-answer self-tests in Chapters 2 and 3; do not invent options or answers.
 - [ ] Retain all 780 existing One-liners and improve only through evidence-based additions or corrections.
 - [ ] Test chapter filters, search, bookmarks and navigation state for regressions.
 

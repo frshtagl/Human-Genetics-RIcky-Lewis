@@ -68,10 +68,10 @@ Human Genetics is a private, offline-first scientific reading app. The interface
 
 ## Quiz
 
-- The chapter files contain 138 distinct MCQs across Chapters 1 and 4–13; the current Quiz tab exposes only 32 from Chapters 10–13.
+- The chapter files contain 138 distinct MCQs across Chapters 1 and 4–13. The Rust data parser now exposes structured stems, four options, correct-option indices and explanations for all 138; the current Quiz tab still displays only 32 from Chapters 10–13.
 - Chapters 2 and 3 contain short-answer self-tests and should remain a distinct practice format.
 - MCQ formats vary: separate A–D option lines with inline answers (Chapters 1, 4 and 5), separate numbered answer-key explanations (Chapters 6–9), and inline A–D choices with inline answers (Chapters 10–13).
-- Upgrade the UI to selectable answers, per-question feedback, retained explanations, chapter filtering and scoring.
+- Next, wire the full bank into selectable-answer practice with per-question feedback, retained explanations, chapter filtering and scoring.
 - Do not invent answer keys, duplicate questions or remove source explanations.
 
 ## Search, saved items and original reader

@@ -55,7 +55,7 @@ Latest main-branch failure at the last audit:
 - One-liners: 780 total, exactly 60 per chapter.
 - PlantUML mindmaps: 25 source files covering all thirteen chapters.
 - Additional visuals: two inheritance diagrams and three Chapter 9 reference figures.
-- MCQ content inventory: 138 distinct questions in Chapters 1 and 4–13; only 32 from Chapters 10–13 are currently wired into Quiz (106 are not yet exposed). Chapters 2 and 3 have short-answer self-tests. Question formats vary by chapter; preserve and parse all existing options, answer keys and explanations.
+- MCQ content inventory: 138 distinct questions in Chapters 1 and 4–13. The Rust function all_quiz_questions() now parses all 138 into structured stems, four options, correct-option indices and explanations. The current Quiz UI still calls the legacy quiz_questions() filter and displays only 32 from Chapters 10–13. Chapters 2 and 3 have separate short-answer self-tests.
 - The optional private textbook package is local-only. Never upload its PDFs, extracted pages or page images to the public repository.
 
 Preserve all chapter IDs, section anchors, content, one-liners, search targets, block indices, callbacks, maps and existing offline features. No new Cargo dependencies without explicit owner approval. Do not add Chapter 14 or unrelated systems.
@@ -71,6 +71,15 @@ The source audit found:
 
 The visual-refinement commit makes the masthead title flexible, slightly raises the small UI type scale, makes the Visual Learning section collapsed by default, and reduces inline map-preview height. All maps and figures must remain present and openable. Physical-device verification is still required.
 
+## 5.1 MCQ parser progress
+
+- Parser commit: 7b69bd55b507cfd21676fa3140a323248c8af3ae.
+- Rust checks: run 49073487035 — passed.
+- The test log confirms 27 passed, 0 failed, including all_existing_mcqs_are_parsed_with_four_options_and_verified_answers.
+- APK workflow for the parser commit: run 49073487034 — passed; artifact 16659381108 (12,753,902 bytes; scheduled expiry 2027-01-12).
+- AAB workflow for that commit was still running at the last status check; verify the live run 49073487037 rather than assuming its result.
+- The UI remains on the legacy 32-question list until the interactive Quiz screen is wired to the structured 138-question model.
+
 ## 6. Immediate next steps
 
 1. Fetch the live development branch head and verify PR #1 before editing.
@@ -78,7 +87,7 @@ The visual-refinement commit makes the masthead title flexible, slightly raises 
 3. Do not block progress waiting for APK/AAB completion unless the owner explicitly asks; the owner prefers continuing work while those builds run. Never report an unverified build as successful.
 4. Ask for or inspect a real Android screenshot when doing visual QA. Static Slint source review is not proof of device appearance.
 5. Test 360 px and standard phone widths, all six navigation destinations, Back, theme and accent controls, text sizes, TOC jumps, tables, bookmarks, search, Reader and map full-screen zoom/pan.
-6. After visual QA, improve MCQ practice: integrate the 138 existing MCQs from Chapters 1 and 4–13 (32 currently wired, 106 not exposed), one question at a time, selectable answers, per-question feedback, explanation and score summary. Parse separate option rows, inline options, inline answers and separate answer-key sections. Keep Chapters 2 and 3 short-answer practice distinct. Verify the source answer key; do not invent options or answers.
+6. The structured parser is complete in commit 7b69bd55b507cfd21676fa3140a323248c8af3ae; Rust checks and 27 tests passed in run 49073487035, including exact 138-question coverage and all source layouts. Next, wire all_quiz_questions() into the Quiz UI, add selectable answers, per-question feedback, explanation, chapter filtering, reset and score summary. The existing visible UI still uses quiz_questions() and displays only 32 from Chapters 10–13. Keep Chapters 2 and 3 short-answer practice distinct.
 7. Audit Chapters 2, 3 and 5 for structural consistency and review Chapters 10–13 for depth. Read the actual content and references before editing.
 8. Reconcile the nine main-branch commits with the richer development branch only after reviewing each changed file and obtaining owner authorization for the integration action.
 9. Update this handoff, MASTER_PLAN, roadmap and manifest when verified state changes.
