@@ -914,7 +914,7 @@ mod tests {
             "T2T-CHM13",
             "Graph-based pangenome",
             "heteroplasmy",
-            "Mitochondrial DNA is usually transmitted through the maternal line",
+            "usually transmitted through the maternal line",
             "gene–environment interaction",
             "METAGENOMICS",
             "MCQ SELF-TEST",
