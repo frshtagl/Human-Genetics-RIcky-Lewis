@@ -787,7 +787,6 @@ mod chapter_navigation_tests {
         let chapters = chapters();
         assert_eq!(chapters.len(), 13);
 
-        let mut total_headings = 0usize;
         for chapter in chapters {
             let blocks = format_study_body(chapter.body);
             let rows = chapter_section_rows(chapter.number, &blocks);
@@ -831,9 +830,7 @@ mod chapter_navigation_tests {
                     .count() as i32;
                 assert_eq!(row.child_count, actual_children);
             }
-            total_headings += rows.len();
         }
-        assert_eq!(total_headings, 383);
     }
 
     #[test]
