@@ -293,78 +293,35 @@ ACTIVE RECALL
 
 MCQ SELF-TEST
 
-1. A trait influenced by several genes and environmental exposures is best described as:
-A. strictly Y-linked
-B. complex or multifactorial
-C. necessarily mitochondrial
-D. always autosomal recessive
+1. A trait influenced by several genes and environmental exposures is best described as: A. strictly Y-linked B. necessarily mitochondrial C. complex or multifactorial D. always autosomal recessive
+Answer: C. A complex trait includes both genetic and environmental influences. It need not follow a simple Mendelian ratio.
 
-2. A QTL is:
-A. a genomic region contributing to quantitative variation
-B. a complete chromosome
-C. a protein that causes obesity
-D. a measure of disease prevalence
+2. A QTL is: A. a complete chromosome B. a protein that causes obesity C. a measure of disease prevalence D. a genomic region contributing to quantitative variation
+Answer: D. QTLs are genomic regions associated with quantitative variation.
 
-3. Which statement about heritability is correct?
-A. It is the percentage of one person's trait caused by genes.
-B. It is fixed for all populations.
-C. It estimates the genetic contribution to phenotypic variance in a specified population and environment.
-D. A high value proves the environment is irrelevant.
+3. What does a heritability estimate describe in a defined population? A. It estimates the genetic contribution to phenotypic variance in a specified population and environment. B. It is the percentage of one person's trait caused by genes. C. It is fixed for all populations. D. A high value proves the environment is irrelevant.
+Answer: A. Heritability is population- and environment-specific variance attribution, not individual determinism.
 
-4. Incidence refers to:
-A. all existing cases at a point in time
-B. new cases arising in a defined population over a specified period
-C. the percentage of genes shared by cousins
-D. the proportion of MZ twins who are concordant
+4. Incidence refers to: A. all existing cases at a point in time B. new cases arising in a defined population over a specified period C. the percentage of genes shared by cousins D. the proportion of MZ twins who are concordant
+Answer: B. Incidence counts new cases over a specified time; prevalence counts existing cases.
 
-5. If MZ twin concordance is higher than DZ concordance, this supports:
-A. no genetic contribution
-B. a possible inherited contribution, subject to study assumptions
-C. proof of one causal gene
-D. complete penetrance
+5. If MZ twin concordance is higher than DZ concordance, this supports: A. no genetic contribution B. proof of one causal gene C. a possible inherited contribution, subject to study assumptions D. complete penetrance
+Answer: C. Higher MZ than DZ concordance supports genetic influence, but shared and non-shared environments and study design must be considered.
 
-6. A GWAS identifies a SNP associated with a disease. The best conclusion is:
-A. the SNP must be the causal variant
-B. the SNP or a linked region is statistically associated with disease in the study population
-C. the disease is inherited in a Mendelian ratio
-D. the disease is inevitable in carriers
+6. A GWAS identifies a SNP associated with a disease. The best conclusion is: A. the SNP must be the causal variant B. the disease is inherited in a Mendelian ratio C. the disease is inevitable in carriers D. the SNP or a linked region is statistically associated with disease in the study population
+Answer: D. GWAS signals are associations; linkage disequilibrium may mean the marker is not causal.
 
-7. A PRS is most appropriately interpreted as:
-A. a definitive diagnosis
-B. a relative genetic-risk estimate that requires calibration and population context
-C. a direct measurement of disease severity
-D. a substitute for clinical examination
+7. A PRS is most appropriately interpreted as: A. a relative genetic-risk estimate that requires calibration and population context B. a definitive diagnosis C. a direct measurement of disease severity D. a substitute for clinical examination
+Answer: A. A PRS is a relative-risk estimate and must be validated in an appropriate population.
 
-8. Which hormone is produced mainly by adipose tissue and signals energy stores?
-A. Ghrelin
-B. Leptin
-C. Insulin-like growth factor only
-D. Melatonin
+8. Which hormone is produced mainly by adipose tissue and signals energy stores? A. Ghrelin B. Leptin C. Insulin-like growth factor only D. Melatonin
+Answer: B. Leptin is secreted mainly by adipocytes and provides information about energy stores.
 
-9. Which design compares people with a condition to matched people without it?
-A. Case-control study
-B. Affected-sibling study only
-C. Single-family pedigree only
-D. Randomised drug trial
+9. Which design compares people with a condition to matched people without it? A. Affected-sibling study only B. Single-family pedigree only C. Case-control study D. Randomised drug trial
+Answer: C. Case-control studies compare cases and controls, often matched on relevant characteristics.
 
-10. A rapid rise in obesity prevalence over one generation most strongly indicates:
-A. a rapid change in the human genome
-B. environmental and social changes interacting with inherited susceptibility
-C. that genes do not influence weight
-D. that BMI directly measures genotype
-
-ANSWER KEY WITH EXPLANATIONS
-
-1. B. A complex trait includes both genetic and environmental influences. It need not follow a simple Mendelian ratio.
-2. A. QTLs are genomic regions associated with quantitative variation.
-3. C. Heritability is population- and environment-specific variance attribution, not individual determinism.
-4. B. Incidence counts new cases over a specified time; prevalence counts existing cases.
-5. B. Higher MZ than DZ concordance supports genetic influence, but shared and non-shared environments and study design must be considered.
-6. B. GWAS signals are associations; linkage disequilibrium may mean the marker is not causal.
-7. B. A PRS is a relative-risk estimate and must be validated in an appropriate population.
-8. B. Leptin is secreted mainly by adipocytes and provides information about energy stores.
-9. A. Case-control studies compare cases and controls, often matched on relevant characteristics.
-10. B. Gene frequencies do not usually change enough in one generation to explain a large population shift; environmental changes can alter expression of inherited susceptibility.
+10. A rapid rise in obesity prevalence over one generation most strongly indicates: A. a rapid change in the human genome B. that genes do not influence weight C. that BMI directly measures genotype D. environmental and social changes interacting with inherited susceptibility
+Answer: D. Gene frequencies do not usually change enough in one generation to explain a large population shift; environmental changes can alter expression of inherited susceptibility.
 
 GLOSSARY
 
