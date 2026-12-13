@@ -586,6 +586,7 @@ export component AppWindow inherits Window {
         root.quiz-reset-requested();
     }
     in-out property<[SearchRow]> search-results: [];
+    in-out property<string> search-query: "";
     in-out property<[BookmarkRow]> bookmark-items: [];
     in-out property<string> page-label: "Original textbook reader";
     in-out property<string> page-text: "";
@@ -609,6 +610,7 @@ export component AppWindow inherits Window {
     callback open-search-result(int);
     callback bookmark-current();
     callback open-bookmark(int);
+    callback remove-bookmark(int);
     callback previous-page();
     callback next-page();
     callback resume-reading();
@@ -2094,8 +2096,8 @@ export component AppWindow inherits Window {
                             horizontal-stretch: 1;
                             placeholder-text: "Search genes, variants, pathways…";
                             input-type: search;
-                            edited(text) => { root.search-request(text); }
-                            accepted(text) => { root.search-request(text); }
+                            edited(text) => { root.search-query = text; root.search-request(text); }
+                            accepted(text) => { root.search-query = text; root.search-request(text); }
                         }
                     }
                 }
@@ -2103,6 +2105,31 @@ export component AppWindow inherits Window {
                     vertical-stretch: 1;
                     VerticalBox {
                         spacing: 9px;
+                        if root.search-results.length == 0 : Rectangle {
+                            background: root.surface-color;
+                            border-radius: 13px;
+                            border-width: 1px;
+                            border-color: root.border-color;
+                            VerticalBox {
+                                padding: 18px;
+                                spacing: 7px;
+                                Text {
+                                    text: root.search-query == "" ? "Start with a concept" : "No matches found";
+                                    color: root.text-color;
+                                    font-size: 15px;
+                                    font-weight: 750;
+                                }
+                                Text {
+                                    text: root.search-query == ""
+                                        ? "Search your study chapters for genes, pathways, variants or exam terms."
+                                        : "Try a shorter term or a related concept. Search covers built-in notes and any imported textbook pages.";
+                                    color: root.muted-color;
+                                    font-size: 13px;
+                                    wrap: word-wrap;
+                                    width: 100%;
+                                }
+                            }
+                        }
                         for result in root.search-results : Rectangle {
                             background: root.surface-color;
                             border-radius: 13px;
@@ -2230,6 +2257,13 @@ export component AppWindow inherits Window {
                             width: 60px;
                             height: 40px;
                             clicked => { root.open-bookmark(item.index); }
+                        }
+                        ActionButton {
+                            dark-mode: root.dark-mode;
+                            label: "REMOVE";
+                            width: 76px;
+                            height: 40px;
+                            clicked => { root.remove-bookmark(item.index); }
                         }
                     }
                 }
