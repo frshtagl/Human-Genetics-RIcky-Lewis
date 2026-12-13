@@ -686,6 +686,7 @@ export component AppWindow inherits Window {
         root.quiz-reset-requested();
     }
     in-out property<[SearchRow]> search-results: [];
+    in-out property<string> search-query: "";
     in-out property<[BookmarkRow]> bookmark-items: [];
     in-out property<string> page-label: "Original textbook reader";
     in-out property<string> page-text: "";
@@ -711,6 +712,7 @@ export component AppWindow inherits Window {
     callback open-search-result(int);
     callback bookmark-current();
     callback open-bookmark(int);
+    callback remove-bookmark(int);
     callback previous-page();
     callback next-page();
     callback resume-reading();
@@ -810,7 +812,7 @@ export component AppWindow inherits Window {
                             spacing: 4px;
                             Text {
                                 text: "START HERE";
-                                color: root.accent-color;
+                                color: root.hero-muted-color;
                                 font-size: 10px;
                                 font-weight: 800;
                             }
@@ -1808,6 +1810,39 @@ export component AppWindow inherits Window {
             }
         }
 
+        if root.active-view == "mindmaps" : ScrollView {
+            width: 100%;
+            vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
+            VerticalBox {
+                width: 100%;
+                padding: 16px;
+                spacing: 8px;
+                Text {
+                    text: "Mindmaps";
+                    color: root.text-color;
+                    font-size: 23px;
+                    font-weight: 800;
+                }
+                Text {
+                    text: "Choose a chapter to open its offline visual guide.";
+                    color: root.body-color;
+                    wrap: word-wrap;
+                    width: 100%;
+                }
+                for chapter in root.chapters : SectionNavRow {
+                    label: chapter.number + "  " + chapter.title;
+                    text-color: root.text-color;
+                    subtle-surface-color: root.subtle-surface-color;
+                    selected => {
+                        root.select-chapter(chapter.index);
+                        root.mindmaps-expanded = true;
+                    }
+                }
+            }
+        }
+
         if root.active-view == "one-liners" : ScrollView {
             width: 100%;
             vertical-stretch: 1;
@@ -2108,6 +2143,7 @@ export component AppWindow inherits Window {
                         spacing: 8px;
                         LineEdit {
                             horizontal-stretch: 1;
+                            text <=> root.search-query;
                             placeholder-text: "Search genes, variants, pathways…";
                             input-type: search;
                             edited(text) => { root.search-request(text); }
@@ -2123,6 +2159,31 @@ export component AppWindow inherits Window {
                     VerticalBox {
                         width: 100%;
                         spacing: 9px;
+                        if root.search-results.length == 0 : Rectangle {
+                            background: root.surface-color;
+                            border-radius: 13px;
+                            border-width: 1px;
+                            border-color: root.border-color;
+                            VerticalBox {
+                                padding: 18px;
+                                spacing: 7px;
+                                Text {
+                                    text: root.search-query == "" ? "Start with a concept" : "No matches found";
+                                    color: root.text-color;
+                                    font-size: 15px;
+                                    font-weight: 750;
+                                }
+                                Text {
+                                    text: root.search-query == ""
+                                        ? "Search your study chapters for genes, pathways, variants or exam terms."
+                                        : "Try a shorter term or a related concept. Search covers built-in notes and any imported textbook pages.";
+                                    color: root.muted-color;
+                                    font-size: 13px;
+                                    wrap: word-wrap;
+                                    width: 100%;
+                                }
+                            }
+                        }
                         for result in root.search-results : Rectangle {
                             background: root.surface-color;
                             border-radius: 13px;
@@ -2254,6 +2315,13 @@ export component AppWindow inherits Window {
                             width: 60px;
                             height: 40px;
                             clicked => { root.open-bookmark(item.index); }
+                        }
+                        ActionButton {
+                            dark-mode: root.dark-mode;
+                            label: "REMOVE";
+                            width: 76px;
+                            height: 40px;
+                            clicked => { root.remove-bookmark(item.index); }
                         }
                     }
                 }
@@ -2600,7 +2668,7 @@ export component AppWindow inherits Window {
                                             level: section.level == 1 ? 2 : 3;
                                             has-children: section.level == 1 && section.child_count > 0;
                                             expanded: root.drawer-expanded-section == section.block_index;
-                                            active: root.active-view == "study" && root.jump-target == section.block_index;
+                                            active: root.active-view == "study" && root.study-chapter-number == chapter.chapter_number && root.jump-target == section.block_index;
                                             dark-mode: root.dark-mode;
                                             text-color: root.text-color;
                                             body-color: root.body-color;

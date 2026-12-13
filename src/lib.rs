@@ -690,6 +690,7 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     });
     ui.set_app_status(status.into());
     ui.set_search_results(model(Vec::<SearchRow>::new()));
+    ui.set_search_query("".into());
     ui.set_bookmark_items(model(Vec::<BookmarkRow>::new()));
 
     select_chapter(&ui, &state, 0);
@@ -768,6 +769,7 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     let state_for_search = state.clone();
     ui.on_search_request(move |query| {
         if let Some(ui) = weak.upgrade() {
+            ui.set_search_query(query.clone());
             search_library(&ui, &state_for_search, query.as_str());
         }
     });
@@ -793,6 +795,40 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     ui.on_open_bookmark(move |index| {
         if let Some(ui) = weak.upgrade() {
             open_bookmark(&ui, &state_for_open_bookmark, index.max(0) as usize);
+        }
+    });
+
+    let weak = ui.as_weak();
+    let state_for_remove_bookmark = state.clone();
+    ui.on_remove_bookmark(move |index| {
+        if let Some(ui) = weak.upgrade() {
+            let target = state_for_remove_bookmark
+                .borrow()
+                .bookmark_targets
+                .get(index.max(0) as usize)
+                .cloned();
+            let bookmark_id = match target {
+                Some(SearchTarget::Study(chapter_index)) => state_for_remove_bookmark
+                    .borrow()
+                    .chapters
+                    .get(chapter_index)
+                    .map(|chapter| chapter.id.to_string()),
+                Some(SearchTarget::Page { page_id }) => Some(page_id),
+                None => None,
+            };
+            if let Some(bookmark_id) = bookmark_id {
+                let removed = state_for_remove_bookmark
+                    .borrow()
+                    .store
+                    .remove_bookmark(&bookmark_id)
+                    .is_ok();
+                if removed {
+                    ui.set_app_status("Bookmark removed".into());
+                    refresh_bookmarks(&ui, &state_for_remove_bookmark);
+                } else {
+                    ui.set_app_status("Could not remove bookmark".into());
+                }
+            }
         }
     });
 
