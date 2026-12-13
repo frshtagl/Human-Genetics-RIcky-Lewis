@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - "agent/**"
+      - "codex/**"
       - genetics-depth-foundation
   pull_request:
     branches:
