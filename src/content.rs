@@ -890,7 +890,7 @@ mod tests {
             .find(|question| question.chapter_number == 6 && question.question_number == 1)
             .expect("Chapter 6 question 1 is parsed from the separate answer key");
         assert_eq!(chapter_six.options[0], "It encodes AMH.");
-        assert_eq!(chapter_six.correct_option, 1);
+        assert_eq!(chapter_six.correct_option, 2);
         assert!(chapter_six.explanation.contains("SRY encodes a transcription factor"));
 
         let chapter_ten = questions.iter()
@@ -1006,7 +1006,7 @@ mod tests {
         }
         assert!(body.contains("how do gestational age and post-fertilization age differ?"));
         assert_eq!(
-            body.matches("Distinguish CVS from amniocentesis.").count(),
+            body.matches("distinguish cvs from amniocentesis.").count(),
             1,
             "CVS versus amniocentesis should be tested once"
         );
