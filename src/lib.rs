@@ -3,7 +3,7 @@ pub mod content;
 pub mod storage;
 
 use book::{BookManifest, BookPage};
-use content::{StudyChapter, chapters, format_study_body, one_liners, quiz_questions, search_documents};
+use content::{StudyChapter, all_quiz_questions, chapters, format_study_body, one_liners, search_documents};
 use slint::{ComponentHandle, Image, ModelRc, VecModel};
 use std::cell::RefCell;
 use std::collections::BTreeMap;
