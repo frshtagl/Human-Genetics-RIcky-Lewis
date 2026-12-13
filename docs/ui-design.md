@@ -28,8 +28,10 @@ Human Genetics is a private, offline-first scientific reading app. The interface
 - Keep a compact masthead with one app title, the small academic byline, a Back action on secondary screens, a light/dark control and the accent-palette control.
 - The masthead title must use flexible width. Fixed controls must fit a 360-logical-pixel viewport without clipping or horizontal scrolling.
 - Use consistent controls around 40 logical pixels high, restrained 10–12 px corner radii and widths that fit their labels.
-- Bottom navigation has six destinations: Home, 1-Liners, Quiz, Search, Saved and Reader. Keep all six labels explicit, equal-width and readable on narrow phones.
-- Keep navigation visible and reachable; do not rely on unsupported icon-font glyphs.
+- Use a compact MENU control in the masthead to open an overlay navigation drawer. It contains Home, all 13 expandable chapters with numbered section/subsection links, One-Liners, Mindmaps, Quiz, Search, Saved, Original Reader and appearance controls.
+- Remove persistent bottom navigation; it duplicates the drawer and consumes reading height. Keep the masthead compact with Back and MENU controls.
+- On phones, the drawer overlays the reader and occupies up to about 88% of the viewport width; consider a persistent sidebar on wider screens in a later responsive pass.
+- Use explicit MENU text and accessible touch targets rather than unsupported icon-font glyphs.
 
 ## Home
 
@@ -48,7 +50,8 @@ Human Genetics is a private, offline-first scientific reading app. The interface
 - Render paragraphs, bullets, numbered items and native two-column comparison tables as text, never as screenshots.
 - Tables must remain legible on phones: short first column, explanatory second column, wrapped cell text, subtle borders and no horizontal scrolling.
 - Do not wrap the entire chapter in a decorative card or repeat navigation actions already provided by Back.
-- Keep the chapter contents panel available for direct jumps; preserve its existing IDs, block-index relationships and callbacks.
+- Provide chapter contents through the global drawer. It expands all thirteen chapters, their main headings and nested subsections; selecting a heading scrolls to the existing heading in the same reader without copying text.
+- Do not render a duplicate chapter-contents card inside the study reader.
 
 ## Visual learning
 
