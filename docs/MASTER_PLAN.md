@@ -16,7 +16,7 @@ Approved development branch: genetics-depth-foundation
 Stable Android application ID: com.frst.humangeneticsreader  
 Technology: Rust 2024, Slint 1.19, SQLite FTS5, Android ARM64.
 
-Verified at baseline commit 07796d155f3de4f6e4c28ad90c480e914c73c0bc:
+Verified development commit: 618fc04f6db03d41f8c6b341a65c413f101f99e5.
 
 - Thirteen built-in chapter files, Chapters 1–13.
 - 780 One-liners, exactly 60 per chapter.
@@ -26,25 +26,23 @@ Verified at baseline commit 07796d155f3de4f6e4c28ad90c480e914c73c0bc:
 - Native text/table rendering, adjustable reading font size, bookmarks and FTS5 search.
 - Light/dark mode and teal, violet and amber accent palettes.
 - Full-screen mindmap image viewer with zoom and scroll-based panning.
-- MCQ tab with 32 answered questions extracted from Chapters 10–13.
+- Interactive Quiz with all 138 existing MCQs from Chapters 1 and 4–13, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2–3 retain separate short-answer exercises.
 - Optional private local textbook package; private PDFs and extracted pages remain outside the public repository.
 
-Baseline GitHub Actions evidence:
+GitHub Actions evidence on the same verified commit (all passed):
 
-- Rust checks: run 49066041577 — passed.
-- Android APK Builder: run 49066041559 — passed; artifact 16656066715, approximately 12.7 MB.
-- Android AAB Builder: run 49066041531 — passed; artifact 16655773819, approximately 21.6 MB.
-- Both Android artifacts were created on 13 December 2026 and were scheduled to expire on 12 January 2027.
+- Rust checks: run 49075251109 — passed.
+- Android APK Builder: run 49075251166 — passed; artifact 16659544699, 12,797,757 bytes.
+- Android AAB Builder: run 49075251215 — passed; artifact 16659712473, 21,729,564 bytes. The workflow verified the AAB signature and confirmed that the signer certificate matches the configured persistent upload key.
+- Artifacts are retained for 30 days and were scheduled to expire on 12 January 2027.
 
-These are baseline results, not proof that later commits pass. Check current workflow runs before claiming a new commit is verified.
+The current source/build baseline is CI-verified. Physical-device installation, touch, layout and visual QA remain outstanding. Always check live workflow runs before claiming a later commit is verified.
 
 ## 3. Repository integrity warning
 
-The branches have diverged. At the last audit, main was 9 commits ahead of the common ancestor and genetics-depth-foundation was 93 commits ahead. PR #1 is open and GitHub reported it as not mergeable.
+The branches remain divergent. The live GitHub comparison at this audit reports that main is 9 commits ahead of the common ancestor and genetics-depth-foundation is 104 commits ahead. PR #1 is open and GitHub reports mergeable=false.
 
-The latest main Rust-check run (49041304860) failed during Slint parsing at ui/app-window.slint line 23 because a literal escaped newline sequence was embedded after a struct declaration. The development branch's Rust, APK and AAB workflows passed at the baseline above.
-
-Do not merge, reset, force-push, close or retarget PR #1 without owner authorization. Do not copy the malformed main UI file over the working development UI. Reconcile the nine main-branch commits deliberately after reviewing their actual diffs.
+Do not merge, reset, force-push, close or retarget PR #1 without owner authorization. Do not copy files between branches merely to clear conflicts. Reconcile the nine main-only commits deliberately after reviewing their actual diffs and obtaining the owner's integration approval.
 
 ## 4. Static UI audit
 
@@ -56,7 +54,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 4. The map viewer already supports an Open Image flow, full-screen display, zoom and scroll-based panning. Preserve it.
 5. The bottom navigation has six destinations, while the older design guide described five.
 6. The chapter files contain 138 distinct MCQs across Chapters 1 and 4–13. The Rust parser extracts all 138 with structured options and explanations, and the Quiz UI now supports selectable answers, per-question feedback, chapter filtering, session scoring and reset. Chapters 2 and 3 retain short-answer self-tests.
-7. The architecture and roadmap documents lag behind the live thirteen-chapter, 780-One-liner state.
+7. README, manifest, master plan, AI handoff and curriculum now describe the live thirteen-chapter, 780-One-liner and 138-question interactive Quiz state; keep them synchronized with future changes.
 8. Structural review flags to investigate (not automatic proof of missing content): Chapters 2 and 3 do not use the same ACTIVE RECALL / MCQ SELF-TEST markers as most other chapters, and Chapter 5 does not use the same SELECTED REFERENCES marker. Review the actual chapter text before changing it.
 
 ## 5. Execution plan
@@ -67,7 +65,8 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Compare main and development branch heads.
 - [x] Verify all thirteen chapter files and the 780 One-liners.
 - [x] Count mindmap sources and inspect the viewer wiring.
-- [x] Verify baseline Rust, APK and AAB workflow results.
+- [x] Verify Rust checks, APK and signed AAB workflows on commit 618fc04f6db03d41f8c6b341a65c413f101f99e5.
+- [x] Synchronise README, manifest, master plan, AI handoff and curriculum with the current 138-question interactive Quiz and CI evidence.
 - [x] Add this master plan and a durable AI handoff document.
 - [x] Correct stale architecture, roadmap and UI design documentation.
 
@@ -93,10 +92,12 @@ The development Slint interface is approximately 2,141 lines. The following are 
 
 ### Phase D — Scientific and editorial quality
 
-- [ ] Review all thirteen chapters against their learning outcomes and cited sources.
+- [ ] Review all thirteen chapters against their learning outcomes and cited sources, starting with Chapter 11's epigenetic mechanisms.
 - [ ] Review Chapters 2, 3 and 5 structural conventions before making edits.
 - [ ] Check Chapters 10–13 for adequate mechanism depth without padding word count.
 - [ ] Verify clinical caveats, calculations, MCQ explanations, terminology, references and cross-chapter links.
+- [ ] Introduce stable concept IDs and section-level cross-chapter links only after the content audit establishes the authoritative concept map.
+- [ ] Add applied genetics exercises only where they test a distinct skill not already covered by chapter examples or MCQs.
 - [ ] Preserve original meaning, existing anchors and source distinctions.
 
 ### Phase E — Integration and release
