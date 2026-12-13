@@ -10,7 +10,10 @@ pub struct StudyChapter {
 }
 
 #[derive(Debug, Clone)]
-pub struct MindMap { pub chapter_number: u32, pub title: String, pub diagram: String, }\n\n#[derive(Debug, Clone)]\npub struct OneLiner {
+pub struct MindMap { pub chapter_number: u32, pub title: String, pub diagram: String, }
+
+#[derive(Debug, Clone)]
+pub struct OneLiner {
     pub chapter_number: u32,
     pub chapter_title: String,
     pub topic: String,
@@ -70,7 +73,9 @@ pub fn one_liners() -> Vec<OneLiner> {
         .collect()
 }
 
-pub fn mind_maps() -> Vec<MindMap> { vec![(10,"DNA to protein","DNA → transcription → RNA processing → translation → folded protein"),(11,"Epigenetic regulation","chromatin → transcription factors → expression → cell identity"),(12,"Mutation and repair","damage → repair pathway → variant → phenotype"),(13,"Chromosome change","number / structure → dosage → phenotype")].into_iter().map(|(n,t,d)| MindMap { chapter_number:n, title:t.to_string(), diagram:d.to_string() }).collect() }\n\npub fn search_documents(chapters: &[StudyChapter]) -> Vec<StudyDocument> {
+pub fn mind_maps() -> Vec<MindMap> { vec![(10,"DNA to protein","DNA → transcription → RNA processing → translation → folded protein"),(11,"Epigenetic regulation","chromatin → transcription factors → expression → cell identity"),(12,"Mutation and repair","damage → repair pathway → variant → phenotype"),(13,"Chromosome change","number / structure → dosage → phenotype")].into_iter().map(|(n,t,d)| MindMap { chapter_number:n, title:t.to_string(), diagram:d.to_string() }).collect() }
+
+pub fn search_documents(chapters: &[StudyChapter]) -> Vec<StudyDocument> {
     let one_liners = one_liners();
     chapters
         .iter()
