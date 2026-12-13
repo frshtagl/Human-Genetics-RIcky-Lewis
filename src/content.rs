@@ -788,6 +788,41 @@ mod tests {
         }
     }
 
+
+    #[test]
+    fn chapter_thirteen_has_expanded_high_yield_content_and_exam_questions() {
+        let chapter = super::chapters()
+            .into_iter()
+            .find(|chapter| chapter.number == 13)
+            .expect("Chapter 13 is embedded");
+        let body = chapter.body.to_lowercase();
+        for term in [
+            "cenp-a",
+            "cohesin",
+            "barr body",
+            "haploinsufficiency",
+            "alternate segregation",
+            "trisomy rescue",
+            "nucleolar organiser regions",
+            "bcr::abl1",
+            "shelterin",
+            "chimerism",
+            "copy-number variant",
+        ] {
+            assert!(body.contains(term), "Chapter 13 is missing expanded topic: {term}");
+        }
+        let questions: Vec<_> = super::all_quiz_questions()
+            .into_iter()
+            .filter(|question| question.chapter_number == 13)
+            .collect();
+        assert!(questions.len() >= 25, "Expected at least 25 interactive Chapter 13 MCQs");
+        assert!(questions.iter().all(|question| {
+            question.options.iter().all(|option| !option.trim().is_empty())
+                && !question.explanation.trim().is_empty()
+        }));
+    }
+
+
     #[test]
     fn chapter_twelve_covers_repeat_expansions_variant_interpretation_and_repair() {
         let chapter = super::chapters().into_iter()
