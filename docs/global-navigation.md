@@ -31,3 +31,15 @@ Run cargo fmt --check, cargo check --all-targets and cargo test. Verify Android 
 
 ## Branch strategy
 Work is isolated on codex/global-study-drawer, created from genetics-depth-foundation. Do not reset, force-push, merge or overwrite PR #1 or PR #2. PR #1 and PR #2 remain separate active streams until an explicit reconciliation review.
+
+
+## Refinement pass — 13 December 2026
+
+- Chapter rows identify the open study chapter; heading/subheading rows identify the last section selected from the drawer.
+- The last selected subsection's parent is automatically expanded when the drawer is reopened. This is a last-navigation indicator, not a claim to track the reader's live scroll position.
+- Drawer width uses a continuous narrow-screen proportion (86%, capped at 360 logical pixels) to avoid the previous width jump at 420 px.
+- Increase section/subsection text to 12 px and row heights to 44–48 px; increase drawer destinations and appearance actions to at least 44 px.
+- Add one concise instruction explaining row tap versus plus-button expansion.
+- Remove the unused NavItem component and obsolete state/setters left behind by the removed chapter-local TOC card.
+- Add a unit test for expansion restoration when selecting a main heading, nested subsection, standalone heading or unknown target.
+- Keep the drawer metadata-only; do not add a second copy of chapter text or a second independent heading parser.
