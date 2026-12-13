@@ -20,7 +20,9 @@ export struct BookmarkRow {
     index: int,
 }
 
-export struct MindMapRow { chapter_number: int, title: string, diagram: string, }\n\nexport struct OneLinerRow {
+export struct MindMapRow { chapter_number: int, title: string, diagram: string, }
+
+export struct OneLinerRow {
     number: string,
     topic: string,
     text: string,
@@ -37,11 +39,11 @@ export struct OneLinerGroup {
 export component AppWindow inherits Window {
     title: "Human Genetics";
     icon: @image-url("../assets/human-genetics-icon.png");
-    preferred-width: 980px;
-    preferred-height: 820px;
+    preferred-width: 1080px;
+    preferred-height: 760px;
     min-width: 360px;
     min-height: 620px;
-    background: #f4f5f2;
+    background: #f7f8f5;
 
     in-out property<string> active-view: "home";
     in-out property<string> app-status: "Offline study library ready";
@@ -51,7 +53,8 @@ export component AppWindow inherits Window {
     in-out property<string> study-body: "";
     in-out property<[SearchRow]> search-results: [];
     in-out property<[BookmarkRow]> bookmark-items: [];
-    in-out property<[OneLinerGroup]> one-liner-groups: [];\n    in-out property<[MindMapRow]> mind-maps: [];
+    in-out property<[OneLinerGroup]> one-liner-groups: [];
+    in-out property<[MindMapRow]> mind-maps: [];
     in-out property<int> one-liner-filter: 0;
     in-out property<string> page-label: "Original textbook reader";
     in-out property<string> page-text: "";
@@ -69,13 +72,13 @@ export component AppWindow inherits Window {
     callback resume-reading();
 
     VerticalBox {
-        padding: 16px;
-        spacing: 10px;
+        padding: 18px;
+        spacing: 14px;
 
         Rectangle {
-            height: 58px;
-            background: #ffffff;
-            border-radius: 14px;
+            height: 66px;
+            background: #173b3f;
+            border-radius: 18px;
             HorizontalBox {
                 padding: 10px;
                 spacing: 10px;
@@ -90,13 +93,13 @@ export component AppWindow inherits Window {
                     spacing: 1px;
                     Text {
                         text: "Human Genetics";
-                        color: #20251f;
-                        font-size: 18px;
+                        color: #f7fbf7;
+                        font-size: 19px;
                         font-weight: 700;
                     }
                     Text {
                         text: "OFFLINE GENETICS STUDY LIBRARY";
-                        color: #777e72;
+                        color: #b7d5c6;
                         font-size: 9px;
                         font-weight: 700;
                     }
@@ -105,7 +108,7 @@ export component AppWindow inherits Window {
                 Text {
                     text: root.app-status;
                     width: 110px;
-                    color: #687260;
+                    color: #d1e6da;
                     font-size: 9px;
                     horizontal-alignment: right;
                     vertical-alignment: center;
@@ -115,13 +118,15 @@ export component AppWindow inherits Window {
         }
 
         HorizontalBox {
-            height: 42px;
-            spacing: 2px;
-            Button { width: 14.2%; text: "Home"; clicked => { root.navigate("home"); } }
-            Button { width: 19.2%; text: "Study"; clicked => { root.navigate("study"); } }
-            Button { width: 14.2%; text: "1-Liners"; clicked => { root.navigate("one-liners"); } }\n            Button { width: 14.2%; text: "Mindmaps"; clicked => { root.navigate("mindmaps"); } }\n            Button { width: 14.2%; text: "MCQs"; clicked => { root.navigate("mcqs"); } }
-            Button { width: 19.2%; text: "Search"; clicked => { root.navigate("search"); } }
-            Button { width: 19.2%; text: "Saved"; clicked => { root.navigate("bookmarks"); } }
+            height: 44px;
+            spacing: 6px;
+            Button { width: 14.28%; text: "Home"; clicked => { root.navigate("home"); } }
+            Button { width: 14.28%; text: "Study"; clicked => { root.navigate("study"); } }
+            Button { width: 14.28%; text: "1-Liners"; clicked => { root.navigate("one-liners"); } }
+            Button { width: 14.28%; text: "Mindmaps"; clicked => { root.navigate("mindmaps"); } }
+            Button { width: 14.28%; text: "MCQs"; clicked => { root.navigate("mcqs"); } }
+            Button { width: 14.28%; text: "Search"; clicked => { root.navigate("search"); } }
+            Button { width: 14.28%; text: "Saved"; clicked => { root.navigate("bookmarks"); } }
         }
 
         if root.active-view == "home" : ScrollView {
@@ -129,11 +134,11 @@ export component AppWindow inherits Window {
                 spacing: 12px;
 
                 Rectangle {
-                    background: #e8eddf;
-                    border-radius: 16px;
+                    background: #e1f0e8;
+                    border-radius: 20px;
                     VerticalBox {
-                        padding: 18px;
-                        spacing: 8px;
+                        padding: 22px;
+                        spacing: 10px;
                         Text {
                             text: "YOUR GENETICS STUDY DESK";
                             color: #65774a;
@@ -143,7 +148,7 @@ export component AppWindow inherits Window {
                         Text {
                             text: "Understand the human genome.";
                             color: #20251f;
-                            font-size: 25px;
+                            font-size: 28px;
                             font-weight: 700;
                             wrap: word-wrap;
                             width: 100%;
@@ -151,7 +156,7 @@ export component AppWindow inherits Window {
                         Text {
                             text: "A focused, searchable companion for learning DNA, cells, meiosis, development and aging. The high-yield study notes are built in and work offline.";
                             color: #4e5748;
-                            font-size: 13px;
+                            font-size: 14px;
                             wrap: word-wrap;
                             width: 100%;
                         }
@@ -412,7 +417,11 @@ export component AppWindow inherits Window {
             }
         }
 
-        if root.active-view == "mindmaps" : ScrollView { VerticalBox { spacing: 10px; Text { text: "VISUAL REVISION"; color: #747b70; font-size: 10px; font-weight: 700; } Text { text: "Mindmaps"; color: #20251f; font-size: 24px; font-weight: 700; } Text { text: "Compact, text-first maps for fast recall. They remain offline and preserve the existing chapter anchors."; color: #697260; font-size: 12px; wrap: word-wrap; width: 100%; } for map in root.mind-maps : Rectangle { background: #ffffff; border-radius: 12px; VerticalBox { padding: 14px; spacing: 8px; Text { text: "CHAPTER " + map.chapter_number; color: #7b8c63; font-size: 10px; font-weight: 700; } Text { text: map.title; color: #252a23; font-size: 15px; font-weight: 700; } Text { text: map.diagram; color: #30372d; font-size: 13px; wrap: word-wrap; width: 100%; } } } } }\n\n        if root.active-view == "mcqs" : ScrollView { VerticalBox { spacing: 10px; Text { text: "ACTIVE RECALL"; color: #747b70; font-size: 10px; font-weight: 700; } Text { text: "MCQs"; color: #20251f; font-size: 24px; font-weight: 700; } Text { text: "Quick self-test"; color: #252a23; font-size: 15px; font-weight: 700; } Text { text: "1. Which process removes introns? Splicing.\\n\\n2. Which repair pathway corrects replication mismatches? Mismatch repair.\\n\\n3. What is the usual translation start codon? AUG.\\n\\n4. What is nondisjunction? Failure of homologs or sister chromatids to separate.\\n\\n5. Which chromosome structures protect ends? Telomeres.\\n\\n6. What is penetrance? The proportion of carriers who express a phenotype."; color: #30372d; font-size: 13px; wrap: word-wrap; width: 100%; } } }\n\n        if root.active-view == "search" : VerticalBox {
+        if root.active-view == "mindmaps" : ScrollView { VerticalBox { spacing: 10px; Text { text: "VISUAL REVISION"; color: #747b70; font-size: 10px; font-weight: 700; } Text { text: "Mindmaps"; color: #20251f; font-size: 24px; font-weight: 700; } Text { text: "Compact, text-first maps for fast recall. They remain offline and preserve the existing chapter anchors."; color: #697260; font-size: 12px; wrap: word-wrap; width: 100%; } for map in root.mind-maps : Rectangle { background: #ffffff; border-radius: 12px; VerticalBox { padding: 14px; spacing: 8px; Text { text: "CHAPTER " + map.chapter_number; color: #7b8c63; font-size: 10px; font-weight: 700; } Text { text: map.title; color: #252a23; font-size: 15px; font-weight: 700; } Text { text: map.diagram; color: #30372d; font-size: 13px; wrap: word-wrap; width: 100%; } } } } }
+
+        if root.active-view == "mcqs" : ScrollView { VerticalBox { spacing: 10px; Text { text: "ACTIVE RECALL"; color: #747b70; font-size: 10px; font-weight: 700; } Text { text: "MCQs"; color: #20251f; font-size: 24px; font-weight: 700; } Text { text: "Quick self-test"; color: #252a23; font-size: 15px; font-weight: 700; } Text { text: "1. Which process removes introns? Splicing.\\n\\n2. Which repair pathway corrects replication mismatches? Mismatch repair.\\n\\n3. What is the usual translation start codon? AUG.\\n\\n4. What is nondisjunction? Failure of homologs or sister chromatids to separate.\\n\\n5. Which chromosome structures protect ends? Telomeres.\\n\\n6. What is penetrance? The proportion of carriers who express a phenotype."; color: #30372d; font-size: 13px; wrap: word-wrap; width: 100%; } } }
+
+        if root.active-view == "search" : VerticalBox {
             spacing: 10px;
             Text {
                 text: "SEARCH THE STUDY LIBRARY";
