@@ -481,6 +481,7 @@ component MindmapViewer inherits Rectangle {
 
 export struct ChapterRow {
     number: string,
+    chapter_number: int,
     title: string,
     subtitle: string,
     index: int,
@@ -660,13 +661,13 @@ export component AppWindow inherits Window {
             height: 56px;
             background: root.dark-mode ? #0c1722 : #142638;
             HorizontalBox {
-                padding: 8px;
+                padding: 6px;
                 spacing: 6px;
                 if root.active-view != "home" : ActionButton {
                     dark-mode: root.dark-mode;
                     label: "BACK";
-                    width: 48px;
-                    height: 40px;
+                    width: 52px;
+                    height: 44px;
                     clicked => {
                         if root.drawer-open { root.drawer-open = false; }
                         else { root.navigate-back(); }
@@ -675,8 +676,8 @@ export component AppWindow inherits Window {
                 ActionButton {
                     dark-mode: root.dark-mode;
                     label: "MENU";
-                    width: 48px;
-                    height: 40px;
+                    width: 52px;
+                    height: 44px;
                     clicked => { root.drawer-open = !root.drawer-open; }
                 }
                 Image {
@@ -2268,7 +2269,7 @@ export component AppWindow inherits Window {
             }
 
             Rectangle {
-                width: root.width < 420px ? root.width * 0.86 : 360px;
+                width: root.width < 419px ? root.width * 0.86 : 360px;
                 height: 100%;
                 background: root.surface-color;
                 border-width: 1px;
@@ -2361,7 +2362,7 @@ export component AppWindow inherits Window {
                                     level: 1;
                                     has-children: true;
                                     expanded: root.drawer-expanded-chapter == chapter.index;
-                                    active: root.active-view == "study" && chapter.number == root.study-chapter-number;
+                                    active: root.active-view == "study" && chapter.chapter_number == root.study-chapter-number;
                                     dark-mode: root.dark-mode;
                                     text-color: root.text-color;
                                     body-color: root.body-color;
