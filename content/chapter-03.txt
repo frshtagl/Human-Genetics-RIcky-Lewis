@@ -246,9 +246,9 @@ Why it matters: It links a specific molecular defect to accelerated-aging featur
 Answer: Pregnancy-associated DNA fragments are derived mainly from placental trophoblast cells, and the assay estimates risk rather than establishing the fetal genotype.
 Why it matters: A positive result needs counselling and confirmatory diagnostic testing.
 
-9. What is confined placental mosaicism?
-Answer: A chromosome-abnormal cell line is present in placenta but absent or present at a different proportion in the fetus.
-Why it matters: Placental sampling and cfDNA results may not perfectly reflect fetal chromosome status.
+9. How do gestational age and post-fertilization age differ?
+Answer: Gestational age is conventionally counted from the last menstrual period and is usually about two weeks greater than post-fertilization age.
+Why it matters: Developmental milestones and clinical timing must be interpreted using the correct dating system.
 
 10. How does confined placental mosaicism affect interpretation of a prenatal result?
 Answer: A chromosome-abnormal cell line may be present in the placenta but absent or present at a different proportion in the fetus.
