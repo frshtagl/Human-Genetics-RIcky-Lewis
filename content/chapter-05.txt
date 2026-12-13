@@ -946,6 +946,7 @@ This chapter is an original study companion built around the supplied chapter's 
 • Penetrance estimates depend on age, ascertainment, variant classification and population studied.
 
 SELECTED RESEARCH REFERENCES
+SELECTED REFERENCES
 [R1] National Human Genome Research Institute. Talking Glossary of Genetic Terms. https://www.genome.gov/genetics-glossary
 [R2] GeneReviews. Achondroplasia. Updated April 2026. https://www.ncbi.nlm.nih.gov/books/NBK1152/
 [R3] Morgan MD et al. Genome-wide study of hair colour in UK Biobank explains most of the SNP heritability. Nature Communications. 2018. https://www.nature.com/articles/s41467-018-07691-z

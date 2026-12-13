@@ -690,6 +690,17 @@ mod tests {
     }
 
     #[test]
+    fn chapter_five_exposes_its_numbered_references_in_the_reader() {
+        let chapter = super::chapters().into_iter()
+            .find(|chapter| chapter.number == 5)
+            .expect("Chapter 5 is embedded");
+        let body = chapter.body.to_lowercase();
+        assert!(body.contains("selected references"));
+        assert!(body.contains("[r1] national human genome research institute"));
+        assert!(body.contains("[r16] genereviews"));
+    }
+
+    #[test]
     fn chapter_ten_covers_translation_accuracy_targeting_and_protein_quality_control() {
         let chapter = super::chapters().into_iter()
             .find(|chapter| chapter.number == 10)
