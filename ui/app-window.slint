@@ -27,6 +27,100 @@ component ActionButton inherits Rectangle {
     }
 }
 
+component StudySectionHeading inherits VerticalBox {
+    in property<string> heading;
+    in property<int> heading-kind: 3;
+    in property<int> block-index: -1;
+    in property<int> jump-target: -1;
+    in property<int> jump-request: 0;
+    in property<color> text-color: #142638;
+    in property<color> accent-color: #087e8b;
+
+    width: 100%;
+    spacing: 0px;
+
+    changed jump-request => {
+        if root.jump-target == root.block-index {
+            root.ensure-visible(ScrollBehavior.smooth);
+        }
+    }
+
+    if root.heading-kind == 3 : Rectangle {
+        height: 7px;
+        background: transparent;
+    }
+    if root.heading-kind == 4 : Rectangle {
+        height: 4px;
+        background: transparent;
+    }
+    Text {
+        text: root.heading;
+        color: root.heading-kind == 3 ? root.text-color : root.accent-color;
+        font-size: root.heading-kind == 3 ? 18px : 14px;
+        font-weight: root.heading-kind == 3 ? 800 : 750;
+        wrap: word-wrap;
+        width: 100%;
+    }
+}
+
+component SectionNavRow inherits Rectangle {
+    in property<string> label;
+    in property<int> level: 1;
+    in property<bool> has-children: false;
+    in property<bool> expanded: false;
+    in property<bool> dark-mode: false;
+    in property<color> text-color: #142638;
+    in property<color> body-color: #26384a;
+    in property<color> subtle-surface-color: #eaf0f5;
+    callback selected();
+    callback toggled();
+
+    width: 100%;
+    height: root.level == 1 ? 44px : 38px;
+    background: root.level == 1 ? root.subtle-surface-color : transparent;
+    border-radius: 8px;
+
+    HorizontalBox {
+        width: 100%;
+        height: 100%;
+        spacing: 4px;
+
+        Rectangle {
+            width: root.level == 2 ? 14px : 0px;
+            background: transparent;
+        }
+        Rectangle {
+            horizontal-stretch: 1;
+            background: transparent;
+            HorizontalBox {
+                padding: 6px;
+                Text {
+                    text: root.label;
+                    color: root.level == 1 ? root.text-color : root.body-color;
+                    font-size: root.level == 1 ? 10px : 9px;
+                    font-weight: root.level == 1 ? 750 : 600;
+                    wrap: word-wrap;
+                    vertical-alignment: center;
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+            TouchArea {
+                width: 100%;
+                height: 100%;
+                clicked => { root.selected(); }
+            }
+        }
+        if root.has-children : ActionButton {
+            label: root.expanded ? "−" : "+";
+            dark-mode: root.dark-mode;
+            width: 34px;
+            height: 32px;
+            clicked => { root.toggled(); }
+        }
+    }
+}
+
 component NavItem inherits Rectangle {
     in property<string> label;
     in property<bool> selected: false;
@@ -234,6 +328,14 @@ export struct StudyBlock {
     detail: string,
 }
 
+export struct StudySectionRow {
+    block_index: int,
+    parent_index: int,
+    level: int,
+    label: string,
+    child_count: int,
+}
+
 export component AppWindow inherits Window {
     title: "Human Genetics";
     icon: @image-url("../assets/human-genetics-icon.png");
@@ -265,6 +367,11 @@ export component AppWindow inherits Window {
     in-out property<string> study-subtitle: "";
     in-out property<int> study-chapter-number: 0;
     in-out property<[StudyBlock]> study-blocks: [];
+    in-out property<[StudySectionRow]> study-sections: [];
+    in-out property<bool> toc-expanded: false;
+    in-out property<int> toc-expanded-parent: -1;
+    in-out property<int> jump-target: -1;
+    in-out property<int> jump-request: 0;
     in-out property<[OneLinerGroup]> one-liner-groups: [];
     in-out property<int> one-liner-filter: 0;
     in-out property<[QuizRow]> quiz-questions: [];
@@ -559,6 +666,90 @@ export component AppWindow inherits Window {
                         changed(value) => {
                             root.reading-font-size = value;
                             root.font-size-changed(value);
+                        }
+                    }
+                }
+                if root.study-chapter-number == 2 : Rectangle {
+                    background: root.surface-color;
+                    border-radius: 12px;
+                    border-width: 1px;
+                    border-color: root.border-color;
+                    VerticalBox {
+                        padding: 10px;
+                        spacing: 6px;
+                        HorizontalBox {
+                            spacing: 8px;
+                            Text {
+                                text: "CHAPTER CONTENTS";
+                                color: root.accent-color;
+                                font-size: 10px;
+                                font-weight: 800;
+                            }
+                            Rectangle { horizontal-stretch: 1; }
+                            ActionButton {
+                                label: root.toc-expanded ? "CLOSE" : "BROWSE";
+                                dark-mode: root.dark-mode;
+                                width: 74px;
+                                height: 32px;
+                                clicked => {
+                                    root.toc-expanded = !root.toc-expanded;
+                                    if !root.toc-expanded {
+                                        root.toc-expanded-parent = -1;
+                                    }
+                                }
+                            }
+                        }
+                        Text {
+                            text: "Choose a section or expand it to see its subsections.";
+                            color: root.muted-color;
+                            font-size: 9px;
+                            wrap: word-wrap;
+                            width: 100%;
+                        }
+                        if root.toc-expanded : VerticalBox {
+                            spacing: 4px;
+                            for section in root.study-sections : if section.level == 1 : VerticalBox {
+                                width: 100%;
+                                spacing: 3px;
+                                SectionNavRow {
+                                    label: section.label;
+                                    level: 1;
+                                    has-children: section.child_count > 0;
+                                    expanded: root.toc-expanded-parent == section.block_index;
+                                    dark-mode: root.dark-mode;
+                                    text-color: root.text-color;
+                                    body-color: root.body-color;
+                                    subtle-surface-color: root.subtle-surface-color;
+                                    selected => {
+                                        root.jump-target = section.block_index;
+                                        root.jump-request += 1;
+                                        root.toc-expanded = false;
+                                        root.toc-expanded-parent = -1;
+                                    }
+                                    toggled => {
+                                        root.toc-expanded-parent = root.toc-expanded-parent == section.block_index
+                                            ? -1 : section.block_index;
+                                    }
+                                }
+                                if root.toc-expanded-parent == section.block_index : VerticalBox {
+                                    spacing: 2px;
+                                    for child in root.study-sections : if child.parent_index == section.block_index : SectionNavRow {
+                                        label: child.label;
+                                        level: 2;
+                                        has-children: false;
+                                        dark-mode: root.dark-mode;
+                                        text-color: root.text-color;
+                                        body-color: root.body-color;
+                                        subtle-surface-color: root.subtle-surface-color;
+                                        selected => {
+                                            root.jump-target = child.block_index;
+                                            root.jump-request += 1;
+                                            root.toc-expanded = false;
+                                            root.toc-expanded-parent = -1;
+                                        }
+                                    }
+                                }
+                            }
                         }
                     }
                 }
@@ -1236,7 +1427,7 @@ export component AppWindow inherits Window {
                         max-width: 760px;
                         padding: 2px;
                         spacing: 6px;
-                        for block in root.study-blocks : VerticalBox {
+                        for block[index] in root.study-blocks : VerticalBox {
                             width: 100%;
                             spacing: 0px;
                             if block.kind == 2 : Rectangle { height: 8px; background: transparent; }
@@ -1248,8 +1439,17 @@ export component AppWindow inherits Window {
                                 wrap: word-wrap;
                                 width: 100%;
                             }
-                            if block.kind == 3 : Rectangle { height: 7px; background: transparent; }
-                            if block.kind == 3 : Text {
+                            if root.study-chapter-number == 2 && (block.kind == 3 || block.kind == 4) : StudySectionHeading {
+                                heading: block.text;
+                                heading-kind: block.kind;
+                                block-index: index;
+                                jump-target: root.jump-target;
+                                jump-request: root.jump-request;
+                                text-color: root.text-color;
+                                accent-color: root.accent-color;
+                            }
+                            if root.study-chapter-number != 2 && block.kind == 3 : Rectangle { height: 7px; background: transparent; }
+                            if root.study-chapter-number != 2 && block.kind == 3 : Text {
                                 text: block.text;
                                 color: root.text-color;
                                 font-size: 18px;
@@ -1257,8 +1457,8 @@ export component AppWindow inherits Window {
                                 wrap: word-wrap;
                                 width: 100%;
                             }
-                            if block.kind == 4 : Rectangle { height: 4px; background: transparent; }
-                            if block.kind == 4 : Text {
+                            if root.study-chapter-number != 2 && block.kind == 4 : Rectangle { height: 4px; background: transparent; }
+                            if root.study-chapter-number != 2 && block.kind == 4 : Text {
                                 text: block.text;
                                 color: root.accent-color;
                                 font-size: 14px;
