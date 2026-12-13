@@ -798,6 +798,26 @@ export component AppWindow inherits Window {
             }
         }
 
+        Rectangle {
+            height: root.app-status == "" ? 0px : 34px;
+            visible: root.app-status != "";
+            background: root.subtle-surface-color;
+            HorizontalBox {
+                width: 100%;
+                height: 100%;
+                padding: 6px;
+                Text {
+                    text: root.app-status;
+                    color: root.muted-color;
+                    font-size: 10px;
+                    font-weight: 650;
+                    wrap: word-wrap;
+                    vertical-alignment: center;
+                    width: 100%;
+                }
+            }
+        }
+
         if root.active-view == "home" : ScrollView {
             width: 100%;
             vertical-stretch: 1;

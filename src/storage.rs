@@ -393,6 +393,31 @@ mod tests {
     }
 
     #[test]
+    fn bookmarks_can_be_saved_updated_and_removed() {
+        let store = LocalStore::in_memory().expect("in-memory database");
+        store
+            .add_bookmark("study-ch01", Some("High-yield study chapter"))
+            .expect("save bookmark");
+
+        let saved = store.bookmarks().expect("read saved bookmark");
+        assert_eq!(saved.len(), 1);
+        assert_eq!(saved[0].page_id, "study-ch01");
+        assert_eq!(saved[0].note.as_deref(), Some("High-yield study chapter"));
+
+        store
+            .add_bookmark("study-ch01", Some("Updated note"))
+            .expect("update existing bookmark");
+        let updated = store.bookmarks().expect("read updated bookmark");
+        assert_eq!(updated.len(), 1);
+        assert_eq!(updated[0].note.as_deref(), Some("Updated note"));
+
+        store
+            .remove_bookmark("study-ch01")
+            .expect("remove bookmark");
+        assert!(store.bookmarks().expect("read empty bookmarks").is_empty());
+    }
+
+    #[test]
     fn ui_preferences_persist_and_update() {
         let store = LocalStore::in_memory().expect("in-memory database");
         assert_eq!(store.preference("dark_mode").unwrap(), None);

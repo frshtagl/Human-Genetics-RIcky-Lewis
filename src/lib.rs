@@ -7,12 +7,9 @@ use content::{StudyChapter, all_quiz_questions, chapters, format_study_body, one
 use slint::{ComponentHandle, Image, ModelRc, VecModel};
 use std::cell::RefCell;
 use std::collections::BTreeMap;
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 use std::rc::Rc;
 use storage::{LocalStore, SearchHit, StudySearchHit};
-
-#[cfg(target_os = "android")]
-use std::path::Path;
 
 slint::include_modules!();
 
@@ -35,6 +32,55 @@ struct AppState {
     search_targets: Vec<SearchTarget>,
     bookmark_targets: Vec<SearchTarget>,
     view_history: Vec<String>,
+    storage_warning: Option<String>,
+    book_package_warning: Option<String>,
+}
+
+fn open_store(
+    database_path: &Path,
+) -> Result<(LocalStore, Option<String>), Box<dyn std::error::Error>> {
+    match LocalStore::open(database_path) {
+        Ok(store) => Ok((store, None)),
+        Err(error) => {
+            eprintln!(
+                "Persistent local database could not be opened at {}: {error}",
+                database_path.display()
+            );
+            Ok((
+                LocalStore::in_memory()?,
+                Some(
+                    "Temporary storage active; bookmarks and settings will not persist"
+                        .to_string(),
+                ),
+            ))
+        }
+    }
+}
+
+fn set_app_status(
+    ui: &AppWindow,
+    state: &Rc<RefCell<AppState>>,
+    message: &str,
+) {
+    let warnings = {
+        let state_ref = state.borrow();
+        [
+            state_ref.storage_warning.as_deref(),
+            state_ref.book_package_warning.as_deref(),
+        ]
+        .into_iter()
+        .flatten()
+        .collect::<Vec<_>>()
+    };
+
+    let status = if warnings.is_empty() {
+        message.to_string()
+    } else if message.starts_with("Offline ·") {
+        warnings.join(" · ")
+    } else {
+        format!("{message} · {}", warnings.join(" · "))
+    };
+    set_app_status(&ui, &state, &status);
 }
 
 fn model<T: Clone + 'static>(items: Vec<T>) -> ModelRc<T> {
@@ -341,18 +387,13 @@ fn open_page(ui: &AppWindow, state: &Rc<RefCell<AppState>>, page_id: &str) {
         (
             page.clone(),
             index,
-            state_ref.book_dir.clone(),
             page_label(manifest, &page),
+            manifest.image_path(&state_ref.book_dir, &page),
         )
     };
 
-    let (page, index, book_dir, label) = page_context;
-    let image = page
-        .image
-        .as_ref()
-        .map(|relative_path| book_dir.join(relative_path))
-        .filter(|path| path.is_file())
-        .and_then(|path| Image::load_from_path(&path).ok());
+    let (page, index, label, image_path) = page_context;
+    let image = image_path.and_then(|path| Image::load_from_path(&path).ok());
 
     ui.set_page_label(label.into());
     ui.set_page_text(page.text.clone().into());
@@ -360,15 +401,19 @@ fn open_page(ui: &AppWindow, state: &Rc<RefCell<AppState>>, page_id: &str) {
     ui.set_page_image(image.unwrap_or_default());
     navigate_to(ui, state, "reader");
 
-    {
+    let save_result = {
         let mut state_ref = state.borrow_mut();
         state_ref.current_source_id = Some(page.source_id.clone());
         state_ref.current_page_id = Some(page.id.clone());
         state_ref.current_page_index = index;
         state_ref.resume_page_id = Some(page.id.clone());
-        let _ = state_ref
+        state_ref
             .store
-            .save_reading_position(&page.source_id, &page.id);
+            .save_reading_position(&page.source_id, &page.id)
+    };
+    if let Err(error) = save_result {
+        eprintln!("Could not save the original-page reading position: {error}");
+        set_app_status(ui, state, "Could not save the reading position");
     }
 }
 
@@ -405,14 +450,24 @@ fn search_library(ui: &AppWindow, state: &Rc<RefCell<AppState>>, query: &str) {
         return;
     }
 
-    let (study_hits, page_hits, chapters, manifest) = {
+    let (study_result, page_result, chapters, manifest) = {
         let state_ref = state.borrow();
         (
-            state_ref.store.search_study(query, 12).unwrap_or_default(),
-            state_ref.store.search(query, 12).unwrap_or_default(),
+            state_ref.store.search_study(query, 12),
+            state_ref.store.search(query, 12),
             state_ref.chapters.clone(),
             state_ref.manifest.clone(),
         )
+    };
+    let (study_hits, page_hits) = match (study_result, page_result) {
+        (Ok(study_hits), Ok(page_hits)) => (study_hits, page_hits),
+        (Err(error), _) | (_, Err(error)) => {
+            eprintln!("Local library search failed: {error}");
+            state.borrow_mut().search_targets.clear();
+            ui.set_search_results(model(Vec::<SearchRow>::new()));
+            set_app_status(ui, state, "Search could not access the local index");
+            return;
+        }
     };
 
     let mut targets = Vec::new();
@@ -477,13 +532,23 @@ fn open_target(ui: &AppWindow, state: &Rc<RefCell<AppState>>, target: SearchTarg
 }
 
 fn refresh_bookmarks(ui: &AppWindow, state: &Rc<RefCell<AppState>>) {
-    let (bookmarks, chapters, manifest) = {
+    let (bookmark_result, chapters, manifest) = {
         let state_ref = state.borrow();
         (
-            state_ref.store.bookmarks().unwrap_or_default(),
+            state_ref.store.bookmarks(),
             state_ref.chapters.clone(),
             state_ref.manifest.clone(),
         )
+    };
+    let bookmarks = match bookmark_result {
+        Ok(bookmarks) => bookmarks,
+        Err(error) => {
+            eprintln!("Could not read saved bookmarks: {error}");
+            state.borrow_mut().bookmark_targets.clear();
+            ui.set_bookmark_items(model(Vec::<BookmarkRow>::new()));
+            set_app_status(ui, state, "Saved items could not be loaded");
+            return;
+        }
     };
 
     let mut rows = Vec::new();
@@ -545,11 +610,14 @@ fn bookmark_current(ui: &AppWindow, state: &Rc<RefCell<AppState>>) {
         let result = state.borrow().store.add_bookmark(&target_id, note);
 
         if result.is_ok() {
-            ui.set_app_status("Bookmark saved".into());
+            set_app_status(ui, state, "Bookmark saved");
             refresh_bookmarks(ui, state);
         } else {
-            ui.set_app_status("Could not save bookmark".into());
+            eprintln!("Could not save bookmark: {}", result.unwrap_err());
+            set_app_status(ui, state, "Could not save bookmark");
         }
+    } else {
+        set_app_status(ui, state, "No current chapter or original page to save");
     }
 }
 
@@ -572,7 +640,7 @@ fn resume_reading(ui: &AppWindow, state: &Rc<RefCell<AppState>>) {
     if let Some(page_id) = page_id {
         open_page(ui, state, &page_id);
     } else {
-        ui.set_app_status("No original-page reading position saved yet".into());
+        set_app_status(ui, state, "No original-page reading position saved yet");
     }
 }
 
@@ -580,27 +648,46 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     std::fs::create_dir_all(&data_dir)?;
 
     let database_path = data_dir.join("reader.sqlite3");
-    let mut store = LocalStore::open(&database_path).or_else(|_| LocalStore::in_memory())?;
+    let (mut store, storage_warning) = open_store(&database_path)?;
     let study_chapters = chapters();
     let study_documents = search_documents(&study_chapters);
     store.rebuild_study_index(&study_documents)?;
 
     let manifest_path = book_dir.join("manifest.json");
-    let manifest = BookManifest::load(&manifest_path).ok();
+    let (manifest, book_package_warning) = match BookManifest::load(&manifest_path) {
+        Ok(manifest) => (Some(manifest), None),
+        Err(error) if manifest_path.exists() => {
+            eprintln!("Could not load local book package {}: {error}", manifest_path.display());
+            (
+                None,
+                Some(
+                    "Local book package is invalid; original pages are unavailable".to_string(),
+                ),
+            )
+        }
+        Err(_) => (None, None),
+    };
     if let Some(manifest) = manifest.as_ref() {
         store.rebuild_search_index(manifest)?;
     }
 
-    let resume_page_id = store
-        .last_reading_position()
-        .ok()
-        .flatten()
-        .map(|(_source_id, page_id)| page_id)
-        .filter(|page_id| {
-            manifest
-                .as_ref()
-                .is_some_and(|book| book.page(page_id).is_some())
-        });
+    let mut storage_warning = storage_warning;
+    let resume_page_id = match store.last_reading_position() {
+        Ok(position) => position
+            .map(|(_source_id, page_id)| page_id)
+            .filter(|page_id| {
+                manifest
+                    .as_ref()
+                    .is_some_and(|book| book.page(page_id).is_some())
+            }),
+        Err(error) => {
+            eprintln!("Could not restore the original-page reading position: {error}");
+            storage_warning.get_or_insert_with(|| {
+                "Local reading history could not be read".to_string()
+            });
+            None
+        }
+    };
 
     let status = if let Some(manifest) = manifest.as_ref() {
         format!(
@@ -628,6 +715,8 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
         search_targets: Vec::new(),
         bookmark_targets: Vec::new(),
         view_history: Vec::new(),
+        storage_warning,
+        book_package_warning,
     }));
 
     let ui = AppWindow::new()?;
@@ -719,29 +808,50 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
         }
     });
 
+    let weak = ui.as_weak();
     let state_for_theme = state.clone();
     ui.on_dark_mode_changed(move |enabled| {
-        let _ = state_for_theme.borrow().store.set_preference(
+        let result = state_for_theme.borrow().store.set_preference(
             "dark_mode",
             if enabled { "true" } else { "false" },
         );
+        if let Err(error) = result {
+            eprintln!("Could not save dark-mode preference: {error}");
+            if let Some(ui) = weak.upgrade() {
+                set_app_status(&ui, &state_for_theme, "Could not save appearance preference");
+            }
+        }
     });
 
+    let weak = ui.as_weak();
     let state_for_palette = state.clone();
     ui.on_color_scheme_changed(move |scheme| {
         let safe_scheme = scheme.clamp(0, 2);
-        let _ = state_for_palette.borrow().store.set_preference(
+        let result = state_for_palette.borrow().store.set_preference(
             "color_scheme",
             &safe_scheme.to_string(),
         );
+        if let Err(error) = result {
+            eprintln!("Could not save palette preference: {error}");
+            if let Some(ui) = weak.upgrade() {
+                set_app_status(&ui, &state_for_palette, "Could not save appearance preference");
+            }
+        }
     });
 
+    let weak = ui.as_weak();
     let state_for_font = state.clone();
     ui.on_font_size_changed(move |size| {
-        let _ = state_for_font.borrow().store.set_preference(
+        let result = state_for_font.borrow().store.set_preference(
             "reading_font_size",
             &size.to_string(),
         );
+        if let Err(error) = result {
+            eprintln!("Could not save reading-size preference: {error}");
+            if let Some(ui) = weak.upgrade() {
+                set_app_status(&ui, &state_for_font, "Could not save reading preference");
+            }
+        }
     });
 
     let weak = ui.as_weak();
@@ -817,16 +927,19 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
                 None => None,
             };
             if let Some(bookmark_id) = bookmark_id {
-                let removed = state_for_remove_bookmark
+                let result = state_for_remove_bookmark
                     .borrow()
                     .store
-                    .remove_bookmark(&bookmark_id)
-                    .is_ok();
-                if removed {
-                    ui.set_app_status("Bookmark removed".into());
-                    refresh_bookmarks(&ui, &state_for_remove_bookmark);
-                } else {
-                    ui.set_app_status("Could not remove bookmark".into());
+                    .remove_bookmark(&bookmark_id);
+                match result {
+                    Ok(()) => {
+                        set_app_status(&ui, &state_for_remove_bookmark, "Bookmark removed");
+                        refresh_bookmarks(&ui, &state_for_remove_bookmark);
+                    }
+                    Err(error) => {
+                        eprintln!("Could not remove bookmark: {error}");
+                        set_app_status(&ui, &state_for_remove_bookmark, "Could not remove bookmark");
+                    }
                 }
             }
         }
@@ -894,6 +1007,49 @@ mod chapter_navigation_tests {
     use super::*;
 
 
+
+    fn temporary_test_directory(label: &str) -> PathBuf {
+        let nonce = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("system clock is after the Unix epoch")
+            .as_nanos();
+        let path = std::env::temp_dir().join(format!(
+            "human-genetics-{label}-{}-{nonce}",
+            std::process::id()
+        ));
+        std::fs::create_dir_all(&path).expect("create temporary test directory");
+        path
+    }
+
+    #[test]
+    fn persistent_store_failure_is_disclosed_when_memory_fallback_is_used() {
+        let directory = temporary_test_directory("storage-fallback");
+        let database_path = directory.join("reader.sqlite3");
+        std::fs::create_dir(&database_path).expect("create a directory at the database path");
+
+        let (store, warning) = open_store(&database_path).expect("memory fallback should open");
+        assert!(
+            warning
+                .as_deref()
+                .is_some_and(|message| message.contains("will not persist"))
+        );
+        store
+            .set_preference("test", "value")
+            .expect("temporary store remains usable");
+
+        std::fs::remove_dir_all(directory).expect("remove temporary test directory");
+    }
+
+    #[test]
+    fn persistent_store_opens_without_a_fallback_warning() {
+        let directory = temporary_test_directory("persistent-storage");
+        let database_path = directory.join("reader.sqlite3");
+
+        let (_store, warning) = open_store(&database_path).expect("persistent store should open");
+        assert!(warning.is_none());
+
+        std::fs::remove_dir_all(directory).expect("remove temporary test directory");
+    }
 
     #[test]
     fn drawer_reopens_with_the_selected_heading_context_expanded() {
