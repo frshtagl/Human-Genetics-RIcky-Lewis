@@ -976,6 +976,33 @@ Answer: C. Participants should understand the possible uses, benefits and limita
 25. Which statement about cell differentiation is correct? A. Every cell type has a completely different set of genes. B. Differentiation removes all DNA from the cell. C. Only neurons contain a genome. D. Cell types often differ because they express different subsets of genes.
 Answer: D. Selective gene expression and regulatory states help establish cell identity.
 
+ANSWER KEY QUICK LIST
+1. A
+2. B
+3. C
+4. D
+5. A
+6. B
+7. C
+8. D
+9. A
+10. B
+11. C
+12. D
+13. A
+14. B
+15. C
+16. D
+17. A
+18. A
+19. B
+20. C
+21. D
+22. A
+23. B
+24. C
+25. D
+
 GLOSSARY
 Allele — one version of a DNA sequence at a locus.
 Allele frequency — proportion of copies of an allele among all copies of that locus in a defined population.
