@@ -179,6 +179,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.11.1"
+          # Keep the dependency cache writable on this trusted feature branch.
+          # This preserves successfully downloaded artifacts even if Maven Central
+          # rate-limits a later request during the first build.
+          cache-read-only: false
 
       - name: Configure permanent Play upload key
         env:
@@ -235,9 +239,47 @@ jobs:
           )"
           VERSION_CODE="$((1000000 + GITHUB_RUN_NUMBER))"
 
-          gradle --no-daemon -p android bundleRelease \
-            -PappVersionCode="${VERSION_CODE}" \
-            -PappVersionName="${APP_VERSION}"
+          # Maven Central can temporarily return HTTP 429 when GitHub-hosted
+          # runners resolve the Android Gradle Plugin dependency graph. Limit
+          # Gradle's parallelism and retry only transient repository/network errors.
+          # Gradle's user-home cache is retained between attempts and by setup-gradle.
+          BUILD_LOG="$RUNNER_TEMP/gradle-aab-build.log"
+          BUILD_SUCCEEDED=false
+          for attempt in 1 2 3 4; do
+            echo "Starting Android App Bundle build (attempt ${attempt}/4)."
+            set +e
+            gradle --no-daemon --max-workers=2 -p android bundleRelease \
+              -PappVersionCode="${VERSION_CODE}" \
+              -PappVersionName="${APP_VERSION}" 2>&1 | tee "$BUILD_LOG"
+            gradle_status=${PIPESTATUS[0]}
+            set -e
+
+            if [[ "$gradle_status" -eq 0 ]]; then
+              BUILD_SUCCEEDED=true
+              break
+            fi
+
+            if ! grep -Eqi \
+              'status code (429|502|503|504)|Too Many Requests|Connection reset|timed out|Temporary failure in name resolution|UnknownHostException' \
+              "$BUILD_LOG"; then
+              echo "::error::Gradle failed for a non-transient reason; not retrying."
+              exit "$gradle_status"
+            fi
+
+            if [[ "$attempt" -eq 4 ]]; then
+              echo "::error::Gradle dependency resolution remained rate-limited after four attempts."
+              exit "$gradle_status"
+            fi
+
+            delay=$((30 * (2 ** (attempt - 1))))
+            echo "Transient Maven/network failure detected. Retrying in ${delay}s; downloaded dependencies remain cached."
+            sleep "$delay"
+          done
+
+          if [[ "$BUILD_SUCCEEDED" != true ]]; then
+            echo "::error::Android App Bundle build did not complete."
+            exit 1
+          fi
 
           AAB_PATH="android/app/build/outputs/bundle/release/app-release.aab"
           test -s "$AAB_PATH"
