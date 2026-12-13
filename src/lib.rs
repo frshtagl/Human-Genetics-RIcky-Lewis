@@ -161,6 +161,52 @@ fn navigate_back(ui: &AppWindow, state: &Rc<RefCell<AppState>>) {
     ui.set_active_view(previous.into());
 }
 
+fn chapter_section_rows(chapter_number: u32, blocks: &[content::ContentBlock]) -> Vec<StudySectionRow> {
+    if chapter_number != 2 {
+        return Vec::new();
+    }
+
+    let chapter_prefix = format!("{chapter_number}.");
+    let mut rows: Vec<StudySectionRow> = Vec::new();
+    let mut parent_index = -1;
+
+    for (block_index, block) in blocks.iter().enumerate() {
+        if block.kind != 3 && block.kind != 4 {
+            continue;
+        }
+
+        let heading_number = block.text.split_whitespace().next().unwrap_or_default();
+        if !heading_number.starts_with(&chapter_prefix) {
+            continue;
+        }
+
+        let depth = heading_number.split('.').count();
+        if depth == 2 {
+            parent_index = block_index as i32;
+            rows.push(StudySectionRow {
+                block_index: block_index as i32,
+                parent_index: -1,
+                level: 1,
+                label: block.text.clone().into(),
+                child_count: 0,
+            });
+        } else if depth == 3 && parent_index >= 0 {
+            if let Some(parent) = rows.iter_mut().find(|row| row.block_index == parent_index) {
+                parent.child_count += 1;
+            }
+            rows.push(StudySectionRow {
+                block_index: block_index as i32,
+                parent_index,
+                level: 2,
+                label: block.text.clone().into(),
+                child_count: 0,
+            });
+        }
+    }
+
+    rows
+}
+
 fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
     let chapter = {
         let state = state.borrow();
@@ -172,7 +218,9 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
         ui.set_study_title(chapter.title.into());
         ui.set_study_subtitle(chapter.subtitle.into());
         ui.set_study_chapter_number(chapter.number as i32);
-        let blocks = format_study_body(chapter.body)
+        let blocks = format_study_body(chapter.body);
+        let sections = chapter_section_rows(chapter.number, &blocks);
+        let study_blocks = blocks
             .into_iter()
             .map(|block| StudyBlock {
                 kind: block.kind,
@@ -180,7 +228,11 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
                 detail: block.detail.into(),
             })
             .collect();
-        ui.set_study_blocks(model(blocks));
+        ui.set_study_sections(model(sections));
+        ui.set_toc_expanded(false);
+        ui.set_toc_expanded_parent(-1);
+        ui.set_jump_target(-1);
+        ui.set_study_blocks(model(study_blocks));
         navigate_to(ui, state, "study");
     }
 }
@@ -657,5 +709,56 @@ fn android_main(app: slint::android::AndroidApp) {
 
     if let Err(error) = run_app(app_data_dir, book_dir) {
         eprintln!("Human Genetics failed: {error}");
+    }
+}
+
+
+#[cfg(test)]
+mod chapter_navigation_tests {
+    use super::*;
+
+    #[test]
+    fn chapter_two_navigation_covers_numbered_sections_and_subsections() {
+        let chapter = chapters()
+            .into_iter()
+            .find(|chapter| chapter.number == 2)
+            .expect("Chapter 2 is embedded");
+        let blocks = format_study_body(chapter.body);
+        let rows = chapter_section_rows(2, &blocks);
+
+        assert_eq!(rows.iter().filter(|row| row.level == 1).count(), 10);
+        assert_eq!(rows.iter().filter(|row| row.level == 2).count(), 64);
+
+        for row in &rows {
+            let target = blocks
+                .get(row.block_index as usize)
+                .expect("Every navigation row points to a content block");
+            assert_eq!(target.text, row.label.to_string());
+        }
+
+        let stem_cells = rows
+            .iter()
+            .find(|row| row.label.to_string().starts_with("2.8 "))
+            .expect("Stem-cell section is indexed");
+        assert_eq!(stem_cells.child_count, 20);
+
+        let first_stem_cell_subsection = rows
+            .iter()
+            .find(|row| row.label.to_string().starts_with("2.8.1 "))
+            .expect("First stem-cell subsection is indexed");
+        assert_eq!(first_stem_cell_subsection.parent_index, stem_cells.block_index);
+
+        assert!(rows.iter().any(|row| row.label.to_string().starts_with("2.10.15 ")));
+        assert!(!rows.iter().any(|row| row.label.to_string().starts_with("TABLE ")));
+    }
+
+    #[test]
+    fn chapter_navigation_pilot_does_not_change_other_chapters() {
+        let chapter = chapters()
+            .into_iter()
+            .find(|chapter| chapter.number == 3)
+            .expect("Chapter 3 is embedded");
+        let blocks = format_study_body(chapter.body);
+        assert!(chapter_section_rows(3, &blocks).is_empty());
     }
 }
