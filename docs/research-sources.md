@@ -185,6 +185,28 @@ The built-in study notes were written as original explanations based on the supp
 
 Editorial caveat: cfDNA is screening, not diagnosis; the pregnancy-associated fraction is mainly placental. CVS samples placenta, so confined placental mosaicism can complicate interpretation. Maternal-age effects on oocyte aneuploidy involve interacting mechanisms and should not be reduced to a deterministic individual prediction.
 
+## Chapter 10 — Gene action: from DNA to protein
+
+- Alberts B, Johnson A, Lewis J, et al. [Molecular Biology of the Cell, Chapter 6: How Cells Read the Genome: From DNA to Protein](https://www.ncbi.nlm.nih.gov/books/NBK21050/) — central dogma, transcription, RNA processing, translation, protein folding and quality control.
+- NCBI Bookshelf, [From DNA to RNA](https://www.ncbi.nlm.nih.gov/sites/books/NBK26887/) — transcription, template/coding strands and RNA production.
+- NCBI Bookshelf, [From RNA to Protein](https://www.ncbi.nlm.nih.gov/books/NBK26829/) — codons, tRNA charging, aminoacyl-tRNA synthetases, ribosome A/P/E sites, translation accuracy and protein folding.
+- NHGRI, [Talking Glossary of Genomic and Genetic Terms](https://www.genome.gov/genetics-glossary) — standard definitions for gene expression and molecular genetics.
+
+### Chapter 10 editorial checks
+
+- Keep the directionality precise: polymerase reads DNA template 3′→5′ and synthesises RNA 5′→3′; ribosomes read mRNA 5′→3′ and polypeptides grow N→C.
+- Distinguish RNA polymerases I, II and III in eukaryotes.
+- Explain 5′ capping, splicing, polyadenylation and nuclear export without duplicating Chapter 11's alternative-splicing detail.
+- Distinguish codon from anticodon and explain wobble without implying arbitrary pairing.
+- Explain ATP-dependent tRNA charging by aminoacyl-tRNA synthetases and their proofreading.
+- Explain ribosomal A, P and E sites and the catalytic role of rRNA.
+- State that stop codons recruit release factors, not tRNAs.
+- Distinguish protein folding, targeting, post-translational modification and degradation.
+- Explain SRP-mediated rough-ER targeting and the roles of ER/Golgi processing.
+- Do not imply that all ubiquitination signals proteasomal degradation; ubiquitin also has non-degradative roles.
+- Link misfolding and ER quality control to a carefully qualified disease example.
+- Keep the One-liners and MCQ answer explanations consistent with the chapter mechanisms.
+
 ## Chapter 11 — Gene expression and epigenetics
 
 - NHGRI, [Epigenomics Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet) — DNA methylation, histone modification, tissue-specific gene regulation and the distinction between mitotic maintenance and germline reprogramming.

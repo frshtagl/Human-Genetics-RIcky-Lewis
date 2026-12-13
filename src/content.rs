@@ -690,6 +690,31 @@ mod tests {
     }
 
     #[test]
+    fn chapter_ten_covers_translation_accuracy_targeting_and_protein_quality_control() {
+        let chapter = super::chapters().into_iter()
+            .find(|chapter| chapter.number == 10)
+            .expect("Chapter 10 is embedded");
+        let body = chapter.body.to_lowercase();
+        for term in [
+            "aminoacyl-trna synthetases",
+            "a site",
+            "p site",
+            "e site",
+            "ribozyme",
+            "kozak",
+            "signal recognition particle",
+            "ubiquitin",
+            "proteasome",
+            "cftr p.phe508del",
+        ] {
+            assert!(
+                body.contains(&term.to_lowercase()),
+                "Chapter 10 is missing required concept: {term}"
+            );
+        }
+    }
+
+    #[test]
     fn chapter_thirteen_covers_karyotype_notation_methods_chromothripsis_and_upd() {
         let chapter = super::chapters().into_iter()
             .find(|chapter| chapter.number == 13)

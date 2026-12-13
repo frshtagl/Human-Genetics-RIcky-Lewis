@@ -5,20 +5,31 @@ skinparam defaultFontName "DejaVu Sans"
 skinparam defaultFontSize 16
 skinparam shadowing false
 * GENE ACTION: DNA TO PROTEIN
-** Protein and amino acids
-*** Amino-acid sequence
-*** Peptide bonds
-*** Four levels of protein structure
+** Amino acids and protein structure
+*** R groups and peptide bonds
+*** Primary, secondary, tertiary and quaternary structure
 ** Transcription
-*** RNA polymerase and transcription factors
+*** Template versus coding strand
+*** RNA polymerases I, II and III
+*** Promoters, general transcription factors and enhancers
 *** Initiation, elongation and termination
 ** RNA processing
-*** 5′ cap and poly-A tail
-*** Splicing and alternative splicing
+*** 5-prime cap and poly-A tail
+*** Spliceosome removes introns and joins exons
+*** Nuclear export of mature mRNA
 ** Translation
-*** Codons and anticodons
-*** Initiation, elongation and termination
+*** Genetic code, codons and anticodons
+*** Wobble and tRNA charging
+*** Aminoacyl-tRNA synthetase proofreading
+*** Eukaryotic initiation and Kozak context
+*** Ribosome A, P and E sites
+*** rRNA catalyses peptide-bond formation
+*** Stop codons and release factors
 ** Protein fate
-*** Folding and chaperones
-*** Modification, targeting and degradation
+*** Folding and molecular chaperones
+*** SRP and rough ER targeting
+*** ER and Golgi processing
+*** Phosphorylation, glycosylation and cleavage
+*** Ubiquitin-proteasome and autophagy
+*** ER quality control and misfolding
 @endmindmap
