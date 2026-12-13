@@ -2,9 +2,9 @@
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
   "last_updated": "2026-12-13",
-  "last_verified_at": "2026-12-13T06:14:50Z",
-  "last_verified_commit": "618fc04f6db03d41f8c6b341a65c413f101f99e5",
-  "last_commit_summary": "Interactive Quiz and current 13-chapter study library verified on 618fc04f6db03d41f8c6b341a65c413f101f99e5. Rust checks (49075251109), signed ARM64 APK (49075251166; artifact 16659544699) and signed ARM64 AAB (49075251215; artifact 16659712473) all passed. Physical-device QA remains pending.",
+  "last_verified_at": "2026-12-13T07:01:08Z",
+  "last_verified_commit": "3b54daf808de3c05bbb09d29f5ed1db2bef53223",
+  "last_commit_summary": "Chapters 10–13 received focused scientific upgrades; Chapter 2 endosomal sorting was clarified; two duplicate One-liners were replaced; CI now enforces exactly 60 unique One-liners per chapter. Rust checks and all 30 tests passed on 3b54daf808de3c05bbb09d29f5ed1db2bef53223 (run 49079405586). Latest signed APK/AAB artifacts passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2 (runs 49078413190 and 49078413182); builds for the current 3b54 source are still in progress. Physical-device QA remains pending.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -114,7 +114,7 @@
       "Verify live PR head, base, state, and mergeability before each work session.",
       "Require relevant CI checks to pass before recommending merge."
     ],
-    "handoff": "At the 2026-12-13 live audit, main and genetics-depth-foundation had diverged from common ancestor 945dce839e93ca457b5e896bc3c7fb0c4bd66c7c: main is 9 commits ahead and development is 104 commits ahead. PR #1 remains open and not mergeable. The development head 618fc04f6db03d41f8c6b341a65c413f101f99e5 passed Rust checks, APK and signed AAB workflows (runs 49075251109, 49075251166 and 49075251215). Physical-device QA remains pending. Reconcile branches deliberately; never merge, force-rewrite, close or retarget PR #1 without owner authorization."
+    "handoff": "At the 2026-12-13 live audit, main and genetics-depth-foundation had diverged from common ancestor 945dce839e93ca457b5e896bc3c7fb0c4bd66c7c: main is 9 commits ahead and development is 124 commits ahead. PR #1 remains open and not mergeable. The development head 3b54daf808de3c05bbb09d29f5ed1db2bef53223 passed Rust checks and all 30 tests (run 49079405586). Latest signed APK/AAB artifacts passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2 (runs 49078413190 and 49078413182); current builds for 3b54 are in progress. Physical-device QA remains pending. Reconcile branches deliberately; never merge, force-rewrite, close or retarget PR #1 without owner authorization."
   },
   "ci_pipeline": {
     "provider": "GitHub Actions",
@@ -137,8 +137,8 @@
         "Chapter mindmap and one-liner coverage validation",
         "Android AAB release-contract regression validation"
       ],
-      "latest_verified_run_id": 49074795906,
-      "latest_verified_commit": "9532188096790a3fcdcbee52d7eae3aff139c619"
+      "latest_verified_run_id": 49079405586,
+      "latest_verified_commit": "3b54daf808de3c05bbb09d29f5ed1db2bef53223"
     },
     "android_apk": {
       "path": ".github/workflows/android-apk.yml",
@@ -156,17 +156,17 @@
         "ARM64 library presence",
         "APK signature verification with apksigner",
         "PlantUML mindmap rendering and UI reference validation",
-        "At least 30 unique One-liners per chapter validation"
+        "Exactly 60 unique One-liners per chapter and no duplicate statements within a chapter"
       ],
       "artifact": {
         "name": "Human-Genetics-Android-APK",
         "filename": "human-genetics-arm64.apk",
         "retention_days": 30,
-        "verified_run_id": 49075251166,
-        "verified_commit": "618fc04f6db03d41f8c6b341a65c413f101f99e5",
-        "verified_artifact_id": 16659544699,
-        "verified_size_bytes": 12797757,
-        "expires_at": "2027-01-12T06:13:50Z"
+        "verified_run_id": 49078413190,
+        "verified_commit": "0ce6a611487402b615dfb6b78d70bab8415f7bf2",
+        "verified_artifact_id": 16661566546,
+        "verified_size_bytes": 12819027,
+        "expires_at": "2027-01-12T06:50:43Z"
       },
       "signing": {
         "mode": "persistent_development_key_if_secrets_configured_else_ephemeral",
@@ -180,10 +180,10 @@
         "never_commit_secrets": true,
         "upgrade_note": "The latest verified workflow used the ephemeral fallback (runner environment showed the temporary keystore and default development password). To keep signing identity between builds, configure both repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD. If neither is configured, each build uses a temporary key; if only one is configured, the build fails. Switching from an old ephemeral-signed install to a persistent key requires one uninstall/reinstall."
       },
-      "verified_run_id": 49075251166,
-      "verified_commit": "618fc04f6db03d41f8c6b341a65c413f101f99e5",
-      "verified_artifact_id": 16659544699,
-      "verified_size_bytes": 12797757
+      "verified_run_id": 49078413190,
+      "verified_commit": "0ce6a611487402b615dfb6b78d70bab8415f7bf2",
+      "verified_artifact_id": 16661566546,
+      "verified_size_bytes": 12819027
     },
     "android_aab": {
       "path": ".github/workflows/android-aab.yml",
@@ -201,7 +201,7 @@
         "JAR signature verification with jarsigner",
         "AAB contains the expected ARM64 native library",
         "PlantUML mindmap rendering and UI reference validation",
-        "At least 30 unique One-liners per chapter validation",
+        "Exactly 60 unique One-liners per chapter and no duplicate statements within a chapter",
         "AAB signer certificate SHA-256 must match the public certificate exported from the persistent upload keystore",
         "AAB release-contract regression validation"
       ],
@@ -222,13 +222,13 @@
         "never_commit_secrets": true,
         "description": "The persistent owner-managed Play upload keystore is configured and has signed the latest AAB successfully. CI verified the JAR signature and confirmed that the AAB signer certificate SHA-256 matches the public certificate exported from that keystore. Google Play App Signing enrollment and Play Console registration remain unverified."
       },
-      "latest_verified_run_id": 49075251215,
+      "latest_verified_run_id": 49078413182,
       "latest_verified_pr_run_id": 49006221994,
-      "latest_verified_commit": "618fc04f6db03d41f8c6b341a65c413f101f99e5",
-      "latest_verified_at": "2026-12-13T06:14:50Z",
-      "latest_verified_artifact_id": 16659712473,
-      "latest_verified_artifact_size_bytes": 21729564,
-      "latest_verified_artifact_expires_at": "2027-01-12T06:14:44Z",
+      "latest_verified_commit": "0ce6a611487402b615dfb6b78d70bab8415f7bf2",
+      "latest_verified_at": "2026-12-13T06:51:57Z",
+      "latest_verified_artifact_id": 16660907415,
+      "latest_verified_artifact_size_bytes": 21773611,
+      "latest_verified_artifact_expires_at": "2027-01-12T06:51:52Z",
       "latest_signer_certificate_match": true
     }
   },
@@ -311,7 +311,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Interactive Quiz and current 13-chapter study library verified on 618fc04f6db03d41f8c6b341a65c413f101f99e5. Rust checks (49075251109), signed ARM64 APK (49075251166; artifact 16659544699) and signed ARM64 AAB (49075251215; artifact 16659712473) all passed. Physical-device QA remains pending.",
+    "last_commit_summary": "Chapters 10–13 received focused scientific upgrades; Chapter 2 endosomal sorting was clarified; two duplicate One-liners were replaced; CI now enforces exactly 60 unique One-liners per chapter. Rust checks and all 30 tests passed on 3b54daf808de3c05bbb09d29f5ed1db2bef53223 (run 49079405586). Latest signed APK/AAB artifacts passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2 (runs 49078413190 and 49078413182); builds for the current 3b54 source are still in progress. Physical-device QA remains pending.",
     "checklist": [
       {
         "step": 1,
@@ -320,7 +320,7 @@
       },
       {
         "step": 2,
-        "task": "Expand the One-liners bank to at least 60 distinct, high-yield exam revision points in each of all thirteen chapters, with mechanisms, comparisons, clinical links and interpretation traps.",
+        "task": "Maintain exactly 60 distinct, high-yield One-liners in each of the thirteen chapters; enforce unique statements and no duplicate topics in CI.",
         "status": "completed"
       },
       {
@@ -340,13 +340,13 @@
       },
       {
         "step": 6,
-        "task": "Pass Rust all-target checks, unit tests, study-asset validation and manifest schema validation on the final integration commit.",
+        "task": "Pass Rust all-target checks, all unit tests, study-asset validation and manifest schema validation on the latest source-audit commit.",
         "status": "completed"
       },
       {
         "step": 7,
-        "task": "Pass signed ARM64 APK and AAB builds and verify the generated artifacts.",
-        "status": "completed"
+        "task": "Pass signed ARM64 APK and AAB builds and verify signatures and artifacts on the latest source-audit commit.",
+        "status": "pending"
       },
       {
         "step": 8,
@@ -360,7 +360,7 @@
       },
       {
         "step": 10,
-        "task": "Expand the One-liners bank to 780 exam-focused points (60 per chapter), normalize chapter titles, make the displayed total data-driven, and enforce the minimum in Rust tests and CI.",
+        "task": "Maintain exactly 780 exam-focused One-liners (60 per chapter), remove duplicates, and enforce exact counts and uniqueness in CI.",
         "status": "completed"
       },
       {
@@ -375,7 +375,7 @@
       },
       {
         "step": 13,
-        "task": "Review chapter structure and scientific/editorial consistency, especially Chapters 2, 3, 5 and 10–13, against their actual content and references.",
+        "task": "Review all thirteen chapters for scientific/editorial consistency against actual content, supplied sources and references; focused audits of Chapters 10–13 are complete, with Chapters 1–9 still to review.",
         "status": "in_progress"
       },
       {
@@ -397,19 +397,69 @@
         "step": 17,
         "task": "Synchronise README, manifest, master plan, AI handoff and curriculum with the verified 138-question interactive Quiz and latest CI evidence.",
         "status": "completed"
+      },
+      {
+        "step": 18,
+        "task": "Complete the scientific audit of Chapter 11: DNA methylation, DNMT/TET mechanisms, histone-mark context, miRNA processing, microproteins and noncoding genome; preserve anchors and source alignment.",
+        "status": "completed"
+      },
+      {
+        "step": 19,
+        "task": "Complete the scientific audit of Chapter 12: correct BER duplication; add repeat expansions, NMD, variant classification/VUS, molecular examples and repair-pathway distinctions.",
+        "status": "completed"
+      },
+      {
+        "step": 20,
+        "task": "Complete the scientific audit of Chapter 13: karyotype notation, cytogenetic method limits, cfDNA screening, chromosome rearrangements, chromothripsis and UPD mechanisms.",
+        "status": "completed"
+      },
+      {
+        "step": 21,
+        "task": "Complete the scientific audit of Chapter 10: transcription, RNA processing, translation fidelity, ribosome sites, protein targeting, folding, modification and quality control.",
+        "status": "completed"
+      },
+      {
+        "step": 22,
+        "task": "Remove duplicate One-liners, preserve exactly 60 per chapter, update Chapter 2 endosomal sorting, and enforce exact counts plus duplicate-statement rejection in CI.",
+        "status": "completed"
+      },
+      {
+        "step": 23,
+        "task": "Audit Chapters 1–9 against their source material, learning outcomes, scientific references, section anchors and assessment coverage.",
+        "status": "pending"
+      },
+      {
+        "step": 24,
+        "task": "Review all 138 MCQs for scientific correctness, one defensible answer, distractor quality, explanation quality, coverage and duplication.",
+        "status": "pending"
+      },
+      {
+        "step": 25,
+        "task": "Introduce stable concept IDs and section-level cross-chapter links after the full content audit establishes the authoritative concept map.",
+        "status": "pending"
+      },
+      {
+        "step": 26,
+        "task": "Improve Quiz into a one-question-at-a-time study/exam interface while preserving the full bank and Chapters 2–3 short-answer exercises.",
+        "status": "pending"
+      },
+      {
+        "step": 27,
+        "task": "Add optional offline spaced repetition using local SQLite review history and confidence-based scheduling.",
+        "status": "pending"
       }
     ],
     "definition_of_done": [
       "All thirteen built-in study chapters load in original order; existing chapter IDs and anchors remain unchanged.",
       "Chapters 10–13 follow the supplied textbook learning outcomes and section structure, with explanations, revision material and explained MCQs.",
-      "All thirteen chapters appear in the chapter-filtered One-liners tab with at least 60 distinct, exam-focused revision points per chapter.",
+      "All thirteen chapters appear in the One-liners tab with exactly 60 distinct, non-duplicative, exam-focused points per chapter.",
       "At least one PlantUML mindmap covers each of the thirteen chapters; new maps render to local SVG and open in the existing zoom/pan viewer.",
       "The Quiz presents all 138 existing MCQs from Chapters 1 and 4–13 with chapter filtering, selectable options, per-question feedback, verified answers, original explanations, session scoring and reset; Chapters 2 and 3 retain separate short-answer self-tests.",
       "Teal, violet and amber accent palettes work alongside the existing light/dark mode.",
       "Manifest validation, Rust checks and tests, signed ARM64 APK build and signed AAB build pass on the final commit.",
       "Physical-device interaction QA verifies navigation, anchors, font sizing, theme palette, quiz and mindmap pan/zoom.",
       "All thirteen chapters expose a generated table of contents with verified main-section/subsection relationships and direct scroll-to-heading navigation.",
-      "The One-liners bank contains at least 60 distinct exam-focused points per chapter, with a data-driven total and automated Rust and CI coverage checks.",
+      "All thirteen chapters appear in the One-liners tab with exactly 60 distinct, non-duplicative, exam-focused points per chapter.",
       "The chapter reader presents its main text without forcing users through a stack of visual resources; all maps and figures remain available in an expandable section.",
       "The masthead and six navigation destinations fit narrow Android viewports without clipping, and physical-device QA verifies touch behaviour."
     ],
@@ -449,14 +499,14 @@
     "Confirm the next unfinished active_milestone item before making changes.",
     "Do not work on agent/android-apk-builder unless the owner explicitly changes the active branch.",
     "Make the smallest coherent change; avoid speculative refactors and unrelated features.",
-    "Preserve all thirteen chapter files, chapter IDs, anchors, 780 One-liners, mindmap source files, diagram references, app ID, offline boundaries and signing identity.",
+    "Preserve all thirteen chapter files, chapter IDs, anchors, 780 unique One-liners (exactly 60 per chapter; no duplicates), mindmap source files, diagram references, app ID, offline boundaries and signing identity.",
     "Do not add, upgrade or remove Cargo dependencies without explicit approval.",
     "Run relevant Rust tests and CI validation; do not claim success without checking the actual run.",
     "The owner prefers not to block progress waiting for APK/AAB workflows unless requested; continue other work while they run, but report their status accurately.",
     "Update the manifest, master plan and handoff when verified project state or approved scope changes.",
     "Report branch, commit, CI result, artifact link when requested, and remaining device-only checks. Never claim physical-device QA without evidence.",
-    "The live verified development baseline is 618fc04f6db03d41f8c6b341a65c413f101f99e5: Rust checks run 49075251109, signed APK run 49075251166 (artifact 16659544699), and signed AAB run 49075251215 (artifact 16659712473) all passed. The AAB signer certificate matched the persistent upload key.",
-    "The next approved content task is a scientific/editorial audit beginning with Chapter 11. Inspect actual chapter text, anchors, supplied source material and references before editing; preserve all existing content and avoid word-count padding.",
+    "The latest Rust-verified source baseline is 3b54daf808de3c05bbb09d29f5ed1db2bef53223: Rust checks and all 30 tests passed in run 49079405586. Latest signed APK/AAB artifacts passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2 (runs 49078413190 and 49078413182); builds for 3b54 are in progress. Physical-device QA remains pending.",
+    "Focused scientific audits of Chapters 10–13 are complete. Next, audit Chapters 1–9 against their source material and references. Preserve exactly 60 unique One-liners per chapter; CI now rejects duplicate statements and incorrect counts.",
     "The current interactive Quiz presents all 138 existing MCQs from Chapters 1 and 4–13 with chapter filtering, answer selection, feedback, explanations, session scoring and reset. Chapters 2–3 remain short-answer exercises. Physical-device QA is still pending."
   ],
   "owner_setup_required": [

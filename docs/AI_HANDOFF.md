@@ -22,24 +22,22 @@ Then verify the live repository state through GitHub.
 - Open PR: #1, “Polish genetics chapters and native reading experience”
 - PR base: main
 - PR head: genetics-depth-foundation
-- Live verified development head: 618fc04f6db03d41f8c6b341a65c413f101f99e5.
+- Latest Rust-verified development head: 3b54daf808de3c05bbb09d29f5ed1db2bef53223.
 - PR #1 is open and GitHub reports mergeable=false.
-- Live comparison: main is 9 commits ahead and genetics-depth-foundation is 104 commits ahead of their common ancestor.
+- Live comparison: main is 9 commits ahead and genetics-depth-foundation is 124 commits ahead of their common ancestor.
 
 Do not commit directly to main. Do not force-push, reset shared history, merge/close/retarget PR #1 or replace the development branch without explicit owner authorization. Work on genetics-depth-foundation unless the owner changes direction.
 
 ## 3. Latest verified development baseline
 
-Verified development commit: 618fc04f6db03d41f8c6b341a65c413f101f99e5.
+Rust checks and all 30 tests passed on the latest source commit:
 
-All three GitHub Actions workflows passed on this same commit:
+- Rust checks: run 49079405586 — passed on 3b54daf808de3c05bbb09d29f5ed1db2bef53223.
+- Latest signed APK: run 49078413190 — passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2; artifact 16661566546; 12,819,027 bytes.
+- Latest signed AAB: run 49078413182 — passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2; artifact 16660907415; 21,773,611 bytes.
+- New APK/AAB runs for 3b54 are in progress; verify them before claiming the latest source is fully release-verified.
 
-- Rust checks: run 49075251109 — passed.
-- Android APK Builder: run 49075251166 — passed; artifact 16659544699; 12,797,757 bytes; scheduled expiry 2027-01-12T06:13:50Z.
-- Android AAB Builder: run 49075251215 — passed; artifact 16659712473; 21,729,564 bytes; scheduled expiry 2027-01-12T06:14:44Z.
-- The AAB workflow verified the generated bundle and confirmed its signer certificate matches the configured persistent Play upload key.
-
-The current branch has a CI-verified source/build baseline. Physical-device visual, touch, installation and upgrade QA are still outstanding. Do not claim those checks have passed without evidence.
+Physical-device visual, touch, installation and upgrade QA remain outstanding.
 
 PR #1 remains open and not mergeable. The live branch comparison reports main 9 commits ahead and genetics-depth-foundation 104 commits ahead of their common ancestor. Do not merge, reset, force-push, close or retarget the PR without owner authorization.
 
@@ -50,7 +48,7 @@ PR #1 remains open and not mergeable. The live branch comparison reports main 9 
 - Android application ID: com.frst.humangeneticsreader.
 - Android target: arm64-v8a; minimum API 26; target API 35.
 - Built-in chapters: 1–13.
-- One-liners: 780 total, exactly 60 per chapter.
+- One-liners: 780 total, exactly 60 unique statements per chapter; CI rejects duplicate statements and incorrect counts.
 - PlantUML mindmaps: 25 source files covering all thirteen chapters.
 - Additional visuals: two inheritance diagrams and three Chapter 9 reference figures.
 - MCQ content inventory: 138 distinct questions in Chapters 1 and 4–13. The Rust function all_quiz_questions() parses all 138 into structured stems, four options, correct-option indices and explanations. The Quiz UI now uses the full bank with chapter filtering, selectable answers, per-question feedback, explanations, session score and reset. Chapters 2 and 3 retain separate short-answer self-tests. The current mode is untimed.
@@ -74,7 +72,7 @@ The visual-refinement commit makes the masthead title flexible, slightly raises 
 - The Rust parser handles all 138 existing MCQs in Chapters 1 and 4–13, including the supported source formats, four options, correct-option indices and explanations.
 - The Quiz UI presents all 138 questions with chapter filtering, selectable answers, per-question feedback, original explanations, session scoring and reset.
 - Chapters 2 and 3 retain their distinct short-answer exercises; no MCQs or answer keys were invented for them.
-- Current verified interactive Quiz baseline: commit 618fc04f6db03d41f8c6b341a65c413f101f99e5.
+- Interactive Quiz remains based on the 138-question parser/UI integration; subsequent content audits preserve the bank and answer structure.
 - Rust checks: run 49075251109 — passed.
 - APK: run 49075251166 — passed; artifact 16659544699; 12,797,757 bytes. [APK Actions run](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49075251166).
 - Signed AAB: run 49075251215 — passed; artifact 16659712473; 21,729,564 bytes. [AAB Actions run](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49075251215).
@@ -85,14 +83,15 @@ The visual-refinement commit makes the masthead title flexible, slightly raises 
 ## 6. Immediate next steps
 
 1. Continue on genetics-depth-foundation. Recheck the live branch head and PR #1 before each write.
-2. Begin the scientific/editorial audit with Chapter 11. Inspect the actual text, section anchors, existing references and supplied source material before proposing changes.
-3. Check Chapter 11 coverage of DNA methylation, CpG regulation, histone-mark context, chromatin accessibility, imprinting, X-inactivation and non-coding RNA. Add only genuine gaps; do not pad word count.
-4. Continue the audit through Chapters 10, 12 and 13, preserving every existing section anchor and useful explanation.
-5. Do not add more One-liners or mindmaps merely to increase counts. Replace duplicated or weak material only with a verified improvement.
-6. Keep the 138-question bank intact while reviewing each question for one defensible answer, plausible distractors, explanation quality and duplication.
-7. Physical-device QA remains pending. When the owner can provide an Android test result or screenshot, verify the six navigation destinations, chapter anchors, palettes, text sizes, Quiz interactions and mindmap touch pan/zoom. Static source inspection is not device QA.
-8. Do not merge, close, retarget or force-update PR #1. The branches are divergent (main 9 commits ahead; development 104 commits ahead); review the main-only commits and obtain owner approval before integration.
-9. Update this handoff, MASTER_PLAN and manifest when verified state changes. Keep every next step independently resumable.
+2. The focused scientific audit of Chapters 10–13 is complete. Audit Chapters 1–9 against their actual source material, learning outcomes, references and anchors; do not add Chapter 14.
+3. Keep exactly 60 unique One-liners per chapter. The two duplicate statements have been replaced, and CI now rejects duplicate statements and incorrect chapter counts.
+4. Review all 138 MCQs for one defensible correct answer, plausible distractors, explanation quality, topic coverage and duplication. Preserve the original question count until the audit identifies a justified change.
+5. Design stable concept IDs and section-level cross-chapter links only after the full content audit establishes the authoritative concept map.
+6. Improve Quiz navigation to one question at a time with study and exam modes, while preserving chapter filtering, feedback, explanations, scoring and the separate Chapters 2–3 short-answer exercises.
+7. Add optional offline spaced repetition using local SQLite review history only after the Quiz attempt model is stable.
+8. Physical-device QA remains pending. Verify the six navigation destinations, chapter anchors, palettes, text sizes, Quiz interactions and mindmap touch pan/zoom. Static source inspection is not device QA.
+9. Do not merge, close, retarget or force-update PR #1. The branches are divergent (main 9 commits ahead; development 124 commits ahead); review the main-only commits and obtain owner approval before integration.
+10. Update this handoff, MASTER_PLAN and manifest when verified state changes. Keep every next step independently resumable.
 
 ## 7. Safe verification commands
 

@@ -16,7 +16,7 @@ Approved development branch: genetics-depth-foundation
 Stable Android application ID: com.frst.humangeneticsreader  
 Technology: Rust 2024, Slint 1.19, SQLite FTS5, Android ARM64.
 
-Verified development commit: 618fc04f6db03d41f8c6b341a65c413f101f99e5.
+Latest Rust-verified development commit: 3b54daf808de3c05bbb09d29f5ed1db2bef53223.
 
 - Thirteen built-in chapter files, Chapters 1–13.
 - 780 One-liners, exactly 60 per chapter.
@@ -29,18 +29,18 @@ Verified development commit: 618fc04f6db03d41f8c6b341a65c413f101f99e5.
 - Interactive Quiz with all 138 existing MCQs from Chapters 1 and 4–13, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2–3 retain separate short-answer exercises.
 - Optional private local textbook package; private PDFs and extracted pages remain outside the public repository.
 
-GitHub Actions evidence on the same verified commit (all passed):
+Latest verified checks and Android artifacts (not all from the same commit):
 
-- Rust checks: run 49075251109 — passed.
-- Android APK Builder: run 49075251166 — passed; artifact 16659544699, 12,797,757 bytes.
-- Android AAB Builder: run 49075251215 — passed; artifact 16659712473, 21,729,564 bytes. The workflow verified the AAB signature and confirmed that the signer certificate matches the configured persistent upload key.
-- Artifacts are retained for 30 days and were scheduled to expire on 12 January 2027.
+- Rust checks: run 49079405586 — passed on commit 3b54daf808de3c05bbb09d29f5ed1db2bef53223; all 30 tests passed.
+- Latest signed Android APK: run 49078413190 — passed on commit 0ce6a611487402b615dfb6b78d70bab8415f7bf2; artifact 16661566546, 12,819,027 bytes.
+- Latest signed Android AAB: run 49078413182 — passed on commit 0ce6a611487402b615dfb6b78d70bab8415f7bf2; artifact 16660907415, 21,773,611 bytes. The workflow verified the AAB signature and matched the persistent upload key.
+- New APK/AAB runs for the current 3b54 source are in progress; verify them before calling that commit fully release-verified.
 
-The current source/build baseline is CI-verified. Physical-device installation, touch, layout and visual QA remain outstanding. Always check live workflow runs before claiming a later commit is verified.
+The current source baseline has passed Rust checks and tests. The latest signed APK/AAB artifacts are from the prior 0ce6 commit; builds for 3b54 are in progress. Physical-device installation, touch, layout and visual QA remain outstanding.
 
 ## 3. Repository integrity warning
 
-The branches remain divergent. The live GitHub comparison at this audit reports that main is 9 commits ahead of the common ancestor and genetics-depth-foundation is 104 commits ahead. PR #1 is open and GitHub reports mergeable=false.
+The branches remain divergent. The live GitHub comparison at this audit reports that main is 9 commits ahead of the common ancestor and genetics-depth-foundation is 124 commits ahead. PR #1 is open and GitHub reports mergeable=false.
 
 Do not merge, reset, force-push, close or retarget PR #1 without owner authorization. Do not copy files between branches merely to clear conflicts. Reconcile the nine main-only commits deliberately after reviewing their actual diffs and obtaining the owner's integration approval.
 
@@ -65,7 +65,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Compare main and development branch heads.
 - [x] Verify all thirteen chapter files and the 780 One-liners.
 - [x] Count mindmap sources and inspect the viewer wiring.
-- [x] Verify Rust checks, APK and signed AAB workflows on commit 618fc04f6db03d41f8c6b341a65c413f101f99e5.
+- [x] Verify Rust checks and all 30 tests on commit 3b54daf808de3c05bbb09d29f5ed1db2bef53223; verify signed APK/AAB on the latest completed artifact commit 0ce6a611487402b615dfb6b78d70bab8415f7bf2.
 - [x] Synchronise README, manifest, master plan, AI handoff and curriculum with the current 138-question interactive Quiz and CI evidence.
 - [x] Add this master plan and a durable AI handoff document.
 - [x] Correct stale architecture, roadmap and UI design documentation.
@@ -87,14 +87,24 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Preserve the distinct short-answer self-tests in Chapters 2 and 3; do not invent options or answers.
 - [ ] Complete physical-device QA for quiz interaction, filter/reset behaviour and performance when All MCQs is selected.
 - [ ] Keep timed/randomized examination mode as an optional future feature; current mode is intentionally untimed.
-- [ ] Retain all 780 existing One-liners and improve only through evidence-based additions or corrections.
+- [ ] Add one-question-at-a-time Quiz navigation after reviewing the existing question content.
+- [ ] Add optional offline spaced repetition after Quiz attempts can be stored safely in SQLite.
+- [x] Retain exactly 780 One-liners, replace two duplicates and enforce exactly 60 unique statements per chapter in CI.
 - [ ] Test chapter filters, search, bookmarks and navigation state for regressions.
 
 ### Phase D — Scientific and editorial quality
 
-- [ ] Review all thirteen chapters against their learning outcomes and cited sources, starting with Chapter 11's epigenetic mechanisms.
+- [x] Complete focused scientific audits of Chapters 10–13 against their supplied sources, learning outcomes, references and existing anchors.
+- [x] Strengthen Chapter 10 translation fidelity, tRNA charging, ribosome sites, targeting and protein quality control.
+- [x] Strengthen Chapter 11 DNA methylation, histone-mark context, miRNA processing and noncoding genome coverage.
+- [x] Correct Chapter 12's duplicated BER explanation and add repeat expansions, NMD, variant classification and repair mechanisms.
+- [x] Strengthen Chapter 13 karyotype notation, method limitations, cfDNA screening, chromothripsis and UPD.
+- [x] Remove duplicate One-liners and enforce exactly 60 unique statements per chapter in CI.
+- [ ] Audit Chapters 1–9 against source material, learning outcomes and references.
 - [ ] Review Chapters 2, 3 and 5 structural conventions before making edits.
-- [ ] Check Chapters 10–13 for adequate mechanism depth without padding word count.
+- [ ] Review all 138 MCQs for scientific correctness, one defensible answer, plausible distractors, explanation quality and duplication.
+- [ ] Introduce stable concept IDs and section-level cross-chapter links after the complete content audit.
+- [x] Check Chapters 10–13 for adequate mechanism depth without padding word count.
 - [ ] Verify clinical caveats, calculations, MCQ explanations, terminology, references and cross-chapter links.
 - [ ] Introduce stable concept IDs and section-level cross-chapter links only after the content audit establishes the authoritative concept map.
 - [ ] Add applied genetics exercises only where they test a distinct skill not already covered by chapter examples or MCQs.
@@ -113,7 +123,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 
 - Never delete or silently rewrite any of the thirteen chapter files.
 - Preserve chapter IDs, section anchors, block-index relationships, search targets and Rust/Slint callbacks.
-- Preserve all 780 One-liners unless a specific correction is justified and tested.
+- Preserve all 780 One-liners: exactly 60 unique statements per chapter; replace duplicates or weak points only with a justified, source-aligned improvement.
 - Preserve all 25 mindmap sources, their local SVG generation, the two inheritance diagrams and the three Chapter 9 figures.
 - Keep Rust + Slint, SQLite FTS5 and the offline-first model.
 - Do not add Cargo dependencies without explicit user approval.
@@ -123,4 +133,4 @@ The development Slint interface is approximately 2,141 lines. The following are 
 
 ## 7. Definition of done
 
-The app is ready when all thirteen chapters and their navigation remain intact; the 780 One-liners and visual assets are preserved; the interface is readable and unclipped on real Android devices; visual resources do not obstruct the reading flow; quiz interactions are useful and accurate; offline operation remains intact; scientific content has been reviewed; and required CI and device checks pass.
+The app is ready when all thirteen chapters and their navigation remain intact; the 780 One-liners (exactly 60 unique points per chapter) and visual assets are preserved; the interface is readable and unclipped on real Android devices; visual resources do not obstruct the reading flow; quiz interactions are useful and accurate; offline operation remains intact; scientific content has been reviewed; and required CI and device checks pass.
