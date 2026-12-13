@@ -68,7 +68,7 @@ component SectionNavRow inherits Rectangle {
     in property<int> level: 1;
     in property<bool> has-children: false;
     in property<bool> expanded: false;
-    in property<bool> selected: false;
+    in property<bool> active: false;
     in property<bool> dark-mode: false;
     in property<color> text-color: #142638;
     in property<color> body-color: #26384a;
@@ -80,7 +80,7 @@ component SectionNavRow inherits Rectangle {
 
     width: 100%;
     height: root.level == 1 ? 48px : root.level == 2 ? 46px : 44px;
-    background: root.selected ? root.accent-soft-color : (root.level == 1 ? root.subtle-surface-color : transparent);
+    background: root.active ? root.accent-soft-color : (root.level == 1 ? root.subtle-surface-color : transparent);
     border-radius: 8px;
 
     HorizontalBox {
@@ -99,9 +99,9 @@ component SectionNavRow inherits Rectangle {
                 padding: 6px;
                 Text {
                     text: root.label;
-                    color: root.selected ? root.accent-color : (root.level == 1 ? root.text-color : root.body-color);
+                    color: root.active ? root.accent-color : (root.level == 1 ? root.text-color : root.body-color);
                     font-size: root.level == 1 ? 13px : 12px;
-                    font-weight: root.selected ? 750 : (root.level == 1 ? 700 : 550);
+                    font-weight: root.active ? 750 : (root.level == 1 ? 700 : 550);
                     wrap: word-wrap;
                     vertical-alignment: center;
                     width: 100%;
@@ -2361,7 +2361,7 @@ export component AppWindow inherits Window {
                                     level: 1;
                                     has-children: true;
                                     expanded: root.drawer-expanded-chapter == chapter.index;
-                                    selected: root.active-view == "study" && chapter.number == root.study-chapter-number;
+                                    active: root.active-view == "study" && chapter.number == root.study-chapter-number;
                                     dark-mode: root.dark-mode;
                                     text-color: root.text-color;
                                     body-color: root.body-color;
@@ -2389,7 +2389,7 @@ export component AppWindow inherits Window {
                                                 level: 2;
                                                 has-children: section.child_count > 0;
                                                 expanded: root.drawer-expanded-section == section.block_index;
-                                                selected: root.active-view == "study" && root.jump-target == section.block_index;
+                                                active: root.active-view == "study" && root.jump-target == section.block_index;
                                                 dark-mode: root.dark-mode;
                                                 text-color: root.text-color;
                                                 body-color: root.body-color;
@@ -2412,7 +2412,7 @@ export component AppWindow inherits Window {
                                                         label: child.label;
                                                         level: 3;
                                                         has-children: false;
-                                                        selected: root.active-view == "study" && root.jump-target == child.block_index;
+                                                        active: root.active-view == "study" && root.jump-target == child.block_index;
                                                         dark-mode: root.dark-mode;
                                                         text-color: root.text-color;
                                                         body-color: root.body-color;
