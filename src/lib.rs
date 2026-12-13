@@ -262,7 +262,6 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
         ui.set_drawer_expanded_chapter(index as i32);
         ui.set_drawer_expanded_section(-1);
         let blocks = format_study_body(chapter.body);
-        let sections = chapter_section_rows(chapter.number, &blocks);
         let study_blocks = blocks
             .into_iter()
             .map(|block| StudyBlock {
