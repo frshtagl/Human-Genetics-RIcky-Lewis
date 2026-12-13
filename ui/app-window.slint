@@ -2094,10 +2094,11 @@ export component AppWindow inherits Window {
                         spacing: 8px;
                         LineEdit {
                             horizontal-stretch: 1;
+                            text <=> root.search-query;
                             placeholder-text: "Search genes, variants, pathways…";
                             input-type: search;
-                            edited(text) => { root.search-query = text; root.search-request(text); }
-                            accepted(text) => { root.search-query = text; root.search-request(text); }
+                            edited(text) => { root.search-request(text); }
+                            accepted(text) => { root.search-request(text); }
                         }
                     }
                 }
