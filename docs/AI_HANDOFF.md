@@ -79,7 +79,8 @@ The visual-refinement commit makes the masthead title flexible, slightly raises 
 - Parser AAB: run 49073487037 — passed; artifact 16659193317 (21,593,127 bytes); signer certificate matched the configured upload keystore.
 - Interactive Quiz UI commit: 9532188096790a3fcdcbee52d7eae3aff139c619.
 - Interactive Quiz Rust checks: run 49074795906 — passed; all-target compilation, 27 tests, manifest schema, PDF importer syntax and local book configuration passed.
-- APK run 49074795907 and AAB run 49074795909 were still running at the last check. Check live status; do not treat them as failed or successful until GitHub reports a conclusion.
+- APK run 49074795907 — passed; artifact 16658953629 (12,797,763 bytes; scheduled expiry 2027-01-12T06:08:11Z). The artifact is downloadable from the [APK Actions run](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49074795907).
+- AAB run 49074795909 was still running at the last check. Check live status; do not treat it as failed or successful until GitHub reports a conclusion.
 - The UI now uses all 138 questions, chapter filtering, four selectable options, per-question feedback, original explanations, session scoring and reset. Chapters 2–3 remain short-answer practice.
 - Physical Android QA is still required, especially All MCQs performance and touch/scroll behaviour. No timed/randomized exam mode has been added.
 
@@ -90,7 +91,7 @@ The visual-refinement commit makes the masthead title flexible, slightly raises 
 3. Do not block progress waiting for APK/AAB completion unless the owner explicitly asks; the owner prefers continuing work while those builds run. Never report an unverified build as successful.
 4. Ask for or inspect a real Android screenshot when doing visual QA. Static Slint source review is not proof of device appearance.
 5. Test 360 px and standard phone widths, all six navigation destinations, Back, theme and accent controls, text sizes, TOC jumps, tables, bookmarks, search, Reader and map full-screen zoom/pan.
-6. The interactive Quiz UI is implemented in commit 9532188096790a3fcdcbee52d7eae3aff139c619 and its Rust checks/tests passed in run 49074795906. Verify the live APK run 49074795907 and AAB run 49074795909, then perform physical-device QA: filter Chapters 1 and 4–13, confirm Chapters 2–3 show the short-answer note, answer correct and incorrect options, verify explanations, score increments, filter reset and Reset behaviour. Check scroll performance with All MCQs selected.
+6. The interactive Quiz UI is implemented in commit 9532188096790a3fcdcbee52d7eae3aff139c619. Rust checks/tests passed in run 49074795906 and APK build/signing passed in run 49074795907. Install that APK and perform physical-device QA: filter Chapters 1 and 4–13, confirm Chapters 2–3 show the short-answer note, answer correct and incorrect options, verify explanations, score increments, filter reset and Reset behaviour. Check scroll performance with All MCQs selected. AAB run 49074795909 remains to be checked.
 7. Audit Chapters 2, 3 and 5 for structural consistency and review Chapters 10–13 for depth. Read the actual content and references before editing.
 8. Reconcile the nine main-branch commits with the richer development branch only after reviewing each changed file and obtaining owner authorization for the integration action.
 9. Update this handoff, MASTER_PLAN, roadmap and manifest when verified state changes.

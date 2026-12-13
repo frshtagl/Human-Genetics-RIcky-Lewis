@@ -162,11 +162,11 @@
         "name": "Human-Genetics-Android-APK",
         "filename": "human-genetics-arm64.apk",
         "retention_days": 30,
-        "verified_run_id": 49073487034,
-        "verified_commit": "7b69bd55b507cfd21676fa3140a323248c8af3ae",
-        "verified_artifact_id": 16659381108,
-        "verified_size_bytes": 12753902,
-        "expires_at": "2027-01-12T05:52:07Z"
+        "verified_run_id": 49074795907,
+        "verified_commit": "9532188096790a3fcdcbee52d7eae3aff139c619",
+        "verified_artifact_id": 16658953629,
+        "verified_size_bytes": 12797763,
+        "expires_at": "2027-01-12T06:08:11Z"
       },
       "signing": {
         "mode": "persistent_development_key_if_secrets_configured_else_ephemeral",
@@ -180,10 +180,10 @@
         "never_commit_secrets": true,
         "upgrade_note": "The latest verified workflow used the ephemeral fallback (runner environment showed the temporary keystore and default development password). To keep signing identity between builds, configure both repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD. If neither is configured, each build uses a temporary key; if only one is configured, the build fails. Switching from an old ephemeral-signed install to a persistent key requires one uninstall/reinstall."
       },
-      "verified_run_id": 49073487034,
-      "verified_commit": "7b69bd55b507cfd21676fa3140a323248c8af3ae",
-      "verified_artifact_id": 16659381108,
-      "verified_size_bytes": 12753902
+      "verified_run_id": 49074795907,
+      "verified_commit": "9532188096790a3fcdcbee52d7eae3aff139c619",
+      "verified_artifact_id": 16658953629,
+      "verified_size_bytes": 12797763
     },
     "android_aab": {
       "path": ".github/workflows/android-aab.yml",
@@ -311,7 +311,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Interactive Quiz UI commit 9532188 passed Rust all-target compilation, all 27 tests, manifest schema validation, PDF importer syntax and local book configuration. APK run 49074795907 and AAB run 49074795909 were in progress at the last check; physical-device QA remains pending.",
+    "last_commit_summary": "Interactive Quiz UI commit 9532188 passed Rust all-target compilation, all 27 tests, manifest/PDF/book validations and the signed APK build (run 49074795907, artifact 16658953629). AAB run 49074795909 remains pending; physical-device QA is next.",
     "checklist": [
       {
         "step": 1,
@@ -451,7 +451,8 @@
     "Update the manifest, master plan and handoff when verified project state or approved scope changes.",
     "Report branch, commit, CI result, artifact link when requested, and remaining device-only checks. Never claim physical-device QA without evidence.",
     "The structured all_quiz_questions() parser now handles all 138 existing MCQs; current UI still uses quiz_questions() and shows 32. Next task is the interactive Quiz UI integration.",
-    "Interactive Quiz UI commit 9532188096790a3fcdcbee52d7eae3aff139c619 now uses all 138 structured MCQs with chapter filter, selectable answers, feedback, explanations, score and reset. Rust run 49074795906 passed; APK/AAB runs 49074795907 and 49074795909 need live status verification."
+    "Interactive Quiz UI commit 9532188096790a3fcdcbee52d7eae3aff139c619 now uses all 138 structured MCQs with chapter filter, selectable answers, feedback, explanations, score and reset. Rust run 49074795906 passed; APK/AAB runs 49074795907 and 49074795909 need live status verification.",
+    "The interactive Quiz APK for commit 9532188096790a3fcdcbee52d7eae3aff139c619 passed in run 49074795907 (artifact 16658953629). Install this APK for physical-device QA; AAB run 49074795909 must still be checked."
   ],
   "owner_setup_required": [
     "If in-place test APK upgrades are wanted, configure both GitHub Actions repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD with a single-key development keystore. Do not send the keystore or password in chat.",
