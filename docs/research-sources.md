@@ -185,6 +185,32 @@ The built-in study notes were written as original explanations based on the supp
 
 Editorial caveat: cfDNA is screening, not diagnosis; the pregnancy-associated fraction is mainly placental. CVS samples placenta, so confined placental mosaicism can complicate interpretation. Maternal-age effects on oocyte aneuploidy involve interacting mechanisms and should not be reduced to a deterministic individual prediction.
 
+## Chapter 11 — Gene expression and epigenetics
+
+- NHGRI, [Epigenomics Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet) — DNA methylation, histone modification, tissue-specific gene regulation and the distinction between mitotic maintenance and germline reprogramming.
+- Rolls W, Wilson MD, Sproul D. [Using human disease mutations to understand de novo DNA methyltransferase function](https://doi.org/10.1042/BST20231017). *Biochemical Society Transactions* (2024) — DNMT3A/3B de novo methylation, DNMT1 maintenance and the relevance of methylation machinery to human disease.
+- [The Role of DNMT Methyltransferases and TET Dioxygenases in the Maintenance of the DNA Methylation Level](https://pmc.ncbi.nlm.nih.gov/articles/PMC11430729/) (2024) — CpG methylation, DNMT1/3A/3B, TET oxidation and demethylation pathways.
+- Kim H, Lee YY, Kim VN. [The biogenesis and regulation of animal microRNAs](https://doi.org/10.1038/s41580-024-00805-0). *Nature Reviews Molecular Cell Biology*. 2025;26:276–296 — pri-miRNA processing by Drosha–DGCR8, Exportin-5, Dicer, Argonaute and RISC.
+- Jaunbocus N, Ebenki V, Su H, Slavoff SA. [Eukaryotic Microproteins](https://doi.org/10.1146/annurev-biochem-080124-012840). *Annual Review of Biochemistry*. 2025;94:1–28 — small open reading frames, discovery methods and the diversity of microprotein functions.
+- [Microproteins—Discovery, Structure, and Function](https://pmc.ncbi.nlm.nih.gov/articles/PMC10841188/) (2023) — proteogenomic identification, structural evidence and the need to validate proposed microprotein functions.
+- [Histone methylation: a dynamic mark in health, disease and inheritance](https://pmc.ncbi.nlm.nih.gov/articles/PMC4073795/) — site-specific histone methylation and why histone methylation can be activating or repressive.
+- NCBI Bookshelf, [Molecular Biology of the Cell](https://www.ncbi.nlm.nih.gov/books/NBK21054/) — chromatin, transcription, RNA processing and protein production background.
+
+### Chapter 11 editorial checks
+
+- Distinguish the textbook's mRNA-only definition of transcriptome from broader usage that includes all RNA classes.
+- Do not describe all histone methylation as repressive; state the residue and mark where relevant.
+- Distinguish DNA methylation at CpG sites from histone methylation.
+- Qualify promoter CpG-island methylation as commonly, not universally, repressive.
+- Distinguish DNMT3A/3B de novo methylation, DNMT1 maintenance and TET-mediated oxidation.
+- Distinguish mitotic epigenetic memory from transgenerational inheritance; much epigenetic information is reset during germline and early embryonic development.
+- Explain canonical miRNA processing and RISC-mediated repression; do not claim that every miRNA has one target or one effect.
+- Treat microprotein identification and function as an active research area; a predicted sORF is not proof of a functional peptide.
+- Do not imply every alternative transcript produces a distinct stable protein.
+- Distinguish LINEs from SINEs and avoid treating all transposable-element copies as active.
+- Do not imply that all noncoding DNA has a known function or that endogenous retroviral sequences indicate infection.
+- Date or qualify percentages and genome-composition estimates because they depend on assembly and annotation.
+
 ## Chapter 9 — DNA damage and repair
 
 - Alberts B, et al. Molecular Biology of the Cell. NCBI Bookshelf, DNA Repair. https://www.ncbi.nlm.nih.gov/books/NBK26879/ — overview of DNA lesions, repair pathways and human disease links.
