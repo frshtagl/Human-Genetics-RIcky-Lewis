@@ -74,10 +74,27 @@ The library is organized into six connected learning tracks. Learners can follow
 
 ## Content status
 
-- **Available and embedded:** Chapters 1, 2, 3 and 5.
-- **New original module being added:** Chapter 4 — Single-Gene Inheritance.
-- **Planned:** Modules 6–36, written and reviewed in manageable releases.
-- Chapter 4 is original educational material, not a reconstruction of an unavailable textbook chapter.
+The broader 36-topic curriculum above is the long-term subject-coverage map. It is not a claim that 36 complete modules are currently embedded, and its track numbering is not the same as the built-in chapter-file numbering.
+
+**Currently embedded in the application (13 chapters):**
+
+1. The Information in a Human Genome
+2. Cells
+3. Meiosis, Development and Aging
+4. Single-Gene Inheritance
+5. Beyond Mendel's Laws
+6. Matters of Sex
+7. Complex Traits
+8. Genetics of Behavior
+9. DNA Structure and Replication
+10. Gene Action: From DNA to Protein
+11. Gene Expression and Epigenetics
+12. Gene Mutation
+13. Chromosomes
+
+All thirteen chapters are available offline. Chapters 10–13 follow the learning outcomes and section sequence of the supplied textbook chapters, with original explanatory notes. Chapter 4 is independently authored single-gene inheritance material; it does not reconstruct an unavailable textbook chapter.
+
+The broader curriculum remains a roadmap for identifying future coverage gaps. Do not create Chapter 14 or later until the project owner approves the next expansion.
 
 ## What every full module should contain
 
