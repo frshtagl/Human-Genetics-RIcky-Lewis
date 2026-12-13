@@ -10,14 +10,36 @@ skinparam shadowing false
 *** Placenta and organ development
 *** Embryonic, fetal and adult globin switching
 ** Epigenetic control
+*** DNA methylation
+**** CpG sites and promoter regulation
+**** DNMT3A/3B establish; DNMT1 maintains
+**** TET-mediated demethylation
 *** Histone modifications
-*** Chromatin remodelling
-*** MicroRNAs and microproteins
+**** Acetylation often supports accessible chromatin
+**** H3K4me3 active promoter mark
+**** H3K27me3 and H3K9me3 repressive marks
+*** ATP-dependent chromatin remodelling
+*** Mitotic memory versus germline resetting
+** Post-transcriptional regulation
+*** miRNA processing
+**** Drosha-DGCR8
+**** Exportin-5 and Dicer
+**** Argonaute and RISC
+*** Microproteins from small ORFs
 ** Maximising information
-*** Exons and introns
+*** Spliceosome and splice-site recognition
 *** Alternative splicing
+**** Exon skipping
+**** Alternative 5-prime and 3-prime sites
+**** Intron retention
+*** Transcript and protein isoforms
 ** Noncoding genome
-*** Endogenous viral DNA
-*** Noncoding RNA genes
-*** Tandem and interspersed repeats
+*** Noncoding RNA classes
+**** snRNA, snoRNA, miRNA, siRNA and piRNA
+**** lncRNA and XIST
+*** Pseudogenes and endogenous viral DNA
+*** Repeated DNA
+**** LINE autonomous retrotransposons
+**** SINE non-autonomous retrotransposons
+**** Tandem repeats, telomeres and centromeres
 @endmindmap
