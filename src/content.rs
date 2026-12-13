@@ -969,8 +969,8 @@ mod tests {
         assert!(body.contains("How does confined placental mosaicism affect interpretation"));
         assert_eq!(
             body.matches("How do CVS and amniocentesis differ?").count(),
-            0,
-            "The duplicated CVS question should remain removed"
+            1,
+            "CVS versus amniocentesis should be tested once"
         );
     }
 
