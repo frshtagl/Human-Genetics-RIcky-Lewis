@@ -2147,7 +2147,7 @@ export component AppWindow inherits Window {
                         dark-mode: root.dark-mode;
                         clicked => { root.quiz-step-requested(-1); }
                     }
-                    Rectangle { horizontal-stretch: 1px; }
+                    Rectangle { horizontal-stretch: 1; }
                     Text {
                         text: root.quiz-progress-label;
                         color: root.muted-color;
@@ -2155,7 +2155,7 @@ export component AppWindow inherits Window {
                         font-weight: 750;
                         vertical-alignment: center;
                     }
-                    Rectangle { horizontal-stretch: 1px; }
+                    Rectangle { horizontal-stretch: 1; }
                     if root.quiz-current-position + 1 < root.quiz-question-count : ActionButton {
                         label: "NEXT";
                         width: 76px;
