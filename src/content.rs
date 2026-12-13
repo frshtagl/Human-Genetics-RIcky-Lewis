@@ -952,6 +952,28 @@ mod tests {
     }
 
     #[test]
+    fn chapter_two_has_a_precise_cell_biology_glossary() {
+        let chapter = super::chapters().into_iter()
+            .find(|chapter| chapter.number == 2)
+            .expect("Chapter 2 is embedded");
+        let body = chapter.body.to_lowercase();
+        for term in [
+            "aneuploidy",
+            "autophagy",
+            "centromere",
+            "chromatin",
+            "endosome",
+            "kinetochore",
+            "microbiota",
+            "pluripotent stem cell",
+            "progenitor cell",
+            "stem-cell niche",
+        ] {
+            assert!(body.contains(&term.to_lowercase()), "Chapter 2 glossary is missing: {term}");
+        }
+    }
+
+    #[test]
     fn chapter_three_has_distinct_prenatal_self_test_and_core_glossary() {
         let chapter = super::chapters().into_iter()
             .find(|chapter| chapter.number == 3)

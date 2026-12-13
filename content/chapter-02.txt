@@ -503,6 +503,30 @@ Why it matters: Channel defects can disrupt neuronal or muscle excitability and 
 Answer: Many receive a mannose-6-phosphate tag in the Golgi, which is recognized by sorting receptors that direct them toward endosomes and lysosomes.
 Why it matters: Correct protein sorting is essential for intracellular digestion and recycling.
 
+
+GLOSSARY
+
+Aneuploidy — Gain or loss of individual chromosomes rather than complete chromosome sets.
+Apoptosis — Regulated cell death that dismantles a cell in an organised manner.
+Autophagy — A cellular recycling process in which components are delivered to lysosomes for degradation.
+Centromere — Chromosome region that supports kinetochore assembly and accurate chromosome segregation.
+Chromatin — DNA associated with histone and non-histone proteins in the nucleus.
+Chromatid — One DNA-containing copy of a replicated chromosome.
+Cytokinesis — Division of the cytoplasm to form separate daughter cells.
+Cytoskeleton — Network of actin filaments, microtubules and intermediate filaments that supports cell shape, transport and movement.
+Endosome — Membrane-bound compartment that sorts material internalised by endocytosis and directs cargo for recycling or degradation.
+Euploidy — State in which a cell contains a complete set or sets of chromosomes.
+Exosome — Small extracellular vesicle released by cells that can transport molecular cargo between cells.
+Heterochromatin — Relatively compact chromatin that is often less transcriptionally active.
+Kinetochore — Multiprotein complex assembled at the centromere where spindle microtubules attach.
+Microbiota — Community of microorganisms inhabiting a particular environment or body site.
+Microbiome — Often used for the microbiota together with its genes and functional context; usage varies by field.
+Mitosis — Nuclear division that distributes replicated chromosomes into two daughter nuclei.
+Pluripotent stem cell — Stem cell capable of generating cell types from all three embryonic germ layers, but not by itself an entire organism.
+Progenitor cell — More lineage-restricted cell with limited self-renewal compared with a stem cell.
+Stem-cell niche — Local cellular and extracellular environment that regulates stem-cell maintenance and differentiation.
+Totipotent cell — Cell with developmental potential to generate embryonic and extraembryonic lineages needed to form an organism.
+
 SELECTED REFERENCES
 1. National Institutes of Health. Stem Cell Basics. Stem Cell Information. https://stemcells.nih.gov/info/basics/stc-basics/
 2. International Society for Stem Cell Research. Guidelines for Stem Cell Research and Clinical Translation, Version 1.2, August 2025 (targeted SCBEM update; other sections remain as published in 2021). https://www.isscr.org/resources/guidelines-for-stem-cell-research
