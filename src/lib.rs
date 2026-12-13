@@ -90,7 +90,16 @@ fn model<T: Clone + 'static>(items: Vec<T>) -> ModelRc<T> {
     ModelRc::from(Rc::new(VecModel::from(items)))
 }
 
+fn one_liner_counts() -> BTreeMap<u32, usize> {
+    let mut counts = BTreeMap::new();
+    for line in one_liners() {
+        *counts.entry(line.chapter_number).or_insert(0) += 1;
+    }
+    counts
+}
+
 fn chapter_rows(chapters: &[StudyChapter]) -> ModelRc<ChapterRow> {
+    let counts = one_liner_counts();
     model(
         chapters
             .iter()
@@ -100,6 +109,11 @@ fn chapter_rows(chapters: &[StudyChapter]) -> ModelRc<ChapterRow> {
                 chapter_number: chapter.number as i32,
                 title: chapter.title.into(),
                 subtitle: chapter.subtitle.into(),
+                one_liner_label: format!(
+                    "ONE-LINERS · {}",
+                    counts.get(&chapter.number).copied().unwrap_or(0)
+                )
+                .into(),
                 index: index as i32,
             })
             .collect(),
@@ -1128,6 +1142,20 @@ mod chapter_navigation_tests {
         ));
         std::fs::create_dir_all(&path).expect("create temporary test directory");
         path
+    }
+
+    #[test]
+    fn chapter_navigation_has_a_correct_one_liner_entry_for_every_chapter() {
+        let counts = one_liner_counts();
+        for chapter in chapters() {
+            let count = counts.get(&chapter.number).copied().unwrap_or(0);
+            assert_eq!(
+                count, 60,
+                "Chapter {} should expose its 60 one-liners in navigation",
+                chapter.number
+            );
+            assert_eq!(format!("ONE-LINERS · {count}"), "ONE-LINERS · 60");
+        }
     }
 
     #[test]

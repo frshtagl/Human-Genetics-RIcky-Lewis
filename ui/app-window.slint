@@ -541,6 +541,7 @@ export struct ChapterRow {
     chapter_number: int,
     title: string,
     subtitle: string,
+    one_liner_label: string,
     index: int,
 }
 
@@ -2722,6 +2723,24 @@ export component AppWindow inherits Window {
                                 if root.drawer-expanded-chapter == chapter.index : VerticalBox {
                                     width: 100%;
                                     spacing: 0px;
+                                    // Keep one-liners attached to their own chapter in the drawer.
+                                    SectionNavRow {
+                                        label: chapter.one_liner_label;
+                                        level: 2;
+                                        active: root.active-view == "one-liners"
+                                            && root.one-liner-filter == chapter.chapter_number;
+                                        dark-mode: root.dark-mode;
+                                        text-color: root.text-color;
+                                        body-color: root.body-color;
+                                        accent-color: root.accent-color;
+                                        accent-soft-color: root.accent-soft-color;
+                                        subtle-surface-color: root.subtle-surface-color;
+                                        selected => {
+                                            root.one-liner-filter = chapter.chapter_number;
+                                            root.navigate("one-liners");
+                                            root.drawer-open = false;
+                                        }
+                                    }
                                     // Keep source order; non-matching rows collapse to zero height.
                                     for section in root.drawer-sections : SectionNavRow {
                                         shown: section.chapter_index == chapter.index
@@ -2756,12 +2775,16 @@ export component AppWindow inherits Window {
                                 font-weight: 800;
                             }
                             DrawerNavItem {
-                                label: "One-Liners";
-                                selected: root.active-view == "one-liners";
+                                label: "One-Liners · All Chapters";
+                                selected: root.active-view == "one-liners" && root.one-liner-filter == 0;
                                 text-color: root.body-color;
                                 accent-color: root.accent-color;
                                 selected-background: root.accent-soft-color;
-                                clicked => { root.navigate("one-liners"); root.drawer-open = false; }
+                                clicked => {
+                                    root.one-liner-filter = 0;
+                                    root.navigate("one-liners");
+                                    root.drawer-open = false;
+                                }
                             }
                             DrawerNavItem {
                                 label: "Mindmaps";
