@@ -55,7 +55,7 @@ Latest main-branch failure at the last audit:
 - One-liners: 780 total, exactly 60 per chapter.
 - PlantUML mindmaps: 25 source files covering all thirteen chapters.
 - Additional visuals: two inheritance diagrams and three Chapter 9 reference figures.
-- MCQ content inventory: 138 distinct questions in Chapters 1 and 4–13. The Rust function all_quiz_questions() now parses all 138 into structured stems, four options, correct-option indices and explanations. The current Quiz UI still calls the legacy quiz_questions() filter and displays only 32 from Chapters 10–13. Chapters 2 and 3 have separate short-answer self-tests.
+- MCQ content inventory: 138 distinct questions in Chapters 1 and 4–13. The Rust function all_quiz_questions() parses all 138 into structured stems, four options, correct-option indices and explanations. The Quiz UI now uses the full bank with chapter filtering, selectable answers, per-question feedback, explanations, session score and reset. Chapters 2 and 3 retain separate short-answer self-tests. The current mode is untimed.
 - The optional private textbook package is local-only. Never upload its PDFs, extracted pages or page images to the public repository.
 
 Preserve all chapter IDs, section anchors, content, one-liners, search targets, block indices, callbacks, maps and existing offline features. No new Cargo dependencies without explicit owner approval. Do not add Chapter 14 or unrelated systems.
@@ -71,14 +71,17 @@ The source audit found:
 
 The visual-refinement commit makes the masthead title flexible, slightly raises the small UI type scale, makes the Visual Learning section collapsed by default, and reduces inline map-preview height. All maps and figures must remain present and openable. Physical-device verification is still required.
 
-## 5.1 MCQ parser progress
+## 5.1 MCQ parser and interactive Quiz progress
 
 - Parser commit: 7b69bd55b507cfd21676fa3140a323248c8af3ae.
-- Rust checks: run 49073487035 — passed.
-- The test log confirms 27 passed, 0 failed, including all_existing_mcqs_are_parsed_with_four_options_and_verified_answers.
-- APK workflow for the parser commit: run 49073487034 — passed; artifact 16659381108 (12,753,902 bytes; scheduled expiry 2027-01-12).
-- AAB workflow for that commit was still running at the last status check; verify the live run 49073487037 rather than assuming its result.
-- The UI remains on the legacy 32-question list until the interactive Quiz screen is wired to the structured 138-question model.
+- Parser Rust checks: run 49073487035 — passed, 27 tests passed, 0 failed.
+- Parser APK: run 49073487034 — passed; artifact 16659381108 (12,753,902 bytes).
+- Parser AAB: run 49073487037 — passed; artifact 16659193317 (21,593,127 bytes); signer certificate matched the configured upload keystore.
+- Interactive Quiz UI commit: 9532188096790a3fcdcbee52d7eae3aff139c619.
+- Interactive Quiz Rust checks: run 49074795906 — passed; all-target compilation, 27 tests, manifest schema, PDF importer syntax and local book configuration passed.
+- APK run 49074795907 and AAB run 49074795909 were still running at the last check. Check live status; do not treat them as failed or successful until GitHub reports a conclusion.
+- The UI now uses all 138 questions, chapter filtering, four selectable options, per-question feedback, original explanations, session scoring and reset. Chapters 2–3 remain short-answer practice.
+- Physical Android QA is still required, especially All MCQs performance and touch/scroll behaviour. No timed/randomized exam mode has been added.
 
 ## 6. Immediate next steps
 
@@ -87,7 +90,7 @@ The visual-refinement commit makes the masthead title flexible, slightly raises 
 3. Do not block progress waiting for APK/AAB completion unless the owner explicitly asks; the owner prefers continuing work while those builds run. Never report an unverified build as successful.
 4. Ask for or inspect a real Android screenshot when doing visual QA. Static Slint source review is not proof of device appearance.
 5. Test 360 px and standard phone widths, all six navigation destinations, Back, theme and accent controls, text sizes, TOC jumps, tables, bookmarks, search, Reader and map full-screen zoom/pan.
-6. The structured parser is complete in commit 7b69bd55b507cfd21676fa3140a323248c8af3ae; Rust checks and 27 tests passed in run 49073487035, including exact 138-question coverage and all source layouts. Next, wire all_quiz_questions() into the Quiz UI, add selectable answers, per-question feedback, explanation, chapter filtering, reset and score summary. The existing visible UI still uses quiz_questions() and displays only 32 from Chapters 10–13. Keep Chapters 2 and 3 short-answer practice distinct.
+6. The interactive Quiz UI is implemented in commit 9532188096790a3fcdcbee52d7eae3aff139c619 and its Rust checks/tests passed in run 49074795906. Verify the live APK run 49074795907 and AAB run 49074795909, then perform physical-device QA: filter Chapters 1 and 4–13, confirm Chapters 2–3 show the short-answer note, answer correct and incorrect options, verify explanations, score increments, filter reset and Reset behaviour. Check scroll performance with All MCQs selected.
 7. Audit Chapters 2, 3 and 5 for structural consistency and review Chapters 10–13 for depth. Read the actual content and references before editing.
 8. Reconcile the nine main-branch commits with the richer development branch only after reviewing each changed file and obtaining owner authorization for the integration action.
 9. Update this handoff, MASTER_PLAN, roadmap and manifest when verified state changes.

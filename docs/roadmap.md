@@ -40,10 +40,11 @@
 
 ### Study workflow
 
-- [x] Implement a format-aware Rust parser for all 138 existing MCQs, including structured stems, four options, correct answers and explanations; unit tests cover the chapter distribution and source layouts.
-- [ ] Wire all 138 structured questions into the Quiz UI; the current UI still displays only 32 from Chapters 10–13.
-- [ ] Upgrade the Quiz from answer-reveal mode to selectable options, per-question feedback, explanations, chapter filtering and a score summary.
-- [ ] Retain the separate short-answer self-tests in Chapters 2 and 3 rather than misclassifying them as MCQs.
+- [x] Implement and test a format-aware Rust parser for all 138 existing MCQs, including structured stems, four options, correct answers and explanations.
+- [x] Wire all 138 structured questions into the Quiz UI with chapter filtering, selectable options, per-question feedback, explanations, session scoring and reset.
+- [x] Retain the separate short-answer self-tests in Chapters 2 and 3 rather than misclassifying them as MCQs.
+- [ ] Complete physical-device QA for the 138-question Quiz screen, chapter filtering, selection, feedback, scoring and reset.
+- [ ] Consider a separate randomized/timed exam mode only if it adds value without cluttering the study-practice workflow.
 - [ ] Preserve the existing 780 One-liners and add no duplicate or low-value filler.
 - [ ] Verify all 25 mindmaps open correctly, remain legible at phone scale and pan/zoom without clipping.
 - [ ] Review tables, long scientific terms, section navigation and reader font-size controls on-device.

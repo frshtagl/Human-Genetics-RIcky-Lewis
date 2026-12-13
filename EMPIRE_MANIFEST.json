@@ -2,8 +2,8 @@
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
   "last_updated": "2026-12-13",
-  "last_verified_at": "2026-12-13T04:24:27Z",
-  "last_verified_commit": "07796d155f3de4f6e4c28ad90c480e914c73c0bc",
+  "last_verified_at": "2026-12-13T06:13:54Z",
+  "last_verified_commit": "7b69bd55b507cfd21676fa3140a323248c8af3ae",
   "last_commit_summary": "Expanded the chapter-wise One-liners bank to 780 original exam-focused statements (60 per chapter); Rust checks, Android APK and signed AAB workflows passed on this verified baseline.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
@@ -137,8 +137,8 @@
         "Chapter mindmap and one-liner coverage validation",
         "Android AAB release-contract regression validation"
       ],
-      "latest_verified_run_id": 49073487035,
-      "latest_verified_commit": "7b69bd55b507cfd21676fa3140a323248c8af3ae"
+      "latest_verified_run_id": 49074795906,
+      "latest_verified_commit": "9532188096790a3fcdcbee52d7eae3aff139c619"
     },
     "android_apk": {
       "path": ".github/workflows/android-apk.yml",
@@ -222,13 +222,13 @@
         "never_commit_secrets": true,
         "description": "The persistent owner-managed Play upload keystore is configured and has signed the latest AAB successfully. CI verified the JAR signature and confirmed that the AAB signer certificate SHA-256 matches the public certificate exported from that keystore. Google Play App Signing enrollment and Play Console registration remain unverified."
       },
-      "latest_verified_run_id": 49066041531,
+      "latest_verified_run_id": 49073487037,
       "latest_verified_pr_run_id": 49006221994,
-      "latest_verified_commit": "07796d155f3de4f6e4c28ad90c480e914c73c0bc",
-      "latest_verified_at": "2026-12-13T04:24:27Z",
-      "latest_verified_artifact_id": 16655773819,
+      "latest_verified_commit": "7b69bd55b507cfd21676fa3140a323248c8af3ae",
+      "latest_verified_at": "2026-12-13T06:13:54Z",
+      "latest_verified_artifact_id": 16659193317,
       "latest_verified_artifact_size_bytes": 21593127,
-      "latest_verified_artifact_expires_at": "2027-01-12T04:24:19Z",
+      "latest_verified_artifact_expires_at": "2027-01-12T06:13:48Z",
       "latest_signer_certificate_match": true
     }
   },
@@ -271,7 +271,8 @@
     "The Android AAB workflow signs release bundles with a private upload key; do not add pull_request triggers or expose signing secrets to untrusted pull-request code.",
     "The owner explicitly approved chapter-wide PlantUML mindmaps, an image-style open/zoom/pan viewer and expanded chapter-wise One-liners. These are in scope; do not add chapters beyond Chapter 13 or unrelated study systems without approval.",
     "When expanding Quiz, parse the existing MCQ formats in Chapters 1 and 4–13, verify every option and answer key, and retain explanations. Do not misclassify the short-answer self-tests in Chapters 2 and 3 or invent answers.",
-    "Do not switch the visible Quiz UI to the full 138-question model as a reveal-all list; add chapter filtering and per-question selection/feedback/score first."
+    "Do not switch the visible Quiz UI to the full 138-question model as a reveal-all list; add chapter filtering and per-question selection/feedback/score first.",
+    "Keep the Quiz in per-question selection mode with chapter filtering and feedback; do not regress to reveal-all answers. Keep Chapters 2–3 short-answer exercises distinct. The current Quiz is untimed."
   ],
   "verified_milestones": [
     {
@@ -310,7 +311,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Visual refinement commit 64d759e passed Rust, APK and signed AAB workflows. MCQ parser commit 7b69bd5 passed Rust checks and all 27 tests; APK passed and AAB was still running at the last status check. The current Quiz UI still displays 32 questions pending interactive integration.",
+    "last_commit_summary": "Interactive Quiz UI commit 9532188 passed Rust all-target compilation, all 27 tests, manifest schema validation, PDF importer syntax and local book configuration. APK run 49074795907 and AAB run 49074795909 were in progress at the last check; physical-device QA remains pending.",
     "checklist": [
       {
         "step": 1,
@@ -329,7 +330,7 @@
       },
       {
         "step": 4,
-        "task": "Add a dedicated MCQ Practice tab with 32 questions and answer/explanation reveal for Chapters 10–13.",
+        "task": "Provide the interactive MCQ Practice tab for all 138 existing questions from Chapters 1 and 4–13, with chapter filtering, selectable options, per-question feedback and explanations; preserve Chapters 2–3 short-answer self-tests.",
         "status": "completed"
       },
       {
@@ -340,7 +341,7 @@
       {
         "step": 6,
         "task": "Pass Rust all-target checks, unit tests, study-asset validation and manifest schema validation on the final integration commit.",
-        "status": "in_progress"
+        "status": "completed"
       },
       {
         "step": 7,
@@ -365,7 +366,7 @@
       {
         "step": 11,
         "task": "Refine the Android masthead and supporting typography for narrow screens; collapse visual-learning resources by default while preserving all map and figure wiring.",
-        "status": "in_progress"
+        "status": "completed"
       },
       {
         "step": 12,
@@ -385,6 +386,11 @@
       {
         "step": 15,
         "task": "Wire all 138 structured MCQs into the Quiz UI with chapter filtering, selectable answers, per-question feedback, explanations, reset and session scoring; preserve Chapters 2–3 short-answer practice.",
+        "status": "completed"
+      },
+      {
+        "step": 16,
+        "task": "Complete physical-device QA for the new 138-question interactive Quiz and the visual refinement: verify chapter filters, option selection, feedback, explanation, score/reset, All MCQs scrolling performance, navigation, anchors, themes and mindmap pan/zoom.",
         "status": "pending"
       }
     ],
@@ -393,7 +399,7 @@
       "Chapters 10–13 follow the supplied textbook learning outcomes and section structure, with explanations, revision material and explained MCQs.",
       "All thirteen chapters appear in the chapter-filtered One-liners tab with at least 60 distinct, exam-focused revision points per chapter.",
       "At least one PlantUML mindmap covers each of the thirteen chapters; new maps render to local SVG and open in the existing zoom/pan viewer.",
-      "The Quiz integrates the 138 existing MCQs from Chapters 1 and 4–13 with verified options, answer keys and explanations; Chapters 2 and 3 retain their separate short-answer self-tests.",
+      "The Quiz presents all 138 existing MCQs from Chapters 1 and 4–13 with chapter filtering, selectable options, per-question feedback, verified answers, original explanations, session scoring and reset; Chapters 2 and 3 retain separate short-answer self-tests.",
       "Teal, violet and amber accent palettes work alongside the existing light/dark mode.",
       "Manifest validation, Rust checks and tests, signed ARM64 APK build and signed AAB build pass on the final commit.",
       "Physical-device interaction QA verifies navigation, anchors, font sizing, theme palette, quiz and mindmap pan/zoom.",
@@ -444,7 +450,8 @@
     "The owner prefers not to block progress waiting for APK/AAB workflows unless requested; continue other work while they run, but report their status accurately.",
     "Update the manifest, master plan and handoff when verified project state or approved scope changes.",
     "Report branch, commit, CI result, artifact link when requested, and remaining device-only checks. Never claim physical-device QA without evidence.",
-    "The structured all_quiz_questions() parser now handles all 138 existing MCQs; current UI still uses quiz_questions() and shows 32. Next task is the interactive Quiz UI integration."
+    "The structured all_quiz_questions() parser now handles all 138 existing MCQs; current UI still uses quiz_questions() and shows 32. Next task is the interactive Quiz UI integration.",
+    "Interactive Quiz UI commit 9532188096790a3fcdcbee52d7eae3aff139c619 now uses all 138 structured MCQs with chapter filter, selectable answers, feedback, explanations, score and reset. Rust run 49074795906 passed; APK/AAB runs 49074795907 and 49074795909 need live status verification."
   ],
   "owner_setup_required": [
     "If in-place test APK upgrades are wanted, configure both GitHub Actions repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD with a single-key development keystore. Do not send the keystore or password in chat.",
