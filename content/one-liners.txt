@@ -186,3 +186,23 @@
 13|Chromosomes|Translocation|A translocation moves DNA between chromosome locations.
 13|Chromosomes|Mosaicism|Mosaicism results from genetically different cell lines in one zygote.
 13|Chromosomes|Microarray|Microarray detects many copy-number changes at high resolution.
+10|Gene Action: From DNA to Protein|5-prime cap|The 5-prime cap supports nuclear export, translation initiation and protection of eukaryotic mRNA.
+10|Gene Action: From DNA to Protein|Poly-A tail|The poly-A tail influences mRNA stability, export and translation efficiency.
+10|Gene Action: From DNA to Protein|Signal peptide|An N-terminal signal peptide can direct a newly synthesized protein into the secretory pathway.
+10|Gene Action: From DNA to Protein|Protein folding|A protein's amino-acid sequence guides folding, but chaperones can assist folding and limit aggregation.
+10|Gene Action: From DNA to Protein|Wobble|Wobble pairing at the third codon position allows some tRNAs to recognize more than one codon.
+11|Gene Expression and Epigenetics|Chromatin remodelers|ATP-dependent chromatin remodelers reposition nucleosomes and change access to regulatory DNA.
+11|Gene Expression and Epigenetics|Histone code|Combinations of histone modifications help recruit proteins that influence chromatin state and transcription.
+11|Gene Expression and Epigenetics|Insulators|Insulator elements can limit enhancer influence and help define regulatory domains.
+11|Gene Expression and Epigenetics|Parent-of-origin effect|An imprinting disorder can differ clinically depending on whether the altered allele came from the mother or father.
+11|Gene Expression and Epigenetics|Epigenetic memory|Cell division can preserve regulatory states so daughter cells retain aspects of tissue-specific gene expression.
+12|Gene Mutation|Transition and transversion|A transition exchanges two purines or two pyrimidines, whereas a transversion exchanges a purine and a pyrimidine.
+12|Gene Mutation|Missense|A missense variant changes one amino acid and its effect depends on position, conservation and biochemical consequence.
+12|Gene Mutation|Nonsense-mediated decay|Nonsense-mediated decay can remove transcripts containing premature termination codons before abnormal protein accumulates.
+12|Gene Mutation|Homologous recombination repair|Homologous recombination repairs some double-strand breaks using a homologous DNA template and is most accurate in S or G2 phase.
+12|Gene Mutation|Variant classification|Pathogenicity classification combines population, computational, functional, segregation and clinical evidence rather than one observation.
+13|Chromosomes|Karyotype|A karyotype displays chromosome number and large-scale structure using banding or related cytogenetic methods.
+13|Chromosomes|Polyploidy|Polyploidy is the presence of extra complete chromosome sets, distinct from aneuploidy.
+13|Chromosomes|Robertsonian translocation|A Robertsonian translocation joins the long arms of two acrocentric chromosomes and can create reproductive risk in a balanced carrier.
+13|Chromosomes|Unbalanced rearrangement|An unbalanced rearrangement changes genomic dosage and may produce developmental or congenital abnormalities.
+13|Chromosomes|Chromosome analysis|Karyotyping, FISH, microarray and sequencing answer different questions and differ in resolution and target type.
