@@ -635,7 +635,20 @@ mod tests {
             assert!(chapter_two.body.contains(heading), "Chapter 2 missing {heading}");
         }
         assert!(chapter_two.body.contains("| Totipotent |"), "Chapter 2 is missing the stem-cell potency table");
-        assert!(chapter_two.body.contains("| Conventional karyotype with banding |"), "Chapter 2 is missing the cytogenetic methods table");
+        for topic in [
+            "nuclear lamina",
+            "signal-recognition particle",
+            "mannose-6-phosphate",
+            "9+2 axoneme",
+            "primary cilia",
+            "channelopathies",
+            "mitophagy",
+            "Chapter 13 is the dedicated guide",
+        ] {
+            assert!(chapter_two.body.to_lowercase().contains(&topic.to_lowercase()), "Chapter 2 is missing: {topic}");
+        }
+        let chapter_thirteen = chapters.iter().find(|chapter| chapter.number == 13).unwrap();
+        assert!(chapter_thirteen.body.contains("Complementary laboratory methods"), "Chapter 13 must retain the detailed cytogenetic methods guide");
         for heading in ["3.1.1", "3.2.2", "3.4.4", "3.5.3", "3.6.4", "3.7.4", "3.8.4", "3.8.5"] {
             assert!(chapter_three.body.contains(heading), "Chapter 3 missing {heading}");
         }

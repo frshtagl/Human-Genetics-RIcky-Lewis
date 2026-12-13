@@ -44,8 +44,8 @@
 2|Cells|Stem-cell signalling|Wnt, Notch and BMP pathways influence stem-cell fate in tissue-specific contexts; none acts as a universal on-off switch for stemness.
 2|Cells|Induced pluripotent stem cells|Induced pluripotent stem cells are reprogrammed from differentiated cells using transcription factors, but genomic instability and residual epigenetic memory remain important quality concerns.
 2|Cells|Organoids|Organoids are self-organizing three-dimensional cultures that reproduce selected structural or functional features of tissues, not complete miniature organs.
-2|Cells|Karyotyping|A conventional karyotype detects chromosome number and many large structural abnormalities, but its resolution is lower than that of molecular copy-number or sequence-based tests.
-2|Cells|Cytogenetic test choice|FISH tests selected loci, chromosomal microarrays detect many copy-number changes but usually miss balanced rearrangements, and sequencing detects nucleotide-level variants.
+2|Cells|Telomeres and telomerase — Chromosome-end maintenance|Telomeres protect linear chromosome ends, while telomerase extends telomeric repeats in germline cells, selected stem/progenitor populations and many cancers.
+2|Cells|Chromosome count versus DNA content — Cell-cycle distinction|DNA replication doubles DNA content and sister chromatids but not chromosome count; a typical diploid human cell in G2 has 46 chromosomes and 92 chromatids.
 3|Meiosis, Development and Aging|Purpose of meiosis|Meiosis reduces the chromosome complement from diploid to haploid so fertilization can restore diploidy without doubling chromosome number each generation.
 3|Meiosis, Development and Aging|Two meiotic divisions|DNA replicates once before meiosis I; meiosis I separates homologous chromosomes, and meiosis II separates sister chromatids without another S phase between them.
 3|Meiosis, Development and Aging|Crossing over|During prophase I, nonsister chromatids of homologous chromosomes exchange corresponding DNA segments, creating recombinant chromosomes with new allele combinations.
@@ -196,7 +196,7 @@
 1|The Information in a Human Genome|Telomeres — Chromosome ends|Telomeres are repetitive DNA-protein structures that protect linear chromosome ends from degradation, end-to-end fusion and inappropriate DNA-damage responses.
 1|The Information in a Human Genome|Mitochondrial genome — Genome compartment|Human mitochondrial DNA is a small circular genome encoding 13 oxidative-phosphorylation proteins, 22 tRNAs and 2 rRNAs; mitochondrial disease can also arise from nuclear genes.
 2|Cells|Cell-cycle checkpoints — Cell-cycle control|G1/S, G2/M and spindle-assembly checkpoints delay progression when DNA integrity, replication or chromosome attachment is not adequate.
-2|Cells|Niche signalling — Stem-cell regulation|A stem-cell niche is the local cellular and molecular environment that regulates stem-cell quiescence, self-renewal, survival and differentiation.
+2|Cells|Pluripotency network — OCT4, SOX2 and NANOG|OCT4, SOX2 and NANOG form a central transcriptional network that helps maintain pluripotent identity in embryonic and induced pluripotent stem cells.
 3|Meiosis, Development and Aging|Homologous chromosomes — Homologous pair|Homologous chromosomes carry the same genes at corresponding loci but may carry different alleles; one homolog is inherited from each parent.
 3|Meiosis, Development and Aging|Sister chromatids — Chromatid terminology|Sister chromatids are duplicated copies of one chromosome joined after DNA replication; they separate during mitosis or meiosis II.
 3|Meiosis, Development and Aging|Synapsis — Prophase I|During prophase I, homologous chromosomes pair along their length through the synaptonemal complex, enabling recombination between homologs.
@@ -287,12 +287,12 @@
 2|Cells|Niche signalling — Spindle assembly checkpoint|The spindle-assembly checkpoint delays anaphase until chromosomes achieve appropriate kinetochore attachment.
 2|Cells|Niche signalling — G1/S checkpoint|The G1/S checkpoint integrates growth and DNA-damage signals before DNA replication.
 2|Cells|Niche signalling — Cyclin-CDK transitions|Cyclin-dependent kinase activity changes across the cell cycle to coordinate DNA replication, mitosis and checkpoints.
-2|Cells|Niche signalling — Chromosome arms|The short chromosome arm is p and the long arm is q; cytogenetic bands are numbered outward from the centromere.
-2|Cells|Niche signalling — Karyotype resolution|A conventional karyotype detects many large chromosome changes but usually misses small sequence variants and CNVs.
-2|Cells|Niche signalling — FISH limitation|FISH is targeted to the probes used; a normal result excludes only abnormalities those probes can detect.
-2|Cells|Niche signalling — Microarray limitation|Chromosomal microarray detects many copy-number changes but generally not balanced translocations or inversions.
-2|Cells|Niche signalling — Balanced rearrangement|A balanced rearrangement can disrupt a gene, alter regulation or create reproductive risk despite little net dosage change.
-2|Cells|Niche signalling — Mosaicism assay sensitivity|Mosaic detection depends on tissue, sample size, assay design and laboratory threshold.
+2|Cells|Nuclear lamina — Nuclear support and chromatin|The nuclear lamina is a lamin-protein meshwork beneath the inner nuclear membrane that supports nuclear shape, organizes chromatin and influences gene expression.
+2|Cells|Motile cilia — Microtubule-based movement|Most motile cilia have a 9+2 microtubule axoneme; dynein-driven movement propels cells or moves fluid across epithelial surfaces.
+2|Cells|Primary cilia — Sensory signalling|Primary cilia are usually non-motile 9+0 structures that detect extracellular signals and help coordinate cellular and developmental responses.
+2|Cells|Ion channels — Selective membrane pores|Ion channels form selective pores that allow ions to move down electrochemical gradients; channel-gene variants can cause channelopathies.
+2|Cells|Mitophagy — Mitochondrial quality control|Mitophagy is selective autophagic removal of damaged or dysfunctional mitochondria and helps maintain mitochondrial quality.
+2|Cells|JAK/STAT signalling — Cytokine response|JAK/STAT pathways transmit signals from many cytokine receptors to regulate survival, proliferation and lineage decisions in stem and progenitor cells.
 2|Cells|Niche signalling — Residual pluripotent cells|Residual undifferentiated pluripotent cells in a cell product can create tumour risk, so identity and purity testing matter.
 3|Meiosis, Development and Aging|Germ-layer derivatives — Synaptonemal complex|The synaptonemal complex aligns homologous chromosomes during prophase I and supports orderly recombination.
 3|Meiosis, Development and Aging|Germ-layer derivatives — Chiasmata|Chiasmata are crossover-associated connections that help maintain homolog pairing until meiosis I segregation.
@@ -489,8 +489,8 @@
 1|The Information in a Human Genome|ClinVar and ClinGen|ClinVar aggregates submitted interpretations of specific variants, whereas ClinGen curates gene-disease validity and other forms of genomic evidence.
 2|Cells|Nuclear envelope|The nuclear envelope is a double membrane continuous with the endoplasmic reticulum and separates nuclear transcription from cytoplasmic translation.
 2|Cells|Nuclear pore complex|Nuclear pore complexes regulate selective transport of proteins and RNA between the nucleus and cytoplasm.
-2|Cells|Rough endoplasmic reticulum|Rough endoplasmic reticulum-bound ribosomes synthesize many secreted, lysosomal and membrane proteins that enter the endomembrane pathway.
-2|Cells|Smooth endoplasmic reticulum|Smooth endoplasmic reticulum participates in lipid synthesis, steroid metabolism, detoxification and calcium storage.
+2|Cells|Signal peptide — Rough-ER targeting|An N-terminal signal peptide on many secreted and membrane proteins is recognized by the signal-recognition particle, directing the translating ribosome to the rough ER.
+2|Cells|Mannose-6-phosphate — Lysosomal enzyme sorting|Many lysosomal hydrolases receive a mannose-6-phosphate tag in the Golgi, allowing receptor-mediated sorting toward endosomes and lysosomes.
 2|Cells|Endosomal sorting|Endosomes sort internalised cargo; some receptors and membrane components are recycled to the cell surface, while selected cargo is delivered to lysosomes.
 2|Cells|Lysosomal function|Lysosomes contain acid hydrolases that digest macromolecules delivered by endocytosis, phagocytosis or autophagy.
 2|Cells|Peroxisomal function|Peroxisomes carry out selected oxidative reactions, including very-long-chain fatty-acid oxidation, and use catalase to remove hydrogen peroxide.
@@ -503,7 +503,7 @@
 2|Cells|Osmosis|Osmosis is the net movement of water across a selectively permeable membrane toward the compartment with the higher effective solute concentration.
 2|Cells|Endocytosis and exocytosis|Endocytosis brings material into cells in membrane vesicles, whereas exocytosis releases vesicle contents or inserts membrane components at the cell surface.
 2|Cells|Receptor tyrosine kinase|Ligand binding can activate receptor tyrosine kinases by promoting dimerization and phosphorylation that recruits intracellular signalling proteins.
-2|Cells|Cyclin-CDK control|Cyclin-dependent kinases drive cell-cycle transitions when bound to the appropriate cyclins and are restrained by checkpoint pathways.
+2|Cells|Actin-myosin contractile ring — Cytokinesis|In animal cells, an actin-myosin contractile ring constricts the cell membrane to help divide the cytoplasm during cytokinesis.
 2|Cells|Autophagic recycling|Macroautophagy encloses cellular material in autophagosomes that fuse with lysosomes, allowing damaged components to be degraded and recycled.
 3|Meiosis, Development and Aging|Synapsis|Synapsis is the close pairing of homologous chromosomes during prophase I, allowing aligned loci to participate in recombination.
 3|Meiosis, Development and Aging|Tetrad|A tetrad contains two homologous chromosomes and their four chromatids during meiosis I.

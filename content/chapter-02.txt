@@ -13,7 +13,7 @@ By the end of this chapter, you should be able to:
 • Follow chromosome and DNA-content changes through the cell cycle without confusing chromosome number with chromatid number.
 • Explain how stem cells self-renew, become lineage-restricted and respond to their niches.
 • Compare embryonic, adult and induced pluripotent stem cells, including their research uses and limitations.
-• Interpret basic chromosome terminology, common numerical and structural abnormalities, and the capabilities of major cytogenetic tests.
+• Explain how chromosome number and DNA content change through the cell cycle, and recognize that detailed chromosome abnormalities and cytogenetic test interpretation are covered in Chapter 13.
 
 
 
@@ -58,12 +58,13 @@ Water is the major chemical component of cells and is essential as a solvent and
 2.4.1 Nucleus and nucleolus
 Nucleus: houses most cellular DNA and regulates access to genetic information. Nuclear pores control movement of selected molecules between nucleus and cytoplasm.
 Nucleolus: produces ribosomal RNA and helps assemble ribosomal subunits.
+Nuclear lamina: a meshwork of lamin proteins beneath the inner nuclear membrane. It supports nuclear shape, helps organize chromatin and influences gene expression.
 2.4.2 Ribosomes and endoplasmic reticulum
 Ribosomes: translate mRNA into proteins. Free ribosomes usually make proteins used in the cytosol or certain organelles; ribosomes attached to rough ER commonly make proteins destined for secretion, membranes or the endomembrane system.
-Rough endoplasmic reticulum (rough ER): has ribosomes on its surface; supports synthesis, folding and early modification of many secreted and membrane proteins.
+Rough endoplasmic reticulum (rough ER): has ribosomes on its surface; supports synthesis, folding and early modification of many secreted and membrane proteins. Many such proteins carry an N-terminal signal peptide recognized by the signal-recognition particle (SRP), which directs the translating ribosome–nascent-chain complex to the rough ER.
 Smooth endoplasmic reticulum (smooth ER): participates in lipid synthesis, detoxification and calcium storage, depending on cell type.
 2.4.3 Golgi apparatus and vesicular trafficking
-Golgi apparatus: modifies, sorts and packages proteins and lipids into vesicles for delivery to their destinations.
+Golgi apparatus: modifies, sorts and packages proteins and lipids into vesicles for delivery to their destinations. Many lysosomal hydrolases receive a mannose-6-phosphate (M6P) tag in the Golgi; M6P receptors help sort these enzymes into vesicles destined for endosomes and lysosomes.
 Vesicles: membrane-bound carriers that move materials within the cell or to and from the plasma membrane.
 Endosomes: receive and sort material taken into the cell by endocytosis; some receptors and membrane components are recycled to the cell surface, while selected cargo is delivered to lysosomes.
 2.4.4 Lysosomes, peroxisomes and mitochondria
@@ -77,18 +78,20 @@ The cytoskeleton has three major filament systems:
 • Microfilaments, made mainly of actin, help with cell shape, contraction and movement.
 • Microtubules, made of tubulin, support intracellular transport, cilia and flagella, and the mitotic spindle.
 • Intermediate filaments, made from different proteins in different tissues, provide mechanical strength.
+
+Microtubules also form the core of cilia and flagella. Most motile cilia have a 9+2 axoneme and use dynein-driven movement to propel cells or move fluid across epithelial surfaces. Primary cilia are usually non-motile 9+0 sensory structures that detect signals from the extracellular environment. Defects in ciliary structure or function can cause ciliopathies.
 2.4.6 Protein synthesis and secretion pathway
 A useful protein-secretion pathway is: ribosome on rough ER → rough ER → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane or destination. The exact route depends on the protein's destination.
 
 2.5 THE PLASMA MEMBRANE AND CELL COMMUNICATION
 2.5.1 Membrane structure
-The plasma membrane is a selectively permeable phospholipid bilayer containing proteins, cholesterol and carbohydrate-bearing molecules. The hydrophilic heads of phospholipids face watery environments; the hydrophobic tails face inward. Membrane proteins function as channels, carriers, pumps, receptors, enzymes and adhesion molecules.
+The plasma membrane is a selectively permeable phospholipid bilayer containing proteins, cholesterol and carbohydrate-bearing molecules. The hydrophilic heads of phospholipids face watery environments; the hydrophobic tails face inward. Membrane proteins function as channels, carriers, pumps, receptors, enzymes and adhesion molecules. Ion channels form selective pores that allow ions to move down electrochemical gradients; voltage-gated channels are essential for neuronal and muscle excitability, and variants in channel genes can cause channelopathies.
 
 2.5.2 Membrane transport
 Simple diffusion moves substances down a concentration gradient without direct energy input. Facilitated diffusion uses a channel or carrier but still moves down a gradient. Active transport moves substances against a gradient and requires energy, directly or indirectly.
 
 2.5.3 Cell signalling and adhesion
-Receptors detect signals such as hormones or growth factors and initiate signal-transduction pathways inside the cell. Cell adhesion proteins help cells attach to one another and to extracellular material.
+Receptors detect signals such as hormones or growth factors and initiate signal-transduction pathways inside the cell. Receptor tyrosine kinases are one major receptor class; ligand binding promotes receptor activation and phosphorylation of intracellular targets. Cell-adhesion proteins such as integrins connect cells to the extracellular matrix and convert mechanical or chemical cues into intracellular signals.
 
 2.6 THE CELL CYCLE, MITOSIS AND CYTOKINESIS
 2.6.1 Interphase and DNA replication
@@ -117,7 +120,7 @@ Apoptosis is regulated, programmed cell death. Internal or external signals acti
 Necrosis is a form of cell death associated with severe injury and loss of membrane integrity; it commonly provokes inflammation. Do not use apoptosis and necrosis as synonyms.
 
 2.7.3 Autophagy
-Autophagy is a cellular recycling process. The cell encloses damaged components or other material and delivers them for degradation, often through lysosomes. Autophagy helps maintain cell quality and respond to stress; it is not identical to apoptosis.
+Autophagy is a cellular recycling process. The cell encloses damaged components or other material and delivers them for degradation, often through lysosomes. Autophagy helps maintain cell quality and respond to stress; it is not identical to apoptosis. Selective autophagy of mitochondria is called mitophagy and helps remove damaged or dysfunctional mitochondria.
 
 2.7.4 Cell death, cell-cycle control and cancer
 Cancer can develop when the balance between cell proliferation, DNA repair and cell death becomes disrupted. Uncontrolled cell-cycle progression, failed checkpoints, resistance to apoptosis and accumulated genetic changes can all contribute.
@@ -315,7 +318,7 @@ Microbes can help digest nutrients, produce useful metabolites, interact with th
 Microbiome composition is influenced by birth, age, diet, geography, environment, illness, medication and antibiotic exposure. Antibiotics can disrupt microbial communities as well as target pathogens. Probiotics are live microorganisms that may provide a health benefit in specific contexts; effects depend on the strain and the evidence for the intended use. Microbiome research often identifies associations, but association alone does not prove that a microbial change caused a disease.
 
 2.10 CHROMOSOMES: ARCHITECTURE, REPLICATION AND CLINICAL CYTOGENETICS
-This section develops the cell-level view of chromosomes. Chapter 1 introduces chromosomes as carriers of genome information and chromatin packaging; Chapter 3 explains how homologous chromosomes behave during meiosis. Here the focus is chromosome structure, replication, mitotic segregation and the tests used to detect chromosome abnormalities.
+This section provides the cell-biology foundation for chromosome behavior: chromosome structure, chromatin packaging, centromeres, cohesion, telomeres and the relationship between chromosome count and DNA content. Chapter 3 explains homologous chromosome behavior during meiosis. Chapter 13 is the dedicated guide to numerical and structural chromosome abnormalities, karyotype notation, clinical examples and cytogenetic testing.
 
 2.10.1 Chromosome, chromatin, chromatid and DNA molecule
 A chromosome is a DNA molecule packaged with proteins. In a typical human nucleated diploid somatic cell, the nuclear genome is organized into 46 chromosomes: 22 pairs of autosomes and one pair of sex chromosomes. Chromatin is the DNA-protein material from which chromosomes are made. During most of interphase, chromatin is distributed through the nucleus in less condensed, dynamically organized states; during mitosis it becomes highly compact so duplicated DNA can be moved accurately.
@@ -374,88 +377,44 @@ TABLE 2.10-A — CHROMOSOME COUNT IN A TYPICAL DIPLOID HUMAN CELL
 C represents the DNA amount in one haploid genome. The table describes a typical diploid human somatic cell and excludes unusual cell types, polyploid cells, endoreduplication and chromosome abnormalities. During anaphase, the separated chromatids are counted as individual chromosomes because each now has its own centromere.
 
 2.10.8 Ploidy, euploidy and aneuploidy
-Ploidy describes the number of complete chromosome sets. A typical human somatic cell is diploid (2n = 46), while a mature gamete is haploid (n = 23). Euploid cells have complete chromosome sets; polyploidy means more than two complete sets, such as triploidy (3n) or tetraploidy (4n). Aneuploidy means gain or loss of one or more individual chromosomes rather than an entire set.
-
-Examples include monosomy, in which one chromosome from a pair is missing, and trisomy, in which one chromosome is present in three copies. Aneuploidy can arise through nondisjunction, when chromosomes or chromatids fail to separate properly, or through anaphase lag, when a chromosome is delayed and may be excluded from a daughter nucleus. Errors can occur in meiosis or mitosis and have different consequences depending on when they arise.
+Ploidy describes the number of complete chromosome sets. A typical human somatic cell is diploid (2n = 46), while a mature gamete is haploid (n = 23). Euploidy refers to complete chromosome sets; aneuploidy is the gain or loss of individual chromosomes. Trisomy and monosomy are common examples. Nondisjunction and anaphase lag are important mechanisms; specific syndromes and their clinical interpretation are covered in Chapter 13.
 
 2.10.9 Mosaicism and chromosome rescue
-Mosaicism means that an individual has two or more genetically distinct cell populations derived from one zygote. A post-zygotic mitotic error can create a mixture of cells with different chromosome complements. The proportion of each cell line may vary among tissues, so a result from blood does not necessarily represent every organ.
-
-Some mosaic states arise through rescue events. For example, a trisomic conceptus may lose one chromosome in a subset of cells, producing a disomic cell line. If both retained homologues came from one parent, uniparental disomy can result. The clinical consequence depends on the chromosome, the genes involved, imprinting, tissue distribution and the proportion of abnormal cells. Mosaicism is therefore not a single diagnosis with one predictable phenotype.
+Mosaicism occurs when two or more genetically distinct cell populations arise from one zygote, often after a post-zygotic mitotic error. The proportion of each cell line can vary among tissues. Trisomy rescue can restore a two-copy cell line, but if both retained homologues came from one parent, uniparental disomy may result. Chapter 13 explains the mechanisms and clinical implications.
 
 2.10.10 Structural chromosome abnormalities
-Structural abnormalities arise when chromosome material is broken and rejoined, copied, deleted or rearranged. Their effect depends on whether DNA is lost or gained, which genes and regulatory regions are disrupted, the breakpoint position, and whether the rearrangement is balanced.
-
-TABLE 2.10-B — MAJOR STRUCTURAL CHROMOSOME CHANGES
-| Structural change | Mechanism and possible consequence |
-| --- | --- |
-| Deletion | A segment is lost; dosage of genes in the deleted region falls. Effects depend on size, gene content and breakpoint. |
-| Duplication | A segment is present in extra copy; increased gene dosage may alter development or physiology. |
-| Inversion | A segment is reversed within the chromosome; paracentric inversions do not include the centromere, while pericentric inversions do. |
-| Reciprocal translocation | Segments exchange between nonhomologous chromosomes; a balanced carrier may be unaffected but can produce unbalanced gametes. |
-| Robertsonian translocation | Long arms of two acrocentric chromosomes fuse; a balanced carrier may have 45 chromosomes but retain most essential genetic material. |
-| Insertion | A chromosome segment is inserted into another location; breakpoints can disrupt genes or create dosage imbalance. |
-| Ring chromosome | Chromosome ends are lost or rearranged and the remaining ends join to form a ring; instability and mosaicism may occur. |
-| Isochromosome | One arm is lost and the other is duplicated, producing a chromosome with two copies of the same arm. |
-
-A balanced rearrangement has no obvious net gain or loss of chromosome material at the resolution of the test, but it is not automatically harmless. Breakpoints may interrupt a gene or alter its regulatory environment. A carrier of a balanced reciprocal or Robertsonian translocation may produce gametes with unbalanced chromosome content, which can affect fertility, pregnancy outcome or the chromosome complement of offspring.
-
-An unbalanced rearrangement changes the amount of genetic material. A deletion or duplication may be too small to see on a conventional karyotype but detectable by chromosomal microarray. A balanced translocation may be visible by karyotype but not detected by a copy-number-only microarray. This is why method selection depends on the clinical question.
+Structural changes include deletions, duplications, inversions, insertions, translocations, rings and isochromosomes. Their effects depend on which genes or regulatory regions are disrupted and whether DNA is gained or lost. A rearrangement described as balanced may still interrupt a gene, alter regulation or create reproductive risk. Detailed classes, mechanisms and examples are covered in Chapter 13.
 
 2.10.11 Reading a basic human karyotype
-A karyotype is an arranged display of chromosomes, usually prepared from metaphase cells and ordered by size, centromere position and banding pattern. A typical karyotype is written as 46,XX or 46,XY. The first number gives the total chromosome count; the letters describe the sex-chromosome complement. These are common reference patterns, not a complete description of every possible sex-chromosome or developmental variation.
-
-Examples of simplified cytogenetic descriptions:
-• 47,XX,+21: a female karyotype with an extra chromosome 21.
-• 47,XY,+18: a male karyotype with an extra chromosome 18.
-• 45,X: monosomy X, the common cytogenetic pattern associated with Turner syndrome.
-• 47,XXY: an additional X chromosome in a person with a Y chromosome, commonly associated with Klinefelter syndrome.
-• 46,XX,t(9;22): a female karyotype with a reciprocal translocation involving chromosomes 9 and 22; a more complete clinical report includes band-level breakpoints.
-
-Cytogenetic descriptions use standardized international nomenclature. A complete report may include the number of cells examined, the number of cells with each cell line, chromosome bands and breakpoints. The examples above are teaching shorthand, not a substitute for a complete ISCN-formatted laboratory result.
+A basic karyotype begins with the total chromosome count and sex-chromosome complement, for example 46,XX or 46,XY. Additional notation describes extra or missing chromosomes and structural rearrangements. Cytogenetic reports use the International System for Human Cytogenomic Nomenclature (ISCN); complex results should be interpreted using the current standard and the laboratory report. Chapter 13 provides worked examples.
 
 2.10.12 Laboratory methods: which chromosome test answers which question?
-No single chromosome test detects every class of genetic change. The test should be chosen according to the suspected abnormality, specimen, clinical context and resolution required.
-
-TABLE 2.10-C — COMPARING COMMON CYTOGENETIC TESTS
-| Method | What it detects well and its main limitation |
-| --- | --- |
-| Conventional karyotype with banding | Genome-wide chromosome number and large structural rearrangements, including balanced translocations; requires dividing cells and has limited resolution for small copy-number changes. |
-| Fluorescence in situ hybridization (FISH) | A fluorescent probe tests a selected DNA region or rearrangement; useful for targeted questions and interphase cells, but it does not survey the entire genome unless many probes are used. |
-| Chromosomal microarray (CMA) | Detects genome-wide gains and losses, including many submicroscopic copy-number variants; generally does not detect balanced translocations or inversions and does not identify the physical location of duplicated material. |
-| QF-PCR or targeted rapid aneuploidy assay | Rapidly evaluates selected chromosome dosage, commonly chromosomes 13, 18, 21, X and Y; it is targeted and does not replace comprehensive chromosome analysis. |
-| Exome or genome sequencing | Primarily evaluates DNA sequence variants; some platforms and pipelines detect selected copy-number or structural variants, but performance is assay-dependent and should not be assumed to replace cytogenetic testing. |
-
-Karyotype resolution depends on chromosome preparation and banding quality. FISH is only as informative as the probe design and the region selected. Microarray results may identify a copy-number change without showing whether the material is on the expected chromosome or inserted elsewhere. A negative result from one method excludes only the abnormalities that method can reliably detect.
+This chapter introduces the main test categories rather than providing a full clinical comparison:
+• Conventional karyotyping examines chromosome number and many large structural rearrangements.
+• FISH tests selected loci or rearrangements defined by the probes.
+• Chromosomal microarray detects many genome-wide copy-number gains and losses.
+• Sequencing identifies nucleotide variants and, depending on assay and pipeline, selected copy-number or structural variants.
+No method detects every variant class. The full comparison, including assay blind spots and prenatal testing, is in Chapter 13.
 
 2.10.13 Clinical examples that connect mechanism to testing
-Down syndrome can result from a full extra chromosome 21, a Robertsonian translocation involving chromosome 21, or mosaicism. The clinical label alone does not identify the mechanism. Karyotyping can distinguish a free trisomy from a translocation-associated form and can therefore inform evaluation of parental chromosome rearrangements and recurrence counselling. A screening result, including cell-free DNA screening, is not the same as a diagnostic chromosome result.
-
-A 22q11.2 deletion is a copy-number loss that may be too small for conventional karyotyping. Chromosomal microarray can detect the deletion across the genome; a targeted FISH probe can detect the region when the clinical question is specific and the correct probe is used. The methods answer different questions and have different blind spots.
-
-The Philadelphia chromosome is a characteristic acquired rearrangement in many cases of chronic myeloid leukemia. It results from a translocation between chromosomes 9 and 22 that creates the BCR::ABL1 fusion gene. The fusion protein has abnormal tyrosine-kinase activity and drives leukemic cell growth. Karyotyping can show the chromosome rearrangement; FISH or molecular testing can detect the fusion in appropriate specimens. This is a somatic cancer-associated change, not usually an inherited constitutional chromosome abnormality.
+A normal karyotype does not exclude every genetic condition: small copy-number changes may fall below its resolution, and single-nucleotide variants require molecular testing. A 22q11.2 deletion is one example of a copy-number change that may be detected by chromosomal microarray when conventional chromosome analysis is unrevealing. Chapter 13 develops the clinical examples and test-selection decisions.
 
 2.10.14 A practical framework for interpreting a chromosome result
-Before interpreting a report, ask:
-1. Is the finding numerical, structural or a copy-number change?
-2. Is it constitutional (present from early development) or acquired in a tissue such as a tumor?
-3. Is the result balanced or unbalanced at the resolution of the assay?
-4. Which genes or regulatory regions are involved?
-5. Does the assay detect the class and size of change being considered?
-6. Could mosaicism, tissue distribution or sample quality affect the result?
-7. Does the finding explain the phenotype, or is it uncertain or incidental?
-8. What additional parental, family or orthogonal testing is needed?
-
-A chromosome result must be interpreted with phenotype, family history, inheritance, laboratory method and technical limitations. A copy-number change is not automatically pathogenic, and a normal karyotype does not exclude single-gene variants or small copy-number changes.
+Ask four questions before drawing a conclusion:
+1. What class of change is being considered: numerical, structural or copy-number?
+2. Does the sample and tissue represent the clinical question, and could mosaicism matter?
+3. What can the selected assay detect, and what are its resolution limits?
+4. Does the finding fit the phenotype, family history and inheritance pattern?
+Interpretation should integrate laboratory evidence with clinical context. Use Chapter 13 for detailed chromosome-result interpretation.
 
 2.10.15 Common chromosome misconceptions
-• DNA replication doubles DNA content and chromatids, not the chromosome count before sister chromatids separate.
-• Homologous chromosomes are the maternal and paternal versions of the same chromosome type; sister chromatids are replicated copies of one chromosome.
+• DNA replication doubles DNA content and sister chromatids, not the chromosome count before sister chromatids separate.
+• Homologous chromosomes are maternal and paternal versions of the same chromosome type; sister chromatids are replicated copies of one chromosome.
 • A centromere is a chromosome region; a kinetochore is a protein complex assembled there.
-• Chromatin is present throughout interphase; a chromosome does not disappear when it is decondensed.
-• A balanced rearrangement may still disrupt a gene or create reproductive risk.
-• Karyotype, FISH, microarray and sequencing are complementary methods, not interchangeable tests.
-• A normal chromosome test does not rule out every genetic disorder.
+• Chromatin remains present throughout interphase; a chromosome does not disappear when it is decondensed.
+• A rearrangement described as balanced may still disrupt a gene or affect reproduction.
+• Karyotype, FISH, microarray and sequencing answer different questions and have different detection limits.
+• A normal karyotype does not rule out single-gene variants or all small copy-number changes.
 
 HIGH-YIELD FACTS TO MEMORIZE
 • The four major tissue classes are epithelial, connective, muscle and nervous.
@@ -480,7 +439,7 @@ HIGH-YIELD FACTS TO MEMORIZE
 • Centromeres organize kinetochores; telomeres protect chromosome ends.
 • Telomerase can extend telomeres but is not a simple lifespan switch.
 • Aneuploidy is gain or loss of individual chromosomes; polyploidy is gain of complete chromosome sets.
-• Karyotype detects large-scale chromosome changes; CMA detects many smaller copy-number changes; FISH is targeted.
+• Karyotype, FISH and CMA detect different classes of chromosome changes; detailed assay limits are covered in Chapter 13.
 • Chromosome-test interpretation must account for mosaicism, balanced rearrangements and assay limitations.
 
 COMMON EXAM CONFUSIONS
@@ -536,13 +495,13 @@ Why it matters: Chromosome count is based on centromeres, not DNA molecule count
 Answer: Aneuploidy is gain or loss of individual chromosomes; polyploidy is gain of complete chromosome sets.
 Why it matters: The underlying mechanisms and biological consequences differ.
 
-11. Which chromosome test is best suited to identify a balanced reciprocal translocation at genome scale?
-Answer: Conventional karyotyping is a standard genome-wide cytogenetic method for large balanced rearrangements; targeted FISH can investigate a suspected rearrangement.
-Why it matters: Copy-number microarray usually cannot detect a balanced exchange when no DNA is gained or lost.
+11. How do ion channels differ from ATP-driven pumps?
+Answer: Ion channels provide selective pathways for ions to move down electrochemical gradients; pumps use energy to move substances against a gradient.
+Why it matters: Channel defects can disrupt neuronal or muscle excitability and cause channelopathies.
 
-12. Why can a normal karyotype not exclude all genetic disease?
-Answer: Karyotyping has limited resolution and does not detect most single-nucleotide variants or many small copy-number changes.
-Why it matters: A test result is informative only within the detection limits of the method used.
+12. How are many lysosomal digestive enzymes directed to lysosomes?
+Answer: Many receive a mannose-6-phosphate tag in the Golgi, which is recognized by sorting receptors that direct them toward endosomes and lysosomes.
+Why it matters: Correct protein sorting is essential for intracellular digestion and recycling.
 
 SELECTED REFERENCES
 1. National Institutes of Health. Stem Cell Basics. Stem Cell Information. https://stemcells.nih.gov/info/basics/stc-basics/
