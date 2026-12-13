@@ -113,21 +113,134 @@ pub fn chapters() -> Vec<StudyChapter> {
     ]
 }
 
-#[derive(Debug, Clone)]
+#[derive(Debug, Clone, PartialEq, Eq)]
 pub struct QuizQuestion {
     pub chapter_number: u32,
     pub chapter_title: String,
+    pub question_number: usize,
+    /// Legacy display text, retaining the original A–D choices.
     pub question: String,
+    /// Clean question stem for the interactive quiz UI.
+    pub stem: String,
+    pub options: [String; 4],
+    /// Zero-based index into options (A=0, B=1, C=2, D=3).
+    pub correct_option: usize,
+    pub explanation: String,
+    /// Backwards-compatible answer label and explanation for the existing reveal UI.
     pub answer: String,
 }
 
-pub fn quiz_questions() -> Vec<QuizQuestion> {
-    let mut questions = Vec::new();
-    for chapter in chapters().into_iter().filter(|chapter| chapter.number >= 10) {
+#[derive(Debug)]
+struct PendingQuizQuestion {
+    number: usize,
+    stem: String,
+    legacy_question: Option<String>,
+    options: [String; 4],
+    correct_option: Option<usize>,
+    explanation: String,
+}
+
+fn parse_numbered_line(line: &str) -> Option<(usize, &str)> {
+    let (number, rest) = line.split_once(". ")?;
+    let number = number.parse::<usize>().ok()?;
+    Some((number, rest.trim()))
+}
+
+fn parse_option_line(line: &str) -> Option<(usize, String)> {
+    let bytes = line.as_bytes();
+    if bytes.len() < 3 || bytes[1] != b'.' || !bytes[2].is_ascii_whitespace() {
+        return None;
+    }
+    let index = match bytes[0] {
+        b'A' => 0,
+        b'B' => 1,
+        b'C' => 2,
+        b'D' => 3,
+        _ => return None,
+    };
+    Some((index, line[3..].trim().to_string()))
+}
+
+fn parse_inline_options(text: &str) -> Option<(String, [String; 4])> {
+    let letters = ['A', 'B', 'C', 'D'];
+    let mut markers = Vec::with_capacity(4);
+
+    for letter in letters {
+        let token = format!("{letter}.");
+        let position = text
+            .match_indices(&token)
+            .find(|(index, _)| {
+                *index == 0
+                    || text[..*index]
+                        .chars()
+                        .last()
+                        .map(|character| character.is_whitespace())
+                        .unwrap_or(true)
+            })?
+            .0;
+        markers.push(position);
+    }
+
+    if markers.windows(2).any(|pair| pair[0] >= pair[1]) {
+        return None;
+    }
+
+    let stem = text[..markers[0]].trim().to_string();
+    let options = std::array::from_fn(|index| {
+        let start = markers[index] + 2;
+        let end = if index + 1 < markers.len() {
+            markers[index + 1]
+        } else {
+            text.len()
+        };
+        text[start..end].trim().to_string()
+    });
+
+    if stem.is_empty() || options.iter().any(|option| option.is_empty()) {
+        return None;
+    }
+
+    Some((stem, options))
+}
+
+fn parse_letter_explanation(value: &str) -> Option<(usize, String)> {
+    let value = value.trim();
+    let letter = value.chars().next()?;
+    let index = match letter {
+        'A' => 0,
+        'B' => 1,
+        'C' => 2,
+        'D' => 3,
+        _ => return None,
+    };
+    let remainder = value[letter.len_utf8()..].trim_start();
+    let explanation = remainder.strip_prefix('.')?.trim().to_string();
+    if explanation.is_empty() {
+        return None;
+    }
+    Some((index, explanation))
+}
+
+/// Parse every existing MCQ format across Chapters 1 and 4–13.
+///
+/// Supported source layouts:
+/// - separate A–D option lines with an inline Answer line (Chapters 1, 4 and 5);
+/// - separate A–D option lines followed by a numbered answer key (Chapters 6–9);
+/// - inline A–D choices with an inline Answer line (Chapters 10–13).
+///
+/// Chapters 2 and 3 intentionally retain their short-answer self-tests.
+pub fn all_quiz_questions() -> Vec<QuizQuestion> {
+    let mut parsed_questions = Vec::new();
+
+    for chapter in chapters() {
         let mut in_mcq = false;
-        let mut pending_question: Option<String> = None;
+        let mut in_answer_key = false;
+        let mut ignore_quick_answer_list = false;
+        let mut pending = Vec::<PendingQuizQuestion>::new();
+
         for raw_line in chapter.body.lines() {
             let line = raw_line.trim();
+
             if line == "MCQ SELF-TEST" {
                 in_mcq = true;
                 continue;
@@ -138,23 +251,126 @@ pub fn quiz_questions() -> Vec<QuizQuestion> {
             if !in_mcq || line.is_empty() {
                 continue;
             }
-            if let Some(explanation) = line.strip_prefix("Answer:") {
-                if let Some(question) = pending_question.take() {
-                    questions.push(QuizQuestion {
-                        chapter_number: chapter.number,
-                        chapter_title: chapter.title.to_string(),
-                        question,
-                        answer: explanation.trim().to_string(),
-                    });
+
+            if line == "ANSWER KEY WITH EXPLANATIONS" {
+                in_answer_key = true;
+                ignore_quick_answer_list = false;
+                continue;
+            }
+            if line == "ANSWER KEY QUICK LIST" {
+                in_answer_key = true;
+                ignore_quick_answer_list = true;
+                continue;
+            }
+
+            if in_answer_key {
+                if ignore_quick_answer_list {
+                    continue;
                 }
-            } else if let Some((number, question)) = line.split_once(". ") {
-                if !number.is_empty() && number.chars().all(|ch| ch.is_ascii_digit()) {
-                    pending_question = Some(question.to_string());
+                if let Some((number, answer)) = parse_numbered_line(line) {
+                    if let Some((correct_option, explanation)) =
+                        parse_letter_explanation(answer)
+                    {
+                        if let Some(question) =
+                            pending.iter_mut().find(|question| question.number == number)
+                        {
+                            question.correct_option = Some(correct_option);
+                            question.explanation = explanation;
+                        }
+                    }
+                }
+                continue;
+            }
+
+            if let Some(answer) = line.strip_prefix("Answer:") {
+                if let Some(question) = pending.last_mut() {
+                    if let Some((correct_option, explanation)) =
+                        parse_letter_explanation(answer)
+                    {
+                        question.correct_option = Some(correct_option);
+                        question.explanation = explanation;
+                    }
+                }
+                continue;
+            }
+
+            if let Some((number, question_text)) = parse_numbered_line(line) {
+                let inline = parse_inline_options(question_text);
+                let (stem, options, legacy_question) = match inline {
+                    Some((stem, options)) => {
+                        (stem, options, Some(question_text.to_string()))
+                    }
+                    None => (
+                        question_text.to_string(),
+                        std::array::from_fn(|_| String::new()),
+                        None,
+                    ),
+                };
+                pending.push(PendingQuizQuestion {
+                    number,
+                    stem,
+                    legacy_question,
+                    options,
+                    correct_option: None,
+                    explanation: String::new(),
+                });
+                continue;
+            }
+
+            if let Some((option_index, option_text)) = parse_option_line(line) {
+                if let Some(question) = pending.last_mut() {
+                    question.options[option_index] = option_text;
                 }
             }
         }
+
+        for question in pending {
+            if question.options.iter().any(|option| option.trim().is_empty()) {
+                continue;
+            }
+            let Some(correct_option) = question.correct_option else {
+                continue;
+            };
+            if question.explanation.trim().is_empty() {
+                continue;
+            }
+
+            let legacy_question = question.legacy_question.unwrap_or_else(|| {
+                format!(
+                    "{}\nA. {}\nB. {}\nC. {}\nD. {}",
+                    question.stem,
+                    question.options[0],
+                    question.options[1],
+                    question.options[2],
+                    question.options[3]
+                )
+            });
+            let answer_letter = ['A', 'B', 'C', 'D'][correct_option];
+
+            parsed_questions.push(QuizQuestion {
+                chapter_number: chapter.number,
+                chapter_title: chapter.title.to_string(),
+                question_number: question.number,
+                question: legacy_question,
+                stem: question.stem,
+                options: question.options,
+                correct_option,
+                answer: format!("{answer_letter}. {}", question.explanation),
+                explanation: question.explanation,
+            });
+        }
     }
-    questions
+
+    parsed_questions
+}
+
+/// Keep the existing Quiz screen scoped to Chapters 10–13 until its new
+/// chapter filter and per-question answer-selection UI are wired.
+pub fn quiz_questions() -> Vec<QuizQuestion> {
+    all_quiz_questions()
+        .into_iter()
+        .filter(|question| question.chapter_number >= 10)
+        .collect()
 }
 
 pub fn one_liners() -> Vec<OneLiner> {
@@ -473,12 +689,75 @@ mod tests {
     #[test]
     fn quiz_bank_extracts_answered_questions_from_new_chapters() {
         let questions = super::quiz_questions();
-        assert!(questions.len() >= 32, "Expected at least 32 MCQs, found {}", questions.len());
+        assert_eq!(questions.len(), 32);
         for chapter in 10..=13 {
-            assert!(questions.iter().any(|question| question.chapter_number == chapter),
-                "No quiz questions for chapter {chapter}");
+            assert_eq!(
+                questions.iter().filter(|question| question.chapter_number == chapter).count(),
+                8,
+                "Unexpected quiz count for chapter {chapter}"
+            );
         }
-        assert!(questions.iter().all(|question| !question.question.is_empty() && !question.answer.is_empty()));
+        assert!(questions.iter().all(|question| {
+            !question.question.is_empty()
+                && !question.answer.is_empty()
+                && question.options.iter().all(|option| !option.is_empty())
+                && question.correct_option < 4
+        }));
+    }
+
+    #[test]
+    fn all_existing_mcqs_are_parsed_with_four_options_and_verified_answers() {
+        let questions = super::all_quiz_questions();
+        assert_eq!(questions.len(), 138, "The existing chapter files should yield 138 distinct MCQs");
+
+        let expected_counts = [
+            (1, 25), (4, 20), (5, 20), (6, 9), (7, 10), (8, 10), (9, 12),
+            (10, 8), (11, 8), (12, 8), (13, 8),
+        ];
+        for (chapter, expected) in expected_counts {
+            assert_eq!(
+                questions.iter().filter(|question| question.chapter_number == chapter).count(),
+                expected,
+                "Unexpected MCQ count for Chapter {chapter}"
+            );
+        }
+
+        assert!(!questions.iter().any(|question| question.chapter_number == 2 || question.chapter_number == 3),
+            "Short-answer self-tests must not be misclassified as MCQs");
+
+        for question in &questions {
+            assert!(!question.stem.is_empty());
+            assert!(question.options.iter().all(|option| !option.trim().is_empty()),
+                "Chapter {} question {} has a missing option", question.chapter_number, question.question_number);
+            assert!(question.correct_option < 4);
+            assert!(!question.explanation.trim().is_empty());
+            assert!(question.answer.starts_with(['A', 'B', 'C', 'D'][question.correct_option]));
+        }
+    }
+
+    #[test]
+    fn quiz_parser_handles_separate_option_rows_and_inline_option_rows() {
+        let questions = super::all_quiz_questions();
+        let chapter_one = questions.iter()
+            .find(|question| question.chapter_number == 1 && question.question_number == 1)
+            .expect("Chapter 1 question 1 is parsed");
+        assert_eq!(chapter_one.stem, "The monomeric building block of DNA is:");
+        assert_eq!(chapter_one.options[1], "Nucleotide");
+        assert_eq!(chapter_one.correct_option, 1);
+
+        let chapter_six = questions.iter()
+            .find(|question| question.chapter_number == 6 && question.question_number == 1)
+            .expect("Chapter 6 question 1 is parsed from the separate answer key");
+        assert_eq!(chapter_six.options[0], "It encodes AMH.");
+        assert_eq!(chapter_six.correct_option, 1);
+        assert!(chapter_six.explanation.contains("SRY encodes a transcription factor"));
+
+        let chapter_ten = questions.iter()
+            .find(|question| question.chapter_number == 10 && question.question_number == 1)
+            .expect("Chapter 10 question 1 is parsed from inline choices");
+        assert_eq!(chapter_ten.stem, "Which component distinguishes one common amino acid from another?");
+        assert_eq!(chapter_ten.options[1], "R group");
+        assert_eq!(chapter_ten.correct_option, 1);
     }
 
     #[test]
