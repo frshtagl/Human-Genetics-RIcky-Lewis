@@ -263,13 +263,6 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
         ui.set_drawer_expanded_section(-1);
         let blocks = format_study_body(chapter.body);
         let sections = chapter_section_rows(chapter.number, &blocks);
-        let main_section_count = sections.iter().filter(|section| section.level == 1).count();
-        let subsection_count = sections.iter().filter(|section| section.level == 2).count();
-        let section_summary = if subsection_count > 0 {
-            format!("{main_section_count} main sections · {subsection_count} subsections")
-        } else {
-            format!("{main_section_count} sections · no nested subsections")
-        };
         let study_blocks = blocks
             .into_iter()
             .map(|block| StudyBlock {
@@ -278,10 +271,6 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
                 detail: block.detail.into(),
             })
             .collect();
-        ui.set_study_sections(model(sections));
-        ui.set_study_section_summary(section_summary.into());
-        ui.set_toc_expanded(false);
-        ui.set_toc_expanded_parent(-1);
         ui.set_jump_target(-1);
         ui.set_study_blocks(model(study_blocks));
         navigate_to(ui, state, "study");
@@ -289,13 +278,38 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
 }
 
 
+
+fn drawer_expanded_section_for_target(rows: &[StudySectionRow], block_index: i32) -> i32 {
+    let Some(row) = rows.iter().find(|row| row.block_index == block_index) else {
+        return -1;
+    };
+
+    if row.level > 1 {
+        row.parent_index
+    } else if row.child_count > 0 {
+        row.block_index
+    } else {
+        -1
+    }
+}
+
 fn select_chapter_section(
     ui: &AppWindow,
     state: &Rc<RefCell<AppState>>,
     chapter_index: usize,
     block_index: i32,
 ) {
+    let expanded_section = {
+        let state_ref = state.borrow();
+        state_ref.chapters.get(chapter_index).map(|chapter| {
+            let blocks = format_study_body(chapter.body);
+            let rows = chapter_section_rows(chapter.number, &blocks);
+            drawer_expanded_section_for_target(&rows, block_index)
+        }).unwrap_or(-1)
+    };
+
     select_chapter(ui, state, chapter_index);
+    ui.set_drawer_expanded_section(expanded_section);
     ui.set_jump_target(block_index);
     ui.set_jump_request(ui.get_jump_request() + 1);
 }
@@ -829,6 +843,47 @@ fn android_main(app: slint::android::AndroidApp) {
 mod chapter_navigation_tests {
     use super::*;
 
+
+
+    #[test]
+    fn drawer_reopens_with_the_selected_heading_context_expanded() {
+        let rows = vec![
+            StudySectionRow {
+                block_index: 10,
+                parent_index: -1,
+                level: 1,
+                label: "2.1 Main section".into(),
+                child_count: 2,
+            },
+            StudySectionRow {
+                block_index: 11,
+                parent_index: 10,
+                level: 2,
+                label: "2.1.1 First subsection".into(),
+                child_count: 0,
+            },
+            StudySectionRow {
+                block_index: 12,
+                parent_index: 10,
+                level: 2,
+                label: "2.1.2 Second subsection".into(),
+                child_count: 0,
+            },
+            StudySectionRow {
+                block_index: 20,
+                parent_index: -1,
+                level: 1,
+                label: "2.2 Standalone section".into(),
+                child_count: 0,
+            },
+        ];
+
+        assert_eq!(drawer_expanded_section_for_target(&rows, 10), 10);
+        assert_eq!(drawer_expanded_section_for_target(&rows, 11), 10);
+        assert_eq!(drawer_expanded_section_for_target(&rows, 12), 10);
+        assert_eq!(drawer_expanded_section_for_target(&rows, 20), -1);
+        assert_eq!(drawer_expanded_section_for_target(&rows, 99), -1);
+    }
 
     #[test]
     fn global_drawer_index_keeps_each_heading_linked_to_its_source_chapter() {
