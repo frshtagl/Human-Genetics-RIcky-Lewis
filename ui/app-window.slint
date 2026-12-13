@@ -708,44 +708,49 @@ export component AppWindow inherits Window {
                         }
                         if root.toc-expanded : VerticalBox {
                             spacing: 4px;
-                            for section in root.study-sections : if section.level == 1 : VerticalBox {
+                            for section in root.study-sections : VerticalBox {
                                 width: 100%;
-                                spacing: 3px;
-                                SectionNavRow {
-                                    label: section.label;
-                                    level: 1;
-                                    has-children: section.child_count > 0;
-                                    expanded: root.toc-expanded-parent == section.block_index;
-                                    dark-mode: root.dark-mode;
-                                    text-color: root.text-color;
-                                    body-color: root.body-color;
-                                    subtle-surface-color: root.subtle-surface-color;
-                                    selected => {
-                                        root.jump-target = section.block_index;
-                                        root.jump-request += 1;
-                                        root.toc-expanded = false;
-                                        root.toc-expanded-parent = -1;
-                                    }
-                                    toggled => {
-                                        root.toc-expanded-parent = root.toc-expanded-parent == section.block_index
-                                            ? -1 : section.block_index;
-                                    }
-                                }
-                                if root.toc-expanded-parent == section.block_index : VerticalBox {
-                                    spacing: 2px;
-                                    for child in root.study-sections : if child.parent_index == section.block_index : SectionNavRow {
-                                        label: child.label;
-                                        level: 2;
-                                        has-children: false;
+                                if section.level == 1 : VerticalBox {
+                                    width: 100%;
+                                    spacing: 3px;
+                                    SectionNavRow {
+                                        label: section.label;
+                                        level: 1;
+                                        has-children: section.child_count > 0;
+                                        expanded: root.toc-expanded-parent == section.block_index;
                                         dark-mode: root.dark-mode;
                                         text-color: root.text-color;
                                         body-color: root.body-color;
                                         subtle-surface-color: root.subtle-surface-color;
                                         selected => {
-                                            root.jump-target = child.block_index;
+                                            root.jump-target = section.block_index;
                                             root.jump-request += 1;
                                             root.toc-expanded = false;
                                             root.toc-expanded-parent = -1;
+                                        }
+                                        toggled => {
+                                            root.toc-expanded-parent = root.toc-expanded-parent == section.block_index
+                                                ? -1 : section.block_index;
+                                        }
+                                    }
+                                    if root.toc-expanded-parent == section.block_index : VerticalBox {
+                                        spacing: 2px;
+                                        for child in root.study-sections : VerticalBox {
+                                            if child.parent_index == section.block_index : SectionNavRow {
+                                                label: child.label;
+                                                level: 2;
+                                                has-children: false;
+                                                dark-mode: root.dark-mode;
+                                                text-color: root.text-color;
+                                                body-color: root.body-color;
+                                                subtle-surface-color: root.subtle-surface-color;
+                                                selected => {
+                                                    root.jump-target = child.block_index;
+                                                    root.jump-request += 1;
+                                                    root.toc-expanded = false;
+                                                    root.toc-expanded-parent = -1;
+                                                }
+                                            }
                                         }
                                     }
                                 }
