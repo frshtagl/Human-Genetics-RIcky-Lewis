@@ -1004,7 +1004,7 @@ mod tests {
         ] {
             assert!(body.contains(&term.to_lowercase()), "Chapter 3 is missing glossary term: {term}");
         }
-        assert!(body.contains("How do gestational age and post-fertilization age differ?"));
+        assert!(body.contains("how do gestational age and post-fertilization age differ?"));
         assert_eq!(
             body.matches("Distinguish CVS from amniocentesis.").count(),
             1,
