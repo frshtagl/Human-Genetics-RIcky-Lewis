@@ -1,117 +1,198 @@
 CHAPTER 11 — GENE EXPRESSION AND EPIGENETICS
 
 CHAPTER SNAPSHOT
-Gene expression changes across tissues and over time. Epigenetic mechanisms influence which parts of the genome are accessible without changing the DNA base sequence. Alternative RNA processing, noncoding RNAs and the large non-protein-coding portion of the genome further expand how genetic information is used.
+The same genome can support many cell types because genes are regulated differently across tissues and over time. Transcription factors, chromatin structure, DNA methylation, RNA processing and noncoding RNAs influence which gene products are made. Alternative RNA processing and protein modification expand the products that can arise from a limited number of protein-coding genes. The non-protein-coding genome contains regulatory sequences, RNA genes, repeats and sequences whose functions remain uncertain.
 
 LEARNING OUTCOMES
 1. Define epigenetic.
 2. Explain how placenta development, globin-chain switching, organ development and changing cellular proteins illustrate gene expression.
 3. Explain how small molecules binding histone proteins control gene expression by remodelling chromatin.
-4. Explain how microRNAs and microproteins control transcription.
-5. Explain how division of genes into exons and introns maximises encoded proteins.
+4. Explain how microRNAs and microproteins control transcription and protein activity.
+5. Explain how division of genes into exons and introns maximises encoded products.
 6. Discuss how viral DNA, noncoding RNAs and repeated DNA sequences account for large proportions of the human genome.
 
 11.1 GENE EXPRESSION THROUGH TIME AND TISSUE
-Gene expression is the use of information in a gene to produce a functional RNA or protein. The textbook defines the transcriptome as the collection of mRNA molecules in a cell. Single-cell transcriptomics catalogs mRNAs in individual cells, while proteomics catalogs the proteins a cell makes under particular conditions. Different tissues express different suites of genes, and a tissue can alter expression as an organism develops, ages or responds to its environment.
+Gene expression is the use of information in a gene to produce a functional RNA or protein. The supplied textbook defines the transcriptome as the collection of mRNA molecules in a cell. In broader modern usage, transcriptome can mean the full set of RNA transcripts, including noncoding RNAs, detected in a cell or tissue under defined conditions. Always check which RNA classes an experiment actually measures.
 
-Housekeeping genes support basic cellular functions and are expressed in many cell types. Other genes are tissue-specific, developmental-stage-specific or responsive to internal and external signals. Gene expression is dynamic rather than fixed.
+Some genes support basic processes needed by many cells and are often called housekeeping genes. Other genes are expressed in particular cell types, developmental stages or environmental conditions. A neuron, muscle cell and pancreatic beta cell contain broadly the same inherited nuclear genome but use different gene-expression programmes. Expression is dynamic, not a fixed property of a cell.
 
 11.1.1 Placenta development
-The placenta contains specialised cell populations. Gene-expression patterns help explain how placental cells invade the uterine lining, establish blood supply, produce hormones and modulate maternal immune responses. Single-cell transcriptomics distinguishes expression profiles of different placental cell types and follows their changing roles.
+The placenta contains several specialised cell populations that perform different tasks. Trophoblast lineages contribute to implantation, invasion of the uterine lining, remodelling of maternal blood vessels and exchange between maternal and fetal compartments. Placental endocrine signals help maintain pregnancy, while local immune interactions support tolerance of the genetically distinct fetus. These functions depend on gene-expression programmes that change as placental cells differentiate and mature.
+
+Single-cell transcriptomics measures RNA profiles in individual cells. It can distinguish cell populations that would be blended together in a bulk-tissue sample. However, an RNA profile is not a direct measurement of protein abundance or activity, and the result depends on tissue sampling, cell composition, RNA quality and analysis methods.
 
 11.1.2 Globin-chain switching
-Haemoglobin contains globin polypeptide chains. The types of globin chains expressed change during development: embryonic, fetal and adult haemoglobins have different globin-chain compositions. The switch illustrates how genes in a family are activated or reduced at particular stages. Protein composition changes without a change in the DNA sequence of the globin genes.
+Haemoglobin is a tetramer made from two alpha-like and two beta-like globin chains. The globin genes are expressed in a developmental sequence. Embryonic haemoglobins contain zeta- and epsilon-type chains; fetal haemoglobin (HbF) is mainly alpha-2/gamma-2; adult haemoglobin A (HbA) is mainly alpha-2/beta-2, with a smaller amount of alpha-2/delta-2 haemoglobin A2.
+
+HbF has a higher oxygen affinity than adult HbA, partly because gamma chains interact less strongly with 2,3-bisphosphoglycerate. This helps fetal blood take up oxygen across the placenta. After birth, gamma-globin expression falls and beta-globin expression rises. Promoters, distal regulatory elements and transcription factors coordinate this switch. The changing haemoglobin composition illustrates developmental regulation: the DNA sequence need not change for the protein product to change.
 
 11.1.3 Organ development and cell specialisation
-As organs develop, cells acquire specialised functions by turning selected genes on or off. A collagen-producing cell expresses a different gene set from a muscle cell that produces contractile proteins. Similar specialised cell fates can arise through different sequences and timing of gene expression.
+During development, progenitor cells respond to signalling molecules and transcription factors that activate some genes while repressing others. In the pancreas, for example, related progenitor populations give rise to exocrine cells that release digestive enzymes and endocrine cells that release hormones such as insulin. The resulting cell types retain different expression programmes. This is one reason that the same genome can support specialised tissues.
+
+11.1.4 Transcriptomics and proteomics
+Transcriptomics measures RNA molecules; proteomics measures proteins. RNA sequencing can estimate relative transcript abundance, identify splice isoforms and compare expression across samples. Proteomic methods can identify and quantify proteins and some post-translational modifications. RNA and protein levels do not always correspond because translation efficiency, protein processing, localisation and degradation also regulate protein abundance.
+
+A gene-expression signature may help classify a tissue, identify a disease-associated pattern or monitor a response to treatment. An association between an expression profile and a disease does not by itself prove that the altered genes caused the disease. Tissue, timing, cell mixture, treatment and technical platform all affect interpretation.
 
 11.2 CONTROL OF GENE EXPRESSION
-Gene expression is regulated by chromatin structure, transcription factors, RNA processing and RNA stability. DNA associates with histone proteins to form chromatin. Chemical groups attached to histones influence DNA packaging and accessibility to transcription machinery.
+Gene expression is regulated at several stages, including chromatin accessibility, transcription initiation, RNA processing, RNA stability and translation. DNA associates with histone proteins to form chromatin. The basic nucleosome consists of DNA wrapped around a histone octamer. Histone tails can be chemically modified, and ATP-dependent chromatin-remodelling complexes can reposition or restructure nucleosomes. These processes influence whether regulatory DNA is accessible to transcription factors and RNA polymerase.
 
 11.2.1 Histone modification and chromatin remodelling
-The three major small chemical groups discussed in the textbook are acetyl, methyl and phosphate groups. Acetylation and phosphorylation of certain histone proteins enable transcription of associated genes by making DNA more accessible to transcription factors and RNA polymerase. Deacetylases remove acetyl groups and can shut transcription off. In the textbook model, methylation at specific histone sites attracts proteins that prevent transcription and can spread gene silencing. These changes are epigenetic because they alter gene activity without changing the DNA base sequence.
+Histones are not merely spools for DNA. Their chemical modifications can create binding sites for proteins that activate, repress or otherwise regulate gene expression. Enzymes that add marks are often called writers; proteins that recognise them are readers; enzymes that remove them are erasers. The effect depends on the histone, the amino-acid residue, the modification and the surrounding chromatin context.
 
-Chromatin-remodelling complexes reposition or restructure nucleosomes, changing DNA accessibility. Epigenetic changes do not alter the DNA base sequence. Many are reversible and can be maintained through cell division; transmission through multiple generations is more limited and locus-dependent.
+11.2.1.1 Histone acetylation, methylation and phosphorylation
+Histone acetyltransferases add acetyl groups, commonly to lysine residues in histone tails. Acetylation reduces the positive charge on lysine and is generally associated with more accessible chromatin and active regulatory regions. Bromodomain-containing proteins can recognise acetylated lysines and help recruit transcriptional machinery. Histone deacetylases remove acetyl groups and can contribute to transcriptional repression.
+
+Histone methylation is not a universal off-switch. Its effect depends on the residue and the number of methyl groups. H3K4 trimethylation (H3K4me3) is commonly associated with active promoters, whereas H3K27 trimethylation (H3K27me3) and H3K9 trimethylation (H3K9me3) are commonly associated with repressed chromatin. These are useful patterns, not absolute rules for every gene or cell type. Histone phosphorylation is also context-dependent and can participate in transcriptional regulation, chromosome condensation and DNA-damage responses.
+
+ATP-dependent chromatin-remodelling complexes use energy to slide, eject or restructure nucleosomes. This changes DNA accessibility without changing the underlying DNA sequence. Histone modification and nucleosome remodelling work together, but they are distinct mechanisms.
+
+11.2.1.2 DNA methylation
+In mammalian cells, DNA methylation commonly involves addition of a methyl group to the fifth carbon of cytosine, producing 5-methylcytosine (5mC), most often at cytosines followed by guanine (CpG sites). Regions rich in CpG sites are called CpG islands; many occur near gene promoters. Methylation of a promoter-associated CpG island is often associated with reduced transcription. It can interfere with transcription-factor binding and recruit methyl-CpG-binding proteins and other repressive complexes.
+
+DNA methylation is context-dependent. Promoter methylation is often repressive, but methylation within gene bodies does not have the same simple relationship with transcription. A methylated site should therefore not be interpreted as proof that an entire gene is switched off.
+
+DNA methyltransferases establish and maintain methylation patterns. DNMT3A and DNMT3B are major de novo methyltransferases: they establish methylation at previously unmethylated sites. DNMT1 preferentially recognises hemi-methylated DNA after replication and helps copy the pattern onto the newly synthesised strand. TET enzymes can oxidise 5mC through modified intermediates; further processing, including base-excision repair, can restore unmodified cytosine. Methylation can also be diluted over cell divisions if maintenance does not occur.
+
+11.2.1.3 Epigenetic memory and inheritance
+Epigenetic regulation changes gene activity or chromatin state without changing the DNA base sequence. Some cell-specific patterns are maintained through mitosis, helping daughter cells preserve their identity. This is not the same as saying that every epigenetic mark is permanent or is passed to offspring.
+
+Many epigenetic marks are extensively reset during germ-cell development and early embryogenesis. Some specialised regions escape or undergo controlled re-establishment. Genomic imprinting is a parent-of-origin pattern in which selected genes are expressed differently depending on whether the allele came from the mother or father. X-chromosome inactivation is another major example of stable, chromosome-wide gene silencing in cells with more than one X chromosome. The long noncoding RNA XIST participates in initiating X inactivation. See Chapter 6 for the inheritance and clinical consequences of imprinting and X-linked dosage compensation.
 
 11.2.2 MicroRNAs and microproteins
-MicroRNAs are short noncoding RNAs (about 21–22 bases in the textbook description) that bind selected mRNAs and block their translation into protein. Microproteins are very small proteins that fit into structural pockets of larger proteins and alter their function. Do not confuse microproteins with microRNAs: one is a small protein, the other is a short RNA.
+MicroRNAs (miRNAs) are short noncoding RNAs that regulate gene expression after transcription. A typical animal miRNA gene is transcribed into a primary miRNA (pri-miRNA). In the nucleus, the Drosha–DGCR8 Microprocessor complex cuts the pri-miRNA to produce a hairpin precursor. Exportin-5 transports this precursor to the cytoplasm, where Dicer processes it into a short RNA duplex. One strand is loaded into an Argonaute protein to form the core of the RNA-induced silencing complex (RISC).
+
+The miRNA guide strand directs RISC to target mRNAs, often through partial base pairing involving a short seed region and sites in the 3′ untranslated region. This usually reduces protein production by repressing translation and promoting mRNA deadenylation, decapping or degradation. A single miRNA can influence many transcripts, and one transcript can be regulated by several miRNAs. The effect depends on the cell type, target abundance and regulatory context.
+
+Microproteins are small translated polypeptides, often encoded by small open reading frames (sORFs). Depending on the operational definition, they are commonly fewer than about 100–150 amino acids. They are proteins, not RNAs. Some bind to larger protein complexes or alter processes such as ion transport, metabolism and signalling. Ribosome profiling and mass spectrometry have helped identify them, but a predicted short open reading frame is not automatically proof that a stable, functional microprotein is produced. Each proposed function requires experimental evidence.
 
 11.3 MAXIMISING GENETIC INFORMATION
-Many eukaryotic genes contain exons and introns. Exons are retained in mature RNA, while introns are removed during splicing. Alternative splicing combines exons in different ways, allowing one gene to produce multiple mRNA transcripts and potentially different protein products. The number and function of products depend on transcript stability, translation and tissue context.
+Many eukaryotic genes contain exons and introns. During pre-mRNA splicing, introns are removed and exons are joined. The spliceosome, built from small nuclear RNAs and associated proteins, recognises splice sites and catalyses this process. Alternative splicing allows a single gene to produce different mature RNA transcripts by changing which exons or splice sites are used.
 
-Alternative splicing can involve exon skipping, alternative 5′ or 3′ splice sites and intron retention. Introns can also contain sequences that encode regulatory RNAs, including microRNAs. Protein diversity is further increased by post-translational modification and by cleavage of a precursor polypeptide into two functional proteins. A change in splicing can alter a protein sequence, remove a functional domain or change whether an RNA is translated.
+11.3.1 Alternative splicing
+Common patterns include exon skipping, alternative 5′ splice-site use, alternative 3′ splice-site use, mutually exclusive exons and intron retention. RNA-binding proteins and cell-specific signalling pathways influence which splice sites are selected. As a result, different tissues or developmental stages can produce different transcript isoforms from the same gene.
+
+Not every transcript isoform produces a distinct protein. Some differences occur only in untranslated regions; some transcripts are unstable or are degraded by nonsense-mediated decay; and some alternative products may have altered localisation, stability or function. A change in splicing can remove a functional protein domain, alter the reading frame or introduce a premature stop codon.
+
+The supplied textbook illustrates how overlapping and alternative gene structures can increase information. A sequence within an intron of one gene may function as an exon in another transcript or gene, sometimes on the opposite DNA strand. Introns can also contain regulatory elements and noncoding RNA genes. These arrangements mean that an intronic variant is not automatically harmless.
+
+11.3.2 Other sources of protein diversity
+Alternative promoter use and alternative polyadenylation can change transcript structure and regulation. RNA editing can alter selected RNA bases. After translation, proteins may be phosphorylated, glycosylated, lipidated, cleaved or assembled with other subunits. A precursor polypeptide can be cut into multiple functional products. These processes increase molecular diversity, but they do not mean that every transcript or precursor yields a stable, functional protein.
 
 11.4 MOST OF THE HUMAN GENOME DOES NOT ENCODE PROTEIN
-Only about 1.5% of human DNA directly encodes protein, according to the supplied chapter. The remaining genome includes viral sequences, genes for noncoding RNAs, pseudogenes, introns, promoters and other control sequences, and repeated sequences such as transposons. Non-protein-coding DNA is not automatically nonfunctional.
+The supplied textbook estimates that about 1.5% of human DNA directly encodes protein. The exact estimate depends on genome annotation and what is counted as protein-coding sequence. The remainder includes introns, regulatory DNA, noncoding RNA genes, pseudogenes, repeated sequences and other regions. “Noncoding” means that a sequence does not directly encode a conventional protein; it does not mean that every such sequence is functional. Some regions have established roles, while the function of many others remains uncertain.
 
 11.4.1 Viral DNA
-Some viruses leave DNA sequences in host genomes. Retroviruses use reverse transcriptase to copy their RNA genome into DNA, which can then insert into a human chromosome. Inherited viral-derived sequences are part of the non-protein-coding genome; their presence does not mean that an infectious virus is present.
+Some viral sequences became integrated into the genomes of ancestral germ cells and were inherited by later generations. Endogenous retroviral sequences are remnants of ancient retroviral integrations. Most are fragmented or inactive and do not represent an infectious virus in the person carrying them. Some have been co-opted by the host and contribute regulatory sequences or other functions. Their presence alone is not evidence of an active infection.
 
 11.4.2 Noncoding RNAs
-Noncoding RNA genes produce RNA molecules that are not translated into proteins. Examples include rRNA, tRNA, snRNA, miRNA and long noncoding RNA. These molecules participate in protein synthesis, RNA processing, gene regulation and chromatin organisation. Non-protein-coding DNA is therefore not simply “junk.”
+Noncoding RNAs are transcribed but are not translated into conventional proteins. Important classes include:
+• Transfer RNA (tRNA), which brings amino acids to the ribosome.
+• Ribosomal RNA (rRNA), which forms structural and catalytic parts of ribosomes.
+• Small nuclear RNA (snRNA), which participates in spliceosome function.
+• Small nucleolar RNA (snoRNA), which helps process and modify ribosomal RNA.
+• MicroRNA (miRNA) and small interfering RNA (siRNA), which guide post-transcriptional gene silencing.
+• Piwi-interacting RNA (piRNA), which helps suppress transposable elements in germ cells.
+• Long noncoding RNA (lncRNA), a broad group of transcripts that can influence chromatin, transcription, RNA processing or molecular organisation.
+• XIST RNA, which participates in X-chromosome inactivation.
+• Telomerase RNA, which provides the template used by telomerase to extend chromosome ends.
 
-11.4.3 Repeated DNA sequences
-Repeated DNA occurs in many forms, including transposons, segmental duplications, pseudogene copies, simple sequence repeats, telomeres and centromeric sequences. Some repeats contribute to chromosome structure and genome organisation; others can provide raw material for evolutionary change or influence mutation and recombination.
+Pseudogenes are gene-like DNA sequences related to functional genes but generally do not encode the corresponding conventional protein. Some are transcribed and may influence gene regulation; others are inactive remnants. Their function must be assessed individually.
+
+11.4.3 Repeated DNA and transposable elements
+Repeated DNA occurs as tandem repeats, segmental duplications and interspersed repeats. Transposable elements are DNA sequences that can move or copy themselves to new genomic locations. Retrotransposons move through an RNA intermediate. LINE-1 elements retain the machinery needed for their own retrotransposition, whereas SINEs such as Alu elements are non-autonomous and use proteins supplied by other elements. Most copies in the human genome are no longer mobile, although some LINE-1 activity persists.
+
+Transposable-element insertions can disrupt coding or regulatory sequences, alter gene expression, promote recombination between similar repeats or contribute new regulatory material. Repeated DNA also has structural roles: telomeric repeats help protect chromosome ends, while repetitive sequences contribute to centromere organisation. The amount and classification of repetitive DNA depend on the reference assembly and annotation method, so avoid treating one percentage as universal.
 
 HIGH-YIELD COMPARISON
-| Concept | Main point | Example |
+| Concept | Main mechanism | Key distinction |
 | --- | --- | --- |
-| Tissue-specific expression | Different cell types express different genes | Collagen-producing versus muscle cells |
-| Developmental expression | Expression changes with stage | Globin-chain switching |
-| Epigenetic regulation | Gene activity changes without DNA sequence change | Histone modification |
-| Alternative splicing | Exon combinations vary | Different isoforms from one gene |
-| Noncoding RNA | RNA functions without protein translation | miRNA, rRNA, tRNA |
-| Repeated DNA | Repeated sequences occur throughout genome | Tandem and interspersed repeats |
+| DNA methylation | Adds 5mC, commonly at CpG sites | Promoter methylation is often associated with repression; context matters |
+| Histone acetylation | Adds acetyl groups to histone lysines | Often associated with accessible chromatin and active regulatory regions |
+| Histone methylation | Adds methyl groups to specific histone residues | Can be activating or repressive depending on the residue and mark |
+| Chromatin remodelling | Repositions or restructures nucleosomes | Changes DNA access using ATP; does not alter DNA sequence |
+| miRNA | Guide RNA directs Argonaute/RISC to target mRNA | RNA-based post-transcriptional regulation |
+| Microprotein | Small polypeptide translated from an sORF | A protein, not a microRNA |
+| Transcriptomics | Measures RNA abundance and isoforms | Does not directly measure protein abundance or activity |
+| Proteomics | Measures proteins and selected modifications | Reflects translation, processing, localisation and degradation as well as transcription |
+| LINE | Autonomous retrotransposon | Encodes proteins needed for its own copying and insertion |
+| SINE | Non-autonomous retrotransposon | Uses machinery supplied by other mobile elements |
 
 COMMON EXAM TRAPS
-• Gene-expression changes do not necessarily indicate DNA mutation.
-• Transcriptome means RNA present in a cell or tissue at a particular time.
-• Histone methylation is context-dependent.
-• MicroRNA is RNA; a microprotein is a small protein.
-• Introns are removed; exons are retained in mature RNA.
-• Alternative splicing can increase transcript and protein diversity.
-• Noncoding DNA includes functional regulatory and RNA-producing sequences.
-• Endogenous viral remnants are not automatically infectious viruses.
+• Gene-expression changes do not require a change in DNA sequence.
+• The transcriptome may be defined narrowly as mRNA or broadly as all RNA; state the assay scope.
+• Histone methylation is not always repressive; the modified residue and methylation state matter.
+• DNA methylation commonly occurs at CpG sites; promoter methylation is often, but not invariably, associated with repression.
+• DNMT3A/3B establish many de novo methylation patterns; DNMT1 helps maintain patterns after DNA replication.
+• Mitotic epigenetic memory is not proof of routine transgenerational inheritance in humans.
+• miRNA is a short RNA; a microprotein is a translated peptide.
+• Alternative splicing can produce different transcripts, but not every transcript produces a distinct stable protein.
+• Introns can contain regulatory sequences or other genes.
+• Noncoding DNA is not automatically functional, and it is not automatically useless.
+• Endogenous retroviral sequences are inherited genomic remnants, not necessarily active viruses.
+• LINEs and SINEs are both interspersed repeats, but LINEs are autonomous whereas SINEs are not.
 
 ACTIVE RECALL
-1. What is the transcriptome? Answer: RNA molecules present in a cell or tissue at a particular time.
-2. What does globin-chain switching demonstrate? Answer: Developmental gene-expression changes alter haemoglobin composition.
-3. How can histone modifications influence transcription? Answer: They alter chromatin interactions and DNA accessibility.
-4. How do microRNAs reduce protein production? Answer: They bind target RNAs and reduce translation or promote RNA degradation.
-5. How can one gene produce multiple transcripts? Answer: Alternative splicing combines exons in different ways.
-6. Name three non-protein-coding genome components. Answer: Introns, regulatory sequences and noncoding RNA genes; repeats and endogenous viral sequences are further examples.
+1. What is the difference between the textbook and broad modern definitions of transcriptome? Answer: The textbook uses the mRNA collection; broader usage includes all RNA transcripts, including noncoding RNAs.
+2. Why can two cell types with the same genome make different proteins? Answer: They activate different gene-expression programmes through transcription factors, chromatin and RNA regulation.
+3. What is the usual effect of promoter-associated CpG-island methylation? Answer: It is often associated with reduced transcription through altered factor binding and recruitment of repressive proteins.
+4. Why is histone methylation not always a silencing signal? Answer: Its effect depends on the histone residue and the methylation state; H3K4me3 is often active, while H3K27me3 is often repressive.
+5. Which enzymes establish and maintain DNA methylation? Answer: DNMT3A/3B establish de novo patterns; DNMT1 helps maintain them after replication.
+6. How is a canonical animal miRNA processed? Answer: Drosha–DGCR8, Exportin-5, Dicer and Argonaute/RISC act in sequence.
+7. Name three alternative-splicing patterns. Answer: Exon skipping, alternative 5′ or 3′ splice-site use, mutually exclusive exons and intron retention.
+8. Why is an intronic variant not automatically harmless? Answer: It may alter splicing or regulatory elements, or affect an overlapping gene or noncoding RNA.
 
 MCQ SELF-TEST
-1. The transcriptome is: A. All DNA B. mRNA molecules in a cell C. All proteins in blood D. All chromosome bands
-Answer: B. The supplied textbook defines the transcriptome as the collection of mRNA molecules in a cell.
-2. Globin-chain switching is: A. DNA deletion B. Developmental gene-expression change C. Nondisjunction D. Protein digestion
-Answer: B. Different globin genes are expressed at different developmental stages.
-3. Which histone modification is often associated with more accessible chromatin? A. Acetylation B. Every methylation mark C. DNA deletion D. Translocation
-Answer: A. Histone acetylation is commonly associated with more open chromatin, although context matters.
-4. A microRNA is: A. A small protein B. A short noncoding RNA C. A chromosome D. A DNA polymerase
-Answer: B. MicroRNAs bind selected mRNAs and block their translation into protein.
-5. Alternative splicing involves: A. DNA replication B. Different exon combinations C. Chromosome duplication D. Protein degradation only
-Answer: B. Alternative splicing produces different mature transcripts from a pre-mRNA.
-6. Which statement is correct? A. All noncoding DNA is useless B. Noncoding DNA includes regulatory sequences and RNA genes C. All repeats are viral D. Introns encode all proteins
-Answer: B. Noncoding regions include functional elements.
-7. Endogenous retroviral sequences are: A. Always infectious viruses B. Ancient viral-derived sequences integrated in inherited genomes C. Mitochondrial ribosomes D. Histones
-Answer: B. They are remnants of ancestral viral insertions; most are not infectious viruses.
-8. Which comparison is correct? A. miRNA is a protein B. Microprotein is a small protein C. Introns remain in all mature mRNA D. Exons are always removed
-Answer: B. Microproteins are small proteins; miRNAs are noncoding RNAs.
+1. Which statement best describes the broad modern use of “transcriptome”? A. All DNA in a cell B. All RNA transcripts detected in a cell or tissue C. All proteins in plasma D. Only ribosomal proteins
+Answer: B. In broad usage, transcriptome includes coding and noncoding RNA transcripts; some textbooks use the narrower mRNA definition.
+
+2. A promoter CpG island becomes heavily methylated. What is the most likely general consequence? A. Increased transcription in every context B. Reduced transcription through altered factor binding and recruitment of repressive proteins C. A frameshift mutation D. Automatic chromosome duplication
+Answer: B. Promoter-associated CpG methylation is commonly linked to repression, although the effect depends on genomic context.
+
+3. Which histone mark is commonly associated with active promoters? A. H3K4me3 B. H3K27me3 C. H3K9me3 D. DNA 5mC at a promoter
+Answer: A. H3K4me3 is a common active-promoter mark; H3K27me3 and H3K9me3 are commonly associated with repression.
+
+4. Which enzyme primarily maintains established CpG methylation patterns after DNA replication? A. Dicer B. DNMT1 C. Drosha D. RNA polymerase II
+Answer: B. DNMT1 preferentially recognises hemi-methylated DNA and helps copy the pattern onto the new strand.
+
+5. Which sequence correctly describes canonical animal miRNA processing? A. Dicer → Drosha → Exportin-5 → ribosome B. Drosha–DGCR8 → Exportin-5 → Dicer → Argonaute/RISC C. DNMT1 → TET → spliceosome D. RNA polymerase → proteasome → ribosome
+Answer: B. The pri-miRNA is processed in the nucleus, exported as a precursor, cut by Dicer and loaded into Argonaute/RISC.
+
+6. A splice-site variant causes an exon to be skipped. Which process has been directly altered? A. DNA replication B. Pre-mRNA splicing C. Chromosome segregation D. Protein glycosylation
+Answer: B. Splice-site changes can alter exon recognition and produce abnormal transcript isoforms.
+
+7. Which statement correctly distinguishes a microprotein from a microRNA? A. Both are DNA sequences B. A microprotein is a translated short polypeptide; a microRNA is a noncoding RNA C. A microRNA is a histone D. A microprotein is a spliceosome
+Answer: B. Microproteins arise from translated small open reading frames, whereas miRNAs regulate target RNAs.
+
+8. Which statement about LINEs and SINEs is correct? A. Both are always protein-coding genes B. LINEs are autonomous retrotransposons; SINEs use machinery supplied by other elements C. SINEs encode their own reverse transcriptase D. LINEs are tandem repeats at telomeres
+Answer: B. LINEs can encode proteins required for their own retrotransposition; SINEs are non-autonomous.
 
 GLOSSARY
-Gene expression — Use of genetic information to produce functional RNA or protein.
-Transcriptome — The collection of mRNA molecules in a cell, as defined in the supplied textbook.
-Epigenetic — Gene-activity regulation without changing DNA base sequence.
-Histone modification — Chemical alteration of histones that can affect chromatin and transcription.
-MicroRNA — Short noncoding RNA regulating target RNA.
-Microprotein — Small protein influencing cellular regulatory processes.
-Alternative splicing — Different mature RNA transcripts produced by varying exon inclusion.
-Endogenous retroviral sequence — Inherited genomic sequence derived from an ancestral retroviral insertion.
+Alternative splicing — Production of different mature RNA transcripts from one pre-mRNA by varying exon or splice-site use.
+Argonaute — Protein that binds a small-RNA guide and forms the core of RISC.
+Chromatin remodelling — ATP-dependent repositioning or restructuring of nucleosomes.
+CpG site — DNA position where cytosine is followed by guanine on the same strand.
+CpG island — Region with a relatively high frequency of CpG dinucleotides, often near promoters.
+DNMT — DNA methyltransferase that adds methyl groups to cytosine.
+Epigenetic — Regulation or cellular memory involving chromatin or gene activity without changing the DNA base sequence.
+Histone modification — Chemical change to a histone that can influence chromatin interactions and gene regulation.
+LINE — Long interspersed nuclear element; an autonomous class of retrotransposon.
+Long noncoding RNA — Noncoding RNA generally longer than 200 nucleotides.
+Microprotein — Small polypeptide often encoded by a small open reading frame.
+MicroRNA — Short noncoding RNA that guides post-transcriptional repression of target RNAs.
+Proteomics — Study or measurement of proteins made by a cell, tissue or organism.
+RISC — RNA-induced silencing complex that uses a small-RNA guide to regulate target transcripts.
+SINE — Short interspersed nuclear element; a non-autonomous class of retrotransposon.
+Transcriptome — RNA molecules expressed in a cell or tissue under defined conditions; some sources use a narrower mRNA-only definition.
+TET enzyme — Enzyme that oxidises 5-methylcytosine and participates in DNA demethylation pathways.
 
 SELECTED REFERENCES
 • Supplied Human Genetics textbook, Chapter 11, “Gene Expression and Epigenetics,” sections 11.1–11.4.
-• NHGRI, Epigenomics Fact Sheet: https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet
+• National Human Genome Research Institute, Epigenomics Fact Sheet: https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet
+• Rolls W, Wilson MD, Sproul D. Using human disease mutations to understand de novo DNA methyltransferase function. Biochemical Society Transactions. 2024. https://doi.org/10.1042/BST20231017
+• Kim H, Lee YY, Kim VN. The biogenesis and regulation of animal microRNAs. Nature Reviews Molecular Cell Biology. 2025;26:276–296. https://doi.org/10.1038/s41580-024-00805-0
+• Jaunbocus N, Ebenki V, Su H, Slavoff SA. Eukaryotic Microproteins. Annual Review of Biochemistry. 2025;94:1–28. https://doi.org/10.1146/annurev-biochem-080124-012840
+• NHGRI, Talking Glossary of Genomic and Genetic Terms: https://www.genome.gov/genetics-glossary
 
 EDITORIAL NOTE
-The learning outcomes and section order follow the supplied Chapter 11. Examples are summarised for revision; the source chapter contains the full developmental and genomic examples.
+The section order and six learning outcomes follow the supplied Chapter 11. The original textbook examples are retained as concepts but rewritten in original language. Numerical estimates for noncoding DNA and repeat classes are annotation-dependent and should not be treated as universal constants. Related reading: Chapter 6 for X-inactivation and imprinting; Chapter 9 for base-excision repair; Chapter 10 for transcription, RNA processing and translation.
