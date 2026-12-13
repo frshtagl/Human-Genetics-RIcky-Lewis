@@ -4,9 +4,10 @@ component ActionButton inherits Rectangle {
     in property<string> label;
     in property<bool> primary: false;
     in property<bool> dark-mode: false;
+    in property<color> accent-color: #087e8b;
     callback clicked();
     height: 40px;
-    background: root.primary ? (root.dark-mode ? #0b9ba7 : #087e8b) : (root.dark-mode ? #26394a : #edf4f7);
+    background: root.primary ? root.accent-color : (root.dark-mode ? #26394a : #edf4f7);
     border-radius: 11px;
     border-width: root.primary ? 0px : 1px;
     border-color: root.dark-mode ? #3b5264 : #d6e3e9;
@@ -79,7 +80,7 @@ component SectionNavRow inherits Rectangle {
     callback toggled();
 
     width: 100%;
-    height: root.level == 1 ? 48px : root.level == 2 ? 46px : 44px;
+    height: root.level == 1 ? 64px : root.level == 2 ? 64px : 62px;
     background: root.active ? root.accent-soft-color : (root.level == 1 ? root.subtle-surface-color : transparent);
     border-radius: 8px;
 
@@ -100,8 +101,9 @@ component SectionNavRow inherits Rectangle {
                 Text {
                     text: root.label;
                     color: root.active ? root.accent-color : (root.level == 1 ? root.text-color : root.body-color);
-                    font-size: root.level == 1 ? 13px : 12px;
+                    font-size: root.level == 1 ? 14px : 13px;
                     font-weight: root.active ? 750 : (root.level == 1 ? 700 : 550);
+                    line-height-factor: 1.1;
                     wrap: word-wrap;
                     vertical-alignment: center;
                     width: 100%;
@@ -146,6 +148,50 @@ component DrawerNavItem inherits Rectangle {
         font-weight: root.selected ? 750 : 600;
         vertical-alignment: center;
         wrap: word-wrap;
+    }
+    TouchArea {
+        width: 100%;
+        height: 100%;
+        clicked => { root.clicked(); }
+    }
+}
+
+component PaletteOption inherits Rectangle {
+    in property<string> label;
+    in property<bool> selected: false;
+    in property<color> swatch-color: #087e8b;
+    in property<color> surface-color: #ffffff;
+    in property<color> border-color: #d6e3e9;
+    in property<color> text-color: #26384a;
+    in property<color> accent-soft-color: #e3f3f5;
+    callback clicked();
+
+    width: 76px;
+    height: 40px;
+    background: root.selected ? root.accent-soft-color : root.surface-color;
+    border-width: root.selected ? 2px : 1px;
+    border-color: root.selected ? root.swatch-color : root.border-color;
+    border-radius: 8px;
+
+    HorizontalBox {
+        width: 100%;
+        height: 100%;
+        padding: 5px;
+        spacing: 4px;
+        alignment: center;
+        Rectangle {
+            width: 10px;
+            height: 10px;
+            border-radius: 5px;
+            background: root.swatch-color;
+        }
+        Text {
+            text: root.label;
+            color: root.text-color;
+            font-size: 9px;
+            font-weight: root.selected ? 800 : 650;
+            vertical-alignment: center;
+        }
     }
     TouchArea {
         width: 100%;
@@ -295,6 +341,7 @@ component QuizQuestionCard inherits Rectangle {
             label: "CHECK ANSWER";
             primary: true;
             dark-mode: root.dark-mode;
+            accent-color: root.accent-color;
             width: 142px;
             clicked => {
                 root.submitted = true;
@@ -349,7 +396,7 @@ component FontSizeControl inherits HorizontalBox {
     callback changed(int);
     spacing: 6px;
     Text {
-        text: "TEXT SIZE";
+        text: "SIZE";
         color: root.dark-mode ? #a4b5c4 : #647589;
         font-size: 10px;
         font-weight: 800;
@@ -358,14 +405,14 @@ component FontSizeControl inherits HorizontalBox {
     ActionButton {
         label: "A−";
         dark-mode: root.dark-mode;
-        width: 40px;
+        width: 36px;
         height: 40px;
         clicked => { root.changed(root.font-size > 12 ? root.font-size - 1 : 12); }
     }
     ActionButton {
         label: "A+";
         dark-mode: root.dark-mode;
-        width: 40px;
+        width: 36px;
         height: 40px;
         clicked => { root.changed(root.font-size < 24 ? root.font-size + 1 : 24); }
     }
@@ -564,17 +611,46 @@ export component AppWindow inherits Window {
     in-out property<bool> dark-mode: false;
     in-out property<int> color-scheme: 0;
     in-out property<int> reading-font-size: 16;
-    out property<color> canvas-color: root.dark-mode ? #101a24 : #f3f6fa;
-    out property<color> surface-color: root.dark-mode ? #1b2a38 : #ffffff;
-    out property<color> subtle-surface-color: root.dark-mode ? #233544 : #eaf0f5;
-    out property<color> border-color: root.dark-mode ? #34495a : #e0e8ef;
-    out property<color> text-color: root.dark-mode ? #edf3f8 : #142638;
-    out property<color> body-color: root.dark-mode ? #d2dee8 : #26384a;
-    out property<color> muted-color: root.dark-mode ? #a4b5c4 : #647589;
-    out property<color> accent-color: root.color-scheme == 1 ? (root.dark-mode ? #b8a2ff : #7051c5) : root.color-scheme == 2 ? (root.dark-mode ? #ffbd75 : #b65c17) : (root.dark-mode ? #50c5cf : #087e8b);
-    out property<color> accent-soft-color: root.color-scheme == 1 ? (root.dark-mode ? #30294a : #eee9ff) : root.color-scheme == 2 ? (root.dark-mode ? #493321 : #fff0df) : (root.dark-mode ? #1b3b45 : #e3f3f5);
-    out property<color> hero-color: root.dark-mode ? #0d1a27 : #142d40;
-    out property<color> hero-muted-color: root.dark-mode ? #b5c5d2 : #c2d1dc;
+
+    // Three complete palettes, each with independent light and dark variants.
+    // 0 = Ocean, 1 = Violet, 2 = Amber.
+    out property<color> canvas-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #171322 : root.color-scheme == 2 ? #1e1711 : #101a24)
+        : (root.color-scheme == 1 ? #f5f3fa : root.color-scheme == 2 ? #faf5ef : #f3f6fa);
+    out property<color> surface-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #241d33 : root.color-scheme == 2 ? #2d241b : #1b2a38)
+        : (root.color-scheme == 1 ? #ffffff : root.color-scheme == 2 ? #fffefc : #ffffff);
+    out property<color> subtle-surface-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #302741 : root.color-scheme == 2 ? #3b2e22 : #233544)
+        : (root.color-scheme == 1 ? #eeeaf6 : root.color-scheme == 2 ? #f5eadf : #eaf0f5);
+    out property<color> border-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #463b5b : root.color-scheme == 2 ? #55402e : #34495a)
+        : (root.color-scheme == 1 ? #e2dcec : root.color-scheme == 2 ? #e9dccb : #e0e8ef);
+    out property<color> text-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #f2edf9 : root.color-scheme == 2 ? #f7efe4 : #edf3f8)
+        : (root.color-scheme == 1 ? #211b31 : root.color-scheme == 2 ? #302418 : #142638);
+    out property<color> body-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #ddd3ef : root.color-scheme == 2 ? #e5d5c2 : #d2dee8)
+        : (root.color-scheme == 1 ? #3d3550 : root.color-scheme == 2 ? #4a3929 : #26384a);
+    out property<color> muted-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #b2a5c9 : root.color-scheme == 2 ? #bca58b : #a4b5c4)
+        : (root.color-scheme == 1 ? #766d88 : root.color-scheme == 2 ? #81705d : #647589);
+    out property<color> accent-color: root.color-scheme == 1
+        ? (root.dark-mode ? #b8a2ff : #7051c5)
+        : root.color-scheme == 2
+            ? (root.dark-mode ? #ffbd75 : #a85b18)
+            : (root.dark-mode ? #50c5cf : #087e8b);
+    out property<color> accent-soft-color: root.color-scheme == 1
+        ? (root.dark-mode ? #30294a : #eee9ff)
+        : root.color-scheme == 2
+            ? (root.dark-mode ? #493321 : #fbeBDD)
+            : (root.dark-mode ? #1b3b45 : #e3f3f5);
+    out property<color> hero-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #171125 : root.color-scheme == 2 ? #1c140d : #0d1a27)
+        : (root.color-scheme == 1 ? #211a35 : root.color-scheme == 2 ? #2f2418 : #142d40);
+    out property<color> hero-muted-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #c8bce0 : root.color-scheme == 2 ? #e3cdb3 : #b5c5d2)
+        : (root.color-scheme == 1 ? #d4c9eb : root.color-scheme == 2 ? #e7d4be : #c2d1dc);
 
     in-out property<string> active-view: "home";
     in-out property<string> app-status: "Offline study library ready";
@@ -621,6 +697,7 @@ export component AppWindow inherits Window {
     callback navigate(string);
     callback navigate-back();
     callback dark-mode-changed(bool);
+    callback color-scheme-changed(int);
     callback font-size-changed(int);
     callback select-chapter(int);
     callback select-chapter-section(int, int);
@@ -707,8 +784,12 @@ export component AppWindow inherits Window {
         }
 
         if root.active-view == "home" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
                 padding: 18px;
                 spacing: 15px;
                 Rectangle {
@@ -747,6 +828,7 @@ export component AppWindow inherits Window {
                             dark-mode: root.dark-mode;
                             label: "OPEN";
                             primary: true;
+                            accent-color: root.accent-color;
                             width: 64px;
                             height: 40px;
                             clicked => { root.select-chapter(0); }
@@ -835,6 +917,7 @@ export component AppWindow inherits Window {
                                 dark-mode: root.dark-mode;
                                 label: "OPEN READER";
                                 primary: true;
+                                accent-color: root.accent-color;
                                 width: 116px;
                                 clicked => { root.navigate("reader"); }
                             }
@@ -852,8 +935,12 @@ export component AppWindow inherits Window {
         }
 
         if root.active-view == "study" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
                 padding: 16px;
                 spacing: 8px;
                 Text {
@@ -872,15 +959,16 @@ export component AppWindow inherits Window {
                     width: 100%;
                 }
                 HorizontalBox {
+                    width: 100%;
                     spacing: 8px;
                     ActionButton {
                         dark-mode: root.dark-mode;
                         label: "SAVE";
-                        width: 88px;
+                        width: 72px;
                         height: 40px;
                         clicked => { root.bookmark-current(); }
                     }
-                    Rectangle { horizontal-stretch: 1; }
+                    Rectangle { horizontal-stretch: 1; min-width: 0px; }
                     FontSizeControl {
                         font-size: root.reading-font-size;
                         dark-mode: root.dark-mode;
@@ -1713,8 +1801,12 @@ export component AppWindow inherits Window {
         }
 
         if root.active-view == "one-liners" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
                 padding: 18px;
                 spacing: 12px;
                 Text {
@@ -1837,8 +1929,12 @@ export component AppWindow inherits Window {
         }
 
         if root.active-view == "quiz" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
                 padding: 18px;
                 spacing: 12px;
                 Text {
@@ -1965,8 +2061,12 @@ export component AppWindow inherits Window {
         }
 
         if root.active-view == "search" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
                 padding: 18px;
                 spacing: 12px;
                 Text {
@@ -2007,8 +2107,12 @@ export component AppWindow inherits Window {
                     }
                 }
                 ScrollView {
+                    width: 100%;
                     vertical-stretch: 1;
+                    content-width: self.width;
+                    horizontal-scrollbar-policy: always-off;
                     VerticalBox {
+                        width: 100%;
                         spacing: 9px;
                         for result in root.search-results : Rectangle {
                             background: root.surface-color;
@@ -2057,8 +2161,12 @@ export component AppWindow inherits Window {
         }
 
         if root.active-view == "bookmarks" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
                 padding: 18px;
                 spacing: 12px;
                 Text {
@@ -2144,8 +2252,12 @@ export component AppWindow inherits Window {
         }
 
         if root.active-view == "reader" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
                 padding: 18px;
                 spacing: 12px;
                 Text {
@@ -2185,6 +2297,7 @@ export component AppWindow inherits Window {
                         dark-mode: root.dark-mode;
                         label: "NEXT";
                         primary: true;
+                        accent-color: root.accent-color;
                         width: 70px;
                         height: 40px;
                         clicked => { root.next-page(); }
@@ -2326,8 +2439,87 @@ export component AppWindow inherits Window {
                         width: 100%;
                     }
 
+                    Rectangle {
+                        width: 100%;
+                        background: root.subtle-surface-color;
+                        border-radius: 10px;
+                        border-width: 1px;
+                        border-color: root.border-color;
+                        VerticalBox {
+                            width: 100%;
+                            padding: 8px;
+                            spacing: 6px;
+                            HorizontalBox {
+                                spacing: 6px;
+                                Text {
+                                    text: "APPEARANCE";
+                                    color: root.accent-color;
+                                    font-size: 10px;
+                                    font-weight: 800;
+                                    vertical-alignment: center;
+                                }
+                                Rectangle { horizontal-stretch: 1; }
+                                ActionButton {
+                                    dark-mode: root.dark-mode;
+                                    label: root.dark-mode ? "LIGHT MODE" : "DARK MODE";
+                                    width: 104px;
+                                    height: 40px;
+                                    clicked => {
+                                        root.dark-mode = !root.dark-mode;
+                                        root.dark-mode-changed(root.dark-mode);
+                                    }
+                                }
+                            }
+                            HorizontalBox {
+                                spacing: 6px;
+                                PaletteOption {
+                                    label: "OCEAN";
+                                    selected: root.color-scheme == 0;
+                                    swatch-color: root.dark-mode ? #50c5cf : #087e8b;
+                                    surface-color: root.surface-color;
+                                    border-color: root.border-color;
+                                    text-color: root.text-color;
+                                    accent-soft-color: root.accent-soft-color;
+                                    clicked => {
+                                        root.color-scheme = 0;
+                                        root.color-scheme-changed(0);
+                                    }
+                                }
+                                PaletteOption {
+                                    label: "VIOLET";
+                                    selected: root.color-scheme == 1;
+                                    swatch-color: root.dark-mode ? #b8a2ff : #7051c5;
+                                    surface-color: root.surface-color;
+                                    border-color: root.border-color;
+                                    text-color: root.text-color;
+                                    accent-soft-color: root.accent-soft-color;
+                                    clicked => {
+                                        root.color-scheme = 1;
+                                        root.color-scheme-changed(1);
+                                    }
+                                }
+                                PaletteOption {
+                                    label: "AMBER";
+                                    selected: root.color-scheme == 2;
+                                    swatch-color: root.dark-mode ? #ffbd75 : #a85b18;
+                                    surface-color: root.surface-color;
+                                    border-color: root.border-color;
+                                    text-color: root.text-color;
+                                    accent-soft-color: root.accent-soft-color;
+                                    clicked => {
+                                        root.color-scheme = 2;
+                                        root.color-scheme-changed(2);
+                                    }
+                                }
+                            }
+                        }
+                    }
+
                     ScrollView {
+                        width: 100%;
                         vertical-stretch: 1;
+                        content-width: self.width;
+                        horizontal-scrollbar-policy: always-off;
                         vertical-scrollbar-policy: as-needed;
                         VerticalBox {
                             width: 100%;
@@ -2380,52 +2572,37 @@ export component AppWindow inherits Window {
                                 }
                                 if root.drawer-expanded-chapter == chapter.index : VerticalBox {
                                     width: 100%;
-                                    spacing: 2px;
-                                    for section in root.drawer-sections : VerticalBox {
-                                        if section.chapter_index == chapter.index && section.level == 1 : VerticalBox {
-                                            width: 100%;
-                                            spacing: 2px;
-                                            SectionNavRow {
-                                                label: section.label;
-                                                level: 2;
-                                                has-children: section.child_count > 0;
-                                                expanded: root.drawer-expanded-section == section.block_index;
-                                                active: root.active-view == "study" && root.jump-target == section.block_index;
-                                                dark-mode: root.dark-mode;
-                                                text-color: root.text-color;
-                                                body-color: root.body-color;
-                                                accent-color: root.accent-color;
-                                                accent-soft-color: root.accent-soft-color;
-                                                subtle-surface-color: root.subtle-surface-color;
-                                                selected => {
-                                                    root.select-chapter-section(chapter.index, section.block_index);
-                                                    root.drawer-open = false;
-                                                }
-                                                toggled => {
-                                                    root.drawer-expanded-section = root.drawer-expanded-section == section.block_index ? -1 : section.block_index;
-                                                }
+                                    spacing: 0px;
+                                    // Keep the source order, but give non-visible rows zero height.
+                                    // This avoids hundreds of empty nested layouts and their vertical gaps.
+                                    for section in root.drawer-sections : Rectangle {
+                                        width: 100%;
+                                        height: section.chapter_index == chapter.index
+                                            && (section.level == 1
+                                                || (section.level == 2 && root.drawer-expanded-section == section.parent_index))
+                                            ? (section.level == 1 ? 64px : 62px)
+                                            : 0px;
+                                        background: transparent;
+                                        if section.chapter_index == chapter.index
+                                            && (section.level == 1
+                                                || (section.level == 2 && root.drawer-expanded-section == section.parent_index)) : SectionNavRow {
+                                            label: section.label;
+                                            level: section.level == 1 ? 2 : 3;
+                                            has-children: section.level == 1 && section.child_count > 0;
+                                            expanded: root.drawer-expanded-section == section.block_index;
+                                            active: root.active-view == "study" && root.jump-target == section.block_index;
+                                            dark-mode: root.dark-mode;
+                                            text-color: root.text-color;
+                                            body-color: root.body-color;
+                                            accent-color: root.accent-color;
+                                            accent-soft-color: root.accent-soft-color;
+                                            subtle-surface-color: root.subtle-surface-color;
+                                            selected => {
+                                                root.select-chapter-section(chapter.index, section.block_index);
+                                                root.drawer-open = false;
                                             }
-                                            if root.drawer-expanded-section == section.block_index : VerticalBox {
-                                                width: 100%;
-                                                spacing: 1px;
-                                                for child in root.drawer-sections : VerticalBox {
-                                                    if child.chapter_index == chapter.index && child.parent_index == section.block_index && child.level == 2 : SectionNavRow {
-                                                        label: child.label;
-                                                        level: 3;
-                                                        has-children: false;
-                                                        active: root.active-view == "study" && root.jump-target == child.block_index;
-                                                        dark-mode: root.dark-mode;
-                                                        text-color: root.text-color;
-                                                        body-color: root.body-color;
-                                                        accent-color: root.accent-color;
-                                                        accent-soft-color: root.accent-soft-color;
-                                                        subtle-surface-color: root.subtle-surface-color;
-                                                        selected => {
-                                                            root.select-chapter-section(chapter.index, child.block_index);
-                                                            root.drawer-open = false;
-                                                        }
-                                                    }
-                                                }
+                                            toggled => {
+                                                root.drawer-expanded-section = root.drawer-expanded-section == section.block_index ? -1 : section.block_index;
                                             }
                                         }
                                     }
@@ -2500,32 +2677,7 @@ export component AppWindow inherits Window {
                                 clicked => { root.navigate("reader"); root.drawer-open = false; }
                             }
 
-                            Text {
-                                text: "APPEARANCE";
-                                color: root.accent-color;
-                                font-size: 10px;
-                                font-weight: 800;
-                            }
-                            HorizontalBox {
-                                spacing: 8px;
-                                ActionButton {
-                                    dark-mode: root.dark-mode;
-                                    label: root.dark-mode ? "LIGHT" : "DARK";
-                                    width: 104px;
-                                    height: 44px;
-                                    clicked => {
-                                        root.dark-mode = !root.dark-mode;
-                                        root.dark-mode-changed(root.dark-mode);
-                                    }
-                                }
-                                ActionButton {
-                                    dark-mode: root.dark-mode;
-                                    label: root.color-scheme == 0 ? "TEAL" : root.color-scheme == 1 ? "VIOLET" : "AMBER";
-                                    width: 116px;
-                                    height: 44px;
-                                    clicked => { root.color-scheme = root.color-scheme == 2 ? 0 : root.color-scheme + 1; }
-                                }
-                            }
+
                         }
                     }
                 }
