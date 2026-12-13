@@ -81,7 +81,10 @@ component SectionNavRow inherits Rectangle {
     callback toggled();
 
     width: 100%;
-    height: root.level == 1 ? 64px : root.level == 2 ? 64px : 62px;
+    // Measure wrapped labels instead of clipping them inside a fixed-height row.
+    min-height: row-label.preferred-height + 16px > 52px
+        ? row-label.preferred-height + 16px
+        : 52px;
     background: root.active ? root.accent-soft-color : (root.level == 1 ? root.subtle-surface-color : transparent);
     border-radius: 8px;
 
@@ -97,18 +100,18 @@ component SectionNavRow inherits Rectangle {
         Rectangle {
             horizontal-stretch: 1;
             background: transparent;
-            HorizontalBox {
-                padding: 6px;
-                Text {
+            VerticalBox {
+                width: 100%;
+                height: 100%;
+                padding: 8px;
+                row-label := Text {
                     text: root.label;
                     color: root.active ? root.accent-color : (root.level == 1 ? root.text-color : root.body-color);
                     font-size: root.level == 1 ? 14px : 13px;
                     font-weight: root.active ? 750 : (root.level == 1 ? 700 : 550);
-                    line-height-factor: 1.1;
+                    line-height-factor: 1.15;
                     wrap: word-wrap;
-                    vertical-alignment: center;
                     width: 100%;
-                    height: 100%;
                 }
             }
             TouchArea {
@@ -167,7 +170,6 @@ component PaletteOption inherits Rectangle {
     in property<color> accent-soft-color: #e3f3f5;
     callback clicked();
 
-    width: 80px;
     height: 40px;
     background: root.selected ? root.accent-soft-color : root.surface-color;
     border-width: root.selected ? 2px : 1px;
@@ -2549,8 +2551,11 @@ export component AppWindow inherits Window {
                                 }
                             }
                             HorizontalBox {
+                                width: 100%;
+                                padding: 0px;
                                 spacing: 6px;
                                 PaletteOption {
+                                    horizontal-stretch: 1;
                                     label: "OCEAN";
                                     selected: root.color-scheme == 0;
                                     swatch-color: root.dark-mode ? #50c5cf : #006b75;
@@ -2564,6 +2569,7 @@ export component AppWindow inherits Window {
                                     }
                                 }
                                 PaletteOption {
+                                    horizontal-stretch: 1;
                                     label: "VIOLET";
                                     selected: root.color-scheme == 1;
                                     swatch-color: root.dark-mode ? #b8a2ff : #7051c5;
@@ -2577,6 +2583,7 @@ export component AppWindow inherits Window {
                                     }
                                 }
                                 PaletteOption {
+                                    horizontal-stretch: 1;
                                     label: "AMBER";
                                     selected: root.color-scheme == 2;
                                     swatch-color: root.dark-mode ? #ffbd75 : #984d10;
@@ -2651,37 +2658,28 @@ export component AppWindow inherits Window {
                                 if root.drawer-expanded-chapter == chapter.index : VerticalBox {
                                     width: 100%;
                                     spacing: 0px;
-                                    // Keep the source order, but give non-visible rows zero height.
-                                    // This avoids hundreds of empty nested layouts and their vertical gaps.
-                                    for section in root.drawer-sections : Rectangle {
-                                        width: 100%;
-                                        height: section.chapter_index == chapter.index
-                                            && (section.level == 1
-                                                || (section.level == 2 && root.drawer-expanded-section == section.parent_index))
-                                            ? (section.level == 1 ? 64px : 62px)
-                                            : 0px;
-                                        background: transparent;
+                                    // Render only the current chapter's visible rows; no zero-height placeholders.
+                                    for section in root.drawer-sections :
                                         if section.chapter_index == chapter.index
                                             && (section.level == 1
                                                 || (section.level == 2 && root.drawer-expanded-section == section.parent_index)) : SectionNavRow {
-                                            label: section.label;
-                                            level: section.level == 1 ? 2 : 3;
-                                            has-children: section.level == 1 && section.child_count > 0;
-                                            expanded: root.drawer-expanded-section == section.block_index;
-                                            active: root.active-view == "study" && root.study-chapter-number == chapter.chapter_number && root.jump-target == section.block_index;
-                                            dark-mode: root.dark-mode;
-                                            text-color: root.text-color;
-                                            body-color: root.body-color;
-                                            accent-color: root.accent-color;
-                                            accent-soft-color: root.accent-soft-color;
-                                            subtle-surface-color: root.subtle-surface-color;
-                                            selected => {
-                                                root.select-chapter-section(chapter.index, section.block_index);
-                                                root.drawer-open = false;
-                                            }
-                                            toggled => {
-                                                root.drawer-expanded-section = root.drawer-expanded-section == section.block_index ? -1 : section.block_index;
-                                            }
+                                        label: section.label;
+                                        level: section.level == 1 ? 2 : 3;
+                                        has-children: section.level == 1 && section.child_count > 0;
+                                        expanded: root.drawer-expanded-section == section.block_index;
+                                        active: root.active-view == "study" && root.study-chapter-number == chapter.chapter_number && root.jump-target == section.block_index;
+                                        dark-mode: root.dark-mode;
+                                        text-color: root.text-color;
+                                        body-color: root.body-color;
+                                        accent-color: root.accent-color;
+                                        accent-soft-color: root.accent-soft-color;
+                                        subtle-surface-color: root.subtle-surface-color;
+                                        selected => {
+                                            root.select-chapter-section(chapter.index, section.block_index);
+                                            root.drawer-open = false;
+                                        }
+                                        toggled => {
+                                            root.drawer-expanded-section = root.drawer-expanded-section == section.block_index ? -1 : section.block_index;
                                         }
                                     }
                                 }
