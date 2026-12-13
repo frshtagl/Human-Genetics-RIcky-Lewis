@@ -143,29 +143,30 @@ ACTIVE RECALL
 8. Why is an intronic variant not automatically harmless? Answer: It may alter splicing or regulatory elements, or affect an overlapping gene or noncoding RNA.
 
 MCQ SELF-TEST
-1. Which statement best describes the broad modern use of “transcriptome”? A. All DNA in a cell B. All RNA transcripts detected in a cell or tissue C. All proteins in plasma D. Only ribosomal proteins
-Answer: B. In broad usage, transcriptome includes coding and noncoding RNA transcripts; some textbooks use the narrower mRNA definition.
+
+1. Which statement best describes the broad modern use of “transcriptome”? A. All RNA transcripts detected in a cell or tissue B. All DNA in a cell C. All proteins in plasma D. Only ribosomal proteins
+Answer: A. In broad usage, transcriptome includes coding and noncoding RNA transcripts; some textbooks use the narrower mRNA definition.
 
 2. A promoter CpG island becomes heavily methylated. What is the most likely general consequence? A. Increased transcription in every context B. Reduced transcription through altered factor binding and recruitment of repressive proteins C. A frameshift mutation D. Automatic chromosome duplication
 Answer: B. Promoter-associated CpG methylation is commonly linked to repression, although the effect depends on genomic context.
 
-3. Which histone mark is commonly associated with active promoters? A. H3K4me3 B. H3K27me3 C. H3K9me3 D. DNA 5mC at a promoter
-Answer: A. H3K4me3 is a common active-promoter mark; H3K27me3 and H3K9me3 are commonly associated with repression.
+3. Which histone mark is commonly associated with active promoters? A. H3K27me3 B. H3K9me3 C. H3K4me3 D. DNA 5mC at a promoter
+Answer: C. H3K4me3 is a common active-promoter mark; H3K27me3 and H3K9me3 are commonly associated with repression.
 
-4. Which enzyme primarily maintains established CpG methylation patterns after DNA replication? A. Dicer B. DNMT1 C. Drosha D. RNA polymerase II
-Answer: B. DNMT1 preferentially recognises hemi-methylated DNA and helps copy the pattern onto the new strand.
+4. Which enzyme primarily maintains established CpG methylation patterns after DNA replication? A. Dicer B. Drosha C. RNA polymerase II D. DNMT1
+Answer: D. DNMT1 preferentially recognises hemi-methylated DNA and helps copy the pattern onto the new strand.
 
-5. Which sequence correctly describes canonical animal miRNA processing? A. Dicer → Drosha → Exportin-5 → ribosome B. Drosha–DGCR8 → Exportin-5 → Dicer → Argonaute/RISC C. DNMT1 → TET → spliceosome D. RNA polymerase → proteasome → ribosome
-Answer: B. The pri-miRNA is processed in the nucleus, exported as a precursor, cut by Dicer and loaded into Argonaute/RISC.
+5. Which sequence correctly describes canonical animal miRNA processing? A. Drosha–DGCR8 → Exportin-5 → Dicer → Argonaute/RISC B. Dicer → Drosha → Exportin-5 → ribosome C. DNMT1 → TET → spliceosome D. RNA polymerase → proteasome → ribosome
+Answer: A. The pri-miRNA is processed in the nucleus, exported as a precursor, cut by Dicer and loaded into Argonaute/RISC.
 
 6. A splice-site variant causes an exon to be skipped. Which process has been directly altered? A. DNA replication B. Pre-mRNA splicing C. Chromosome segregation D. Protein glycosylation
 Answer: B. Splice-site changes can alter exon recognition and produce abnormal transcript isoforms.
 
-7. Which statement correctly distinguishes a microprotein from a microRNA? A. Both are DNA sequences B. A microprotein is a translated short polypeptide; a microRNA is a noncoding RNA C. A microRNA is a histone D. A microprotein is a spliceosome
-Answer: B. Microproteins arise from translated small open reading frames, whereas miRNAs regulate target RNAs.
+7. Which statement correctly distinguishes a microprotein from a microRNA? A. Both are DNA sequences B. A microRNA is a histone C. A microprotein is a translated short polypeptide; a microRNA is a noncoding RNA D. A microprotein is a spliceosome
+Answer: C. Microproteins arise from translated small open reading frames, whereas miRNAs regulate target RNAs.
 
-8. Which statement about LINEs and SINEs is correct? A. Both are always protein-coding genes B. LINEs are autonomous retrotransposons; SINEs use machinery supplied by other elements C. SINEs encode their own reverse transcriptase D. LINEs are tandem repeats at telomeres
-Answer: B. LINEs can encode proteins required for their own retrotransposition; SINEs are non-autonomous.
+8. Which statement about LINEs and SINEs is correct? A. Both are always protein-coding genes B. SINEs encode their own reverse transcriptase C. LINEs are tandem repeats at telomeres D. LINEs are autonomous retrotransposons; SINEs use machinery supplied by other elements
+Answer: D. LINEs can encode proteins required for their own retrotransposition; SINEs are non-autonomous.
 
 GLOSSARY
 Alternative splicing — Production of different mature RNA transcripts from one pre-mRNA by varying exon or splice-site use.

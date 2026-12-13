@@ -164,29 +164,30 @@ ACTIVE RECALL
 10. Why can CFTR p.Phe508del reduce cell-surface CFTR? Answer: The variant destabilises folding, leading to ER retention and degradation.
 
 MCQ SELF-TEST
+
 1. Which component distinguishes one common amino acid from another? A. Central carbon B. R group C. Amino group D. Peptide bond
 Answer: B. The R group varies among amino acids and determines many of their chemical properties.
 
 2. Which nuclear RNA polymerase produces most eukaryotic pre-mRNA? A. RNA polymerase I B. RNA polymerase II C. RNA polymerase III D. DNA polymerase
 Answer: B. RNA polymerase II transcribes protein-coding genes into pre-mRNA and also produces some noncoding RNAs.
 
-3. Which enzyme attaches the correct amino acid to its corresponding tRNA? A. DNA ligase B. Aminoacyl-tRNA synthetase C. RNA polymerase D. Peptidyl transferase
-Answer: B. Aminoacyl-tRNA synthetases use ATP to charge tRNAs and many include editing functions to improve accuracy.
+3. Which enzyme attaches the correct amino acid to its corresponding tRNA? A. DNA ligase B. RNA polymerase C. Aminoacyl-tRNA synthetase D. Peptidyl transferase
+Answer: C. Aminoacyl-tRNA synthetases use ATP to charge tRNAs and many include editing functions to improve accuracy.
 
-4. Which ribosomal site normally receives an incoming aminoacyl-tRNA? A. A site B. P site C. E site D. Promoter
-Answer: A. The A site receives the incoming charged tRNA; the P site holds the growing peptide and the E site releases the uncharged tRNA.
+4. Which ribosomal site normally receives an incoming aminoacyl-tRNA? A. P site B. E site C. Promoter D. A site
+Answer: D. The A site receives the incoming charged tRNA; the P site holds the growing peptide and the E site releases the uncharged tRNA.
 
-5. Why is the ribosome described as a ribozyme? A. It contains only DNA B. rRNA catalyses peptide-bond formation C. It makes amino acids D. It edits genomic DNA
-Answer: B. The large-subunit rRNA provides the catalytic activity for peptide-bond formation.
+5. Why is the ribosome described as a ribozyme? A. rRNA catalyses peptide-bond formation B. It contains only DNA C. It makes amino acids D. It edits genomic DNA
+Answer: A. The large-subunit rRNA provides the catalytic activity for peptide-bond formation.
 
 6. What happens when a stop codon enters the ribosomal decoding site? A. A stop tRNA adds an amino acid B. A release factor promotes polypeptide release C. DNA replication begins D. The ribosome changes the reading frame
 Answer: B. Stop codons are recognised by release factors, which promote release of the completed polypeptide.
 
-7. Which molecule directs many newly synthesised secreted proteins to the rough ER? A. Signal recognition particle B. DNA polymerase C. Histone H3 D. Telomerase
-Answer: A. SRP recognises an emerging signal peptide and directs the ribosome–nascent chain complex to the ER membrane.
+7. Which molecule directs many newly synthesised secreted proteins to the rough ER? A. DNA polymerase B. Histone H3 C. Signal recognition particle D. Telomerase
+Answer: C. SRP recognises an emerging signal peptide and directs the ribosome–nascent chain complex to the ER membrane.
 
-8. Which pathway commonly degrades selected ubiquitinated proteins? A. Spliceosome B. Proteasome C. Ribosome D. Nucleosome
-Answer: B. The proteasome recognises many ubiquitin-tagged proteins and degrades them into peptides.
+8. Which pathway commonly degrades selected ubiquitinated proteins? A. Spliceosome B. Ribosome C. Nucleosome D. Proteasome
+Answer: D. The proteasome recognises many ubiquitin-tagged proteins and degrades them into peptides.
 
 GLOSSARY
 Amino acid — Organic molecule used as a protein building block.

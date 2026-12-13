@@ -449,92 +449,41 @@ Why it matters: Crosslinks block strand separation and can stall replication for
 
 MCQ SELF-TEST
 
-1. Griffith's experiment demonstrated:
-A. the exact structure of DNA
-B. bacterial transformation by a heritable factor
-C. semiconservative replication
-D. the sequence of a human chromosome
+1. Griffith's experiment demonstrated: A. the exact structure of DNA B. bacterial transformation by a heritable factor C. semiconservative replication D. the sequence of a human chromosome
+Answer: B. Griffith showed that a heritable transforming principle could convert live non-virulent bacteria into virulent bacteria.
 
-2. In the Avery–MacLeod–McCarty experiment, transformation was abolished by:
-A. protease
-B. DNase
-C. ligase
-D. helicase
+2. In the Avery–MacLeod–McCarty experiment, transformation was abolished by: A. protease B. ligase C. DNase D. helicase
+Answer: C. DNase destroys DNA; loss of transformation after DNase treatment implicated DNA as the transforming principle.
 
-3. Which bases are purines?
-A. A and G
-B. C and T
-C. A and T
-D. G and C
+3. Which bases are purines? A. C and T B. A and T C. G and C D. A and G
+Answer: D. Adenine and guanine are two-ring purines. Cytosine and thymine are one-ring pyrimidines.
 
-4. How many hydrogen bonds join G and C?
-A. One
-B. Two
-C. Three
-D. Four
+4. How many hydrogen bonds join G and C? A. Three B. One C. Two D. Four
+Answer: A. G–C base pairs have three hydrogen bonds; A–T pairs have two.
 
-5. DNA strands are antiparallel because:
-A. both run 5′→3′
-B. one runs 5′→3′ and the other 3′→5′
-C. they contain different sugars
-D. one strand contains RNA
+5. DNA strands are antiparallel because: A. both run 5′→3′ B. one runs 5′→3′ and the other 3′→5′ C. they contain different sugars D. one strand contains RNA
+Answer: B. The strands have opposite chemical polarity.
 
-6. DNA polymerase adds nucleotides to:
-A. the 5′ phosphate end
-B. the 3′-OH end of a growing strand
-C. any base without a primer
-D. the middle of the parental strand
+6. DNA polymerase adds nucleotides to: A. the 5′ phosphate end B. any base without a primer C. the 3′-OH end of a growing strand D. the middle of the parental strand
+Answer: C. DNA polymerase adds the incoming nucleotide to the free 3′-OH group.
 
-7. Okazaki fragments are produced on the:
-A. leading strand
-B. lagging strand
-C. RNA strand only
-D. parental strand before replication
+7. Okazaki fragments are produced on the: A. leading strand B. RNA strand only C. parental strand before replication D. lagging strand
+Answer: D. The lagging strand is synthesised discontinuously as Okazaki fragments.
 
-8. Which enzyme separates the parental DNA strands at the replication fork?
-A. Ligase
-B. Helicase
-C. Primase
-D. Telomerase
+8. Which enzyme separates the parental DNA strands at the replication fork? A. Helicase B. Ligase C. Primase D. Telomerase
+Answer: A. Helicase unwinds the double helix and separates the parental strands.
 
-9. Which sequence gives the correct order of a typical PCR cycle?
-A. Extension, denaturation, annealing
-B. Denaturation, annealing, extension
-C. Annealing, extension, denaturation
-D. Replication, translation, transcription
+9. Which sequence gives the correct order of a typical PCR cycle? A. Extension, denaturation, annealing B. Denaturation, annealing, extension C. Annealing, extension, denaturation D. Replication, translation, transcription
+Answer: B. PCR cycles through denaturation, annealing and extension.
 
-10. Sanger sequencing depends on:
-A. ddNTP chain termination
-B. protein digestion
-C. radioactive sulfur incorporation
-D. methylation of histones
+10. Sanger sequencing depends on: A. protein digestion B. radioactive sulfur incorporation C. ddNTP chain termination D. methylation of histones
+Answer: C. A ddNTP lacks the 3′-OH required for further extension, terminating the chain.
 
-11. Next-generation sequencing is characterised by:
-A. sequencing one DNA molecule only
-B. massively parallel sequencing of many fragments
-C. no computational analysis
-D. reading only RNA
+11. Next-generation sequencing is characterised by: A. sequencing one DNA molecule only B. no computational analysis C. reading only RNA D. massively parallel sequencing of many fragments
+Answer: D. NGS reads many DNA fragments in parallel and uses computational reconstruction.
 
-12. A 30× coverage value means:
-A. each chromosome has exactly 30 genes
-B. each base is always read exactly 30 times
-C. average representation is about 30 reads per position, although coverage varies
-D. the DNA has 30% GC content
-
-ANSWER KEY WITH EXPLANATIONS
-
-1. B. Griffith showed that a heritable transforming principle could convert live non-virulent bacteria into virulent bacteria.
-2. B. DNase destroys DNA; loss of transformation after DNase treatment implicated DNA as the transforming principle.
-3. A. Adenine and guanine are two-ring purines. Cytosine and thymine are one-ring pyrimidines.
-4. C. G–C base pairs have three hydrogen bonds; A–T pairs have two.
-5. B. The strands have opposite chemical polarity.
-6. B. DNA polymerase adds the incoming nucleotide to the free 3′-OH group.
-7. B. The lagging strand is synthesised discontinuously as Okazaki fragments.
-8. B. Helicase unwinds the double helix and separates the parental strands.
-9. B. PCR cycles through denaturation, annealing and extension.
-10. A. A ddNTP lacks the 3′-OH required for further extension, terminating the chain.
-11. B. NGS reads many DNA fragments in parallel and uses computational reconstruction.
-12. C. Coverage is an average; some regions have higher or lower depth.
+12. A 30× coverage value means: A. average representation is about 30 reads per position, although coverage varies B. each chromosome has exactly 30 genes C. each base is always read exactly 30 times D. the DNA has 30% GC content
+Answer: A. Coverage is an average; some regions have higher or lower depth.
 
 GLOSSARY
 

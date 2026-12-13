@@ -831,6 +831,22 @@ mod tests {
     }
 
     #[test]
+    fn mcq_answer_positions_are_balanced_and_question_stems_are_unique() {
+        let questions = all_quiz_questions();
+        let mut distribution = [0usize; 4];
+        let mut stems = std::collections::BTreeSet::new();
+        for question in &questions {
+            distribution[question.correct_option] += 1;
+            assert!(
+                stems.insert(question.stem.to_lowercase()),
+                "Duplicate MCQ stem: {}",
+                question.stem
+            );
+        }
+        assert_eq!(distribution, [35, 35, 34, 34]);
+    }
+
+    #[test]
     fn all_existing_mcqs_are_parsed_with_four_options_and_verified_answers() {
         let questions = super::all_quiz_questions();
         assert_eq!(questions.len(), 138, "The existing chapter files should yield 138 distinct MCQs");
