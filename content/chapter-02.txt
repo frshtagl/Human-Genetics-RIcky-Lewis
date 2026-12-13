@@ -65,7 +65,7 @@ Smooth endoplasmic reticulum (smooth ER): participates in lipid synthesis, detox
 2.4.3 Golgi apparatus and vesicular trafficking
 Golgi apparatus: modifies, sorts and packages proteins and lipids into vesicles for delivery to their destinations.
 Vesicles: membrane-bound carriers that move materials within the cell or to and from the plasma membrane.
-Endosomes: receive and sort material taken into the cell by endocytosis; some cargo is delivered to lysosomes.
+Endosomes: receive and sort material taken into the cell by endocytosis; some receptors and membrane components are recycled to the cell surface, while selected cargo is delivered to lysosomes.
 2.4.4 Lysosomes, peroxisomes and mitochondria
 Lysosomes: contain digestive enzymes that break down cellular material, worn-out components and material taken up from outside the cell.
 Peroxisomes: contain enzymes involved in oxidation reactions, fatty-acid metabolism and detoxification of certain compounds.

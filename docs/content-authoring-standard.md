@@ -152,7 +152,7 @@ Use native two-column text tables when the learner must compare categories, mech
 
 ## Expanded revision and mindmap standard
 
-- Maintain at least 60 distinct, non-duplicative One-liners for each of the thirteen built-in chapters.
+- Maintain exactly 60 distinct, non-duplicative One-liners for each of the thirteen built-in chapters. CI must reject missing/extra entries and duplicate statements within a chapter.
 - Each One-liner must state one mechanism, inheritance rule, quantitative relationship, diagnostic limitation or common reasoning trap; preserve assumptions and uncertainty.
 - Balance each chapter across core definitions, molecular or cellular mechanisms, inheritance and probability, clinical correlations, laboratory interpretation, key comparisons and common exam traps.
 - Write one self-contained, scientifically qualified sentence per entry; avoid vague fragments, repeated definitions, unsupported absolutes and facts that are not examinable.

@@ -12,6 +12,7 @@ UI_FILE = ROOT / "ui" / "app-window.slint"
 
 counts = Counter()
 seen_topics = set()
+seen_statements = set()
 for line_number, raw in enumerate(ONE_LINERS.read_text(encoding="utf-8").splitlines(), 1):
     line = raw.strip()
     if not line or line.startswith("#"):
@@ -29,12 +30,16 @@ for line_number, raw in enumerate(ONE_LINERS.read_text(encoding="utf-8").splitli
     if key in seen_topics:
         raise SystemExit(f"{ONE_LINERS}:{line_number}: duplicate topic in chapter {number}: {topic}")
     seen_topics.add(key)
+    statement_key = (number, re.sub(r"\\s+", " ", statement.strip()).casefold())
+    if statement_key in seen_statements:
+        raise SystemExit(f"{ONE_LINERS}:{line_number}: duplicate statement in chapter {number}: {statement}")
+    seen_statements.add(statement_key)
     counts[number] += 1
 
-missing = [chapter for chapter in range(1, 14) if counts[chapter] < 60]
-if missing:
-    raise SystemExit("Every chapter must have at least 60 one-liners; deficient chapters: " +
-                     ", ".join(f"{chapter} ({counts[chapter]})" for chapter in missing))
+invalid_counts = [chapter for chapter in range(1, 14) if counts[chapter] != 60]
+if invalid_counts:
+    raise SystemExit("Every chapter must have exactly 60 one-liners; invalid counts: " +
+                     ", ".join(f"{chapter} ({counts[chapter]})" for chapter in invalid_counts))
 
 sources = sorted(MINDMAP_SOURCE.glob("chapter-*.puml"))
 if len(sources) < 20:
@@ -63,5 +68,5 @@ missing_chapters = sorted(set(range(1, 14)) - covered)
 if missing_chapters:
     raise SystemExit(f"At least one mindmap is required for every chapter; missing: {missing_chapters}")
 
-print(f"Validated {sum(counts.values())} one-liners (minimum 60 in every chapter).")
+print(f"Validated {sum(counts.values())} unique one-liners (exactly 60 per chapter).")
 print(f"Validated {len(sources)} rendered mindmaps covering all thirteen chapters.")

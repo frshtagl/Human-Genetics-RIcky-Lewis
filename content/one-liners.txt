@@ -212,7 +212,7 @@
 3|Meiosis, Development and Aging|Cleavage — Cleavage divisions|Cleavage consists of rapid mitotic divisions after fertilization that increase cell number without a corresponding increase in the overall size of the early conceptus.
 3|Meiosis, Development and Aging|Germ-layer derivatives — Germ-layer fate|Ectoderm forms much of the nervous system and epidermis, mesoderm contributes to muscle, bone and blood, and endoderm forms much of the gut and respiratory lining.
 4|Single-Gene Inheritance|Autosomal-dominant recurrence — AD recurrence risk|For a heterozygous affected parent and an unaffected non-carrier partner, each conception has a 50% chance of inheriting the variant, assuming full penetrance.
-4|Single-Gene Inheritance|Autosomal-recessive recurrence — AR recurrence risk|When both parents are carriers of the same autosomal-recessive condition, each conception has a 25% affected, 50% carrier and 25% non-carrier probability.
+4|Single-Gene Inheritance|Consanguinity — shared ancestral alleles|Consanguinity increases the chance that both partners carry the same rare recessive allele inherited from a shared ancestor.
 4|Single-Gene Inheritance|X-linked recessive carrier mother — XLR carrier recurrence|With a carrier mother and unaffected father, each son has a 50% chance of being affected and each daughter has a 50% chance of being a carrier.
 4|Single-Gene Inheritance|X-linked recessive affected father — XLR father transmission|An affected father transmits his X chromosome to every daughter and his Y chromosome to every son; there is no father-to-son transmission of an X-linked variant.
 4|Single-Gene Inheritance|X-linked dominant affected father — XLD father transmission|An affected father transmits an X-linked dominant variant to all daughters and none of his sons, assuming the variant is present in his only X chromosome.
@@ -491,7 +491,7 @@
 2|Cells|Nuclear pore complex|Nuclear pore complexes regulate selective transport of proteins and RNA between the nucleus and cytoplasm.
 2|Cells|Rough endoplasmic reticulum|Rough endoplasmic reticulum-bound ribosomes synthesize many secreted, lysosomal and membrane proteins that enter the endomembrane pathway.
 2|Cells|Smooth endoplasmic reticulum|Smooth endoplasmic reticulum participates in lipid synthesis, steroid metabolism, detoxification and calcium storage.
-2|Cells|Golgi processing|The Golgi apparatus modifies, sorts and packages proteins and lipids into vesicles for delivery to specific cellular destinations.
+2|Cells|Endosomal sorting|Endosomes sort internalised cargo; some receptors and membrane components are recycled to the cell surface, while selected cargo is delivered to lysosomes.
 2|Cells|Lysosomal function|Lysosomes contain acid hydrolases that digest macromolecules delivered by endocytosis, phagocytosis or autophagy.
 2|Cells|Peroxisomal function|Peroxisomes carry out selected oxidative reactions, including very-long-chain fatty-acid oxidation, and use catalase to remove hydrogen peroxide.
 2|Cells|Mitochondrial inheritance context|Mitochondria generate much of the cell's ATP through oxidative phosphorylation, but most mitochondrial proteins are encoded by nuclear genes.

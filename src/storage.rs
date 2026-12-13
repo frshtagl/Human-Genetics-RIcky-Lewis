@@ -354,7 +354,7 @@ mod tests {
 
     #[test]
     fn fts5_finds_a_page_and_keeps_its_location() {
-        let mut store = LocalStore::in_memory().expect("in-memory database");
+        let store = LocalStore::in_memory().expect("in-memory database");
         store
             .connection
             .execute(
