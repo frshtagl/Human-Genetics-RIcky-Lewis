@@ -68,3 +68,13 @@ Suggested continuation prompt:
 - Do not invent missing textbook content. Mark unavailable source material clearly.
 - Do not add network calls, analytics or cloud sync.
 - Keep visual changes in Slint and keep content changes in `content/` or `src/content.rs`.
+
+
+## Cross-branch coordination — 13 December 2026
+
+The global expandable chapter drawer is being implemented on `codex/global-study-drawer` (draft PR #3), stacked on `genetics-depth-foundation` (PR #1). That branch is the correct implementation base because it already contains the complete thirteen-chapter study content, numbered heading index, and in-reader block-jump mechanism.
+
+- Do not independently recreate chapter/subsection navigation in this visual-foundation branch.
+- PR #2 remains the visual-foundation stream based on the current main branch; keep its existing commits intact.
+- After PR #1 and PR #3 are reconciled with main, review and port only the visual improvements from this branch that are still needed. Avoid merging the divergent branches blindly.
+- Stage 2 and Stage 3 are considered implemented in the stacked PR #3, but not yet integrated into the main product until the stacked PR sequence is merged and the Android build is verified.
