@@ -878,7 +878,7 @@ mod tests {
             (6, &["SRY", "SOX9", "XIST", "Prader-Willi", "MCQ SELF-TEST", "SELECTED REFERENCES"]),
             (7, &["polygenic", "heritability", "GWAS", "polygenic risk score", "MCQ SELF-TEST"]),
             (8, &["orexin", "C4A", "neurexins", "trio sequencing", "MCQ SELF-TEST"]),
-            (9, &["semiconservative", "Okazaki", "PCR", "Sanger sequencing", "next-generation sequencing", "DNA DAMAGE AND REPAIR", "Mismatch repair", "Lynch syndrome", "Xeroderma pigmentosum"]),
+            (9, &["semiconservative", "Okazaki", "PCR", "Sanger sequencing", "next-generation sequencing", "DNA DAMAGE AND GENOME STABILITY", "Mismatch repair", "Lynch syndrome", "Xeroderma pigmentosum"]),
         ];
 
         let chapters = super::chapters();
@@ -928,7 +928,7 @@ mod tests {
             assert!(chapter_three.body.contains(term), "Chapter 3 is missing: {term}");
         }
         let chapter_nine = chapters.iter().find(|chapter| chapter.number == 9).unwrap();
-        for term in ["9.5 DNA DAMAGE AND REPAIR", "Base excision repair", "Nucleotide excision repair", "Homologous recombination", "Lynch syndrome"] {
+        for term in ["9.5 REPLICATION FIDELITY, DNA DAMAGE AND GENOME STABILITY", "Base excision repair", "Nucleotide excision repair", "Homologous recombination", "Lynch syndrome"] {
             assert!(chapter_nine.body.contains(term), "Chapter 9 is missing: {term}");
         }
     }
