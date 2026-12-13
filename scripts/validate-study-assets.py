@@ -30,7 +30,7 @@ for line_number, raw in enumerate(ONE_LINERS.read_text(encoding="utf-8").splitli
     if key in seen_topics:
         raise SystemExit(f"{ONE_LINERS}:{line_number}: duplicate topic in chapter {number}: {topic}")
     seen_topics.add(key)
-    statement_key = (number, re.sub(r"\\s+", " ", statement.strip()).casefold())
+    statement_key = (number, " ".join(statement.split()).casefold())
     if statement_key in seen_statements:
         raise SystemExit(f"{ONE_LINERS}:{line_number}: duplicate statement in chapter {number}: {statement}")
     seen_statements.add(statement_key)
