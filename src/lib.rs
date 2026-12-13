@@ -590,6 +590,12 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     let chapter_list = state.borrow().chapters.clone();
     ui.set_chapters(chapter_rows(&chapter_list));
     ui.set_one_liner_groups(one_liner_groups());
+    ui.set_one_liner_summary(
+        format!(
+            "{} exam-focused revision points across all thirteen chapters. Filter by chapter for focused recall.",
+            one_liners().len()
+        ).into()
+    );
     ui.set_quiz_questions(quiz_question_rows());
     ui.set_app_status(status.into());
     ui.set_search_results(model(Vec::<SearchRow>::new()));

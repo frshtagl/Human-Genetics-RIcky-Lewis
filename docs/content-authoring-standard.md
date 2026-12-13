@@ -152,8 +152,11 @@ Use native two-column text tables when the learner must compare categories, mech
 
 ## Expanded revision and mindmap standard
 
-- Maintain at least 40 distinct, non-duplicative One-liners for each of the nine built-in chapters.
+- Maintain at least 60 distinct, non-duplicative One-liners for each of the thirteen built-in chapters.
 - Each One-liner must state one mechanism, inheritance rule, quantitative relationship, diagnostic limitation or common reasoning trap; preserve assumptions and uncertainty.
+- Balance each chapter across core definitions, molecular or cellular mechanisms, inheritance and probability, clinical correlations, laboratory interpretation, key comparisons and common exam traps.
+- Write one self-contained, scientifically qualified sentence per entry; avoid vague fragments, repeated definitions, unsupported absolutes and facts that are not examinable.
+- Use exact chapter titles, distinct topic labels and consistent terminology; state the conditions behind ratios, risks, test performance and population estimates.
 - Every chapter must have at least one PlantUML mindmap. Add focused maps only when a dense subtopic has a distinct conceptual structure not already clear in the overview map.
 - Keep maps to roughly 4–5 first-level branches and no more than three node levels. Use concise labels rather than paragraph text.
 - Every map must open in a dedicated full-screen image viewer with zoom controls and scroll/swipe/drag panning. The viewer and all SVG assets must remain available offline.

@@ -569,20 +569,38 @@ mod tests {
     }
 
     #[test]
-    fn one_liners_cover_all_thirteen_chapters_with_high_yield_depth() {
+    fn one_liners_cover_all_thirteen_chapters_with_exam_ready_depth() {
         let lines = super::one_liners();
+        let chapters = super::chapters();
         let mut counts = std::collections::BTreeMap::<u32, usize>::new();
+        let mut topics = std::collections::BTreeSet::<(u32, String)>::new();
+
         for line in &lines {
             *counts.entry(line.chapter_number).or_default() += 1;
             assert!(!line.chapter_title.is_empty());
             assert!(!line.topic.is_empty());
             assert!(!line.text.is_empty());
+            let chapter = chapters.iter()
+                .find(|chapter| chapter.number == line.chapter_number)
+                .expect("Every one-liner belongs to a built-in chapter");
+            assert_eq!(line.chapter_title, chapter.title);
+            assert!(
+                topics.insert((line.chapter_number, line.topic.to_lowercase())),
+                "Duplicate topic in chapter {}: {}",
+                line.chapter_number,
+                line.topic
+            );
         }
+
         assert_eq!(
             counts.keys().copied().collect::<Vec<_>>(),
             vec![1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
         );
-        assert!(counts.values().all(|count| *count >= 20));
+        assert_eq!(lines.len(), 780);
+        assert!(
+            counts.values().all(|count| *count >= 60),
+            "Every chapter must contain at least 60 exam-ready one-liners: {counts:?}"
+        );
     }
 
     #[test]

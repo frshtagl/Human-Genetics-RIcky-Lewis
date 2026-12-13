@@ -2,9 +2,9 @@
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
   "last_updated": "2026-12-13",
-  "last_verified_at": "2026-12-13T03:32:01Z",
-  "last_verified_commit": "72b283f326b5589534d8f610158fff171e6a55ed",
-  "last_commit_summary": "Generalized chapter contents navigation across all thirteen chapters, normalized numbered heading levels, added section-count summaries and a bounded scrollable contents panel. The previous Chapter 2 pilot passed Rust tests and signed ARM64 APK/AAB checks; validation of this all-chapter expansion is pending.",
+  "last_verified_at": "2026-12-13T03:52:31Z",
+  "last_verified_commit": "b7793a091dfddffaed6bc9c7002e34eed71e91c0",
+  "last_commit_summary": "Expanded the chapter-wise One-liners bank to 780 original exam-focused statements, with exactly 60 per chapter. Added deeper mechanisms, clinical correlations, inheritance and quantitative reasoning, laboratory limitations and common exam distinctions; normalized chapter titles, made the UI count data-driven and raised Rust and CI coverage gates to 60 per chapter. Validation of this new commit is pending.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -137,8 +137,8 @@
         "Chapter mindmap and one-liner coverage validation",
         "Android AAB release-contract regression validation"
       ],
-      "latest_verified_run_id": 49061579275,
-      "latest_verified_commit": "72b283f326b5589534d8f610158fff171e6a55ed"
+      "latest_verified_run_id": 49063302819,
+      "latest_verified_commit": "b7793a091dfddffaed6bc9c7002e34eed71e91c0"
     },
     "android_apk": {
       "path": ".github/workflows/android-apk.yml",
@@ -166,7 +166,7 @@
         "verified_commit": "e9b8b9fea0177cbe1f05e0323486c3201646e116",
         "verified_artifact_id": 16630258468,
         "verified_size_bytes": 12408883,
-        "expires_at": "2027-01-12T03:30:59Z"
+        "expires_at": "2027-01-12T03:51:49Z"
       },
       "signing": {
         "mode": "persistent_development_key_if_secrets_configured_else_ephemeral",
@@ -180,10 +180,10 @@
         "never_commit_secrets": true,
         "upgrade_note": "The latest verified workflow used the ephemeral fallback (runner environment showed the temporary keystore and default development password). To keep signing identity between builds, configure both repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD. If neither is configured, each build uses a temporary key; if only one is configured, the build fails. Switching from an old ephemeral-signed install to a persistent key requires one uninstall/reinstall."
       },
-      "verified_run_id": 49061579277,
-      "verified_commit": "72b283f326b5589534d8f610158fff171e6a55ed",
-      "verified_artifact_id": 16654212212,
-      "verified_size_bytes": 12705439
+      "verified_run_id": 49063302757,
+      "verified_commit": "b7793a091dfddffaed6bc9c7002e34eed71e91c0",
+      "verified_artifact_id": 16654374268,
+      "verified_size_bytes": 12709635
     },
     "android_aab": {
       "path": ".github/workflows/android-aab.yml",
@@ -222,13 +222,13 @@
         "never_commit_secrets": true,
         "description": "The persistent owner-managed Play upload keystore is configured and has signed the latest AAB successfully. CI verified the JAR signature and confirmed that the AAB signer certificate SHA-256 matches the public certificate exported from that keystore. Google Play App Signing enrollment and Play Console registration remain unverified."
       },
-      "latest_verified_run_id": 49061579254,
+      "latest_verified_run_id": 49063302756,
       "latest_verified_pr_run_id": 49006221994,
-      "latest_verified_commit": "72b283f326b5589534d8f610158fff171e6a55ed",
-      "latest_verified_at": "2026-12-13T03:32:01Z",
-      "latest_verified_artifact_id": 16654590441,
-      "latest_verified_artifact_size_bytes": 21546288,
-      "latest_verified_artifact_expires_at": "2027-01-12T03:32:01Z",
+      "latest_verified_commit": "b7793a091dfddffaed6bc9c7002e34eed71e91c0",
+      "latest_verified_at": "2026-12-13T03:52:31Z",
+      "latest_verified_artifact_id": 16654389411,
+      "latest_verified_artifact_size_bytes": 21554924,
+      "latest_verified_artifact_expires_at": "2027-01-12T03:52:31Z",
       "latest_signer_certificate_match": true
     }
   },
@@ -306,7 +306,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Generalized chapter contents navigation across all thirteen chapters, normalized numbered heading levels, added section-count summaries and a bounded scrollable contents panel. The previous Chapter 2 pilot passed Rust tests and signed ARM64 APK/AAB checks; validation of this all-chapter expansion is pending.",
+    "last_commit_summary": "Expanded the chapter-wise One-liners bank to 780 original exam-focused statements, with exactly 60 per chapter. Added deeper mechanisms, clinical correlations, inheritance and quantitative reasoning, laboratory limitations and common exam distinctions; normalized chapter titles, made the UI count data-driven and raised Rust and CI coverage gates to 60 per chapter. Validation of this new commit is pending.",
     "checklist": [
       {
         "step": 1,
@@ -315,7 +315,7 @@
       },
       {
         "step": 2,
-        "task": "Extend the One-liners bank to all thirteen chapters; add at least 20 high-yield facts per chapter.",
+        "task": "Expand the One-liners bank to at least 60 distinct, high-yield exam revision points in each of all thirteen chapters, with mechanisms, comparisons, clinical links and interpretation traps.",
         "status": "completed"
       },
       {
@@ -351,19 +351,25 @@
       {
         "step": 9,
         "task": "Provide automatic hierarchical section navigation for all thirteen chapters, normalize heading levels, show section counts and make long contents lists scrollable.",
-        "status": "in_progress"
+        "status": "completed"
+      },
+      {
+        "step": 10,
+        "task": "Expand the One-liners bank to 780 exam-focused points (60 per chapter), normalize chapter titles, make the displayed total data-driven, and enforce the minimum in Rust tests and CI.",
+        "status": "completed"
       }
     ],
     "definition_of_done": [
       "All thirteen built-in study chapters load in original order; existing chapter IDs and anchors remain unchanged.",
       "Chapters 10–13 follow the supplied textbook learning outcomes and section structure, with explanations, revision material and explained MCQs.",
-      "All thirteen chapters appear in the chapter-filtered One-liners tab, with at least 20 unique facts per chapter.",
+      "All thirteen chapters appear in the chapter-filtered One-liners tab with at least 60 distinct, exam-focused revision points per chapter.",
       "At least one PlantUML mindmap covers each of the thirteen chapters; new maps render to local SVG and open in the existing zoom/pan viewer.",
       "A dedicated MCQ Practice tab presents the 32 new chapter questions and reveals answers with explanations.",
       "Teal, violet and amber accent palettes work alongside the existing light/dark mode.",
       "Manifest validation, Rust checks and tests, signed ARM64 APK build and signed AAB build pass on the final commit.",
       "Physical-device interaction QA verifies navigation, anchors, font sizing, theme palette, quiz and mindmap pan/zoom.",
-      "All thirteen chapters expose a generated table of contents with verified main-section/subsection relationships and direct scroll-to-heading navigation."
+      "All thirteen chapters expose a generated table of contents with verified main-section/subsection relationships and direct scroll-to-heading navigation.",
+      "The One-liners bank contains at least 60 distinct exam-focused points per chapter, with a data-driven total and automated Rust and CI coverage checks."
     ],
     "scope_limits": [
       "Chapters 10–13 were explicitly supplied and approved by the project owner on 2026-12-13; they are in the active scope.",
