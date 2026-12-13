@@ -1,7 +1,7 @@
 CHAPTER 13 — CHROMOSOMES
 
 CHAPTER SNAPSHOT
-Chromosomes package DNA and transmit groups of genes during cell division and inheritance. Abnormalities can involve number or structure. Their consequences depend on the amount and identity of genetic material affected, breakpoint location, mosaicism and parent-of-origin effects. Cytogenetic methods provide complementary ways to detect chromosome changes.
+Chromosomes package DNA and transmit groups of genes during cell division and inheritance. Abnormalities can involve chromosome number, structure or parent-of-origin. Their consequences depend on the amount and identity of genetic material affected, breakpoint location, mosaicism and gene dosage. Cytogenetic methods provide complementary ways to detect chromosome changes; no single assay detects every type.
 
 LEARNING OUTCOMES
 1. List the major parts of a chromosome.
@@ -19,113 +19,225 @@ LEARNING OUTCOMES
 13. Describe how uniparental inheritance can affect health.
 
 13.1 PORTRAIT OF A CHROMOSOME
-A chromosome is a DNA molecule associated with proteins. In a replicated chromosome, two sister chromatids are joined at the centromere. The centromere is the major constriction and provides the site for kinetochore assembly, enabling spindle attachment. Telomeres protect chromosome ends. Chromatin includes euchromatin, generally less condensed and often gene-rich, and heterochromatin, more condensed and often enriched in repetitive sequences.
+A chromosome is a long DNA molecule associated with histone and other proteins. A typical human somatic cell has 46 chromosomes arranged as 23 pairs: 22 pairs of autosomes and one pair of sex chromosomes. One chromosome in each pair is inherited from each biological parent. A replicated chromosome consists of two sister chromatids joined at the centromere; after sister chromatids separate, each becomes an individual chromosome.
 
-The centromere divides a chromosome into a short p arm and a long q arm. Based on centromere position:
-• Metacentric: centromere near the middle; arms are similar in length.
-• Submetacentric: centromere off-centre; arms differ in length.
-• Acrocentric: centromere near one end; one arm is very short.
+13.1.1 Chromosome landmarks and types
+The centromere is the primary constriction where the kinetochore assembles and spindle microtubules attach during cell division. Centromere position divides a chromosome into a short p arm and a long q arm. Telomeres protect chromosome ends. Multiple origins of replication allow large chromosomes to be copied efficiently. Euchromatin is generally less condensed and often more transcriptionally active; heterochromatin is more condensed and often enriched in repetitive sequences, although these are broad patterns rather than absolute rules.
+
+Centromere position defines three main human chromosome shapes:
+• Metacentric: centromere near the middle; the arms are similar in length.
+• Submetacentric: centromere off-centre; the arms differ in length.
+• Acrocentric: centromere close to one end; the p arm is very short.
+
+Human acrocentric chromosomes are 13, 14, 15, 21 and 22. Their short arms contain satellite sequences and nucleolar organiser regions with repeated ribosomal RNA genes. The centromere is also specified by specialised chromatin, including the histone H3 variant CENP-A; centromere identity is therefore not determined by DNA sequence alone.
+
+13.1.2 Karyotypes and chromosome notation
+A karyotype is an organised display of an individual's chromosomes, usually photographed from metaphase cells and arranged into homologous pairs. An ideogram is a schematic drawing of the characteristic chromosome bands. Standard cytogenetic notation records the total chromosome number, sex-chromosome complement and detected abnormalities. The notation is conventionally interpreted from left to right.
+
+| Example | Interpretation |
+| --- | --- |
+| 47,XX,+21 | 47 chromosomes; XX complement; an additional chromosome 21 |
+| 45,X | 45 chromosomes; one X chromosome and no second sex chromosome |
+| 46,XY,t(7;9)(p21.1;q34.1) | 46 chromosomes; XY complement; a reciprocal translocation between chromosomes 7 and 9 at the stated bands |
+| 46,XX,del(5)(p15.2) | 46 chromosomes; XX complement; deletion on the short arm of chromosome 5 |
+| 45,XX,rob(14;21)(q10;q10) | 45 chromosomes; XX complement; a Robertsonian translocation involving chromosomes 14 and 21 |
+
+The symbols are not decorative: commas separate major parts of the description, parentheses identify chromosome regions, and “+” or “−” indicates extra or missing material. Cytogenetic reports use the International System for Human Cytogenomic Nomenclature (ISCN); complex results should be interpreted using the current standard and laboratory report.
 
 13.2 DETECTING CHROMOSOMES
-Chromosome analysis can use cultured cells from blood or fetal-support tissues. Amniocentesis samples fetal cells in amniotic fluid; chorionic villus sampling (CVS) samples placental tissue. For a conventional karyotype, cells are cultured when needed, arrested in metaphase, spread, stained to produce banding patterns and photographed. A karyotype arranges chromosomes into homologous pairs by size, banding pattern and centromere position.
+Chromosome analysis can use blood cells or cells obtained during prenatal diagnosis. Conventional karyotyping usually requires cells arrested in metaphase, when chromosomes are condensed and easier to distinguish. Cells are spread, stained to produce characteristic banding patterns and photographed. G-banding reveals alternating light and dark bands that help identify chromosomes and large structural changes.
 
-G-banding reveals characteristic light and dark bands. Fluorescence in situ hybridisation (FISH) uses fluorescent DNA probes to identify selected chromosome regions, copy numbers or rearrangements. Chromosomal microarray detects gains and losses of DNA across the genome but generally does not identify balanced rearrangements that do not change DNA dosage. Cell-free fetal DNA testing analyses DNA fragments in maternal blood and detects overrepresentation of fragments from extra chromosomes; it is a screening approach, not the same as directly karyotyping fetal cells. Each method has different resolution and scope.
+13.2.1 Complementary laboratory methods
+Different methods answer different questions:
+• Karyotyping detects whole-chromosome gains and losses and many large structural changes, including balanced translocations. It has lower resolution than molecular copy-number methods and may miss small deletions or duplications.
+• Fluorescence in situ hybridisation (FISH) uses fluorescent DNA probes to examine selected chromosome regions, copy numbers or rearrangements. It can be used on metaphase chromosomes or interphase nuclei, but only interrogates the regions targeted by the probes.
+• Chromosomal microarray (CMA) detects genome-wide gains and losses of DNA, including many submicroscopic deletions and duplications. It generally cannot detect a balanced translocation or inversion that produces no net dosage change. The resolution and ability to detect mosaicism depend on the platform and sample.
+• Sequencing methods can identify small variants and, depending on technology and analysis, some copy-number or structural variants. A negative sequencing result does not exclude every chromosome rearrangement.
+
+A single test is not best for every clinical question. If the concern is a balanced rearrangement, karyotyping or a suitable targeted structural assay may be more informative than a dosage-only microarray. If the concern is a small deletion or duplication, CMA often provides greater resolution than a conventional karyotype.
+
+13.2.2 Prenatal sampling and cell-free DNA screening
+Chorionic villus sampling (CVS) obtains placental tissue; amniocentesis obtains cells from amniotic fluid. These are diagnostic sampling procedures used for chromosome or molecular testing. Cell-free DNA (cfDNA) screening analyses DNA fragments in the pregnant person's blood. Most of the pregnancy-associated cfDNA signal originates from placental trophoblasts, so the test estimates risk rather than directly karyotyping fetal cells.
+
+A cfDNA result is a screening result, not a diagnosis. A positive screen requires appropriate counselling and an offer of diagnostic confirmation, commonly by CVS or amniocentesis, before decisions that depend on a confirmed chromosome result. A negative screen reduces the risk of the conditions tested but does not exclude every chromosome or genetic condition. Confined placental mosaicism, a vanishing twin, maternal chromosome variation and other biological factors can contribute to discordant results. The choice and interpretation of prenatal testing should follow current professional guidance and the individual's informed preferences.
+
+HIGH-YIELD METHOD COMPARISON
+| Method | Main strength | Important limitation |
+| --- | --- | --- |
+| Karyotype | Whole-chromosome number and large balanced or unbalanced rearrangements | Limited resolution for small CNVs |
+| G-banding | Identifies chromosome bands and large structural changes | Requires suitable metaphase preparations |
+| FISH | Targeted detection of selected loci or rearrangements | Does not survey the entire genome |
+| Chromosomal microarray | Genome-wide copy-number gains and losses | Generally misses balanced rearrangements |
+| cfDNA screening | Non-invasive screening for selected common aneuploidies | Screening, not diagnosis; placental origin can cause discordance |
 
 13.3 ATYPICAL CHROMOSOME NUMBER
-Aneuploidy is an abnormal number of individual chromosomes, usually caused by nondisjunction or anaphase lag. Nondisjunction occurs when homologous chromosomes fail to separate in meiosis I or sister chromatids fail to separate in meiosis II. Errors after fertilisation can produce mosaic individuals with more than one chromosome complement.
+Aneuploidy is an abnormal number of individual chromosomes, usually caused by nondisjunction or anaphase lag. Nondisjunction occurs when homologous chromosomes fail to separate in meiosis I or sister chromatids fail to separate in meiosis II. If an abnormal gamete is fertilised by a normal gamete, the resulting embryo may have a trisomy or monosomy.
 
-Polyploidy is the presence of extra complete chromosome sets, such as triploidy (three sets) or tetraploidy (four sets). It can arise through abnormal fertilisation or formation of a diploid gamete. Aneuploidy and polyploidy are not interchangeable: the first affects individual chromosomes; the second affects whole chromosome sets.
+In a simple meiosis I nondisjunction event, both homologues enter one daughter cell and neither enters the other; after meiosis II, all four gametes have an abnormal chromosome number. In a simple meiosis II nondisjunction event, sister chromatids fail to separate in one daughter cell; two gametes are usually normal and two are abnormal. The exact outcomes depend on the segregation event and recombination.
+
+Anaphase lag occurs when a chromosome or chromatid fails to move into the daughter nucleus and is lost. If the error occurs after fertilisation, it can produce two or more cell lines with different chromosome complements. This is one route to mosaicism.
+
+Polyploidy is the presence of extra complete chromosome sets, such as triploidy (three sets) or tetraploidy (four sets). It can arise through abnormal fertilisation, such as dispermy, or formation of a diploid gamete. Aneuploidy affects individual chromosomes; polyploidy affects whole sets. They are not interchangeable terms.
 
 13.3.1 Specific aneuploid conditions
-Commonly discussed viable autosomal trisomies include trisomy 21 (Down syndrome), trisomy 18 (Edwards syndrome) and trisomy 13 (Patau syndrome). Sex-chromosome aneuploidies include 45,X; 47,XXY; 47,XXX; and 47,XYY. Clinical features vary among individuals and can be influenced by mosaicism, chromosome structure and gene dosage. In general, monosomies are often more harmful than trisomies, and sex-chromosome aneuploidies are often less severe than autosomal aneuploidies; most autosomal aneuploid embryos do not continue developing.
+Viable autosomal trisomies commonly discussed in clinical genetics include:
+• Trisomy 21 (Down syndrome).
+• Trisomy 18 (Edwards syndrome).
+• Trisomy 13 (Patau syndrome).
+
+Sex-chromosome aneuploidies include 45,X; 47,XXY; 47,XXX; and 47,XYY. The clinical features and support needs vary substantially among individuals. X-chromosome inactivation limits the expression of many genes on additional X chromosomes, but genes in pseudoautosomal regions and other genes that escape inactivation can still contribute to dosage effects. Mosaic forms can have different patterns from non-mosaic forms.
+
+Most complete autosomal monosomies are not compatible with ongoing development, although mosaic or partial chromosome losses may be observed. The effect of an aneuploidy depends on the chromosomes and genes involved, the proportion and distribution of affected cells, and the presence of additional structural changes. A chromosome count alone does not predict every clinical feature.
+
+13.3.2 Mosaic chromosome complements
+Mosaicism means that two or more genetically distinct cell populations arose from one fertilised egg. A postzygotic mitotic nondisjunction event or anaphase lag can create a normal and an abnormal cell line. Mosaicism may be limited to particular tissues, so a blood result does not always represent the chromosome complement in skin, brain, placenta or gonadal tissue. The percentage of abnormal cells in one sample may not accurately predict the percentage in another tissue or the severity of a phenotype.
 
 13.4 ATYPICAL CHROMOSOME STRUCTURE
-Balanced rearrangements have no net gain or loss of genetic material at the resolution of the test, whereas unbalanced rearrangements include extra or missing material. A balanced rearrangement can still cause symptoms if a breakpoint interrupts a gene or alters regulation. It can also affect reproduction if meiosis produces unbalanced gametes.
+Structural abnormalities arise when chromosome segments are deleted, duplicated, rearranged or joined in an unusual configuration. A balanced rearrangement has no net gain or loss of genetic material at the resolution of the test. An unbalanced rearrangement contains extra or missing material. “Balanced” does not mean harmless: a breakpoint can interrupt a gene, separate a gene from its regulatory elements or create reproductive risk when chromosomes segregate during meiosis.
 
 13.4.1 Deletions and duplications
-A deletion removes a chromosome segment; a duplication creates an additional copy. They can arise through unequal crossing over, abnormal recombination or chromosome breakage and repair. Consequences depend on the genes and regulatory elements involved and the size and location of the segment.
+A deletion removes a chromosome segment; a duplication creates an additional copy. They can arise through unequal crossing-over, abnormal recombination, replication-based errors or repair of chromosome breaks. Consequences depend on the genes and regulatory elements involved, the size and location of the segment, and whether the change is present in all cells or only a subset. Copy-number changes can alter gene dosage even when the remaining gene copies have an unchanged DNA sequence.
 
 13.4.2 Translocations
-A reciprocal translocation exchanges segments between two nonhomologous chromosomes. An insertional translocation moves a DNA segment from one chromosome into a nonhomologous chromosome. A Robertsonian translocation occurs when the short arms of two acrocentric chromosomes break and their long arms fuse. A carrier may be phenotypically unaffected if balanced, but can produce gametes with unbalanced chromosome content.
+A reciprocal translocation exchanges segments between two nonhomologous chromosomes. A balanced carrier may have no major dosage change, but meiosis can produce gametes with duplicated or deleted chromosome segments. Breakpoints can also disrupt genes or create abnormal fusion genes.
+
+An insertional translocation moves a segment from one chromosome into another nonhomologous chromosome. A Robertsonian translocation occurs when two acrocentric chromosomes break near their centromeres and their long arms fuse. The short arms, which contain repeated ribosomal RNA gene regions, are usually lost; because similar sequences are present on other acrocentric chromosomes, a balanced carrier may have 45 chromosomes without a major loss of essential gene dosage.
+
+A Robertsonian translocation involving chromosome 21 can lead to translocation Down syndrome in offspring if an unbalanced gamete carries extra chromosome 21 long-arm material. A carrier may be clinically unaffected but have an increased chance of an unbalanced pregnancy. Parental chromosome studies can therefore matter when interpreting a structural chromosome result.
 
 13.4.3 Inversions
-An inversion occurs when a chromosome segment breaks, rotates and reinserts in reverse orientation. A paracentric inversion does not include the centromere. A pericentric inversion includes the centromere. Inversions can be balanced, but breakpoints can disrupt genes, and crossing over within an inversion loop can produce unbalanced recombinant chromosomes.
+An inversion occurs when a chromosome segment breaks, rotates and reinserts in reverse orientation. A paracentric inversion does not include the centromere; a pericentric inversion includes it. An inversion may be balanced in dosage, but a breakpoint can disrupt a gene or alter its regulation.
+
+Crossing-over within an inversion loop can produce unbalanced recombinant chromosomes. A crossover within a paracentric inversion can generate an acentric fragment and a dicentric chromatid. A crossover within a pericentric inversion can produce recombinant chromatids with duplications and deletions. The reproductive consequences depend on the inversion size, breakpoint and recombination pattern.
 
 13.4.4 Isochromosomes and ring chromosomes
-An isochromosome contains two copies of one chromosome arm and lacks the other arm. It can form when the centromere divides in the wrong plane during cell division. This duplicates genetic material from one arm and loses material from the other, altering gene dosage.
+An isochromosome contains two copies of one chromosome arm and lacks the other arm. It can arise through abnormal centromere division or other chromosome breakage-and-rejoining mechanisms. The result is duplication of material from one arm and loss of material from the other, producing partial trisomy and partial monosomy for different chromosome regions.
 
-A ring chromosome forms when telomeres are lost, leaving chromosome ends that can adhere and form a circle. Genes near the ends may be lost or disrupted, and ring chromosomes can be unstable during cell division.
+A ring chromosome can form when terminal chromosome segments are lost and the remaining ends fuse. Genes near the lost ends may be deleted. Ring chromosomes can be unstable during cell division and may produce daughter cells with different chromosome complements, contributing to mosaicism.
+
+13.4.5 Chromothripsis
+Chromothripsis is a rare event in which one or a few chromosomes undergo extensive fragmentation and the fragments are reassembled in a complex pattern. It can create multiple deletions, duplications and rearrangements in a single catastrophic episode rather than through a slow series of independent changes. Chromothripsis has been observed in cancer genomes and in some congenital or developmental conditions. Its detection requires methods capable of resolving complex structural variation; a simple karyotype may not reveal the full pattern.
 
 13.5 UNIPARENTAL DISOMY — A DOUBLE DOSE FROM ONE PARENT
-Uniparental disomy (UPD) occurs when both copies of a chromosome or segment are inherited from one parent rather than one from each parent. Heterodisomy means two different homologues from one parent are inherited; isodisomy means two copies of the same parental homologue are inherited. UPD can arise when nondisjunction occurs in both gametes or when a trisomic embryo loses one chromosome in some cells (trisomy rescue).
+Uniparental disomy (UPD) occurs when both copies of a chromosome or chromosome segment are inherited from one parent rather than one copy from each parent. The total chromosome number can remain normal, so a conventional karyotype may not detect UPD.
 
-UPD can affect health in two main ways. First, it can alter expression of imprinted genes because both copies carry the same parental imprint. Second, isodisomy can make a recessive pathogenic variant homozygous if the parent transmitted a chromosome carrying that variant. The effect depends on chromosome, region, imprinting pattern and variant. The textbook examples include Prader-Willi syndrome and Angelman syndrome, in which parent-of-origin effects at chromosome 15 are important.
+13.5.1 Heterodisomy, isodisomy and mechanisms
+Heterodisomy means that two different homologues from one parent are inherited. Isodisomy means that two copies of the same parental homologue are inherited. Recombination can produce a chromosome with both heterodisomic and isodisomic segments.
+
+UPD can arise through several routes:
+• Trisomy rescue: an embryo begins with three copies of a chromosome and loses one. If the remaining two copies came from the same parent, UPD results.
+• Monosomy rescue: an embryo with one copy duplicates that chromosome; the two copies are identical or nearly identical, producing isodisomy.
+• Gamete complementation: a gamete with two copies is fertilised by a gamete missing that chromosome. This is rare.
+• Postzygotic recombination: chromosome exchange during mitosis can produce segmental UPD in a cell lineage.
+
+SNP-based chromosomal microarray can detect long regions of homozygosity that may indicate isodisomy, but heterodisomy may require comparison with parental genotypes. Test selection depends on the clinical question and the suspected mechanism.
+
+13.5.2 Clinical effects of UPD
+UPD can affect health in two main ways. First, it can alter expression of imprinted genes because both copies carry the same parental imprint. Second, isodisomy can make a recessive pathogenic variant homozygous if the inherited parental chromosome carries that variant.
+
+Prader-Willi syndrome can result from maternal UPD of chromosome 15, which removes the normal paternal contribution of imprinted genes in the relevant region. Angelman syndrome can result from paternal UPD of chromosome 15, which removes the maternal contribution of UBE3A expression in neurons. Both conditions can also arise through deletions or imprinting defects; UPD is one possible mechanism, not the only one.
+
+Isodisomy can also expose a recessive pathogenic variant that was present in only one copy in the parent. For example, isodisomy involving chromosome 7 can make a recessive CFTR variant homozygous. The clinical effect depends on the chromosome, the segment involved, the parental origin, the imprinting pattern and the variants carried by that parent.
 
 HIGH-YIELD COMPARISON
-| Method or change | What it detects or describes | Key limitation |
+| Concept or method | Main point | Key limitation or consequence |
 | --- | --- | --- |
-| Karyotype | Chromosome number and large structural changes | Limited resolution for small variants |
-| G-banding | Characteristic chromosome band patterns | Requires suitable chromosome preparations |
-| FISH | Targeted chromosome regions or rearrangements | Only regions tested by probes |
-| Chromosomal microarray | Many copy-number gains and losses | Usually misses balanced rearrangements |
-| Aneuploidy | Gain or loss of individual chromosomes | Not a whole extra chromosome set |
-| Polyploidy | Extra complete chromosome sets | Not the same as trisomy |
-| Balanced rearrangement | No net dosage change at test resolution | Breakpoints can still disrupt genes |
-| UPD | Both copies inherited from one parent | Can alter imprinting or expose recessive alleles |
+| Aneuploidy | Gain or loss of individual chromosomes | Not an extra complete set |
+| Polyploidy | Extra complete chromosome sets | Different from trisomy or monosomy |
+| Karyotype | Number and large structural changes | Lower resolution for small CNVs |
+| FISH | Targeted chromosome region | Only probes the selected region |
+| Chromosomal microarray | Genome-wide copy-number changes | Usually misses balanced rearrangements |
+| Balanced rearrangement | No net dosage change at test resolution | Breakpoints can still disrupt genes or affect reproduction |
+| Paracentric inversion | Does not include centromere | Crossover can produce acentric and dicentric products |
+| Pericentric inversion | Includes centromere | Crossover can produce duplication/deletion products |
+| Heterodisomy | Two different homologues from one parent | May require parental genotyping to identify |
+| Isodisomy | Two copies of one parental homologue | Can expose a recessive variant as homozygous |
+| cfDNA | Placenta-derived prenatal screening | Positive results require diagnostic confirmation |
+
+WORKED KARYOTYPE INTERPRETATION
+• 47,XX,+21: count the total (47), read the sex-chromosome complement (XX), then identify the extra chromosome (+21).
+• 45,X: there are 45 chromosomes and one X chromosome; the notation does not mean that an entire autosome is missing.
+• 46,XY,t(7;9)(p21.1;q34.1): the total count is 46, the sex-chromosome complement is XY, and a reciprocal translocation involves chromosomes 7 and 9 at the listed band locations.
+• 45,XX,rob(14;21)(q10;q10): a Robertsonian fusion joins the long arms of acrocentric chromosomes 14 and 21; the carrier has 45 chromosomes. The reproductive outcome depends on how the rearranged chromosomes segregate.
 
 COMMON EXAM TRAPS
-• The centromere is the major constriction; telomeres protect chromosome ends.
-• p is the short arm; q is the long arm.
+• The p arm is short and the q arm is long.
+• The centromere is the kinetochore assembly site; telomeres protect chromosome ends.
+• Human acrocentric chromosomes are 13, 14, 15, 21 and 22.
 • Aneuploidy changes individual chromosome number; polyploidy changes complete sets.
 • Meiosis I nondisjunction involves homologues; meiosis II involves sister chromatids.
-• Microarray detects copy-number changes but generally misses balanced translocations.
-• Balanced rearrangements can still disrupt genes or affect reproduction.
+• Mosaicism can be tissue-specific; a blood result may not represent every tissue.
+• Chromosomal microarray detects dosage changes but generally misses balanced translocations and inversions.
+• cfDNA is a screening test, not a diagnostic fetal karyotype.
+• A balanced rearrangement can disrupt a gene or create reproductive risk.
+• Robertsonian translocation carriers may have 45 chromosomes and be clinically unaffected.
 • Paracentric inversions exclude the centromere; pericentric inversions include it.
-• Isochromosomes duplicate one arm and lose the other.
-• Ring chromosomes can be mitotically unstable.
-• UPD can affect imprinted expression or expose a recessive variant.
+• Chromothripsis is a complex, catastrophic rearrangement pattern.
+• UPD does not necessarily change chromosome number.
+• Heterodisomy and isodisomy are not interchangeable.
+• UPD can affect imprinting or reveal a recessive pathogenic variant.
 
 ACTIVE RECALL
-1. What are chromosome landmarks? Answer: Sister chromatids, centromere, kinetochore, p and q arms, telomeres and chromatin regions.
-2. What distinguishes metacentric, submetacentric and acrocentric chromosomes? Answer: Centromere position.
-3. Why are metaphase chromosomes used for karyotyping? Answer: They are condensed and easier to distinguish.
-4. Aneuploidy versus polyploidy? Answer: Individual chromosome gain/loss versus extra complete sets.
-5. What is the difference between reciprocal and Robertsonian translocation? Answer: Reciprocal exchanges segments between nonhomologous chromosomes; Robertsonian fusion involves long arms of acrocentric chromosomes.
-6. What is UPD? Answer: Both copies of a chromosome or segment are inherited from one parent.
+1. What is the difference between a karyotype and an ideogram? Answer: A karyotype is an organised chromosome display; an ideogram is a schematic representation of chromosome bands.
+2. Which human chromosomes are acrocentric? Answer: 13, 14, 15, 21 and 22.
+3. What does 47,XX,+21 mean? Answer: 47 chromosomes, an XX complement and an additional chromosome 21.
+4. Why can chromosomal microarray miss a balanced translocation? Answer: It measures DNA dosage; a balanced exchange may not create a gain or loss.
+5. What is the difference between aneuploidy and polyploidy? Answer: Aneuploidy changes individual chromosome number; polyploidy changes complete chromosome sets.
+6. What is the difference between heterodisomy and isodisomy? Answer: Heterodisomy is two different homologues from one parent; isodisomy is two copies of the same homologue.
+7. How can UPD cause a recessive disorder? Answer: Isodisomy can make a recessive pathogenic variant inherited from one parent homozygous.
+8. Why is cfDNA screening not a diagnosis? Answer: It mainly reflects placental DNA and estimates risk; diagnostic confirmation requires an appropriate diagnostic sample and test.
 
 MCQ SELF-TEST
-1. The short arm of a chromosome is: A. q B. p C. t D. c
-Answer: B. p is the short arm; q is the long arm.
-2. A chromosome with a centromere near the middle is: A. Acrocentric B. Metacentric C. Telocentric D. Ring
-Answer: B. Metacentric chromosomes have arms of roughly similar length.
-3. Which method arranges metaphase chromosomes into pairs? A. Karyotyping B. PCR C. Western blot D. ELISA
-Answer: A. Karyotyping depicts chromosome number and large structural features.
-4. Polyploidy refers to: A. Loss of one chromosome B. Extra complete chromosome sets C. Single-base substitution D. Balanced inversion
-Answer: B. Polyploidy changes whole chromosome-set number.
-5. Which method is generally unable to detect a balanced translocation without copy-number change? A. Karyotype B. FISH with suitable probes C. Chromosomal microarray D. Breakpoint sequencing
-Answer: C. Microarray measures dosage and generally does not reveal balanced exchanges.
-6. A pericentric inversion: A. Excludes centromere B. Includes centromere C. Always deletes p arm D. Is aneuploidy
-Answer: B. Pericentric inversion includes the centromere.
-7. A ring chromosome can be unstable because: A. It has no DNA B. It may mis-segregate during cell division C. It is always polyploid D. It cannot replicate
-Answer: B. Ring chromosomes may segregate irregularly, producing mosaicism.
-8. UPD can cause a disorder when: A. Both copies derive from one parent and imprinting or recessive alleles are affected B. A chromosome is always absent C. Every gene is deleted D. DNA becomes RNA
-Answer: A. Parent-of-origin imprinting and isodisomy-related homozygosity are key mechanisms.
+1. What does 47,XX,+21 indicate? A. 45 chromosomes and one X B. 47 chromosomes, XX complement and an extra chromosome 21 C. 46 chromosomes with a balanced translocation D. 47 chromosomes with an extra X
+Answer: B. The first number is the total chromosome count, XX is the sex-chromosome complement, and +21 identifies the extra chromosome.
+
+2. Which method is generally best suited to detect a balanced reciprocal translocation? A. Chromosomal microarray alone B. Karyotyping C. Serum protein electrophoresis D. cfDNA screening
+Answer: B. Karyotyping can display large balanced exchanges; a dosage-only microarray generally cannot detect a balanced translocation.
+
+3. A positive cfDNA screen for trisomy 21 should be interpreted as: A. A definitive fetal diagnosis B. A screening result that needs diagnostic confirmation C. Proof of a maternal chromosome disorder D. A normal karyotype
+Answer: B. cfDNA is a screening test; diagnostic confirmation is needed before decisions that depend on the fetal chromosome result.
+
+4. Nondisjunction in meiosis I involves failure of: A. Sister chromatids to separate B. Homologous chromosomes to separate C. DNA to replicate D. Chromosome ends to fuse
+Answer: B. Homologous chromosomes normally separate in meiosis I; sister chromatids separate in meiosis II.
+
+5. Why can a balanced Robertsonian translocation carrier have 45 chromosomes? A. One chromosome is always missing B. Two acrocentric long arms have fused into one chromosome C. The person is triploid D. One X chromosome is duplicated
+Answer: B. The long arms of two acrocentric chromosomes form one fused chromosome, reducing the total count without necessarily causing major dosage loss.
+
+6. A crossover within a pericentric inversion can produce: A. Only normal chromatids B. Recombinant chromatids with duplications and deletions C. A complete extra chromosome set D. A single-base substitution
+Answer: B. Because the inversion includes the centromere, recombinant chromatids can carry duplicated and deleted segments.
+
+7. Which statement about isodisomy is correct? A. It always causes trisomy B. It can make a recessive pathogenic variant homozygous C. It means one chromosome is absent D. It is identical to heterodisomy
+Answer: B. Two copies of the same parental homologue can expose a recessive variant that was present in one parental copy.
+
+8. Maternal uniparental disomy of chromosome 15 is a recognised mechanism for: A. Angelman syndrome B. Prader-Willi syndrome C. Turner syndrome D. Down syndrome
+Answer: B. Maternal UPD15 removes the normal paternal contribution of imprinted genes in the Prader-Willi region.
 
 GLOSSARY
-Centromere — Chromosome region where the kinetochore assembles.
-Telomere — Protective chromosome-end structure.
-Metacentric — Chromosome with centromere near the middle.
 Aneuploidy — Gain or loss of individual chromosomes.
-Polyploidy — Presence of extra complete chromosome sets.
-Translocation — Movement or exchange of chromosome segments.
-Inversion — Reversal of a chromosome segment's orientation.
+Anaphase lag — Failure of a chromosome or chromatid to enter a daughter nucleus during cell division.
+Centromere — Chromosome region where the kinetochore assembles.
+Chromothripsis — Extensive chromosome fragmentation and complex reassembly in a catastrophic event.
+Chromosomal microarray (CMA) — Genome-wide assay for DNA copy-number gains and losses.
+cfDNA screening — Prenatal screening that analyses cell-free DNA fragments, mainly of placental origin, in maternal blood.
+Heterodisomy — Inheritance of two different homologues from one parent.
+Ideogram — Schematic representation of chromosome structure and banding.
 Isochromosome — Chromosome with two copies of one arm and loss of the other.
-Uniparental disomy — Inheritance of both chromosome copies from one parent.
+Karyotype — Organised display of an individual's chromosomes.
+Metaphase — Cell-division stage when chromosomes are condensed and readily examined.
+Mosaicism — Presence of two or more genetically distinct cell populations in one individual.
+Polyploidy — Presence of extra complete chromosome sets.
+Robertsonian translocation — Fusion of the long arms of two acrocentric chromosomes.
+Telomere — Protective chromosome-end structure.
+Uniparental disomy (UPD) — Inheritance of both copies of a chromosome or segment from one parent.
 
 SELECTED REFERENCES
 • Supplied Human Genetics textbook, Chapter 13, “Chromosomes,” sections 13.1–13.5.
-• MedlinePlus Genetics, Chromosome Abnormalities: https://medlineplus.gov/genetics/understanding/mutationsanddisorders/chromosomalconditions/
-• NCBI Bookshelf, Chromosomal Variation: https://www.ncbi.nlm.nih.gov/books/NBK115561/
+• National Human Genome Research Institute, [Chromosome Abnormalities Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Chromosome-Abnormalities-Fact-Sheet).
+• Society for Maternal-Fetal Medicine, [Consult Series #74: Cell-free DNA screening for aneuploidies: Updated guidance](https://publications.smfm.org/publications/620-society-for-maternal-fetal-medicine-consult-series-74cell/) (2025).
+• [Prenatal cell-free DNA screening of chromosome abnormalities: ACMG/CAP technical standard](https://pmc.ncbi.nlm.nih.gov/articles/PMC13772124/) (2025).
+• Riggs ER, et al. [Technical standards for the interpretation and reporting of constitutional copy-number variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC7313390/). *Genetics in Medicine* (2020).
+• GeneReviews, [Prader-Willi Syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1330/).
+• GeneReviews, [Angelman Syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1144/).
 
 EDITORIAL NOTE
-The learning outcomes and section sequence follow the supplied Chapter 13. Detection limits depend on assay resolution, sample quality and mosaic fraction.
+The learning outcomes and section sequence follow the supplied Chapter 13. Karyotype examples are teaching examples; complex cytogenetic results must be interpreted using the current ISCN standard and the laboratory report. Assay resolution, mosaic detection and prenatal screening recommendations vary by platform and are updated over time. cfDNA is described as screening, not diagnosis. UPD is not synonymous with trisomy or monosomy.

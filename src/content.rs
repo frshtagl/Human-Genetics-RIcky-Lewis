@@ -690,6 +690,32 @@ mod tests {
     }
 
     #[test]
+    fn chapter_thirteen_covers_karyotype_notation_methods_chromothripsis_and_upd() {
+        let chapter = super::chapters().into_iter()
+            .find(|chapter| chapter.number == 13)
+            .expect("Chapter 13 is embedded");
+        let body = chapter.body.to_lowercase();
+        for term in [
+            "47,xx,+21",
+            "45,x",
+            "46,xy,t(7;9)",
+            "cfDNA screening",
+            "screening result, not a diagnosis",
+            "chromothripsis",
+            "heterodisomy",
+            "isodisomy",
+            "prader-willi syndrome",
+            "angelman syndrome",
+            "confined placental mosaicism",
+        ] {
+            assert!(
+                body.contains(&term.to_lowercase()),
+                "Chapter 13 is missing required concept: {term}"
+            );
+        }
+    }
+
+    #[test]
     fn chapter_twelve_covers_repeat_expansions_variant_interpretation_and_repair() {
         let chapter = super::chapters().into_iter()
             .find(|chapter| chapter.number == 12)

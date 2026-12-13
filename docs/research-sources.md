@@ -212,6 +212,33 @@ Editorial caveat: cfDNA is screening, not diagnosis; the pregnancy-associated fr
 - Do not imply that all noncoding DNA has a known function or that endogenous retroviral sequences indicate infection.
 - Date or qualify percentages and genome-composition estimates because they depend on assembly and annotation.
 
+## Chapter 13 — Chromosomes
+
+- National Human Genome Research Institute, [Chromosome Abnormalities Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Chromosome-Abnormalities-Fact-Sheet) — chromosome structure, numerical and structural abnormalities, and cytogenetic methods.
+- Society for Maternal-Fetal Medicine, [Consult Series #74: Cell-free DNA screening for aneuploidies: Updated guidance](https://publications.smfm.org/publications/620-society-for-maternal-fetal-medicine-consult-series-74cell/) (2025) — current guidance on cfDNA screening scope, counselling and follow-up.
+- [Prenatal cell-free DNA screening of chromosome abnormalities: ACMG/CAP technical standard](https://pmc.ncbi.nlm.nih.gov/articles/PMC13772124/) (2025) — laboratory interpretation, placental mosaicism, confirmation and reporting of screening results.
+- Riggs ER, et al. [Technical standards for the interpretation and reporting of constitutional copy-number variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC7313390/). *Genetics in Medicine* (2020) — ACMG/ClinGen CNV interpretation.
+- GeneReviews, [Prader-Willi Syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1330/) — imprinting, maternal UPD15 and molecular diagnosis.
+- GeneReviews, [Angelman Syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1144/) — maternal UBE3A expression, paternal UPD15 and molecular mechanisms.
+
+### Chapter 13 editorial checks
+
+- Preserve the distinction between chromosome number, chromosome structure and parent-of-origin.
+- Use standard karyotype notation and explain each component; do not treat a notation example as a diagnosis without context.
+- Distinguish aneuploidy from polyploidy and meiosis I from meiosis II nondisjunction.
+- Explain mosaicism as tissue-dependent; a blood result may not represent every tissue.
+- Distinguish karyotype, FISH, chromosomal microarray and cfDNA by what each can and cannot detect.
+- State clearly that cfDNA is screening, not diagnosis; positive results require diagnostic confirmation.
+- Explain that chromosomal microarray generally misses balanced translocations and inversions without dosage change.
+- Distinguish reciprocal, insertional and Robertsonian translocations.
+- Explain why a balanced rearrangement can still disrupt genes or affect reproduction.
+- Distinguish paracentric and pericentric inversions and their different crossover products.
+- Include chromothripsis as a complex structural event, not a routine point mutation.
+- Distinguish heterodisomy from isodisomy and describe rescue mechanisms accurately.
+- Explain both imprinting-related and recessive-variant consequences of UPD.
+- Do not imply that Prader-Willi syndrome or Angelman syndrome is caused only by UPD; deletion and imprinting-defect mechanisms also exist.
+- Date prenatal screening recommendations and direct readers to current professional guidance.
+
 ## Chapter 12 — Gene mutation
 
 - Richards S, et al. [Standards and guidelines for the interpretation of sequence variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/). *Genetics in Medicine* (2015) — ACMG/AMP five-tier classification, evidence framework, and the distinction between variant pathogenicity and diagnosis in an individual.
