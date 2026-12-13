@@ -229,6 +229,25 @@ fn chapter_section_rows(chapter_number: u32, blocks: &[content::ContentBlock]) -
     rows
 }
 
+
+fn drawer_section_rows(chapters: &[StudyChapter]) -> Vec<DrawerSectionRow> {
+    let mut rows = Vec::new();
+    for (chapter_index, chapter) in chapters.iter().enumerate() {
+        let blocks = format_study_body(chapter.body);
+        rows.extend(chapter_section_rows(chapter.number, &blocks).into_iter().map(|section| {
+            DrawerSectionRow {
+                chapter_index: chapter_index as i32,
+                block_index: section.block_index,
+                parent_index: section.parent_index,
+                level: section.level,
+                label: section.label,
+                child_count: section.child_count,
+            }
+        }));
+    }
+    rows
+}
+
 fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
     let chapter = {
         let state = state.borrow();
@@ -240,6 +259,8 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
         ui.set_study_title(chapter.title.into());
         ui.set_study_subtitle(chapter.subtitle.into());
         ui.set_study_chapter_number(chapter.number as i32);
+        ui.set_drawer_expanded_chapter(index as i32);
+        ui.set_drawer_expanded_section(-1);
         let blocks = format_study_body(chapter.body);
         let sections = chapter_section_rows(chapter.number, &blocks);
         let main_section_count = sections.iter().filter(|section| section.level == 1).count();
@@ -265,6 +286,18 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
         ui.set_study_blocks(model(study_blocks));
         navigate_to(ui, state, "study");
     }
+}
+
+
+fn select_chapter_section(
+    ui: &AppWindow,
+    state: &Rc<RefCell<AppState>>,
+    chapter_index: usize,
+    block_index: i32,
+) {
+    select_chapter(ui, state, chapter_index);
+    ui.set_jump_target(block_index);
+    ui.set_jump_request(ui.get_jump_request() + 1);
 }
 
 fn open_page(ui: &AppWindow, state: &Rc<RefCell<AppState>>, page_id: &str) {
@@ -598,6 +631,7 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     ui.set_reading_font_size(saved_font_size);
     let chapter_list = state.borrow().chapters.clone();
     ui.set_chapters(chapter_rows(&chapter_list));
+    ui.set_drawer_sections(model(drawer_section_rows(&chapter_list)));
     ui.set_one_liner_groups(one_liner_groups());
     ui.set_one_liner_summary(
         format!(
@@ -686,6 +720,19 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     ui.on_select_chapter(move |index| {
         if let Some(ui) = weak.upgrade() {
             select_chapter(&ui, &state_for_chapter, index.max(0) as usize);
+        }
+    });
+
+    let weak = ui.as_weak();
+    let state_for_section = state.clone();
+    ui.on_select_chapter_section(move |chapter_index, block_index| {
+        if let Some(ui) = weak.upgrade() {
+            select_chapter_section(
+                &ui,
+                &state_for_section,
+                chapter_index.max(0) as usize,
+                block_index,
+            );
         }
     });
 
@@ -781,6 +828,35 @@ fn android_main(app: slint::android::AndroidApp) {
 #[cfg(test)]
 mod chapter_navigation_tests {
     use super::*;
+
+
+    #[test]
+    fn global_drawer_index_keeps_each_heading_linked_to_its_source_chapter() {
+        let chapters = chapters();
+        let rows = drawer_section_rows(&chapters);
+        let expected = chapters.iter().map(|chapter| {
+            let blocks = format_study_body(chapter.body);
+            chapter_section_rows(chapter.number, &blocks).len()
+        }).sum::<usize>();
+
+        assert_eq!(rows.len(), expected);
+        for row in &rows {
+            let chapter = chapters.get(row.chapter_index as usize)
+                .expect("Drawer row references an existing chapter");
+            let blocks = format_study_body(chapter.body);
+            let target = blocks.get(row.block_index as usize)
+                .expect("Drawer row references an existing content block");
+            assert_eq!(target.text, row.label.to_string());
+
+            if row.level == 2 {
+                assert!(rows.iter().any(|parent| {
+                    parent.chapter_index == row.chapter_index
+                        && parent.block_index == row.parent_index
+                        && parent.level == 1
+                }), "Every subsection has a parent heading in the same chapter");
+            }
+        }
+    }
 
     #[test]
     fn every_chapter_has_complete_numbered_section_navigation() {
