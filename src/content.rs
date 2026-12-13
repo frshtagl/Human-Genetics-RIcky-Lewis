@@ -690,6 +690,30 @@ mod tests {
     }
 
     #[test]
+    fn chapter_nine_covers_replication_fidelity_sequencing_and_repair_cross_reference() {
+        let chapter = super::chapters().into_iter()
+            .find(|chapter| chapter.number == 9)
+            .expect("Chapter 9 is embedded");
+        let body = chapter.body.to_lowercase();
+        for term in [
+            "mcm2–7",
+            "rnase h",
+            "fen1",
+            "3′→5′ exonuclease",
+            "electropherogram",
+            "nanopore sequencing",
+            "phred score",
+            "short tandem repeats",
+            "see chapter 12",
+        ] {
+            assert!(
+                body.contains(&term.to_lowercase()),
+                "Chapter 9 is missing required concept: {term}"
+            );
+        }
+    }
+
+    #[test]
     fn chapter_five_exposes_its_numbered_references_in_the_reader() {
         let chapter = super::chapters().into_iter()
             .find(|chapter| chapter.number == 5)

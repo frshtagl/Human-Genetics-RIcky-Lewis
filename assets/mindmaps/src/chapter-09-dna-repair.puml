@@ -5,35 +5,33 @@ skinparam defaultFontName "DejaVu Sans"
 skinparam defaultFontSize 16
 skinparam shadowing false
 skinparam ArrowColor #64748B
-* DNA DAMAGE AND REPAIR
+* REPLICATION FIDELITY AND GENOME STABILITY
 left side
-** Sources of damage
-*** Replication errors and mismatches
-*** Oxidation and spontaneous base loss
-*** UV-induced pyrimidine dimers
-*** Double-strand breaks and crosslinks
-** Replication fidelity
-*** DNA polymerase selects complementary base
-*** 3-prime to 5-prime proofreading removes mismatch
-*** Mismatch repair corrects post-replication errors
-** Base and bulky-lesion repair
-*** BER removes damaged individual bases
-*** NER removes bulky helix-distorting lesions
-*** Repair synthesis fills the gap
+** Replication accuracy
+*** Correct base selection
+*** 3′→5′ exonuclease proofreading
+*** Mismatch repair after synthesis
+*** Origins licensed once per cell cycle
+** Replication stress
+*** Stalled forks and exposed single-stranded DNA
+*** RPA recruits ATR–CHK1 signalling
+*** ATM responds to double-strand breaks
+*** Cell-cycle arrest and fork stabilisation
 right side
-** Double-strand break repair
-*** Homologous recombination uses a template
-*** Most accurate in S and G2 when sister chromatid exists
-*** NHEJ rejoins ends without long homology
-*** NHEJ can introduce small insertions or deletions
-** Genome stability
-*** Checkpoints pause the cell cycle
-*** Repair failure increases mutation burden
-*** Replication stress can cause chromosome instability
-** Clinical relevance
-*** NER defects: xeroderma pigmentosum (XP)
-*** MMR defects: Lynch syndrome
-*** HR defects: BRCA1/2-associated susceptibility
-*** Fanconi pathway: interstrand-crosslink repair
-*** POLH defect: XP variant; NER remains intact
+** Damage and repair overview
+*** BER: small altered bases
+*** NER: bulky helix-distorting lesions
+*** MMR: escaped replication mismatches
+*** HR and NHEJ: double-strand breaks
+*** Fanconi network: interstrand crosslinks
+*** Detailed repair pathways: Chapter 12
+** Damage tolerance
+*** Translesion polymerases bypass lesions
+*** POLH / polymerase eta
+*** XP-V: NER intact, TLS impaired
+** Genome stability outcomes
+*** Persistent lesions can become mutations
+*** Checkpoints, senescence or apoptosis
+*** BRCA1/2 and homologous recombination
+*** Lynch syndrome and mismatch repair
 @endmindmap

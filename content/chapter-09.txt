@@ -105,6 +105,8 @@ If the complementary strand is written in the conventional 5′ to 3′ directio
 
 The two strands are complementary, not identical. Knowing one strand allows the sequence of the other to be predicted.
 
+For a double-stranded sample, 40% GC means 20% G, 20% C, 30% A and 30% T. GC-rich DNA generally has a higher melting temperature, although sequence length, base stacking and salt concentration also influence duplex stability.
+
 For double-stranded DNA:
 • Number of A bases = number of T bases.
 • Number of G bases = number of C bases.
@@ -127,7 +129,7 @@ The sugar-phosphate backbones lie on the outside of the double helix, while base
 
 Human DNA is far too long to fit in the nucleus as an extended molecule. It is compacted in an organised way with proteins.
 
-A nucleosome is the basic repeating unit of chromatin. Approximately 147 base pairs of DNA wrap around a histone octamer containing two copies each of H2A, H2B, H3 and H4. Linker DNA connects neighbouring nucleosomes; histone H1 helps organise the linker region and higher-order structure. Chromatin loops and domains bring distant DNA segments into physical proximity and influence gene regulation.
+A nucleosome is the basic repeating unit of chromatin. Approximately 147 base pairs of DNA wrap around a histone octamer containing two copies each of H2A, H2B, H3 and H4. Linker DNA connects neighbouring nucleosomes; histone H1 helps organise the linker region and higher-order structure. Chromatin loops and domains bring distant DNA segments into physical proximity and influence gene regulation. CTCF and cohesin help anchor many loop domains, although their organisation is dynamic and cell-type-specific.
 
 | Level | Structure |
 | --- | --- |
@@ -151,6 +153,8 @@ Meselson and Stahl tested this model using bacteria grown with heavy nitrogen-15
 9.3.2 Origins, forks and bubbles
 
 Replication begins at specific DNA sequences called origins of replication. Proteins assemble at an origin and open the double helix. A replication fork is the Y-shaped region where parental strands separate and new strands are synthesised. In eukaryotic chromosomes, many origins are activated so that very long DNA molecules can be copied within the available time. A replication bubble forms around an origin and expands in both directions until neighbouring bubbles merge.
+
+In eukaryotic cells, origins are licensed before S phase. The origin-recognition complex, Cdc6 and Cdt1 help load the MCM2–7 helicase during G1; licensed origins are activated in S phase. Re-licensing is prevented after origin firing until the next cell cycle, helping ensure that each DNA segment is copied once per cycle.
 
 9.3.3 The main enzymes and proteins
 
@@ -177,7 +181,7 @@ DNA polymerase cannot start a new DNA strand from nothing. It can only add nucle
 Because the two parental strands are antiparallel and DNA polymerase synthesises only 5′→3′, the two new strands are made differently.
 
 • Leading strand: synthesised continuously in the direction of replication-fork movement, from a primer near the origin.
-• Lagging strand: synthesised discontinuously as short Okazaki fragments, each extended 5′→3′ away from the moving fork. Each fragment requires a new primer. Primers are removed, gaps are filled and ligase joins the fragments.
+• Lagging strand: synthesised discontinuously as short Okazaki fragments, each extended 5′→3′ away from the moving fork. Each fragment requires a new primer. Primers are removed, gaps are filled and ligase joins the fragments. In eukaryotes, RNase H removes much of the RNA primer and FEN1 cleaves remaining flaps; DNA polymerase fills the gap and ligase seals the nick.
 
 | Feature | Leading strand | Lagging strand |
 | --- | --- | --- |
@@ -189,7 +193,7 @@ Because the two parental strands are antiparallel and DNA polymerase synthesises
 
 9.3.6 Proofreading and replication accuracy
 
-Many DNA polymerases have proofreading activity. If an incorrect nucleotide is incorporated, the polymerase can remove it and replace it with the correct nucleotide. Additional mismatch-repair and DNA-repair systems correct errors that escape proofreading. Replication is highly accurate, but not perfect; rare errors that persist can become mutations after subsequent rounds of replication.
+Many replicative DNA polymerases proofread newly added nucleotides using a 3′→5′ exonuclease activity. If the terminal base is mismatched, the polymerase transfers the growing strand to its proofreading site, removes the incorrect nucleotide and resumes synthesis. Mismatch repair then corrects some errors that escape proofreading. Replication is highly accurate, but rare errors that persist can become mutations after subsequent rounds of replication.
 
 9.3.7 Telomeres and the end-replication problem
 
@@ -234,7 +238,7 @@ DNA sequencing determines the order of nucleotide bases in a DNA molecule. The s
 
 Sanger sequencing is based on chain termination. DNA polymerase extends a primer on a template strand using normal deoxynucleotides and a small proportion of labelled dideoxynucleotides (ddNTPs). A ddNTP lacks the 3′-OH group needed to add another nucleotide. When it is incorporated, extension stops.
 
-Because termination can occur at different positions, the reaction produces DNA fragments of different lengths, each ending at a labelled base. In modern dye-terminator Sanger sequencing, fragments are separated by capillary electrophoresis and a detector reads the fluorescent label at the end of each fragment. The order of fragment lengths reveals the sequence of the newly synthesised strand, which is complementary to the template.
+Because termination can occur at different positions, the reaction produces DNA fragments of different lengths, each ending at a labelled base. In modern dye-terminator Sanger sequencing, fragments are separated by capillary electrophoresis and a detector reads the fluorescent label at the end of each fragment. The order of fragment lengths reveals the sequence of the newly synthesised strand, which is complementary to the template. The output is an electropherogram: a clean single peak is expected at a homozygous position, while two overlapping peaks at one position can indicate a heterozygous variant in a diploid sample. Low-quality traces, mixed templates and local sequence artefacts must be excluded before calling a variant.
 
 Sanger sequencing is useful for checking a specific region, confirming selected variants and sequencing individual genes or amplicons. It is not the most efficient way to sequence an entire large genome.
 
@@ -255,7 +259,7 @@ NGS can analyse many genes, exomes or whole genomes more efficiently than sequen
 
 A read is one sequence fragment produced by a sequencing instrument. Coverage or depth describes how many reads overlap a particular base or region. Higher depth can improve confidence that a base call is supported by multiple observations, but high depth does not correct every problem. Mapping errors, repetitive DNA, allele dropout, sequencing chemistry, contamination and sample mix-ups can still produce errors.
 
-A 30× average genome coverage means that, on average, each position is represented by about 30 reads. Coverage is not uniform: some regions have far more reads and some have too few. A clinical report should consider coverage at the specific variant site, not only the average coverage of the whole test.
+A 30× average genome coverage means that, on average, each position is represented by about 30 reads. Coverage is not uniform: some regions have far more reads and some have too few. A clinical report should consider coverage at the specific variant site, not only the average coverage of the whole test. Base-call quality is often expressed as a Phred score, Q = −10 log10(Perror): Q20 corresponds to about a 1% error probability and Q30 to about 0.1%. A high quality score estimates sequencing-call confidence; it does not establish that a variant is pathogenic.
 
 9.4.5 Sanger versus NGS
 
@@ -270,13 +274,18 @@ A 30× average genome coverage means that, on average, each position is represen
 
 9.4.6 Short-read and long-read sequencing: an advanced distinction
 
-Many NGS platforms generate short reads, which are highly useful but can be difficult to map uniquely in repetitive regions or across complex structural variants. Long-read technologies produce much longer DNA reads and can help resolve repeats, structural rearrangements, haplotypes and difficult genomic regions. Each platform has its own accuracy, cost, sample and computational trade-offs. No single sequencing method detects every possible type of genetic variation.
+Many NGS platforms generate short reads, which are highly useful but can be difficult to map uniquely in repetitive regions or across complex structural variants. Long-read technologies produce much longer DNA reads and can help resolve repeats, structural rearrangements, haplotypes and difficult genomic regions. Nanopore sequencing passes a DNA molecule through a protein pore and infers bases from changes in ionic current. Long reads can span repeats, structural variants and haplotypes that short reads may not resolve. Each platform has its own accuracy, cost, sample and computational trade-offs. No single sequencing method detects every possible type of genetic variation.
 
-PART V — DNA DAMAGE, REPAIR AND GENOME STABILITY
 
-9.5 DNA DAMAGE AND REPAIR — PRESERVING THE GENOME
+9.4.7 Short tandem repeats and DNA profiling
 
-DNA is continually exposed to damage from normal metabolism, spontaneous chemical reactions, ultraviolet radiation, ionising radiation and environmental mutagens. If a lesion is not repaired or bypassed accurately before replication, it can become a permanent mutation. Repair pathways are specialised according to lesion type, cell-cycle stage and availability of an undamaged template.
+Short tandem repeats (STRs) are short DNA motifs repeated a variable number of times at particular genomic loci. PCR amplification of multiple STR loci produces fragments whose lengths reflect allele repeat counts. Multiplex STR profiles are used in forensic identification and kinship analysis. Interpretation must account for allele frequencies in relevant populations, mixtures from multiple contributors, PCR stutter and possible allele dropout; a profile is evaluated statistically rather than treated as a context-free certainty.
+
+PART V — REPLICATION FIDELITY AND GENOME STABILITY
+
+9.5 REPLICATION FIDELITY, DNA DAMAGE AND GENOME STABILITY
+
+DNA replication is protected by complementary base selection, polymerase proofreading and post-replication mismatch repair. DNA is also exposed to spontaneous chemical changes, normal metabolic by-products, ultraviolet radiation, ionising radiation and environmental mutagens. If damage is not repaired or bypassed accurately before replication, it can become a permanent mutation.
 
 9.5.1 Common forms of DNA damage
 
@@ -285,45 +294,32 @@ DNA is continually exposed to damage from normal metabolism, spontaneous chemica
 • Depurination removes a purine and leaves an abasic site.
 • UV radiation can produce cyclobutane pyrimidine dimers and other bulky photoproducts.
 • Replication errors can leave mismatched bases or small insertion/deletion loops.
-• Ionising radiation and chemicals can cause single- or double-strand breaks and DNA crosslinks.
+• Ionising radiation and some chemicals can cause single- or double-strand breaks and DNA crosslinks.
 
-9.5.2 Match the lesion to the repair pathway
+9.5.2 Repair pathways: a high-level map
 
-| Pathway | Main target and core action |
+| Pathway | Main problem addressed |
 | --- | --- |
-| Base excision repair (BER) | Repairs small, chemically altered bases and abasic sites; a DNA glycosylase removes the damaged base, followed by gap processing, synthesis and ligation. |
-| Nucleotide excision repair (NER) | Removes bulky, helix-distorting lesions such as UV photoproducts; a short damaged DNA segment is excised and resynthesised. |
-| Mismatch repair (MMR) | Corrects base mismatches and small insertion/deletion loops that escape DNA-polymerase proofreading. |
-| Homologous recombination (HR) | Repairs double-strand breaks using a homologous template, usually the sister chromatid; most available in S and G2. |
-| Nonhomologous end joining (NHEJ) | Rejoins double-strand-break ends without long sequence homology; can introduce small insertions or deletions. |
-| Fanconi-anemia pathway | Coordinates repair of interstrand DNA crosslinks that block strand separation and replication. |
+| Base excision repair (BER) | Small chemically altered bases and abasic sites |
+| Nucleotide excision repair (NER) | Bulky, helix-distorting lesions such as UV photoproducts |
+| Mismatch repair (MMR) | Base mismatches and small insertion/deletion loops that escape proofreading |
+| Homologous recombination (HR) | Double-strand breaks repaired using a homologous template |
+| Nonhomologous end joining (NHEJ) | Direct rejoining of double-strand-break ends |
+| Fanconi-anemia network | Interstrand crosslinks that block strand separation and replication |
 
-BER is useful for small base lesions that do not greatly distort the helix. NER recognises larger distortions, including UV-induced photoproducts. MMR is a post-replication correction system, not the same as polymerase proofreading. HR and NHEJ both repair double-strand breaks but use different strategies and have different error profiles.
+The pathways are not interchangeable: lesion size, helix distortion, strand-break type, cell-cycle stage and availability of a template influence which process is used. Chapter 12, Section 12.7, explains the repair steps, associated genes and inherited repair disorders in more detail. Here, the emphasis is on how DNA damage threatens replication and genome stability.
 
-9.5.3 Double-strand breaks: HR versus NHEJ
+9.5.3 Replication stress and checkpoints
 
-In homologous recombination, the broken end is processed and repaired using an intact homologous template, most often the sister chromatid in S or G2. This generally allows high-fidelity restoration. BRCA1 and BRCA2 are important components of the HR network; pathogenic variants can impair repair and contribute to hereditary cancer susceptibility.
+Replication stress occurs when a replication fork slows or stalls, for example because it encounters a DNA lesion, a difficult repetitive sequence or insufficient nucleotide supply. Helicase and polymerase activity can become uncoupled, exposing single-stranded DNA. Replication protein A (RPA) coats this exposed DNA and helps recruit ATR signalling, which works with CHK1 to stabilise forks, coordinate cell-cycle progression and prevent premature entry into mitosis.
 
-NHEJ directly brings and ligates broken DNA ends. It does not require a sister-chromatid template and can create small insertions or deletions when end processing is needed. NHEJ also participates in V(D)J recombination during immune-cell development.
+ATM signalling is prominent after double-strand breaks, whereas ATR signalling is especially important at stalled forks and exposed single-stranded DNA. The pathways overlap and communicate with other checkpoint proteins, including p53. Severe or persistent damage can trigger cell-cycle arrest, senescence or apoptosis. These responses reduce the chance that damaged chromosomes will be copied and passed to daughter cells.
 
-9.5.4 Damage tolerance and cell-cycle checkpoints
+9.5.4 Damage tolerance and selected clinical connections
 
-Translesion synthesis allows specialised DNA polymerases to copy across a damaged template when ordinary replication stalls. This is damage tolerance, not lesion removal. DNA polymerase eta, encoded by POLH, can bypass certain UV-induced lesions. In xeroderma pigmentosum variant (XP-V), POLH is defective even though the core NER pathway is intact; most other major XP groups involve NER defects.
+Translesion synthesis allows specialised DNA polymerases to copy across some damaged templates when a normal replicative polymerase stalls. This is damage tolerance, not lesion removal; bypass can preserve replication but may be more error-prone. DNA polymerase eta, encoded by POLH, can bypass certain UV-induced lesions. In xeroderma pigmentosum variant (XP-V), POLH is defective even though the core NER pathway is intact.
 
-ATM signalling is prominent in the response to double-strand breaks, while ATR signalling is important at stalled replication forks and exposed single-stranded DNA. These pathways coordinate cell-cycle arrest, repair and replication control, and may contribute to apoptosis or senescence when damage is severe.
-
-9.5.5 Clinical examples
-
-• Xeroderma pigmentosum (XP): usually an autosomal-recessive disorder caused by NER-gene defects; affected individuals are highly UV-sensitive and have greatly increased skin-cancer risk. XP-V is the exception involving POLH-related translesion synthesis with intact NER.
-• Lynch syndrome: inherited pathogenic variants affecting mismatch-repair genes such as MLH1, MSH2, MSH6 or PMS2, or a relevant 3′ EPCAM deletion, increase colorectal and other cancer risks.
-• BRCA1/BRCA2-associated cancer susceptibility: impaired HR contributes to inherited breast, ovarian and other cancer risks.
-• Fanconi anaemia: defects in the interstrand-crosslink repair network cause chromosome instability and a multisystem inherited disorder.
-
-These are pathway examples, not stand-alone diagnostic rules. A variant in a repair gene must be assessed for technical validity, classification, inheritance, gene-disease relationship and fit with phenotype and family history.
-
-9.5.6 High-yield pathway selection
-
-Small oxidised or deaminated base: BER. Bulky UV lesion or pyrimidine dimer: NER. Replication mismatch or short insertion/deletion loop: MMR. Double-strand break: compare HR with NHEJ. Interstrand crosslink: consider the Fanconi pathway. Polymerase bypass without lesion removal: translesion synthesis.
+The Fanconi-anemia network coordinates responses to interstrand crosslinks that prevent the two DNA strands from separating. BRCA1 and BRCA2 participate in homologous-recombination repair, while inherited mismatch-repair defects are associated with Lynch syndrome. These are pathway–disease connections, not stand-alone diagnostic rules. Chapter 12 develops the gene–disease relationships and repair mechanisms in greater detail.
 
 HIGH-YIELD FACTS
 
@@ -423,27 +419,31 @@ ACTIVE RECALL
 14. Why does Sanger sequencing stop DNA-chain extension?
 15. What does 30× sequencing coverage mean?
 
-ACTIVE RECALL — DNA REPAIR
+ACTIVE RECALL — REPLICATION FIDELITY AND DAMAGE TOLERANCE
 
-1. Which pathway repairs many small oxidised or deaminated bases?
-Answer: Base excision repair (BER).
-Why it matters: BER removes a damaged base and restores the local DNA segment.
+1. What does 3′→5′ exonuclease proofreading do?
+Answer: It removes an incorrectly paired terminal nucleotide from the growing DNA strand so synthesis can resume with the correct base.
+Why it matters: Proofreading occurs during DNA synthesis and reduces the number of mismatches that reach post-replication repair.
 
-2. Which pathway removes bulky UV-induced pyrimidine dimers?
-Answer: Nucleotide excision repair (NER).
-Why it matters: NER removes a short damaged DNA segment.
+2. How does mismatch repair differ from polymerase proofreading?
+Answer: Proofreading removes a mismatch at the polymerase during synthesis; mismatch repair recognises and corrects errors that escape proofreading after DNA synthesis.
+Why it matters: These are sequential, complementary safeguards rather than the same process.
 
-3. Which pathway corrects replication mismatches that escape proofreading?
-Answer: Mismatch repair (MMR).
-Why it matters: MMR defects are central to Lynch syndrome.
+3. What happens at a stalled replication fork?
+Answer: Exposed single-stranded DNA is coated by RPA and helps activate ATR–CHK1 signalling to stabilise the fork and coordinate the cell cycle.
+Why it matters: Replication stress can cause chromosome breaks and genome instability if not controlled.
 
-4. How do HR and NHEJ differ?
-Answer: HR uses a homologous DNA template, usually a sister chromatid in S/G2; NHEJ directly rejoins broken ends and can introduce small insertions or deletions.
-Why it matters: Both repair double-strand breaks but use different strategies.
+4. Why is translesion synthesis called damage tolerance rather than repair?
+Answer: A specialised polymerase copies across a lesion so replication can continue, but the lesion is not removed by that bypass step.
+Why it matters: Bypass may preserve cell survival but can introduce mutations.
 
-5. Why is XP-V different from most forms of xeroderma pigmentosum?
-Answer: XP-V involves defective POLH-encoded DNA polymerase eta and translesion synthesis; the core NER pathway is intact.
+5. Why is XP-V different from most other xeroderma pigmentosum groups?
+Answer: XP-V involves defective POLH-encoded DNA polymerase eta; the core nucleotide-excision repair pathway is intact.
 Why it matters: It distinguishes damage tolerance from excision repair.
+
+6. Which pathway coordinates responses to interstrand DNA crosslinks?
+Answer: The Fanconi-anemia repair network.
+Why it matters: Crosslinks block strand separation and can stall replication forks.
 
 MCQ SELF-TEST
 
@@ -574,4 +574,4 @@ SELECTED REFERENCES
 
 EDITORIAL / LIMITATION NOTE
 
-The supplied chapter is the primary source map. These notes add mechanistic detail and current sequencing terminology while keeping the explanations suitable for a mobile study guide. Replication proteins differ between organisms; the chapter presents a shared conceptual model and identifies the main activities. Sequencing technology changes rapidly, and clinical interpretation requires validated methods, appropriate reference sequences and variant-classification standards.
+The supplied chapter is the primary source map. These notes add mechanistic detail and current sequencing terminology while keeping the explanations suitable for a mobile study guide. Replication proteins differ between organisms; the chapter presents a shared conceptual model and identifies the main activities. Sequencing technology changes rapidly, and clinical interpretation requires validated methods, appropriate reference sequences and variant-classification standards. Chapter 9 introduces replication-fidelity and genome-stability concepts; Chapter 12 is the main location for detailed DNA-repair pathways and inherited repair disorders.

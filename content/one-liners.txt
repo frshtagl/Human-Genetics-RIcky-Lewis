@@ -167,7 +167,7 @@
 9|DNA Structure and Replication|Complementary pairing|A pairs with T through two hydrogen bonds and G pairs with C through three, supporting accurate copying and complementary strand formation.
 9|DNA Structure and Replication|Antiparallel strands|The two DNA strands run in opposite chemical orientations, one 5-prime to 3-prime and the other 3-prime to 5-prime.
 9|DNA Structure and Replication|DNA bond types|Phosphodiester bonds form the covalent sugar-phosphate backbone, whereas hydrogen bonds connect complementary bases across the two strands.
-9|DNA Structure and Replication|Chromatin packaging|DNA wraps around histone octamers to form nucleosomes, and higher-order chromatin folding organizes long DNA molecules within the nucleus.
+9|DNA Structure and Replication|CTCF and cohesin — Chromatin loop domains|CTCF and cohesin help organise chromatin loop domains that bring distant DNA regions into proximity and influence gene regulation.
 9|DNA Structure and Replication|Semiconservative replication|Semiconservative replication produces daughter DNA molecules that each contain one parental strand and one newly synthesized strand.
 9|DNA Structure and Replication|Replication initiation|Replication begins at origins where helicase unwinds DNA, topoisomerases relieve torsional strain and single-strand-binding proteins stabilize exposed templates.
 9|DNA Structure and Replication|Primer requirement|Primase synthesizes short RNA primers because DNA polymerases cannot begin a new strand de novo and require an existing 3-prime hydroxyl group.
@@ -268,12 +268,12 @@
 9|DNA Structure and Replication|Griffith transformation — Griffith experiment|Griffith demonstrated a heritable transforming principle in bacteria but did not identify its chemical nature as DNA.
 9|DNA Structure and Replication|Avery-MacLeod-McCarty — Avery-DNase evidence|Avery, MacLeod and McCarty showed that destroying DNA with DNase abolished bacterial transformation, supporting DNA as the transforming principle.
 9|DNA Structure and Replication|Hershey-Chase experiment — Hershey-Chase labelling|The Hershey-Chase experiment used labelled bacteriophage DNA and protein to show that DNA entered bacteria and directed production of new viruses.
-9|DNA Structure and Replication|Chargaff relationships — Base composition|In double-stranded DNA, adenine content approximately equals thymine content and guanine content approximately equals cytosine content.
+9|DNA Structure and Replication|GC-content calculation — Chargaff application|In double-stranded DNA, 40% GC means 20% G, 20% C, 30% A and 30% T.
 9|DNA Structure and Replication|Meselson-Stahl experiment — Replication evidence|Meselson and Stahl used density labelling to provide evidence that DNA replication is semiconservative.
-9|DNA Structure and Replication|DNA polymerase requirement — Replication chemistry|DNA polymerases extend an existing primer from a free 3-prime hydroxyl group and synthesise the new strand in the 5-prime-to-3-prime direction.
-9|DNA Structure and Replication|Replication fork proteins — Fork protein roles|Helicase unwinds DNA, single-strand binding proteins stabilise exposed templates and topoisomerase relieves torsional strain ahead of the fork.
-9|DNA Structure and Replication|Leading and lagging strands — Strand synthesis pattern|The leading strand is synthesised continuously toward the replication fork, whereas the lagging strand is made discontinuously as Okazaki fragments.
-9|DNA Structure and Replication|Sanger chain termination — Sequencing chemistry|Sanger sequencing uses dideoxynucleotides that lack a 3-prime hydroxyl group, terminating DNA-chain extension at incorporated bases.
+9|DNA Structure and Replication|DNA polymerase proofreading — 3′→5′ exonuclease|Many replicative DNA polymerases remove a mismatched terminal nucleotide through 3′→5′ exonuclease proofreading before synthesis continues.
+9|DNA Structure and Replication|Replication licensing — MCM helicase loading|Eukaryotic origins are licensed before S phase by loading MCM2–7 helicase; origin firing is restricted so each DNA segment is copied once per cell cycle.
+9|DNA Structure and Replication|Replication bubble convergence — Bidirectional forks|Replication bubbles expand bidirectionally from origins, and neighbouring forks converge to complete chromosome replication.
+9|DNA Structure and Replication|Sanger capillary electrophoresis — Fragment readout|Capillary electrophoresis separates fluorescently labelled Sanger fragments by length, and the terminal dye identifies the final base in each fragment.
 1|The Information in a Human Genome|Mitochondrial genome — Pangenome evidence scope|A pangenome represents multiple haplotypes and sequence paths, but it does not capture every human genome or eliminate reference bias.
 1|The Information in a Human Genome|Mitochondrial genome — HPRC2 evidence status|The 2026 HPRC2 report is a bioRxiv preprint; its cohort-specific common-variant coverage must not be generalised to all global human diversity.
 1|The Information in a Human Genome|Mitochondrial genome — Reference bias|Mapping reads only to one linear reference can under-detect alternate sequences and structural variation absent from that reference.
@@ -354,16 +354,16 @@
 8|Genetics of Behavior|De novo variants in trios — Trio sequencing inference|Trio sequencing compares a child with both biological parents to identify de novo and inherited variants; de novo does not prove causation.
 8|Genetics of Behavior|De novo variants in trios — C4A evidence level|C4A-related complement activity is a leading model of synaptic pruning in schizophrenia, not a complete explanation.
 8|Genetics of Behavior|De novo variants in trios — Behavioural genetic determinism|Behavioural genetic associations do not determine an individual's identity, conduct, potential or future.
-9|DNA Structure and Replication|Sanger chain termination — Mismatch repair|Mismatch repair corrects base mismatches and small insertion/deletion loops that escape DNA-polymerase proofreading.
-9|DNA Structure and Replication|Sanger chain termination — Base excision repair|Base excision repair removes many small chemically altered bases and abasic sites.
-9|DNA Structure and Replication|Sanger chain termination — Nucleotide excision repair|Nucleotide excision repair removes bulky helix-distorting lesions such as UV-induced pyrimidine dimers.
-9|DNA Structure and Replication|Sanger chain termination — Homologous recombination|Homologous recombination repairs double-strand breaks using a homologous template, usually a sister chromatid in S/G2.
-9|DNA Structure and Replication|Sanger chain termination — Nonhomologous end joining|Nonhomologous end joining directly rejoins double-strand-break ends and can introduce small insertions or deletions.
-9|DNA Structure and Replication|Sanger chain termination — Lynch syndrome mechanism|Lynch syndrome is associated with inherited defects in mismatch-repair genes including MLH1, MSH2, MSH6 and PMS2.
-9|DNA Structure and Replication|Sanger chain termination — Xeroderma pigmentosum|Most XP groups involve nucleotide-excision repair defects; XP-V instead involves POLH-related translesion synthesis.
-9|DNA Structure and Replication|Sanger chain termination — Fanconi pathway|The Fanconi-anemia network coordinates repair of interstrand DNA crosslinks that block replication and strand separation.
-9|DNA Structure and Replication|Sanger chain termination — Translesion synthesis|Translesion synthesis lets specialised polymerases bypass DNA lesions; it is damage tolerance, not lesion excision.
-9|DNA Structure and Replication|Sanger chain termination — ATM ATR checkpoints|ATM signalling is prominent after double-strand breaks; ATR signalling is important at stalled forks and exposed single-stranded DNA.
+9|DNA Structure and Replication|Replication stress — ATR checkpoint|Stalled replication forks expose single-stranded DNA that recruits RPA and activates ATR signalling to stabilise the fork and coordinate cell-cycle control.
+9|DNA Structure and Replication|ATM versus ATR — Damage signalling|ATM signalling is prominent after double-strand breaks, whereas ATR responds strongly to stalled forks and exposed single-stranded DNA.
+9|DNA Structure and Replication|Translesion synthesis — Damage tolerance|Translesion polymerases can bypass a DNA lesion so replication continues; this tolerates damage rather than removing it.
+9|DNA Structure and Replication|XP variant — POLH polymerase eta|XP-V results from POLH deficiency affecting DNA polymerase eta; unlike most XP groups, core nucleotide-excision repair is intact.
+9|DNA Structure and Replication|Fanconi pathway — Interstrand crosslinks|The Fanconi-anemia network coordinates repair of interstrand crosslinks that block strand separation and replication.
+9|DNA Structure and Replication|Eukaryotic primer removal — RNase H and FEN1|RNase H and FEN1 help remove RNA primers from eukaryotic lagging-strand fragments before gap filling and ligation.
+9|DNA Structure and Replication|Sanger electropherogram — Heterozygous peaks|Two overlapping peaks at one position in a clean Sanger trace can indicate a heterozygous variant, but trace quality and mixed-template artefacts must be considered.
+9|DNA Structure and Replication|Nanopore sequencing — Ionic current|Nanopore sequencing infers DNA sequence from changes in ionic current as a DNA molecule passes through a nanopore.
+9|DNA Structure and Replication|STR profiling — Repeat-count loci|Short tandem repeat profiles compare repeat counts across multiple loci and support identity testing when interpreted with appropriate population reference data.
+9|DNA Structure and Replication|NGS library adapters — Fragment preparation|Adapters attach known sequences to DNA fragments, enabling platform binding, amplification and sequencing.
 10|Gene Action: From DNA to Protein|Amino acid|Each common amino acid has an amino group, carboxyl group, hydrogen and distinctive R group.
 10|Gene Action: From DNA to Protein|Essential amino acids|Nine amino acids are essential in the human diet.
 10|Gene Action: From DNA to Protein|Peptide bond|Peptide bonds join amino acids into polypeptide chains.
@@ -625,25 +625,25 @@
 8|Genetics of Behavior|Trio sequencing — advanced exam distinction|Trio sequencing analyzes a child and both biological parents to identify de novo variants and improve interpretation of inherited variants.
 8|Genetics of Behavior|Behavioural-genetic interpretation|A genetic association with behaviour does not establish inevitability because development, learning, social context and gene-environment interplay also shape outcomes.
 9|DNA Structure and Replication|Phosphodiester backbone|Adjacent DNA nucleotides are joined by 3′-5′ phosphodiester bonds that create the sugar-phosphate backbone.
-9|DNA Structure and Replication|Hydrogen versus covalent bonds|Hydrogen bonds stabilize complementary base pairing between DNA strands, whereas covalent phosphodiester bonds maintain each strand's backbone.
+9|DNA Structure and Replication|GC content — Melting temperature|GC-rich DNA generally has a higher melting temperature than AT-rich DNA, although sequence context, length and salt conditions also matter.
 9|DNA Structure and Replication|DNA grooves|The major and minor grooves expose chemical patterns of base pairs that allow DNA-binding proteins to recognize particular sequences.
 9|DNA Structure and Replication|Nucleosome core|A nucleosome consists of DNA wrapped around a histone octamer containing two copies each of H2A, H2B, H3 and H4.
 9|DNA Structure and Replication|Helicase|DNA helicase uses energy to separate the parental strands at a replication fork.
 9|DNA Structure and Replication|Topoisomerase|Topoisomerases relieve torsional strain ahead of replication forks by transiently cutting and resealing DNA strands.
 9|DNA Structure and Replication|Single-strand DNA-binding proteins|Single-strand DNA-binding proteins stabilize unwound DNA and reduce re-annealing or formation of secondary structures.
-9|DNA Structure and Replication|DNA polymerase direction|DNA polymerases synthesize new DNA only in the 5′-to-3′ direction while reading the template strand in the 3′-to-5′ direction.
-9|DNA Structure and Replication|Primer requirement — advanced exam distinction|Most replicative DNA polymerases cannot begin a new strand de novo and require a primer with a free 3′ hydroxyl group.
+9|DNA Structure and Replication|Sequence alignment — Reference mapping|Sequencing reads are aligned to a reference genome before variant calling; repetitive regions and poor coverage can cause ambiguous mapping.
+9|DNA Structure and Replication|Variant calling — Read evidence|Variant callers combine read depth, allele balance, mapping quality and base quality; a software call alone does not establish pathogenicity.
 9|DNA Structure and Replication|Okazaki fragments|Okazaki fragments are short DNA segments synthesized discontinuously on the lagging strand and later joined into a continuous strand.
 9|DNA Structure and Replication|DNA ligase|DNA ligase seals nicks in the sugar-phosphate backbone after primer replacement and other DNA-repair steps.
 9|DNA Structure and Replication|Telomerase|Telomerase uses an internal RNA template to extend chromosome ends and is active in germline, stem and many cancer cells.
-9|DNA Structure and Replication|PCR cycle|A standard PCR cycle uses denaturation, primer annealing and extension, with repeated cycles producing exponential amplification of the target region.
+9|DNA Structure and Replication|PCR amplification — Ideal doubling and plateau|With ideal efficiency, PCR target copies double each cycle, but real reactions plateau as reagents become limiting and products re-anneal.
 9|DNA Structure and Replication|PCR specificity|PCR specificity depends strongly on primer sequence, annealing conditions and the absence of contaminating template.
 9|DNA Structure and Replication|RT-qPCR distinction|Reverse-transcription quantitative PCR first converts RNA to cDNA and then measures amplification in real time, whereas qPCR alone starts from DNA.
-9|DNA Structure and Replication|Sanger chemistry|Sanger sequencing uses chain-terminating dideoxynucleotides to generate fragments whose terminal bases reveal the sequence.
-9|DNA Structure and Replication|Next-generation sequencing — advanced exam distinction|Next-generation sequencing produces many reads in parallel, allowing large numbers of genomic regions or samples to be analyzed together.
+9|DNA Structure and Replication|Short-read versus long-read — Repetitive regions|Short reads are high-throughput but may not resolve long repeats or complex rearrangements; long reads can span these regions.
+9|DNA Structure and Replication|Phred quality score — Base-call confidence|A Phred Q score is −10 log10 of the base-call error probability; Q30 corresponds to approximately 0.1% error probability.
 9|DNA Structure and Replication|Read depth versus breadth|Read depth is the number of reads covering a base or region, whereas breadth of coverage is the fraction of the target adequately covered.
-9|DNA Structure and Replication|Homologous recombination repair|Homologous recombination repairs double-strand breaks by using a homologous DNA template and is most available in S and G2 phases.
-9|DNA Structure and Replication|Non-homologous end joining|Non-homologous end joining rejoins broken DNA ends without requiring a long homologous template and can introduce small insertions or deletions.
+9|DNA Structure and Replication|Allele dropout — Primer-binding variant|A variant in a PCR primer-binding site can prevent one allele from amplifying, creating apparent homozygosity or a false-negative result.
+9|DNA Structure and Replication|STR mixtures — Contributors and stutter|Forensic STR mixtures can contain alleles from multiple contributors, and PCR stutter must be considered during statistical interpretation.
 10|Gene Action: From DNA to Protein|Template strand|RNA polymerase reads the DNA template strand 3′ to 5′ and synthesizes an RNA molecule complementary to it in the 5′ to 3′ direction.
 10|Gene Action: From DNA to Protein|Coding strand|The coding DNA strand has the same sequence as the RNA transcript except that DNA contains thymine where RNA contains uracil.
 10|Gene Action: From DNA to Protein|RNA polymerase II|In eukaryotes, RNA polymerase II transcribes most protein-coding genes into precursor messenger RNA.
