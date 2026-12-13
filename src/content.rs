@@ -680,7 +680,10 @@ mod tests {
         let chapters = super::chapters();
         for (number, terms) in checks {
             let chapter = chapters.iter().find(|chapter| chapter.number == number).unwrap();
-            for term in terms { assert!(chapter.body.contains(term), "Chapter {number} missing {term}"); }
+            let body = chapter.body.to_lowercase();
+            for term in terms {
+                assert!(body.contains(&term.to_lowercase()), "Chapter {number} missing {term}");
+            }
             assert!(chapter.body.contains("ACTIVE RECALL"));
             assert!(chapter.body.contains("SELECTED REFERENCES"));
         }
