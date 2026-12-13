@@ -96,11 +96,20 @@ fn one_liner_groups() -> ModelRc<OneLinerGroup> {
 
 fn quiz_question_rows() -> ModelRc<QuizRow> {
     model(
-        quiz_questions()
+        all_quiz_questions()
             .into_iter()
             .map(|question| QuizRow {
                 chapter: format!("CHAPTER {}", question.chapter_number).into(),
+                chapter_number: question.chapter_number as i32,
+                question_label: format!("QUESTION {}", question.question_number).into(),
                 question: question.question.into(),
+                stem: question.stem.into(),
+                option_a: question.options[0].clone().into(),
+                option_b: question.options[1].clone().into(),
+                option_c: question.options[2].clone().into(),
+                option_d: question.options[3].clone().into(),
+                correct_option: question.correct_option as i32,
+                explanation: question.explanation.into(),
                 answer: question.answer.into(),
             })
             .collect(),
@@ -597,6 +606,35 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
         ).into()
     );
     ui.set_quiz_questions(quiz_question_rows());
+    ui.set_quiz_score_label("0 correct · 0 answered".into());
+
+    let quiz_score = Rc::new(RefCell::new((0usize, 0usize)));
+    let weak = ui.as_weak();
+    let score_for_answer = quiz_score.clone();
+    ui.on_quiz_question_answered(move |correct| {
+        let (correct_count, answered_count) = {
+            let mut score = score_for_answer.borrow_mut();
+            score.1 += 1;
+            if correct {
+                score.0 += 1;
+            }
+            *score
+        };
+        if let Some(ui) = weak.upgrade() {
+            ui.set_quiz_score_label(
+                format!("{correct_count} correct · {answered_count} answered").into(),
+            );
+        }
+    });
+
+    let weak = ui.as_weak();
+    let score_for_reset = quiz_score.clone();
+    ui.on_quiz_reset_requested(move || {
+        *score_for_reset.borrow_mut() = (0, 0);
+        if let Some(ui) = weak.upgrade() {
+            ui.set_quiz_score_label("0 correct · 0 answered".into());
+        }
+    });
     ui.set_app_status(status.into());
     ui.set_search_results(model(Vec::<SearchRow>::new()));
     ui.set_bookmark_items(model(Vec::<BookmarkRow>::new()));

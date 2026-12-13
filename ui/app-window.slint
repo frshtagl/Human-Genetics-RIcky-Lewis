@@ -146,6 +146,195 @@ component NavItem inherits Rectangle {
     }
 }
 
+component QuizOption inherits Rectangle {
+    in property<string> label;
+    in property<bool> selected: false;
+    in property<bool> dark-mode: false;
+    in property<color> accent-color: #087e8b;
+    in property<color> accent-soft-color: #e3f3f5;
+    in property<color> border-color: #e0e8ef;
+    in property<color> text-color: #142638;
+    callback clicked();
+
+    width: 100%;
+    height: 58px;
+    background: root.selected ? root.accent-soft-color : (root.dark-mode ? #1b2a38 : #f7fafc);
+    border-radius: 10px;
+    border-width: 1px;
+    border-color: root.selected ? root.accent-color : root.border-color;
+
+    HorizontalBox {
+        padding: 10px;
+        Text {
+            text: root.label;
+            color: root.text-color;
+            font-size: 12px;
+            font-weight: 600;
+            wrap: word-wrap;
+            width: 100%;
+            vertical-alignment: center;
+        }
+    }
+    TouchArea {
+        width: 100%;
+        height: 100%;
+        clicked => { root.clicked(); }
+    }
+}
+
+component QuizQuestionCard inherits Rectangle {
+    in property<string> chapter-label;
+    in property<string> question-label;
+    in property<string> stem;
+    in property<string> option-a;
+    in property<string> option-b;
+    in property<string> option-c;
+    in property<string> option-d;
+    in property<int> correct-option;
+    in property<string> explanation;
+    in property<int> reset-token: 0;
+    in property<bool> dark-mode: false;
+    in property<color> surface-color: #ffffff;
+    in property<color> border-color: #e0e8ef;
+    in property<color> text-color: #142638;
+    in property<color> body-color: #26384a;
+    in property<color> muted-color: #647589;
+    in property<color> accent-color: #087e8b;
+    in property<color> accent-soft-color: #e3f3f5;
+    in-out property<int> selected-option: -1;
+    in-out property<bool> submitted: false;
+    callback answered(bool);
+
+    width: 100%;
+    background: root.surface-color;
+    border-radius: 12px;
+    border-width: 1px;
+    border-color: root.border-color;
+
+    changed reset-token => {
+        root.selected-option = -1;
+        root.submitted = false;
+    }
+
+    VerticalBox {
+        padding: 12px;
+        spacing: 8px;
+        HorizontalBox {
+            spacing: 8px;
+            Text {
+                text: root.chapter-label;
+                color: root.accent-color;
+                font-size: 10px;
+                font-weight: 800;
+            }
+            Rectangle { horizontal-stretch: 1; }
+            Text {
+                text: root.question-label;
+                color: root.muted-color;
+                font-size: 10px;
+                font-weight: 700;
+            }
+        }
+        Text {
+            text: root.stem;
+            color: root.text-color;
+            font-size: 14px;
+            font-weight: 700;
+            wrap: word-wrap;
+            width: 100%;
+        }
+        QuizOption {
+            label: "A. " + root.option-a;
+            selected: root.selected-option == 0;
+            dark-mode: root.dark-mode;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            border-color: root.border-color;
+            text-color: root.body-color;
+            clicked => { if !root.submitted { root.selected-option = 0; } }
+        }
+        QuizOption {
+            label: "B. " + root.option-b;
+            selected: root.selected-option == 1;
+            dark-mode: root.dark-mode;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            border-color: root.border-color;
+            text-color: root.body-color;
+            clicked => { if !root.submitted { root.selected-option = 1; } }
+        }
+        QuizOption {
+            label: "C. " + root.option-c;
+            selected: root.selected-option == 2;
+            dark-mode: root.dark-mode;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            border-color: root.border-color;
+            text-color: root.body-color;
+            clicked => { if !root.submitted { root.selected-option = 2; } }
+        }
+        QuizOption {
+            label: "D. " + root.option-d;
+            selected: root.selected-option == 3;
+            dark-mode: root.dark-mode;
+            accent-color: root.accent-color;
+            accent-soft-color: root.accent-soft-color;
+            border-color: root.border-color;
+            text-color: root.body-color;
+            clicked => { if !root.submitted { root.selected-option = 3; } }
+        }
+        if root.selected-option >= 0 && !root.submitted : ActionButton {
+            label: "CHECK ANSWER";
+            primary: true;
+            dark-mode: root.dark-mode;
+            width: 142px;
+            clicked => {
+                root.submitted = true;
+                root.answered(root.selected-option == root.correct-option);
+            }
+        }
+        if root.submitted : Rectangle {
+            background: root.selected-option == root.correct-option
+                ? root.accent-soft-color
+                : (root.dark-mode ? #3b2a2a : #fff0ed);
+            border-radius: 10px;
+            VerticalBox {
+                padding: 10px;
+                spacing: 5px;
+                Text {
+                    text: root.selected-option == root.correct-option ? "CORRECT" : "NOT QUITE";
+                    color: root.selected-option == root.correct-option
+                        ? root.accent-color
+                        : (root.dark-mode ? #ffb4aa : #b42318);
+                    font-size: 11px;
+                    font-weight: 800;
+                }
+                Text {
+                    text: "Correct answer: " + (root.correct-option == 0
+                        ? "A. " + root.option-a
+                        : root.correct-option == 1
+                            ? "B. " + root.option-b
+                            : root.correct-option == 2
+                                ? "C. " + root.option-c
+                                : "D. " + root.option-d);
+                    color: root.body-color;
+                    font-size: 12px;
+                    font-weight: 700;
+                    wrap: word-wrap;
+                    width: 100%;
+                }
+                Text {
+                    text: root.explanation;
+                    color: root.body-color;
+                    font-size: 12px;
+                    wrap: word-wrap;
+                    width: 100%;
+                }
+            }
+        }
+    }
+}
+
 component FontSizeControl inherits HorizontalBox {
     in property<int> font-size: 16;
     in property<bool> dark-mode: false;
@@ -318,7 +507,16 @@ export struct OneLinerGroup {
 
 export struct QuizRow {
     chapter: string,
+    chapter_number: int,
+    question_label: string,
     question: string,
+    stem: string,
+    option_a: string,
+    option_b: string,
+    option_c: string,
+    option_d: string,
+    correct_option: int,
+    explanation: string,
     answer: string,
 }
 
@@ -378,7 +576,15 @@ export component AppWindow inherits Window {
     in-out property<string> one-liner-summary: "";
     in-out property<int> one-liner-filter: 0;
     in-out property<[QuizRow]> quiz-questions: [];
-    in-out property<bool> quiz-answers-visible: false;
+    in-out property<int> quiz-chapter-filter: 0;
+    in-out property<int> quiz-reset-token: 0;
+    in-out property<string> quiz-score-label: "0 correct · 0 answered";
+    callback quiz-question-answered(bool);
+    callback quiz-reset-requested();
+    changed quiz-chapter-filter => {
+        root.quiz-reset-token += 1;
+        root.quiz-reset-requested();
+    }
     in-out property<[SearchRow]> search-results: [];
     in-out property<[BookmarkRow]> bookmark-items: [];
     in-out property<string> page-label: "Original textbook reader";
@@ -1735,69 +1941,118 @@ export component AppWindow inherits Window {
                     font-weight: 800;
                 }
                 Text {
-                    text: "Test your understanding";
+                    text: "Practice by chapter";
                     color: root.text-color;
                     font-size: 25px;
                     font-weight: 800;
                 }
                 Text {
-                    text: "32 textbook-aligned questions from Chapters 10–13. Attempt each question before revealing the answer and explanation.";
+                    text: "138 existing questions across Chapters 1 and 4–13. Chapters 2 and 3 keep their short-answer self-tests in the Reader.";
                     color: root.muted-color;
                     font-size: 13px;
                     wrap: word-wrap;
                     width: 100%;
                 }
-                ActionButton {
-                    dark-mode: root.dark-mode;
-                    primary: true;
-                    width: 150px;
-                    label: root.quiz-answers-visible ? "HIDE ANSWERS" : "REVEAL ANSWERS";
-                    clicked => { root.quiz-answers-visible = !root.quiz-answers-visible; }
+                ComboBox {
+                    width: 100%;
+                    height: 40px;
+                    model: [
+                        "All MCQs",
+                        "Chapter 1",
+                        "Chapter 2 · short-answer",
+                        "Chapter 3 · short-answer",
+                        "Chapter 4",
+                        "Chapter 5",
+                        "Chapter 6",
+                        "Chapter 7",
+                        "Chapter 8",
+                        "Chapter 9",
+                        "Chapter 10",
+                        "Chapter 11",
+                        "Chapter 12",
+                        "Chapter 13"
+                    ];
+                    current-index <=> root.quiz-chapter-filter;
                 }
-                for item in root.quiz-questions : Rectangle {
+                Rectangle {
+                    background: root.surface-color;
+                    border-radius: 12px;
+                    border-width: 1px;
+                    border-color: root.border-color;
+                    HorizontalBox {
+                        padding: 12px;
+                        spacing: 8px;
+                        VerticalBox {
+                            spacing: 3px;
+                            Text {
+                                text: "SESSION SCORE";
+                                color: root.accent-color;
+                                font-size: 10px;
+                                font-weight: 800;
+                            }
+                            Text {
+                                text: root.quiz-score-label;
+                                color: root.text-color;
+                                font-size: 14px;
+                                font-weight: 750;
+                            }
+                        }
+                        Rectangle { horizontal-stretch: 1; }
+                        ActionButton {
+                            label: "RESET";
+                            dark-mode: root.dark-mode;
+                            width: 76px;
+                            clicked => {
+                                root.quiz-reset-token += 1;
+                                root.quiz-reset-requested();
+                            }
+                        }
+                    }
+                }
+                if root.quiz-chapter-filter == 2 || root.quiz-chapter-filter == 3 : Rectangle {
                     background: root.surface-color;
                     border-radius: 12px;
                     border-width: 1px;
                     border-color: root.border-color;
                     VerticalBox {
-                        padding: 12px;
-                        spacing: 8px;
+                        padding: 14px;
+                        spacing: 6px;
                         Text {
-                            text: item.chapter;
+                            text: "SHORT-ANSWER PRACTICE";
                             color: root.accent-color;
-                            font-size: 10px;
+                            font-size: 11px;
                             font-weight: 800;
                         }
                         Text {
-                            text: item.question;
-                            color: root.text-color;
-                            font-size: 14px;
-                            font-weight: 700;
+                            text: "This chapter uses short-answer self-tests rather than MCQs. Open the chapter in Reader to practise these questions.";
+                            color: root.body-color;
+                            font-size: 13px;
                             wrap: word-wrap;
                             width: 100%;
                         }
-                        if root.quiz-answers-visible : Rectangle {
-                            background: root.accent-soft-color;
-                            border-radius: 8px;
-                            VerticalBox {
-                                padding: 9px;
-                                spacing: 4px;
-                                Text {
-                                    text: "ANSWER & EXPLANATION";
-                                    color: root.accent-color;
-                                    font-size: 10px;
-                                    font-weight: 800;
-                                }
-                                Text {
-                                    text: item.answer;
-                                    color: root.body-color;
-                                    font-size: 12px;
-                                    wrap: word-wrap;
-                                    width: 100%;
-                                }
-                            }
-                        }
                     }
+                }
+                for item in root.quiz-questions : QuizQuestionCard {
+                    visible: root.quiz-chapter-filter == 0 || root.quiz-chapter-filter == item.chapter_number;
+                    chapter-label: item.chapter;
+                    question-label: item.question_label;
+                    stem: item.stem;
+                    option-a: item.option_a;
+                    option-b: item.option_b;
+                    option-c: item.option_c;
+                    option-d: item.option_d;
+                    correct-option: item.correct_option;
+                    explanation: item.explanation;
+                    reset-token: root.quiz-reset-token;
+                    dark-mode: root.dark-mode;
+                    surface-color: root.surface-color;
+                    border-color: root.border-color;
+                    text-color: root.text-color;
+                    body-color: root.body-color;
+                    muted-color: root.muted-color;
+                    accent-color: root.accent-color;
+                    accent-soft-color: root.accent-soft-color;
+                    answered(correct) => { root.quiz-question-answered(correct); }
                 }
             }
         }
@@ -2107,7 +2362,7 @@ export component AppWindow inherits Window {
                     horizontal-stretch: 1;
                     label: "Quiz";
                     selected: root.active-view == "quiz";
-                    clicked => { root.quiz-answers-visible = false; root.navigate("quiz"); }
+                    clicked => { root.quiz-chapter-filter = 0; root.quiz-reset-token += 1; root.quiz-reset-requested(); root.navigate("quiz"); }
                 }
                 NavItem {
                     dark-mode: root.dark-mode;
