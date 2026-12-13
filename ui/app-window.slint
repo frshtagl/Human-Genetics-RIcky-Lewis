@@ -68,16 +68,19 @@ component SectionNavRow inherits Rectangle {
     in property<int> level: 1;
     in property<bool> has-children: false;
     in property<bool> expanded: false;
+    in property<bool> selected: false;
     in property<bool> dark-mode: false;
     in property<color> text-color: #142638;
     in property<color> body-color: #26384a;
+    in property<color> accent-color: #087e8b;
+    in property<color> accent-soft-color: #e3f3f5;
     in property<color> subtle-surface-color: #eaf0f5;
     callback selected();
     callback toggled();
 
     width: 100%;
-    height: root.level == 1 ? 52px : root.level == 2 ? 42px : 38px;
-    background: root.level == 1 ? root.subtle-surface-color : transparent;
+    height: root.level == 1 ? 48px : root.level == 2 ? 46px : 44px;
+    background: root.selected ? root.accent-soft-color : (root.level == 1 ? root.subtle-surface-color : transparent);
     border-radius: 8px;
 
     HorizontalBox {
@@ -96,9 +99,9 @@ component SectionNavRow inherits Rectangle {
                 padding: 6px;
                 Text {
                     text: root.label;
-                    color: root.level == 1 ? root.text-color : root.body-color;
-                    font-size: root.level == 1 ? 11px : root.level == 2 ? 10px : 9px;
-                    font-weight: root.level == 1 ? 750 : root.level == 2 ? 600 : 550;
+                    color: root.selected ? root.accent-color : (root.level == 1 ? root.text-color : root.body-color);
+                    font-size: root.level == 1 ? 13px : 12px;
+                    font-weight: root.selected ? 750 : (root.level == 1 ? 700 : 550);
                     wrap: word-wrap;
                     vertical-alignment: center;
                     width: 100%;
@@ -114,35 +117,10 @@ component SectionNavRow inherits Rectangle {
         if root.has-children : ActionButton {
             label: root.expanded ? "−" : "+";
             dark-mode: root.dark-mode;
-            width: 34px;
-            height: 32px;
+            width: 40px;
+            height: 40px;
             clicked => { root.toggled(); }
         }
-    }
-}
-
-component NavItem inherits Rectangle {
-    in property<string> label;
-    in property<bool> selected: false;
-    in property<bool> dark-mode: false;
-    callback clicked();
-    height: 46px;
-    background: root.selected ? (root.dark-mode ? #1b3b45 : #e3f3f5) : transparent;
-    border-radius: 11px;
-    Text {
-        text: root.label;
-        color: root.selected ? (root.dark-mode ? #50c5cf : #087e8b) : (root.dark-mode ? #a4b5c4 : #718096);
-        font-size: 12px;
-        font-weight: root.selected ? 750 : 600;
-        horizontal-alignment: center;
-        vertical-alignment: center;
-        width: 100%;
-        height: 100%;
-    }
-    TouchArea {
-        width: 100%;
-        height: 100%;
-        clicked => { root.clicked(); }
     }
 }
 
@@ -154,7 +132,7 @@ component DrawerNavItem inherits Rectangle {
     in property<color> selected-background: #e3f3f5;
     callback clicked();
 
-    height: 42px;
+    height: 46px;
     background: root.selected ? root.selected-background : transparent;
     border-radius: 9px;
 
@@ -164,7 +142,7 @@ component DrawerNavItem inherits Rectangle {
         height: parent.height;
         text: root.label;
         color: root.selected ? root.accent-color : root.text-color;
-        font-size: 12px;
+        font-size: 13px;
         font-weight: root.selected ? 750 : 600;
         vertical-alignment: center;
         wrap: word-wrap;
@@ -604,15 +582,11 @@ export component AppWindow inherits Window {
     in-out property<string> study-subtitle: "";
     in-out property<int> study-chapter-number: 0;
     in-out property<[StudyBlock]> study-blocks: [];
-    in-out property<[StudySectionRow]> study-sections: [];
-    in-out property<string> study-section-summary: "";
     in-out property<[DrawerSectionRow]> drawer-sections: [];
     in-out property<bool> drawer-open: false;
     in-out property<int> drawer-expanded-chapter: -1;
     in-out property<int> drawer-expanded-section: -1;
-    in-out property<bool> toc-expanded: false;
     in-out property<bool> mindmaps-expanded: false;
-    in-out property<int> toc-expanded-parent: -1;
     in-out property<int> jump-target: -1;
     in-out property<int> jump-request: 0;
     in-out property<[OneLinerGroup]> one-liner-groups: [];
@@ -2294,7 +2268,7 @@ export component AppWindow inherits Window {
             }
 
             Rectangle {
-                width: root.width < 420px ? root.width - 44px : 360px;
+                width: root.width < 420px ? root.width * 0.86 : 360px;
                 height: 100%;
                 background: root.surface-color;
                 border-width: 1px;
@@ -2313,7 +2287,7 @@ export component AppWindow inherits Window {
                     spacing: 8px;
 
                     Rectangle {
-                        height: 58px;
+                        height: 64px;
                         background: root.hero-color;
                         border-radius: 12px;
                         HorizontalBox {
@@ -2325,23 +2299,30 @@ export component AppWindow inherits Window {
                                 Text {
                                     text: "STUDY LIBRARY";
                                     color: #ffffff;
-                                    font-size: 12px;
+                                    font-size: 13px;
                                     font-weight: 800;
                                 }
                                 Text {
                                     text: "13 chapters · offline";
                                     color: root.hero-muted-color;
-                                    font-size: 10px;
+                                    font-size: 11px;
                                 }
                             }
                             ActionButton {
                                 dark-mode: root.dark-mode;
                                 label: "CLOSE";
-                                width: 60px;
-                                height: 36px;
+                                width: 68px;
+                                height: 44px;
                                 clicked => { root.drawer-open = false; }
                             }
                         }
+                    }
+
+                    Text {
+                        text: "Tap a title to open · + to expand";
+                        color: root.muted-color;
+                        font-size: 11px;
+                        width: 100%;
                     }
 
                     ScrollView {
@@ -2359,7 +2340,7 @@ export component AppWindow inherits Window {
                             }
                             DrawerNavItem {
                                 label: "Home";
-                                selected: root.active-view == "home" || root.active-view == "study";
+                                selected: root.active-view == "home";
                                 text-color: root.body-color;
                                 accent-color: root.accent-color;
                                 selected-background: root.accent-soft-color;
@@ -2380,9 +2361,12 @@ export component AppWindow inherits Window {
                                     level: 1;
                                     has-children: true;
                                     expanded: root.drawer-expanded-chapter == chapter.index;
+                                    selected: root.active-view == "study" && chapter.number == root.study-chapter-number;
                                     dark-mode: root.dark-mode;
                                     text-color: root.text-color;
                                     body-color: root.body-color;
+                                    accent-color: root.accent-color;
+                                    accent-soft-color: root.accent-soft-color;
                                     subtle-surface-color: root.subtle-surface-color;
                                     selected => {
                                         root.select-chapter(chapter.index);
@@ -2405,9 +2389,12 @@ export component AppWindow inherits Window {
                                                 level: 2;
                                                 has-children: section.child_count > 0;
                                                 expanded: root.drawer-expanded-section == section.block_index;
+                                                selected: root.active-view == "study" && root.jump-target == section.block_index;
                                                 dark-mode: root.dark-mode;
                                                 text-color: root.text-color;
                                                 body-color: root.body-color;
+                                                accent-color: root.accent-color;
+                                                accent-soft-color: root.accent-soft-color;
                                                 subtle-surface-color: root.subtle-surface-color;
                                                 selected => {
                                                     root.select-chapter-section(chapter.index, section.block_index);
@@ -2425,9 +2412,12 @@ export component AppWindow inherits Window {
                                                         label: child.label;
                                                         level: 3;
                                                         has-children: false;
+                                                        selected: root.active-view == "study" && root.jump-target == child.block_index;
                                                         dark-mode: root.dark-mode;
                                                         text-color: root.text-color;
                                                         body-color: root.body-color;
+                                                        accent-color: root.accent-color;
+                                                        accent-soft-color: root.accent-soft-color;
                                                         subtle-surface-color: root.subtle-surface-color;
                                                         selected => {
                                                             root.select-chapter-section(chapter.index, child.block_index);
@@ -2521,7 +2511,7 @@ export component AppWindow inherits Window {
                                     dark-mode: root.dark-mode;
                                     label: root.dark-mode ? "LIGHT" : "DARK";
                                     width: 104px;
-                                    height: 40px;
+                                    height: 44px;
                                     clicked => {
                                         root.dark-mode = !root.dark-mode;
                                         root.dark-mode-changed(root.dark-mode);
@@ -2531,7 +2521,7 @@ export component AppWindow inherits Window {
                                     dark-mode: root.dark-mode;
                                     label: root.color-scheme == 0 ? "TEAL" : root.color-scheme == 1 ? "VIOLET" : "AMBER";
                                     width: 116px;
-                                    height: 40px;
+                                    height: 44px;
                                     clicked => { root.color-scheme = root.color-scheme == 2 ? 0 : root.color-scheme + 1; }
                                 }
                             }
