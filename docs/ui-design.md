@@ -25,13 +25,15 @@ Human Genetics is a private, offline-first scientific reading app. The interface
 ## Android-first layout
 
 - Respect Android status-bar and navigation-bar safe areas; verify the reserved areas on a real device with gesture and three-button navigation.
-- Keep a compact masthead with one app title, the small academic byline, a Back action on secondary screens, a light/dark control and the accent-palette control.
+- Keep a compact masthead with one app title, the small academic byline, a Back action on secondary screens and a MENU action. Put light/dark and accent-palette controls inside the drawer so the reading header stays uncluttered.
 - The masthead title must use flexible width. Fixed controls must fit a 360-logical-pixel viewport without clipping or horizontal scrolling.
-- Use consistent controls around 40 logical pixels high, restrained 10–12 px corner radii and widths that fit their labels.
+- Use 44–48 logical-pixel touch targets for primary navigation actions, restrained 10–12 px corner radii and widths that fit their labels.
 - Use a compact MENU control in the masthead to open an overlay navigation drawer. It contains Home, all 13 expandable chapters with numbered section/subsection links, One-Liners, Mindmaps, Quiz, Search, Saved, Original Reader and appearance controls.
 - Remove persistent bottom navigation; it duplicates the drawer and consumes reading height. Keep the masthead compact with Back and MENU controls.
 - On phones, the drawer overlays the reader and occupies up to about 88% of the viewport width; consider a persistent sidebar on wider screens in a later responsive pass.
 - Use explicit MENU text and accessible touch targets rather than unsupported icon-font glyphs.
+- Chapter, section and subsection rows must use readable 12–13 px labels and at least 44 logical pixels of touch height. Highlight the open chapter and last section selected from the drawer; selecting a subsection must reopen its parent section when the drawer is next opened.
+- Keep the drawer width continuous across phone breakpoints (approximately 86% of narrow screens, capped at 360 logical pixels).
 
 ## Home
 
