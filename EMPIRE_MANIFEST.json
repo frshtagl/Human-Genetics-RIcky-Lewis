@@ -2,9 +2,9 @@
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
   "last_updated": "2026-12-13",
-  "last_verified_at": "2026-12-12T17:54:16Z",
-  "last_verified_commit": "e9b8b9fea0177cbe1f05e0323486c3201646e116",
-  "last_commit_summary": "Integrated supplied textbook Chapters 10–13; added 100 high-yield one-liners, four PlantUML mindmaps, a dedicated MCQ Practice tab with 32 explained questions, and teal/violet/amber reader palettes. PlantUML rendering and study-asset validation passed; Rust tests and signed Android APK/AAB builds are pending. Physical-device QA remains pending.",
+  "last_verified_at": "2026-12-13T03:32:01Z",
+  "last_verified_commit": "72b283f326b5589534d8f610158fff171e6a55ed",
+  "last_commit_summary": "Generalized chapter contents navigation across all thirteen chapters, normalized numbered heading levels, added section-count summaries and a bounded scrollable contents panel. The previous Chapter 2 pilot passed Rust tests and signed ARM64 APK/AAB checks; validation of this all-chapter expansion is pending.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -137,8 +137,8 @@
         "Chapter mindmap and one-liner coverage validation",
         "Android AAB release-contract regression validation"
       ],
-      "latest_verified_run_id": 49006218014,
-      "latest_verified_commit": "e9b8b9fea0177cbe1f05e0323486c3201646e116"
+      "latest_verified_run_id": 49061579275,
+      "latest_verified_commit": "72b283f326b5589534d8f610158fff171e6a55ed"
     },
     "android_apk": {
       "path": ".github/workflows/android-apk.yml",
@@ -166,7 +166,7 @@
         "verified_commit": "e9b8b9fea0177cbe1f05e0323486c3201646e116",
         "verified_artifact_id": 16630258468,
         "verified_size_bytes": 12408883,
-        "expires_at": "2027-01-11T17:53:38Z"
+        "expires_at": "2027-01-12T03:30:59Z"
       },
       "signing": {
         "mode": "persistent_development_key_if_secrets_configured_else_ephemeral",
@@ -179,7 +179,11 @@
         "production_signing_configured": false,
         "never_commit_secrets": true,
         "upgrade_note": "The latest verified workflow used the ephemeral fallback (runner environment showed the temporary keystore and default development password). To keep signing identity between builds, configure both repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD. If neither is configured, each build uses a temporary key; if only one is configured, the build fails. Switching from an old ephemeral-signed install to a persistent key requires one uninstall/reinstall."
-      }
+      },
+      "verified_run_id": 49061579277,
+      "verified_commit": "72b283f326b5589534d8f610158fff171e6a55ed",
+      "verified_artifact_id": 16654212212,
+      "verified_size_bytes": 12705439
     },
     "android_aab": {
       "path": ".github/workflows/android-aab.yml",
@@ -218,13 +222,13 @@
         "never_commit_secrets": true,
         "description": "The persistent owner-managed Play upload keystore is configured and has signed the latest AAB successfully. CI verified the JAR signature and confirmed that the AAB signer certificate SHA-256 matches the public certificate exported from that keystore. Google Play App Signing enrollment and Play Console registration remain unverified."
       },
-      "latest_verified_run_id": 49006218100,
+      "latest_verified_run_id": 49061579254,
       "latest_verified_pr_run_id": 49006221994,
-      "latest_verified_commit": "e9b8b9fea0177cbe1f05e0323486c3201646e116",
-      "latest_verified_at": "2026-12-12T17:54:16Z",
-      "latest_verified_artifact_id": 16629993035,
-      "latest_verified_artifact_size_bytes": 20951689,
-      "latest_verified_artifact_expires_at": "2027-01-11T17:54:13Z",
+      "latest_verified_commit": "72b283f326b5589534d8f610158fff171e6a55ed",
+      "latest_verified_at": "2026-12-13T03:32:01Z",
+      "latest_verified_artifact_id": 16654590441,
+      "latest_verified_artifact_size_bytes": 21546288,
+      "latest_verified_artifact_expires_at": "2027-01-12T03:32:01Z",
       "latest_signer_certificate_match": true
     }
   },
@@ -302,7 +306,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Integrated supplied textbook Chapters 10–13; added 100 high-yield one-liners, four PlantUML mindmaps, a dedicated MCQ Practice tab with 32 explained questions, and teal/violet/amber reader palettes. PlantUML rendering and study-asset validation passed; Rust tests and signed Android APK/AAB builds are pending. Physical-device QA remains pending.",
+    "last_commit_summary": "Generalized chapter contents navigation across all thirteen chapters, normalized numbered heading levels, added section-count summaries and a bounded scrollable contents panel. The previous Chapter 2 pilot passed Rust tests and signed ARM64 APK/AAB checks; validation of this all-chapter expansion is pending.",
     "checklist": [
       {
         "step": 1,
@@ -343,6 +347,11 @@
         "step": 8,
         "task": "Install on a physical Android device and check navigation, Quiz, chapter anchors, theme palette, font sizes and mindmap touch pan/zoom.",
         "status": "pending"
+      },
+      {
+        "step": 9,
+        "task": "Provide automatic hierarchical section navigation for all thirteen chapters, normalize heading levels, show section counts and make long contents lists scrollable.",
+        "status": "in_progress"
       }
     ],
     "definition_of_done": [
@@ -353,7 +362,8 @@
       "A dedicated MCQ Practice tab presents the 32 new chapter questions and reveals answers with explanations.",
       "Teal, violet and amber accent palettes work alongside the existing light/dark mode.",
       "Manifest validation, Rust checks and tests, signed ARM64 APK build and signed AAB build pass on the final commit.",
-      "Physical-device interaction QA verifies navigation, anchors, font sizing, theme palette, quiz and mindmap pan/zoom."
+      "Physical-device interaction QA verifies navigation, anchors, font sizing, theme palette, quiz and mindmap pan/zoom.",
+      "All thirteen chapters expose a generated table of contents with verified main-section/subsection relationships and direct scroll-to-heading navigation."
     ],
     "scope_limits": [
       "Chapters 10–13 were explicitly supplied and approved by the project owner on 2026-12-13; they are in the active scope.",

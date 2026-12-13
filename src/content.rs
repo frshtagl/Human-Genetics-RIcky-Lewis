@@ -272,9 +272,6 @@ fn is_table_separator(line: &str) -> bool {
 }
 
 pub fn format_study_body(body: &str) -> Vec<ContentBlock> {
-    let chapter_number = body.lines().find_map(|line| line.strip_prefix("CHAPTER "))
-        .and_then(|line| line.split_whitespace().next())
-        .and_then(|number| number.parse::<u32>().ok()).unwrap_or(0);
     let mut blocks = Vec::new();
     let mut paragraph = String::new();
     let mut paragraph_break = false;
@@ -320,7 +317,7 @@ pub fn format_study_body(body: &str) -> Vec<ContentBlock> {
 
         let kind = if line.starts_with("PART ") || is_major_heading(line) { 2 }
         else if let Some(depth) = numbered_heading_depth(line) {
-            if depth == 2 || (chapter_number == 1 && depth == 3) { 3 } else { 4 }
+            if depth == 2 { 3 } else { 4 }
         } else if line.starts_with("REVIEW ") || line.starts_with("PROBLEM ") { 3 }
         else if is_all_caps_heading(line) { 4 }
         else if line.starts_with('•') || line.starts_with("- ") || line.starts_with("– ") { 5 }
@@ -594,4 +591,23 @@ mod tests {
         let chapter_eight = documents.iter().find(|doc| doc.chapter_number == 8).unwrap();
         assert!(chapter_eight.content.contains("Complement and synaptic pruning"));
     }
+    #[test]
+    fn chapter_one_numbered_subsections_use_the_same_hierarchy_as_other_chapters() {
+        let blocks = super::format_study_body(
+            "CHAPTER 1 — THE INFORMATION IN A HUMAN GENOME\n1.1 Introducing Genes and Genomes\n1.1.1 What is genetics?\n",
+        );
+        let headings: Vec<(i32, String)> = blocks
+            .iter()
+            .map(|block| (block.kind, block.text.clone()))
+            .collect();
+
+        assert_eq!(
+            headings,
+            vec![
+                (3, "1.1 Introducing Genes and Genomes".to_string()),
+                (4, "1.1.1 What is genetics?".to_string()),
+            ]
+        );
+    }
+
 }

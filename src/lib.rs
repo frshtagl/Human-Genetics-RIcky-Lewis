@@ -162,13 +162,8 @@ fn navigate_back(ui: &AppWindow, state: &Rc<RefCell<AppState>>) {
 }
 
 fn chapter_section_rows(chapter_number: u32, blocks: &[content::ContentBlock]) -> Vec<StudySectionRow> {
-    if chapter_number != 2 {
-        return Vec::new();
-    }
-
-    let chapter_prefix = format!("{chapter_number}.");
-    let mut rows: Vec<StudySectionRow> = Vec::new();
-    let mut parent_index = -1;
+    let mut numbered_headings: Vec<(usize, String, i32)> = Vec::new();
+    let mut section_indices = BTreeMap::<String, i32>::new();
 
     for (block_index, block) in blocks.iter().enumerate() {
         if block.kind != 3 && block.kind != 4 {
@@ -176,32 +171,50 @@ fn chapter_section_rows(chapter_number: u32, blocks: &[content::ContentBlock]) -
         }
 
         let heading_number = block.text.split_whitespace().next().unwrap_or_default();
-        if !heading_number.starts_with(&chapter_prefix) {
+        let parts: Vec<&str> = heading_number.split('.').collect();
+        if parts.len() < 2
+            || parts[0].parse::<u32>().ok() != Some(chapter_number)
+            || parts.iter().any(|part| {
+                part.is_empty() || !part.chars().all(|character| character.is_ascii_digit())
+            })
+        {
             continue;
         }
 
-        let depth = heading_number.split('.').count();
-        if depth == 2 {
-            parent_index = block_index as i32;
-            rows.push(StudySectionRow {
-                block_index: block_index as i32,
-                parent_index: -1,
-                level: 1,
-                label: block.text.clone().into(),
-                child_count: 0,
-            });
-        } else if depth == 3 && parent_index >= 0 {
-            if let Some(parent) = rows.iter_mut().find(|row| row.block_index == parent_index) {
-                parent.child_count += 1;
-            }
-            rows.push(StudySectionRow {
+        let block_index = block_index as i32;
+        section_indices.insert(heading_number.to_string(), block_index);
+        numbered_headings.push((block_index as usize, heading_number.to_string(), (parts.len() - 1) as i32));
+    }
+
+    let mut rows: Vec<StudySectionRow> = numbered_headings
+        .into_iter()
+        .filter_map(|(block_index, heading_number, level)| {
+            let parent_index = if level == 1 {
+                -1
+            } else {
+                let parts: Vec<&str> = heading_number.split('.').collect();
+                let parent_number = parts[..parts.len() - 1].join(".");
+                *section_indices.get(&parent_number)?
+            };
+
+            Some(StudySectionRow {
                 block_index: block_index as i32,
                 parent_index,
-                level: 2,
-                label: block.text.clone().into(),
+                level,
+                label: blocks[block_index].text.clone().into(),
                 child_count: 0,
-            });
+            })
+        })
+        .collect();
+
+    let mut child_counts = BTreeMap::<i32, i32>::new();
+    for row in &rows {
+        if row.parent_index >= 0 {
+            *child_counts.entry(row.parent_index).or_default() += 1;
         }
+    }
+    for row in &mut rows {
+        row.child_count = child_counts.get(&row.block_index).copied().unwrap_or(0);
     }
 
     rows
@@ -220,6 +233,13 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
         ui.set_study_chapter_number(chapter.number as i32);
         let blocks = format_study_body(chapter.body);
         let sections = chapter_section_rows(chapter.number, &blocks);
+        let main_section_count = sections.iter().filter(|section| section.level == 1).count();
+        let subsection_count = sections.iter().filter(|section| section.level == 2).count();
+        let section_summary = if subsection_count > 0 {
+            format!("{main_section_count} main sections · {subsection_count} subsections")
+        } else {
+            format!("{main_section_count} sections · no nested subsections")
+        };
         let study_blocks = blocks
             .into_iter()
             .map(|block| StudyBlock {
@@ -229,6 +249,7 @@ fn select_chapter(ui: &AppWindow, state: &Rc<RefCell<AppState>>, index: usize) {
             })
             .collect();
         ui.set_study_sections(model(sections));
+        ui.set_study_section_summary(section_summary.into());
         ui.set_toc_expanded(false);
         ui.set_toc_expanded_parent(-1);
         ui.set_jump_target(-1);
@@ -718,47 +739,102 @@ mod chapter_navigation_tests {
     use super::*;
 
     #[test]
-    fn chapter_two_navigation_covers_numbered_sections_and_subsections() {
-        let chapter = chapters()
-            .into_iter()
-            .find(|chapter| chapter.number == 2)
+    fn every_chapter_has_complete_numbered_section_navigation() {
+        let chapters = chapters();
+        assert_eq!(chapters.len(), 13);
+
+        let mut total_headings = 0usize;
+        for chapter in chapters {
+            let blocks = format_study_body(chapter.body);
+            let rows = chapter_section_rows(chapter.number, &blocks);
+            let expected = blocks
+                .iter()
+                .filter(|block| {
+                    if block.kind != 3 && block.kind != 4 {
+                        return false;
+                    }
+                    let token = block.text.split_whitespace().next().unwrap_or_default();
+                    let parts: Vec<&str> = token.split('.').collect();
+                    parts.len() >= 2
+                        && parts[0].parse::<u32>().ok() == Some(chapter.number)
+                        && parts.iter().all(|part| {
+                            !part.is_empty()
+                                && part.chars().all(|character| character.is_ascii_digit())
+                        })
+                })
+                .count();
+
+            assert_eq!(rows.len(), expected, "Chapter {} has an incomplete contents index", chapter.number);
+            assert!(!rows.is_empty(), "Chapter {} has no indexed headings", chapter.number);
+            assert!(rows.iter().all(|row| row.level == 1 || row.level == 2),
+                "Chapter {} has a hierarchy deeper than the current UI supports", chapter.number);
+
+            for row in &rows {
+                let target = blocks.get(row.block_index as usize)
+                    .expect("Every navigation row points to a content block");
+                assert_eq!(target.text, row.label.to_string());
+
+                if row.level == 1 {
+                    assert_eq!(row.parent_index, -1);
+                } else {
+                    let parent = rows.iter().find(|candidate| candidate.block_index == row.parent_index)
+                        .expect("Every subsection has a parent heading");
+                    assert_eq!(parent.level, 1);
+                }
+
+                let actual_children = rows.iter()
+                    .filter(|candidate| candidate.parent_index == row.block_index)
+                    .count() as i32;
+                assert_eq!(row.child_count, actual_children);
+            }
+            total_headings += rows.len();
+        }
+        assert_eq!(total_headings, 383);
+    }
+
+    #[test]
+    fn chapter_two_keeps_its_verified_section_and_stem_cell_hierarchy() {
+        let chapter = chapters().into_iter().find(|chapter| chapter.number == 2)
             .expect("Chapter 2 is embedded");
         let blocks = format_study_body(chapter.body);
         let rows = chapter_section_rows(2, &blocks);
 
         assert_eq!(rows.iter().filter(|row| row.level == 1).count(), 10);
         assert_eq!(rows.iter().filter(|row| row.level == 2).count(), 64);
-
-        for row in &rows {
-            let target = blocks
-                .get(row.block_index as usize)
-                .expect("Every navigation row points to a content block");
-            assert_eq!(target.text, row.label.to_string());
-        }
-
-        let stem_cells = rows
-            .iter()
-            .find(|row| row.label.to_string().starts_with("2.8 "))
+        let stem_cells = rows.iter().find(|row| row.label.to_string().starts_with("2.8 "))
             .expect("Stem-cell section is indexed");
         assert_eq!(stem_cells.child_count, 20);
-
-        let first_stem_cell_subsection = rows
-            .iter()
+        let first_stem_cell_subsection = rows.iter()
             .find(|row| row.label.to_string().starts_with("2.8.1 "))
             .expect("First stem-cell subsection is indexed");
         assert_eq!(first_stem_cell_subsection.parent_index, stem_cells.block_index);
-
         assert!(rows.iter().any(|row| row.label.to_string().starts_with("2.10.15 ")));
-        assert!(!rows.iter().any(|row| row.label.to_string().starts_with("TABLE ")));
     }
 
     #[test]
-    fn chapter_navigation_pilot_does_not_change_other_chapters() {
-        let chapter = chapters()
-            .into_iter()
-            .find(|chapter| chapter.number == 3)
-            .expect("Chapter 3 is embedded");
+    fn chapter_one_subsections_are_classified_and_indexed_consistently() {
+        let chapter = chapters().into_iter().find(|chapter| chapter.number == 1)
+            .expect("Chapter 1 is embedded");
         let blocks = format_study_body(chapter.body);
-        assert!(chapter_section_rows(3, &blocks).is_empty());
+        let rows = chapter_section_rows(1, &blocks);
+
+        assert_eq!(rows.iter().filter(|row| row.level == 1).count(), 4);
+        assert_eq!(rows.iter().filter(|row| row.level == 2).count(), 44);
+        let subsection = blocks.iter().find(|block| block.text.starts_with("1.1.1 "))
+            .expect("Chapter 1 first subsection exists");
+        assert_eq!(subsection.kind, 4);
+    }
+
+    #[test]
+    fn chapters_four_and_five_show_flat_sections_without_fake_subsections() {
+        for (number, expected_sections) in [(4, 34), (5, 28)] {
+            let chapter = chapters().into_iter().find(|chapter| chapter.number == number)
+                .expect("Chapter is embedded");
+            let blocks = format_study_body(chapter.body);
+            let rows = chapter_section_rows(number, &blocks);
+            assert_eq!(rows.len(), expected_sections);
+            assert!(rows.iter().all(|row| row.level == 1));
+            assert!(rows.iter().all(|row| row.child_count == 0));
+        }
     }
 }
