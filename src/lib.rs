@@ -48,6 +48,7 @@ fn chapter_rows(chapters: &[StudyChapter]) -> ModelRc<ChapterRow> {
             .enumerate()
             .map(|(index, chapter)| ChapterRow {
                 number: format!("{:02}", chapter.number).into(),
+                chapter_number: chapter.number as i32,
                 title: chapter.title.into(),
                 subtitle: chapter.subtitle.into(),
                 index: index as i32,
