@@ -93,7 +93,7 @@ pub fn chapters() -> Vec<StudyChapter> {
             id: "study-ch11",
             number: 11,
             title: "Gene Expression and Epigenetics",
-            subtitle: "Gene expression through time and tissue, epigenetics and noncoding DNA",
+            subtitle: "Gene regulation, DNA methylation, chromatin, RNA processing and noncoding DNA",
             body: include_str!("../content/chapter-11.txt"),
         },
         StudyChapter {
