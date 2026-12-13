@@ -167,7 +167,7 @@ component PaletteOption inherits Rectangle {
     in property<color> accent-soft-color: #e3f3f5;
     callback clicked();
 
-    width: 76px;
+    width: 80px;
     height: 40px;
     background: root.selected ? root.accent-soft-color : root.surface-color;
     border-width: root.selected ? 2px : 1px;
@@ -189,7 +189,7 @@ component PaletteOption inherits Rectangle {
         Text {
             text: root.label;
             color: root.text-color;
-            font-size: 9px;
+            font-size: 10px;
             font-weight: root.selected ? 800 : 650;
             vertical-alignment: center;
         }
