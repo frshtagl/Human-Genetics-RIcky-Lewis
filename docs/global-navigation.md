@@ -43,3 +43,23 @@ Work is isolated on codex/global-study-drawer, created from genetics-depth-found
 - Remove the unused NavItem component and obsolete state/setters left behind by the removed chapter-local TOC card.
 - Add a unit test for expansion restoration when selecting a main heading, nested subsection, standalone heading or unknown target.
 - Keep the drawer metadata-only; do not add a second copy of chapter text or a second independent heading parser.
+
+
+## Android screenshot correction — 13 December 2026
+
+The first device screenshots exposed five runtime issues despite successful compilation and packaging:
+1. Nested per-row VerticalBoxes in the drawer generated empty layout entries for unrelated chapter sections, creating large blank gaps.
+2. Fixed 44–48 px navigation rows clipped wrapped heading labels.
+3. The text-first ScrollViews inferred their content width from child minimum sizes, allowing wide conditional visual content to push the reading page beyond the phone viewport.
+4. Appearance controls were placed after all 13 chapters, making dark mode effectively undiscoverable.
+5. The three palette choices only changed accent colours and the selected palette was not persisted.
+
+Correction pass:
+- Replace the nested section tree with one source-ordered repeated list; non-matching rows have zero height and the list uses zero spacing.
+- Give drawer rows 62–64 px height and 13–14 px labels with a controlled line height.
+- Set main text-first ScrollViews' content width to their viewport width and their content VerticalBoxes to 100% width; disable horizontal scrolling on those screens.
+- Keep the appearance card fixed above the independently scrolling chapter list.
+- Add complete Ocean, Violet and Amber light/dark palettes, explicit selected swatches, and persist the palette through the existing preferences table.
+- Keep the original chapter content and study data unchanged.
+
+Validation must include Rust tests, signed APK/AAB builds, and a fresh Android screenshot. Do not claim visual verification from a successful compile alone.
