@@ -212,6 +212,35 @@ Editorial caveat: cfDNA is screening, not diagnosis; the pregnancy-associated fr
 - Do not imply that all noncoding DNA has a known function or that endogenous retroviral sequences indicate infection.
 - Date or qualify percentages and genome-composition estimates because they depend on assembly and annotation.
 
+## Chapter 12 — Gene mutation
+
+- Richards S, et al. [Standards and guidelines for the interpretation of sequence variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/). *Genetics in Medicine* (2015) — ACMG/AMP five-tier classification, evidence framework, and the distinction between variant pathogenicity and diagnosis in an individual.
+- Riggs ER, et al. [Technical standards for the interpretation and reporting of constitutional copy-number variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC7313390/). *Genetics in Medicine* (2020) — ACMG/ClinGen framework for constitutional CNV interpretation.
+- GeneReviews, [FMR1 Disorders](https://www.ncbi.nlm.nih.gov/books/NBK1384/) — CGG repeat categories, promoter methylation, fragile X syndrome and premutation-associated conditions.
+- GeneReviews, [Huntington Disease](https://www.ncbi.nlm.nih.gov/books/NBK1305/) — HTT CAG repeat expansion, repeat instability and anticipation.
+- GeneReviews, [Myotonic Dystrophy Type 1](https://www.ncbi.nlm.nih.gov/books/NBK1165/) — DMPK CTG expansion, RNA toxicity and anticipation.
+- GeneReviews, [Xeroderma Pigmentosum](https://www.ncbi.nlm.nih.gov/books/NBK1397/) — nucleotide-excision repair and UV-damage response.
+- GeneReviews, [Lynch Syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1211/) — mismatch-repair gene defects, microsatellite instability and cancer predisposition.
+- GeneReviews, [Ataxia-Telangiectasia](https://www.ncbi.nlm.nih.gov/books/NBK26468/) — ATM-mediated double-strand-break signalling, checkpoints and apoptosis.
+- Alberts et al., [Molecular Biology of the Cell: DNA Repair](https://www.ncbi.nlm.nih.gov/books/NBK26879/) — DNA damage and major repair pathways.
+
+### Chapter 12 editorial checks
+
+- Do not imply that every mutation is harmful or that every common polymorphism is benign.
+- Distinguish mutation, mutant, variant and DNA damage.
+- Distinguish germline, somatic and gonadal mosaicism; interpret VAF in the context of copy number and sample composition.
+- Explain the molecular distinction between HbS and beta-thalassaemia.
+- Do not describe all collagen disorders as collagen-gene disorders.
+- Distinguish synonymous, missense, nonsense, stop-loss, splice-site, frameshift and in-frame variants.
+- Explain that many premature stop-containing transcripts undergo NMD, but not every transcript is degraded.
+- Include repeat-expansion mechanisms and distinguish HTT, FMR1 and DMPK examples.
+- Treat repeat-size thresholds as disease-specific and laboratory-dependent.
+- Explain that variant classification is separate from patient-level diagnosis; a VUS must not be treated as a confirmed molecular diagnosis.
+- Distinguish BER, NER, MMR, HR and NHEJ by lesion and mechanism.
+- Distinguish direct reversal by human repair proteins from photoreactivation, which humans lack.
+- Do not imply that all repair-gene variants produce the same syndrome or cancer risk.
+- Cross-reference Chapter 9 for detailed HR/NHEJ mechanisms and Chapter 13 for chromosome-scale rearrangements.
+
 ## Chapter 9 — DNA damage and repair
 
 - Alberts B, et al. Molecular Biology of the Cell. NCBI Bookshelf, DNA Repair. https://www.ncbi.nlm.nih.gov/books/NBK26879/ — overview of DNA lesions, repair pathways and human disease links.

@@ -687,6 +687,29 @@ mod tests {
     }
 
     #[test]
+    fn chapter_twelve_covers_repeat_expansions_variant_interpretation_and_repair() {
+        let chapter = super::chapters().into_iter()
+            .find(|chapter| chapter.number == 12)
+            .expect("Chapter 12 is embedded");
+        for term in [
+            "DNA damage is not the same as a mutation",
+            "nonsense-mediated decay",
+            "Huntington disease",
+            "FMR1",
+            "variant of uncertain significance",
+            "Base excision repair",
+            "Nucleotide excision repair",
+            "Homologous recombination",
+            "Non-homologous end joining",
+        ] {
+            assert!(
+                chapter.body.to_lowercase().contains(&term.to_lowercase()),
+                "Chapter 12 is missing required concept: {term}"
+            );
+        }
+    }
+
+    #[test]
     fn quiz_bank_extracts_answered_questions_from_new_chapters() {
         let questions = super::quiz_questions();
         assert_eq!(questions.len(), 32);

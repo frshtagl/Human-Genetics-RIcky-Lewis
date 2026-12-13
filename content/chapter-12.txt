@@ -1,7 +1,7 @@
 CHAPTER 12 — GENE MUTATION
 
 CHAPTER SNAPSHOT
-DNA sequence variants arise spontaneously or after exposure to mutagens. Their effects depend on type, position, gene, cell lineage and environment. DNA repair limits damage. A variant can be neutral, disease-causing or protective; not every DNA difference is a disease mutation.
+DNA variants arise spontaneously or after exposure to mutagens. Their consequences depend on the type and position of the variant, the affected transcript and protein, the cell lineage and the environment. Some variants are neutral or protective; others alter gene function or increase disease risk. DNA repair reduces the number of permanent mutations but is not perfect.
 
 LEARNING OUTCOMES
 1. Distinguish mutation and mutant.
@@ -10,131 +10,228 @@ LEARNING OUTCOMES
 4. Describe mutations in beta-globin and collagen genes.
 5. Explain how mutations in one gene can cause more than one illness.
 6. Explain spontaneous and induced mutations.
-7. Describe the two types of single-base mutations.
+7. Describe the two types of single-base substitutions.
 8. Explain consequences of splice-site mutations.
 9. Discuss mutations that add, remove or move DNA nucleotides.
 10. Describe how pseudogenes and transposons can cause mutations.
 11. Give examples of how mutation location affects phenotype.
 12. Describe a conditional mutation.
-13. List types of damage repaired by DNA repair mechanisms.
-14. Describe types of DNA repair.
+13. List types of DNA damage repaired by cells.
+14. Describe major DNA repair mechanisms.
 
 12.1 THE NATURE OF GENE VARIANTS
-A mutation is a change in a gene's base sequence that can cause a mutant phenotype; a mutant is an organism, cell or allele carrying a mutation. A mutation may disrupt a protein's function or abundance, or introduce a new function. In general, many loss-of-function mutations are recessive and many gain-of-function mutations are dominant, although inheritance depends on the gene and mechanism. A polymorphism is a relatively common DNA variant, traditionally often defined using a population frequency threshold around 1%. Frequency alone does not prove that a variant is harmless. “Variant” is a broad term for DNA differences, including benign, uncertain and disease-associated changes.
+A mutation is a permanent change in genetic material. It may involve one DNA base, a short insertion or deletion, a repeated sequence, a larger copy-number change or a chromosome rearrangement. This chapter emphasises gene-level variants; large chromosome abnormalities are developed further in Chapter 13. A mutant is an organism, cell or allele carrying a mutation, and the term can also describe the resulting phenotype.
 
-Germline mutations occur in cells that contribute to eggs or sperm and can be transmitted to offspring. Somatic mutations arise in non-reproductive cells and are generally not inherited by offspring, although they can contribute to mosaicism, cancer or tissue-specific disease. Gonadal mosaicism occurs when only a subset of reproductive cells carries a variant, creating recurrence risk even when the variant is not detected in parental blood.
+The term variant is broader and does not imply harm. A DNA variant may be benign, uncertain, disease-associated or protective. A polymorphism is traditionally a variant present at a frequency above about 1% in a population. This is a historical frequency convention, not a biological rule that a common variant must be harmless. Rare variants can be benign, and common variants can influence disease risk.
+
+A variant can reduce or abolish gene function (loss of function), increase or alter activity (gain of function), or interfere with the product made by a normal allele (dominant-negative effect). Many loss-of-function variants are recessive, but haploinsufficiency and dominant-negative mechanisms can make some loss-of-function variants dominant. Inheritance therefore depends on the gene and molecular mechanism, not merely on the label “mutation.”
+
+Germline variants occur in the lineage that produces eggs or sperm and can be transmitted to offspring. A variant present in the fertilised egg may be present in many or all cells of the individual. Somatic variants arise after fertilisation in a non-reproductive cell lineage and are passed to descendant cells in that tissue; they are not usually transmitted to offspring. Somatic mosaicism means that an individual has genetically distinct cell populations.
+
+Gonadal mosaicism occurs when only a subset of reproductive cells carries a variant. A parent can therefore have more than one affected child even when a blood test does not detect the variant. Variant allele fraction (VAF) is the proportion of sequencing reads at a position that support a variant. A VAF below the usual heterozygous expectation may suggest mosaicism, but copy-number changes, sample mixture and technical bias can also affect it. VAF must be interpreted in the context of the sample and assay.
 
 12.2 A CLOSER LOOK AT TWO MUTATIONS
+A variant's effect becomes easier to understand when the molecular change is connected to the altered protein and then to the phenotype.
+
 12.2.1 Beta-globin variants
-The beta-globin gene encodes a haemoglobin chain. A single-base substitution can change an amino acid and cause sickle-cell disease; altered haemoglobin can polymerise under low-oxygen conditions and distort red blood cells. Other beta-globin variants reduce or prevent production of a beta-globin chain and contribute to beta-thalassaemia. Variants in the same gene can therefore have different molecular effects and clinical consequences.
+The HBB gene encodes the beta-globin chain of adult haemoglobin. In sickle-cell disease, the classic HbS variant replaces glutamic acid with valine at position 6 of the mature beta-globin chain (p.Glu6Val in traditional mature-chain numbering). The substitution creates a hydrophobic surface that promotes polymerisation of deoxygenated HbS. Long haemoglobin fibres distort red blood cells, making them less flexible and more likely to break or obstruct small blood vessels. The resulting haemolysis and vaso-occlusion explain anaemia, pain and tissue injury.
+
+Beta-thalassaemia illustrates a different mechanism in the same gene. Many beta-thalassaemia variants reduce or prevent production of beta-globin rather than producing a structurally altered chain. Promoter changes, splice variants, nonsense variants and frameshifts can all reduce beta-chain output. Excess unmatched alpha-globin chains damage developing red cells. Thus, variants in one gene can cause different disorders because they affect the amount or structure of the gene product in different ways.
 
 12.2.2 Collagen variants
-Collagen genes encode proteins that provide strength and structure to connective tissues. Variants can alter collagen quantity, amino-acid sequence, processing or assembly. Depending on gene and position, collagen variants can cause distinct disorders affecting bone, skin, joints, blood vessels or other tissues.
+Collagen is a major structural protein in connective tissues. Many collagen molecules contain three polypeptide chains wound into a triple helix. The chains commonly contain repeating Gly-X-Y sequences, with glycine at every third position. Glycine is small enough to fit into the tightly packed centre of the helix; replacing it with a larger amino acid can destabilise the structure.
+
+Variants can affect collagen-chain production, folding, secretion, processing or assembly into extracellular fibrils. Variants in COL1A1 or COL1A2 can cause forms of osteogenesis imperfecta, in which bones fracture easily. Some Ehlers-Danlos syndromes involve collagen genes or proteins required for collagen processing and organisation. The phenotype depends on the collagen type, variant position, molecular effect and tissues in which the protein is needed. Not every connective-tissue disorder is caused by a collagen-gene variant.
 
 12.3 ALLELIC DISEASES
-Allelic diseases are different disorders caused by different variants in the same gene. The effect may depend on whether the variant changes protein amount, structure, processing or function. A single gene can therefore be associated with more than one phenotype. Genetically heterogeneous disorders can also arise from variants in different genes affecting the same pathway.
+Allelic diseases are distinct phenotypes caused by different variants in the same gene. The molecular mechanism often explains why the clinical outcomes differ.
+
+The DMD gene provides a useful example. Variants that disrupt the reading frame often produce little or no functional dystrophin and are commonly associated with Duchenne muscular dystrophy. Some in-frame deletions preserve the reading frame and allow production of a shorter, partly functional protein; these are more often associated with Becker muscular dystrophy. This is a general pattern, not an absolute rule for every variant.
+
+Different LMNA variants can cause several disorders, including muscular dystrophy, cardiomyopathy and Hutchinson-Gilford progeria syndrome. CFTR variants can produce classic cystic fibrosis or more restricted phenotypes involving particular organs. A gene name alone is therefore not enough to predict the clinical outcome: the exact variant, transcript, inheritance pattern and molecular mechanism matter.
 
 12.4 CAUSES OF MUTATION
-Spontaneous mutations can arise from DNA replication errors or chemical changes to DNA bases, including deamination, depurination and oxidative damage. Mutation rates vary among genes and genomic contexts; repeated DNA sequences can be prone to some replication errors.
+Spontaneous mutations arise without deliberate exposure to a mutagen. They can result from DNA replication errors or spontaneous chemical changes to bases. DNA bases briefly adopt alternative tautomeric forms that can pair incorrectly. Cytosine deamination can produce uracil; depurination removes a purine base and leaves an abasic site; reactive oxygen species can oxidise bases such as guanine. If the lesion is not repaired before DNA replication, an incorrect base may be incorporated and the change can become fixed as a mutation.
 
-Induced mutations arise after exposure to mutagens such as ultraviolet radiation, ionising radiation and certain chemicals. Mutagens can damage bases, create abnormal bonds, generate crosslinks or cause strand breaks. A DNA lesion is not necessarily a permanent mutation: repair may restore the original sequence. A stable mutation can arise if damage is copied or repaired inaccurately.
+DNA polymerase slippage is more likely in repeated sequences. The newly synthesised and template strands can misalign, producing a small insertion or deletion. Misalignment between similar sequences on homologous chromosomes can also cause unequal crossing-over, generating reciprocal deletion and duplication products. These mechanisms help explain why some genomic regions are mutational hotspots.
+
+Induced mutations follow exposure to physical or chemical mutagens. Ultraviolet radiation can create covalent bonds between adjacent pyrimidines, distorting the DNA helix. Ionising radiation can generate reactive species and single- or double-strand breaks. Alkylating chemicals add chemical groups to bases and can cause mispairing or block replication. Some intercalating chemicals can promote insertions or deletions.
+
+DNA damage is not the same as a mutation. Damage is a chemical or structural lesion; a mutation is a permanent sequence change. Repair may remove a lesion and restore the original sequence. If the lesion is copied or inaccurately repaired, a permanent sequence change can result. The Ames test uses bacterial strains to screen chemicals for mutagenic activity under defined laboratory conditions; a positive result is a hazard signal, not a direct numerical estimate of human cancer risk.
 
 12.5 TYPES OF MUTATIONS
+Variants can be classified by the DNA change, the effect on RNA or protein, and the genomic location. One variant may fit more than one description.
+
 12.5.1 Single-base substitutions
-A transition substitutes one purine for another purine (A and G) or one pyrimidine for another (C and T). A transversion substitutes a purine for a pyrimidine or vice versa. A substitution can be synonymous, missense or nonsense in a coding region, depending on its effect on the encoded amino acid or stop signal.
+A transition replaces a purine with another purine (A or G) or a pyrimidine with another pyrimidine (C or T). A transversion replaces a purine with a pyrimidine or vice versa. In a protein-coding sequence, a substitution can be:
+• Synonymous: the codon changes but the same amino acid is encoded.
+• Missense: the codon specifies a different amino acid.
+• Nonsense: an amino-acid codon becomes a premature stop codon.
+• Stop-loss: a normal stop codon becomes a codon for an amino acid, extending translation until another stop is encountered.
+
+A synonymous variant does not change the amino-acid sequence, but it is not automatically functionally silent. It can alter splicing, mRNA stability, translation efficiency or RNA structure. A missense variant may have little effect or may disrupt a critical residue, active site or protein interaction. A nonsense variant may produce a shortened protein or trigger nonsense-mediated decay (NMD), which removes many transcripts containing premature termination codons. NMD reduces production of some potentially harmful truncated proteins, but its efficiency depends on transcript structure and cellular context.
 
 12.5.2 Splice-site mutations
-Splice-site variants disrupt recognition of intron boundaries or regulatory elements needed for correct RNA splicing. Outcomes include exon skipping, intron retention or use of an abnormal splice site. The resulting transcript may encode an altered protein or be degraded.
+Splice-site variants affect sequences required for pre-mRNA splicing. They may disrupt the canonical donor or acceptor sites, branch-point sequences or regulatory elements that help select exons. Consequences include exon skipping, intron retention or use of a cryptic splice site. The altered transcript may encode a changed protein, shift the reading frame or be degraded by NMD.
 
-12.5.3 Insertions, deletions and movement of nucleotides
-Insertions add DNA bases and deletions remove them. In coding sequence, an insertion or deletion not divisible by three can shift the reading frame; changes divisible by three preserve the downstream frame but add or remove amino acids. Larger changes can affect regulatory elements or gene dosage.
+A variant deep within an intron can affect splicing even when it is not included in the mature mRNA. Whole-exome sequencing focuses mainly on exons and nearby splice regions, so it may miss some deep-intronic or regulatory variants. A negative exome result therefore does not exclude every genetic cause.
 
-Translocations and other rearrangements move DNA segments to new locations. A rearrangement can interrupt a gene, change its regulatory environment or bring it near a different promoter. Copy-number variants include deletions and duplications that alter the number of copies of a genomic segment.
+12.5.3 Insertions, deletions and larger changes
+An insertion adds DNA bases; a deletion removes them. In a coding sequence, an insertion or deletion whose length is not divisible by three shifts the reading frame. The new frame often introduces a premature stop codon and can greatly alter the protein. An in-frame insertion or deletion preserves the downstream reading frame but adds or removes amino acids; it can still disrupt protein folding or function.
+
+Larger deletions and duplications can change gene dosage or remove regulatory elements. Copy-number variants (CNVs) vary the number of copies of a genomic segment and can range from a few bases to large regions. They may arise through unequal recombination, replication-based mechanisms or repair of DNA breaks. A balanced rearrangement may have no net DNA gain or loss but can still disrupt a gene or its regulatory environment; chromosome-level consequences are discussed in Chapter 13.
 
 12.5.4 Pseudogenes and transposons
-A pseudogene is a DNA sequence similar to a protein-encoding gene but is not translated into a normal protein. A pseudogene can arise when a duplicate of a gene accumulates mutations; similarity between the pseudogene and its functional counterpart can disrupt chromosome pairing and contribute to abnormal recombination. Transposons are mobile DNA elements: they can disrupt the site they leave, shut off transcription of a gene they enter, or alter a reading frame if the inserted length is not divisible by three.
+A pseudogene resembles a functional gene but has lost some or all of its normal protein-coding capacity. Some pseudogenes are transcribed, while others are inactive remnants. Because a pseudogene may closely resemble its functional counterpart, the two sequences can misalign during recombination. Unequal crossing-over or gene conversion can then create a rearranged or disrupted allele. A well-known example is recombination between the functional glucocerebrosidase gene (GBA) and its nearby pseudogene, which can contribute to Gaucher disease.
+
+Transposable elements are mobile DNA sequences. Retrotransposons move through an RNA intermediate, whereas DNA transposons move through DNA. An insertion can interrupt a coding sequence, alter splicing, change local regulation or promote recombination between repeated copies. Some transposable-element-derived sequences have been co-opted for host functions, but an insertion should be evaluated in its genomic context.
+
+12.5.5 Repeat expansions and anticipation
+An expanding-repeat variant occurs when a short DNA motif is copied more times than usual. Repeated sequences can form unusual DNA or RNA structures that interfere with replication, repair or gene expression. Repeat length may change between generations or among tissues, making these variants dynamically unstable. The repeat motif, length, interruptions, genomic location and parental origin can influence instability and phenotype.
+
+Examples illustrate different mechanisms:
+• Huntington disease is usually caused by expansion of CAG repeats in the coding region of HTT. CAG encodes glutamine, so the expansion lengthens a polyglutamine tract in huntingtin protein and produces a toxic protein effect.
+• Fragile X syndrome is associated with a large CGG expansion in the 5′ untranslated region of FMR1. A full mutation, commonly more than 200 repeats, is usually associated with promoter hypermethylation and reduced FMR1 expression. Premutation alleles, commonly about 55–200 repeats, have different associated risks, including fragile X-associated tremor/ataxia syndrome and primary ovarian insufficiency.
+• Myotonic dystrophy type 1 is caused by a CTG expansion in the noncoding 3′ region of DMPK. The expanded RNA can bind and disrupt RNA-processing proteins, producing RNA toxicity.
+
+Anticipation is the tendency for some repeat-expansion disorders to show earlier onset or greater severity in successive generations as repeat length increases. It is not a feature of every inherited disorder, and repeat thresholds and transmission patterns are disease-specific.
 
 12.6 THE IMPORTANCE OF POSITION
-A mutation's consequence depends on where it occurs. A coding variant can change an amino acid, create a stop codon or alter splicing. A regulatory variant can change amount, timing or tissue distribution of expression. A variant in a region with little measurable function may have no detectable effect. In globin genes, some variants affect oxygen transport while others may have little effect; synonymous codons can limit the consequences of a base change, and a substitution may sometimes replace an amino acid with one of similar shape.
+A variant's consequence depends on where it occurs and which transcript or regulatory element is affected. A coding variant may change an amino acid, introduce a stop codon or alter the reading frame. A splice-region or intronic variant may change RNA processing. A promoter or enhancer variant may change the amount, timing or tissue distribution of gene expression. A variant in an untranslated region can affect RNA stability, localisation or translation. A variant in a region without an established function may have no detectable effect, although absence of current evidence is not proof of no function.
 
-A conditional mutation produces an observable effect only under particular environmental or physiological conditions. A temperature-sensitive variant, for example, may impair protein function at one temperature but not another.
+The effect also depends on the protein domain and biochemical change. Replacing an amino acid with one of similar size and charge may have a smaller effect than replacing a conserved residue in an active site or structural core. Synonymous variants can still influence splicing or RNA stability. A single gene can therefore contain variants with very different consequences.
+
+12.6.1 Conditional mutations
+A conditional mutation produces a phenotype only under particular environmental or physiological conditions. Glucose-6-phosphate dehydrogenase (G6PD) deficiency is an example. Some G6PD variants reduce the ability of red blood cells to manage oxidative stress. Certain infections, fava beans or particular medicines can increase oxidative stress and trigger haemolysis in susceptible individuals. The variant is present before the trigger, but the clinical effect depends on the interaction between genotype and environment.
+
+12.6.2 Variant classification and clinical interpretation
+Clinical laboratories commonly use five categories for germline Mendelian variant interpretation: pathogenic, likely pathogenic, variant of uncertain significance (VUS), likely benign and benign. The ACMG/AMP framework weighs evidence such as population frequency, segregation in families, de novo occurrence, functional studies, computational predictions and fit with an established gene–disease relationship. CNVs have a related but distinct ACMG/ClinGen interpretation framework.
+
+Variant classification and patient diagnosis are related but separate judgements. A classification describes the evidence that a variant is associated with a particular condition and inheritance pattern. A diagnosis also considers the person's features, family history, test limitations and other possible explanations. A VUS is not a positive molecular diagnosis and should not be used alone to make clinical decisions. Classifications can change as new population, family, functional and clinical evidence becomes available; periodic re-evaluation may therefore be appropriate.
 
 12.7 DNA REPAIR
-DNA is damaged by replication errors, spontaneous chemical reactions, ultraviolet light, ionising radiation and other exposures. Repair systems recognise different classes of damage:
-• Direct reversal: some lesions can be chemically reversed without removing a stretch of DNA. Humans lack photoreactivation that uses light to split UV-induced pyrimidine dimers.
-• Base excision repair (BER): removes small chemically altered bases; DNA glycosylases recognise damaged bases, and the site is processed and replaced.
-• Nucleotide excision repair (NER): removes and replaces up to about 30 nucleotides around bulky DNA damage such as UV-induced pyrimidine dimers.
-• Base excision repair (BER): replaces about one to five nucleotides to correct small lesions such as oxidative base damage.
-• Mismatch repair (MMR): checks newly replicated DNA and corrects mismatched bases and small loops.
-• Other repair processes restore damage to the sugar-phosphate backbone. Damage tolerance can allow DNA replication to continue beyond a mismatch or lesion, although it does not necessarily remove the damage.
+DNA is continually exposed to replication errors and chemical or physical damage. Proofreading by DNA polymerases and several repair pathways reduce the number of permanent mutations. The pathways recognise different lesions; no single repair mechanism corrects every type of damage.
 
-DNA repair reduces mutation accumulation but is not perfect. Humans do not have photoreactivation repair, which uses visible light to split pyrimidine dimers. Mutations in DNA-repair genes can increase chromosome breakage and cancer risk; disorders discussed in the textbook include xeroderma pigmentosum, trichothiodystrophy and ataxia telangiectasia.
+12.7.1 Base excision repair
+Base excision repair (BER) mainly corrects small, chemically altered bases, including many lesions caused by oxidation or deamination. A DNA glycosylase recognises and removes the damaged base, leaving an abasic site. Further enzymes cut the DNA backbone, DNA polymerase inserts the correct nucleotide or short patch, and DNA ligase seals the strand.
+
+12.7.2 Nucleotide excision repair
+Nucleotide excision repair (NER) removes bulky lesions that distort the DNA helix, including ultraviolet-induced pyrimidine photoproducts and some chemical adducts. Damage recognition is followed by local DNA unwinding, cutting on both sides of the lesion, removal of a short oligonucleotide, DNA resynthesis and ligation. Humans do not use photoreactivation by photolyase to split UV-induced pyrimidine dimers; NER is a major pathway for removing these lesions.
+
+12.7.3 Mismatch repair
+Mismatch repair (MMR) corrects mispaired bases and small insertion–deletion loops that escape DNA polymerase proofreading. The system identifies the newly synthesised strand, removes the segment containing the error, resynthesises DNA and seals the backbone. Defects in MMR can allow microsatellite-length changes to accumulate, a feature called microsatellite instability.
+
+12.7.4 Direct reversal and double-strand break repair
+Some lesions can be reversed directly without removing a stretch of DNA. For example, the human protein MGMT transfers an alkyl group from O6-methylguanine to itself, restoring the DNA base. This is distinct from photoreactivation, which humans lack.
+
+A double-strand break interrupts both DNA strands and can threaten chromosome integrity. Homologous recombination (HR) uses a homologous DNA template, commonly the sister chromatid, and is generally more accurate when an appropriate template is available. Non-homologous end joining (NHEJ) directly rejoins broken ends and can introduce small insertions or deletions. The choice and accuracy of repair depend on cell-cycle stage, DNA-end structure and the proteins available. Chapter 9 provides a broader comparison of HR, NHEJ and other repair pathways.
+
+12.7.5 DNA damage response and repair disorders
+The DNA damage response coordinates repair with cell-cycle checkpoints and, when damage is too severe, cell death or senescence. ATM and ATR kinases signal different types of replication stress and DNA damage. The tumour-suppressor protein p53 can help pause the cell cycle, support repair or promote apoptosis.
+
+Inherited defects in repair or damage-response genes can cause recognisable syndromes:
+• Xeroderma pigmentosum (XP) commonly involves defective nucleotide excision repair or related UV-damage responses, causing extreme photosensitivity and a greatly increased skin-cancer risk.
+• Lynch syndrome results from inherited defects in mismatch-repair genes and predisposes to several cancers; microsatellite instability can be a laboratory clue.
+• Ataxia-telangiectasia is caused by biallelic pathogenic variants in ATM, a kinase central to double-strand break signalling, checkpoints and apoptosis. Features can include progressive ataxia, telangiectasia, immune problems and cancer susceptibility.
+• Some forms of trichothiodystrophy involve genes used in transcription and nucleotide excision repair. The phenotype and cancer risk are not identical to those of XP.
+
+Translesion DNA polymerases can bypass some lesions so replication can continue. This is damage tolerance, not removal of the lesion. Because bypass can be error-prone, it may preserve cell survival while increasing mutation risk.
 
 HIGH-YIELD COMPARISON
-| Concept | Definition or consequence |
-| --- | --- |
-| Mutation | Change in genetic material |
-| Mutant | Cell or organism carrying a mutation |
-| Polymorphism | Relatively common DNA variant |
-| Germline mutation | Can be transmitted to offspring |
-| Somatic mutation | Arises in non-reproductive cell lineage |
-| Transition | Purine↔purine or pyrimidine↔pyrimidine substitution |
-| Transversion | Purine↔pyrimidine substitution |
-| Frameshift | Reading-frame change caused by non-triplet coding indel |
-| Conditional mutation | Phenotypic effect appears under specific conditions |
+| Variant or pathway | Main event | Key consequence or distinction |
+| --- | --- | --- |
+| Synonymous variant | Codon changes, amino acid stays the same | May still affect splicing, RNA stability or translation |
+| Missense variant | One amino acid is substituted | Effect depends on residue, domain and protein context |
+| Nonsense variant | Premature stop codon appears | May truncate protein or trigger NMD |
+| Frameshift | Coding indel not divisible by three | Changes downstream reading frame |
+| In-frame indel | Coding indel divisible by three | Adds or removes amino acids without shifting downstream frame |
+| BER | Removes small damaged bases | Uses glycosylases and short-patch DNA replacement |
+| NER | Removes bulky helix-distorting lesions | Important for UV photoproducts |
+| MMR | Corrects replication mismatches and small loops | Defects can cause microsatellite instability |
+| HR | Uses a homologous DNA template | Usually more accurate when a sister chromatid is available |
+| NHEJ | Directly rejoins broken DNA ends | Can introduce small insertions or deletions |
 
 COMMON EXAM TRAPS
-• Mutation is the DNA change; mutant describes the carrier.
-• A common polymorphism is not automatically harmless.
-• Gonadal mosaicism can create recurrence risk even if parental blood is negative.
-• Sickle-cell disease and beta-thalassaemia involve different beta-globin variant mechanisms.
-• Splice-site variants alter RNA processing.
-• Pseudogenes can contribute to mutation through recombination.
-• Transposons can disrupt genes or regulatory regions.
-• Mutation effects depend on position and environment.
-• Humans do not use photoreactivation to repair UV pyrimidine dimers.
+• A mutation is a permanent sequence change; DNA damage is a lesion that may still be repaired.
+• “Polymorphism” describes frequency, not guaranteed harmlessness.
+• A VUS is not a confirmed molecular diagnosis and should not be used alone for clinical decisions.
+• A synonymous variant can still alter RNA processing or expression.
+• A premature stop codon may trigger nonsense-mediated decay rather than simply producing a short protein.
+• An in-frame deletion preserves the downstream reading frame but can still disrupt protein function.
+• Repeat-expansion thresholds and inheritance patterns differ among diseases.
+• BER, NER and MMR repair different classes of DNA damage.
+• HR uses a homologous template; NHEJ directly rejoins broken ends.
+• Humans do not use photolyase-mediated photoreactivation to repair UV pyrimidine dimers.
+• A variant in a DNA-repair gene does not by itself establish a repair disorder or cancer diagnosis.
 
 ACTIVE RECALL
-1. Mutation versus mutant? Answer: Mutation is the genetic change; a mutant is the carrier.
-2. What is gonadal mosaicism? Answer: A subset of reproductive cells carries a variant.
-3. Name the two substitution classes. Answer: Transition and transversion.
-4. How can a transposon cause mutation? Answer: Insertion can interrupt coding or regulatory DNA.
-5. What is a conditional mutation? Answer: Its effect appears only under particular conditions.
-6. Which pathway removes bulky UV lesions? Answer: Nucleotide excision repair.
+1. Mutation versus mutant? Answer: A mutation is the genetic change; a mutant is an organism, cell or allele carrying it.
+2. Why does the HbS variant cause sickling? Answer: The beta-globin p.Glu6Val substitution promotes polymerisation of deoxygenated haemoglobin.
+3. How can two variants in one gene cause different disorders? Answer: They can alter protein amount, structure, processing or function in different ways.
+4. What is the difference between DNA damage and mutation? Answer: Damage is a lesion; mutation is a permanent sequence change.
+5. Why can a synonymous variant matter? Answer: It can affect splicing, mRNA stability or translation even though the amino acid is unchanged.
+6. What causes anticipation in some repeat disorders? Answer: An unstable repeat can expand during transmission, sometimes increasing severity or lowering age of onset.
+7. Which pathway repairs bulky UV photoproducts in humans? Answer: Nucleotide excision repair.
+8. Why is a VUS not a positive diagnosis? Answer: The available evidence is insufficient to classify it as pathogenic or benign; diagnosis also requires clinical context.
 
 MCQ SELF-TEST
-1. A mutant is: A. The DNA change itself B. A cell or organism carrying a mutation C. A repair enzyme D. A chromosome stain
-Answer: B. Mutation names the change; mutant names the carrier.
-2. A transition is: A. A↔G B. A↔C C. G↔T D. C↔A
-Answer: A. A and G are purines; C↔T is also a transition because both are pyrimidines.
-3. Gonadal mosaicism means: A. Every somatic cell has a variant B. Only some reproductive cells carry a variant C. Both parents are affected D. A chromosome is missing
-Answer: B. A subset of reproductive cells can carry a variant absent from parental blood.
-4. A splice-site mutation can cause: A. Exon skipping B. More chromosomes C. Polyploidy D. Protein digestion
-Answer: A. Abnormal splice recognition can cause exon skipping or intron retention.
-5. Which mobile element can disrupt a gene by insertion? A. Histone B. Transposon C. Ribosome D. Centromere
-Answer: B. A transposon can insert into coding or regulatory DNA.
-6. A conditional mutation has an effect that: A. Is always lethal B. Appears under specific conditions C. Cannot be inherited D. Changes every chromosome
-Answer: B. The phenotype depends on an environmental or physiological condition.
-7. Which repair pathway removes bulky helix-distorting lesions? A. NER B. MMR C. Translation D. NHEJ only
-Answer: A. Nucleotide excision repair removes a segment containing the lesion.
-8. Which beta-globin statement is correct? A. All variants cause identical disease B. Different variants can cause sickle-cell disease or beta-thalassaemia C. It is mitochondrial D. It encodes collagen
-Answer: B. Variants can alter chain structure or production.
+1. Which statement best distinguishes DNA damage from mutation? A. Damage is always inherited B. Damage is a lesion that may be repaired; mutation is a permanent sequence change C. Mutation is always harmful D. Damage only affects proteins
+Answer: B. A lesion can be repaired before it becomes a fixed sequence change.
+
+2. Which molecular event causes the classic sickle-cell HbS change? A. Beta-globin p.Glu6Val substitution B. Loss of all alpha-globin genes C. Expansion of a CAG repeat D. Deletion of the entire HBB gene
+Answer: A. The substitution of valine for glutamic acid promotes polymerisation of deoxygenated HbS.
+
+3. A four-base insertion occurs in a coding exon. What is the most likely immediate consequence? A. In-frame deletion B. Frameshift C. Synonymous substitution D. DNA methylation
+Answer: B. Four is not divisible by three, so the insertion shifts the downstream reading frame.
+
+4. Which repeat expansion is associated with promoter hypermethylation and reduced FMR1 expression in fragile X syndrome? A. CAG in HTT B. CTG in DMPK C. CGG in FMR1 D. GAA in FXN
+Answer: C. A full FMR1 CGG expansion is commonly associated with promoter hypermethylation and transcriptional silencing.
+
+5. Which pathway primarily removes bulky UV-induced DNA photoproducts in human cells? A. NER B. BER C. Translation D. NHEJ
+Answer: A. Nucleotide excision repair removes a short DNA segment containing the helix-distorting lesion.
+
+6. A family has a pathogenic variant in a mismatch-repair gene and microsatellite instability in a tumour. Which syndrome is most directly associated with this pattern? A. Xeroderma pigmentosum B. Lynch syndrome C. Fragile X syndrome D. Sickle-cell disease
+Answer: B. Lynch syndrome is associated with inherited mismatch-repair defects and microsatellite instability.
+
+7. Which statement best distinguishes homologous recombination from non-homologous end joining? A. HR uses a homologous template; NHEJ directly rejoins DNA ends B. HR repairs only RNA C. NHEJ always uses a sister chromatid D. Both pathways remove UV dimers
+Answer: A. HR can copy information from an intact homologous template, whereas NHEJ joins the broken ends directly.
+
+8. A clinical laboratory reports a variant of uncertain significance (VUS). What is the most appropriate interpretation? A. It confirms the suspected disease B. It is automatically benign C. It should not be used alone for clinical decision-making D. It proves the gene is unrelated to disease
+Answer: C. A VUS reflects insufficient evidence for a pathogenic or benign classification and must be interpreted with the clinical context.
 
 GLOSSARY
-Mutation — Change in DNA sequence or genetic material.
+Allelic disease — Different disorders caused by different variants in the same gene.
+Base excision repair (BER) — Repair pathway that removes small chemically altered DNA bases.
+Copy-number variant (CNV) — Deletion or duplication that changes the copy number of a genomic segment.
+DNA damage — Chemical or structural lesion in DNA that may be repaired.
+Frameshift — Change in a coding reading frame caused by an insertion or deletion not divisible by three.
+Germline variant — Variant in the lineage that produces gametes and can be inherited.
+Gonadal mosaicism — Variant present in only a subset of reproductive cells.
+Homologous recombination (HR) — Double-strand break repair using a homologous DNA template.
+Mismatch repair (MMR) — Pathway that corrects replication mismatches and small insertion–deletion loops.
+Mutagen — Physical or chemical agent that increases the rate of mutation.
+Mutation — Permanent change in genetic material.
 Mutant — Organism, cell or allele carrying a mutation.
-Polymorphism — Relatively common DNA variant.
-Gonadal mosaicism — Variant present in a subset of germ cells.
-Transition — Substitution within purine or pyrimidine class.
-Transversion — Substitution between purine and pyrimidine classes.
-Transposon — Mobile DNA element capable of changing genomic position.
-Conditional mutation — Variant whose effect depends on specific conditions.
+Nonsense-mediated decay (NMD) — RNA surveillance pathway that degrades many transcripts containing premature stop codons.
+Nucleotide excision repair (NER) — Pathway that removes bulky DNA lesions that distort the helix.
+Polymorphism — Traditionally, a variant present in more than about 1% of a population.
+Repeat expansion — Increase in the number of copies of a short repeated DNA motif.
+Somatic mosaicism — Presence of genetically distinct somatic cell populations in one individual.
+Transposon — Mobile DNA element that can change genomic position.
+Variant allele fraction (VAF) — Fraction of sequencing reads at a site that carry a variant.
+Variant of uncertain significance (VUS) — Variant for which current evidence is insufficient to classify it as pathogenic or benign.
 
 SELECTED REFERENCES
 • Supplied Human Genetics textbook, Chapter 12, “Gene Mutation,” sections 12.1–12.7.
-• GeneReviews, Lynch Syndrome: https://www.ncbi.nlm.nih.gov/books/NBK1211/
+• Richards S, et al. Standards and guidelines for the interpretation of sequence variants. Genetics in Medicine (2015). https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/
+• Riggs ER, et al. Technical standards for the interpretation and reporting of constitutional copy-number variants. Genetics in Medicine (2020). https://pmc.ncbi.nlm.nih.gov/articles/PMC7313390/
+• GeneReviews, FMR1 Disorders: https://www.ncbi.nlm.nih.gov/books/NBK1384/
+• GeneReviews, Huntington Disease: https://www.ncbi.nlm.nih.gov/books/NBK1305/
+• GeneReviews, Myotonic Dystrophy Type 1: https://www.ncbi.nlm.nih.gov/books/NBK1165/
 • GeneReviews, Xeroderma Pigmentosum: https://www.ncbi.nlm.nih.gov/books/NBK1397/
-• Alberts et al., Molecular Biology of the Cell, DNA Repair: https://www.ncbi.nlm.nih.gov/books/NBK26879/
+• GeneReviews, Lynch Syndrome: https://www.ncbi.nlm.nih.gov/books/NBK1211/
+• GeneReviews, Ataxia-Telangiectasia: https://www.ncbi.nlm.nih.gov/books/NBK26468/
+• Alberts et al., Molecular Biology of the Cell: DNA Repair: https://www.ncbi.nlm.nih.gov/books/NBK26879/
 
 EDITORIAL NOTE
-The learning outcomes and section order follow the supplied Chapter 12. “Polymorphism” is presented in its traditional population-frequency sense; clinical interpretation requires more than frequency alone.
+The learning outcomes and section order follow the supplied Chapter 12. The traditional 1% polymorphism threshold is presented as a frequency convention, not a benignity rule. Repeat-size ranges are approximate and disease-specific; laboratory methods and interpretation standards must be checked against current guidance. Detailed HR and NHEJ mechanisms are cross-referenced to Chapter 9, while chromosome-level consequences are developed in Chapter 13.
