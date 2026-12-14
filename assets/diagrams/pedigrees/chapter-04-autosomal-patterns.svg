@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="940" viewBox="0 0 760 940" role="img" aria-label="Comparison of autosomal dominant and autosomal recessive pedigree patterns">
+<rect width="760" height="940" rx="20" fill="#F8FAFC"/>
+<text x="380" y="42" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="800" fill="#17384A">PEDIGREE PATTERN RECOGNITION</text>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<rect x="24" y="66" width="712" height="365" rx="18" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+<text x="48" y="105" font-size="21" font-weight="800" fill="#0F766E">AUTOSOMAL DOMINANT</text>
+<text x="48" y="132" font-size="15" fill="#526779">Vertical transmission · both sexes · father-to-son possible</text>
+<text x="48" y="192" font-size="15" font-weight="700" fill="#526779">I</text>
+<text x="48" y="335" font-size="15" font-weight="700" fill="#526779">II</text>
+<g stroke="#26384A" stroke-width="3" fill="none">
+<path d="M302 207 H410 M356 207 V267 M246 267 H490 M246 267 V302 M368 267 V302 M490 267 V302"/>
+</g>
+<rect x="280" y="185" width="44" height="44" fill="#26384A" stroke="#26384A" stroke-width="3"/>
+<circle cx="432" cy="207" r="22" fill="#FFFFFF" stroke="#26384A" stroke-width="3"/>
+<circle cx="246" cy="324" r="22" fill="#26384A" stroke="#26384A" stroke-width="3"/>
+<rect x="346" y="302" width="44" height="44" fill="#26384A" stroke="#26384A" stroke-width="3"/>
+<circle cx="490" cy="324" r="22" fill="#FFFFFF" stroke="#26384A" stroke-width="3"/>
+<g font-size="13" fill="#526779" text-anchor="middle">
+<text x="302" y="246">I-1</text><text x="432" y="246">I-2</text>
+<text x="246" y="361">II-1</text><text x="368" y="383">II-2</text><text x="490" y="361">II-3</text>
+</g>
+<text x="48" y="405" font-size="14" fill="#26384A">An affected heterozygous parent can transmit to daughters or sons.</text>
+
+<rect x="24" y="450" width="712" height="390" rx="18" fill="#FFFFFF" stroke="#4766A8" stroke-width="2"/>
+<text x="48" y="490" font-size="21" font-weight="800" fill="#4766A8">AUTOSOMAL RECESSIVE</text>
+<text x="48" y="517" font-size="15" fill="#526779">Affected siblings · parents may be unaffected carriers</text>
+<text x="48" y="580" font-size="15" font-weight="700" fill="#526779">I</text>
+<text x="48" y="720" font-size="15" font-weight="700" fill="#526779">II</text>
+<g stroke="#26384A" stroke-width="3" fill="none">
+<path d="M302 595 H410 M356 595 V650 M246 650 H490 M246 650 V687 M368 650 V687 M490 650 V687"/>
+</g>
+<g>
+<rect x="280" y="573" width="44" height="44" fill="#26384A"/>
+<rect x="302" y="573" width="22" height="44" fill="#FFFFFF"/>
+<rect x="280" y="573" width="44" height="44" fill="none" stroke="#26384A" stroke-width="3"/>
+<circle cx="432" cy="595" r="22" fill="#26384A"/>
+<rect x="432" y="573" width="22" height="44" fill="#FFFFFF"/>
+<circle cx="432" cy="595" r="22" fill="none" stroke="#26384A" stroke-width="3"/>
+<rect x="224" y="687" width="44" height="44" fill="#26384A" stroke="#26384A" stroke-width="3"/>
+<circle cx="368" cy="709" r="22" fill="#26384A" stroke="#26384A" stroke-width="3"/>
+<rect x="468" y="687" width="44" height="44" fill="#FFFFFF" stroke="#26384A" stroke-width="3"/>
+</g>
+<g font-size="13" fill="#526779" text-anchor="middle">
+<text x="302" y="635">I-1</text><text x="432" y="635">I-2</text>
+<text x="246" y="748">II-1</text><text x="368" y="748">II-2</text><text x="490" y="748">II-3</text>
+</g>
+<text x="48" y="790" font-size="14" fill="#26384A">Two carrier parents can have affected children of either sex.</text>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="#526779">
+<rect x="48" y="870" width="22" height="22" fill="#26384A"/><text x="80" y="887">Affected</text>
+<rect x="180" y="870" width="22" height="22" fill="#26384A"/><rect x="191" y="870" width="11" height="22" fill="#FFFFFF"/><rect x="180" y="870" width="22" height="22" fill="none" stroke="#26384A" stroke-width="2"/><text x="212" y="887">Carrier (if defined by legend)</text>
+<rect x="485" y="870" width="22" height="22" fill="#FFFFFF" stroke="#26384A" stroke-width="2"/><text x="517" y="887">Not known affected</text>
+</g>
+<text x="380" y="922" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#526779">Square = male · Circle = female · Always check the pedigree legend.</text>
+</svg>

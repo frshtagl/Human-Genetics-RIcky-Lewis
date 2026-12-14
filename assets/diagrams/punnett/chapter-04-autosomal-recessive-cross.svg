@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="620" viewBox="0 0 720 620" role="img" aria-label="Punnett square for two heterozygous autosomal recessive carrier parents">
+<rect width="720" height="600" rx="20" fill="#F8FAFC"/>
+<text x="360" y="44" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="26" font-weight="800" fill="#17384A">Aa × Aa · CARRIER × CARRIER</text>
+<text x="360" y="82" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#526779">Each parent contributes one allele per gamete</text>
+<text x="405" y="122" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#526779">PARENT 1 GAMETES</text>
+<text x="130" y="285" text-anchor="middle" transform="rotate(-90 130 285)" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#526779">PARENT 2 GAMETES</text>
+<text x="305" y="157" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="800" fill="#17384A">A</text>
+<text x="505" y="157" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="800" fill="#17384A">a</text>
+<text x="210" y="252" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="800" fill="#17384A">A</text>
+<text x="210" y="452" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="800" fill="#17384A">a</text>
+<g stroke="#FFFFFF" stroke-width="5">
+<rect x="240" y="175" width="200" height="190" rx="12" fill="#DCECF7"/>
+<rect x="440" y="175" width="200" height="190" rx="12" fill="#DDF3F1"/>
+<rect x="240" y="365" width="200" height="190" rx="12" fill="#DDF3F1"/>
+<rect x="440" y="365" width="200" height="190" rx="12" fill="#FBE7E5"/>
+</g>
+<g text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" fill="#17384A">
+<text x="340" y="255" font-size="36" font-weight="800">AA</text>
+<text x="340" y="290" font-size="18" font-weight="700">NON-CARRIER</text>
+<text x="540" y="255" font-size="36" font-weight="800">Aa</text>
+<text x="540" y="290" font-size="18" font-weight="700">CARRIER</text>
+<text x="340" y="445" font-size="36" font-weight="800">Aa</text>
+<text x="340" y="480" font-size="18" font-weight="700">CARRIER</text>
+<text x="540" y="445" font-size="36" font-weight="800">aa</text>
+<text x="540" y="480" font-size="18" font-weight="700">AFFECTED*</text>
+</g>
+<text x="360" y="580" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#17384A">1 AA : 2 Aa : 1 aa  ·  25% affected  ·  50% carrier  ·  25% non-carrier</text>
+<text x="360" y="602" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="#526779">*Under the standard fully penetrant autosomal-recessive model.</text>
+</svg>

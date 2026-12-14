@@ -1,0 +1,31 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* MENDELIAN PROBABILITY AND BAYESIAN RISK
+left side
+** Core probability rules
+*** AND independent events: multiply
+*** OR mutually exclusive events: add
+*** Complement: one minus event probability
+*** Each conception is a new event
+** Conditional recurrence risk
+*** Unaffected AR sibling: 2/3 carrier under assumptions
+*** Partner carrier probability modifies offspring risk
+*** Penetrance separates transmission from phenotype
+*** Linked loci require recombination-aware reasoning
+right side
+** Bayesian updating
+*** Start with a prior probability
+*** Consider test sensitivity and specificity
+*** Update using the likelihood of the evidence
+*** Recalculate the posterior probability
+** Clinical interpretation
+*** Family structure changes prior risk
+*** Negative tests leave residual risk
+*** VUS is not a positive diagnosis
+*** Explain assumptions and uncertainty
+@endmindmap

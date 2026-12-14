@@ -1,0 +1,31 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* GENE EXPRESSION AND REGULATION
+left side
+** Chromatin access
+*** Nucleosomes package genomic DNA
+*** Histone marks alter local accessibility
+*** Promoter methylation often reduces transcription
+*** Chromatin loops bring distant regions together
+** Transcription control
+*** Transcription factors bind DNA motifs
+*** Promoters recruit RNA polymerase II
+*** Enhancers can act over long distances
+*** Signals and cell type alter gene output
+right side
+** RNA processing
+*** 5-prime cap supports stability and translation
+*** Splicing removes introns
+*** Alternative splicing creates transcript isoforms
+*** Poly-A tail supports stability and export
+** Post-transcriptional fate
+*** miRNA can repress translation or promote RNA decay
+*** RNA stability helps set protein abundance
+*** Nonsense-mediated decay removes many premature-stop transcripts
+*** Regulatory variants can alter expression without changing protein sequence
+@endmindmap

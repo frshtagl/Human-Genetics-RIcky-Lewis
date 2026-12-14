@@ -1,0 +1,37 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+* CHROMOSOME STRUCTURE AND ABNORMALITIES
+** Chromosome anatomy
+*** 46 chromosomes, 23 pairs
+*** p and q arms; centromere and kinetochore
+*** Telomeres, replication origins and chromatin
+*** CENP-A and acrocentric chromosomes
+** Karyotype notation and detection
+*** ISCN: chromosome count, complement and abnormality
+*** Metaphase preparation and G-banding
+*** FISH: targeted loci
+*** Microarray: copy-number gains and losses
+*** cfDNA: placental screening, not diagnosis
+** Numerical abnormalities
+*** Aneuploidy and polyploidy
+*** Meiosis I versus meiosis II nondisjunction
+*** Anaphase lag and mosaicism
+*** Trisomies 13, 18 and 21
+*** Sex-chromosome aneuploidies
+** Structural abnormalities
+*** Deletion and duplication
+*** Reciprocal, insertional and Robertsonian translocations
+*** Balanced versus unbalanced rearrangements
+*** Paracentric and pericentric inversions
+*** Isochromosomes and ring chromosomes
+*** Chromothripsis
+** Uniparental disomy
+*** Heterodisomy and isodisomy
+*** Trisomy rescue and monosomy rescue
+*** Imprinting: Prader-Willi and Angelman
+*** Isodisomy can expose recessive variants
+@endmindmap

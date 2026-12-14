@@ -1,0 +1,31 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* LINKAGE, RECOMBINATION AND MAPPING
+left side
+** Meiotic recombination
+*** Crossovers occur in prophase I
+*** Recombinant gametes carry new allele combinations
+*** Recombination fraction is recombinants divided by total
+*** Short intervals: 1 percent is about 1 cM
+** Linkage interpretation
+*** Less than 50 percent recombination supports linkage
+*** About 50 percent shows no detectable linkage
+*** Phase identifies parental and recombinant haplotypes
+*** Multiple crossovers can hide distance
+right side
+** LOD score
+*** Log10 likelihood ratio for linkage
+*** +3 is 1000 to 1 evidence under the model
+*** −2 has traditionally argued against linkage
+*** Best theta maximises the LOD score
+** Linkage disequilibrium
+*** Non-random allele association in populations
+*** A marker can tag a nearby causal variant
+*** LD reflects recombination and population history
+*** Family linkage is not the same as population LD
+@endmindmap

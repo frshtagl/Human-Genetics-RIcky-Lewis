@@ -372,6 +372,286 @@
           "start_page": 20
         }
       ]
+    },
+    {
+      "id": "chapter-06",
+      "kind": "chapter",
+      "chapter_number": 6,
+      "title": "Matters of Sex",
+      "pdf": "incoming/06_Chapter_06_Matters_of_Sex.pdf",
+      "printed_page_start": 111,
+      "sections": [
+        {
+          "id": "ch06-opener",
+          "title": "Chapter opener: Sex ratio and population structure",
+          "start_page": 1
+        },
+        {
+          "id": "ch06-s61",
+          "number": "6.1",
+          "title": "Our Sexual Selves",
+          "start_page": 2
+        },
+        {
+          "id": "ch06-s62",
+          "number": "6.2",
+          "title": "Traits Inherited on Sex Chromosomes",
+          "start_page": 6
+        },
+        {
+          "id": "ch06-s63",
+          "number": "6.3",
+          "title": "Sex-Limited and Sex-Influenced Traits",
+          "start_page": 11
+        },
+        {
+          "id": "ch06-s64",
+          "number": "6.4",
+          "title": "X Inactivation",
+          "start_page": 12
+        },
+        {
+          "id": "ch06-s65",
+          "number": "6.5",
+          "title": "Parent-of-Origin Effects",
+          "start_page": 14
+        },
+        {
+          "id": "ch06-study-guide",
+          "title": "Study Guide: Summary",
+          "start_page": 17
+        },
+        {
+          "id": "ch06-key-terms",
+          "title": "Key Terms",
+          "start_page": 17
+        },
+        {
+          "id": "ch06-review",
+          "title": "Review Questions",
+          "start_page": 18
+        },
+        {
+          "id": "ch06-applied",
+          "title": "Applied Questions",
+          "start_page": 18
+        },
+        {
+          "id": "ch06-cases",
+          "title": "Case Studies and Research Results",
+          "start_page": 19
+        }
+      ]
+    },
+    {
+      "id": "chapter-07",
+      "kind": "chapter",
+      "chapter_number": 7,
+      "title": "Complex Traits",
+      "pdf": "incoming/07_Chapter_07_Complex_Traits.pdf",
+      "printed_page_start": 130,
+      "sections": [
+        {
+          "id": "ch07-opener",
+          "title": "Chapter opener: Complex genetics of athletics",
+          "start_page": 1
+        },
+        {
+          "id": "ch07-s71",
+          "number": "7.1",
+          "title": "Genes and the Environment Mold Traits",
+          "start_page": 2
+        },
+        {
+          "id": "ch07-s72",
+          "number": "7.2",
+          "title": "Polygenic Traits Are Continuously Varying",
+          "start_page": 4
+        },
+        {
+          "id": "ch07-s73",
+          "number": "7.3",
+          "title": "Methods to Investigate Complex Traits",
+          "start_page": 6
+        },
+        {
+          "id": "ch07-s74",
+          "number": "7.4",
+          "title": "A Closer Look: Body Weight",
+          "start_page": 14
+        },
+        {
+          "id": "ch07-study-guide",
+          "title": "Study Guide: Summary",
+          "start_page": 16
+        },
+        {
+          "id": "ch07-key-terms",
+          "title": "Key Terms",
+          "start_page": 16
+        },
+        {
+          "id": "ch07-review",
+          "title": "Review Questions",
+          "start_page": 17
+        },
+        {
+          "id": "ch07-applied",
+          "title": "Applied Questions",
+          "start_page": 17
+        },
+        {
+          "id": "ch07-cases",
+          "title": "Case Studies and Research Results",
+          "start_page": 18
+        }
+      ]
+    },
+    {
+      "id": "chapter-08",
+      "kind": "chapter",
+      "chapter_number": 8,
+      "title": "Genetics of Behavior",
+      "pdf": "incoming/08_Chapter_08_Genetics_of_Behavior.pdf",
+      "printed_page_start": 148,
+      "sections": [
+        {
+          "id": "ch08-opener",
+          "title": "Chapter opener: Genetics and PTSD",
+          "start_page": 1
+        },
+        {
+          "id": "ch08-s81",
+          "number": "8.1",
+          "title": "Genes and Behavior",
+          "start_page": 2
+        },
+        {
+          "id": "ch08-s82",
+          "number": "8.2",
+          "title": "Sleep",
+          "start_page": 3
+        },
+        {
+          "id": "ch08-s83",
+          "number": "8.3",
+          "title": "Intelligence and Intellectual Disability",
+          "start_page": 4
+        },
+        {
+          "id": "ch08-s84",
+          "number": "8.4",
+          "title": "Drug Addiction",
+          "start_page": 5
+        },
+        {
+          "id": "ch08-s85",
+          "number": "8.5",
+          "title": "Mood Disorders",
+          "start_page": 8
+        },
+        {
+          "id": "ch08-s86",
+          "number": "8.6",
+          "title": "Schizophrenia",
+          "start_page": 9
+        },
+        {
+          "id": "ch08-s87",
+          "number": "8.7",
+          "title": "Autism",
+          "start_page": 12
+        },
+        {
+          "id": "ch08-study-guide",
+          "title": "Study Guide: Summary",
+          "start_page": 15
+        },
+        {
+          "id": "ch08-key-terms",
+          "title": "Key Terms",
+          "start_page": 16
+        },
+        {
+          "id": "ch08-review",
+          "title": "Review Questions",
+          "start_page": 16
+        },
+        {
+          "id": "ch08-applied",
+          "title": "Applied Questions",
+          "start_page": 16
+        },
+        {
+          "id": "ch08-cases",
+          "title": "Case Studies and Research Results",
+          "start_page": 17
+        }
+      ]
+    },
+    {
+      "id": "chapter-09",
+      "kind": "chapter",
+      "chapter_number": 9,
+      "title": "DNA Structure and Replication",
+      "pdf": "incoming/09_Chapter_09_DNA_Structure_and_Replication.pdf",
+      "printed_page_start": 165,
+      "sections": [
+        {
+          "id": "ch09-opener",
+          "title": "Chapter opener: DNA forensics",
+          "start_page": 1
+        },
+        {
+          "id": "ch09-s91",
+          "number": "9.1",
+          "title": "Experiments Identify and Describe the Genetic Material",
+          "start_page": 2
+        },
+        {
+          "id": "ch09-s92",
+          "number": "9.2",
+          "title": "DNA Structure",
+          "start_page": 6
+        },
+        {
+          "id": "ch09-s93",
+          "number": "9.3",
+          "title": "DNA Replication—Maintaining Genetic Information",
+          "start_page": 10
+        },
+        {
+          "id": "ch09-s94",
+          "number": "9.4",
+          "title": "Sequencing DNA",
+          "start_page": 13
+        },
+        {
+          "id": "ch09-study-guide",
+          "title": "Study Guide: Summary",
+          "start_page": 15
+        },
+        {
+          "id": "ch09-key-terms",
+          "title": "Key Terms",
+          "start_page": 16
+        },
+        {
+          "id": "ch09-review",
+          "title": "Review Questions",
+          "start_page": 16
+        },
+        {
+          "id": "ch09-applied",
+          "title": "Applied Questions",
+          "start_page": 17
+        },
+        {
+          "id": "ch09-cases",
+          "title": "Case Studies and Research Results",
+          "start_page": 17
+        }
+      ]
     }
   ],
   "catalogue": [
@@ -513,28 +793,136 @@
       "part_number": 2,
       "part_title": "Transmission Genetics",
       "title": "Matters of Sex",
-      "printed_page_start": 111
+      "printed_page_start": 111,
+      "sections": [
+        {
+          "number": "6.1",
+          "title": "Our Sexual Selves",
+          "printed_page": 112
+        },
+        {
+          "number": "6.2",
+          "title": "Traits Inherited on Sex Chromosomes",
+          "printed_page": 116
+        },
+        {
+          "number": "6.3",
+          "title": "Sex-Limited and Sex-Influenced Traits",
+          "printed_page": 121
+        },
+        {
+          "number": "6.4",
+          "title": "X Inactivation",
+          "printed_page": 122
+        },
+        {
+          "number": "6.5",
+          "title": "Parent-of-Origin Effects",
+          "printed_page": 124
+        }
+      ]
     },
     {
       "number": 7,
       "part_number": 2,
       "part_title": "Transmission Genetics",
       "title": "Complex Traits",
-      "printed_page_start": 130
+      "printed_page_start": 130,
+      "sections": [
+        {
+          "number": "7.1",
+          "title": "Genes and the Environment Mold Traits",
+          "printed_page": 131
+        },
+        {
+          "number": "7.2",
+          "title": "Polygenic Traits Are Continuously Varying",
+          "printed_page": 133
+        },
+        {
+          "number": "7.3",
+          "title": "Methods to Investigate Complex Traits",
+          "printed_page": 135
+        },
+        {
+          "number": "7.4",
+          "title": "A Closer Look: Body Weight",
+          "printed_page": 143
+        }
+      ]
     },
     {
       "number": 8,
       "part_number": 2,
       "part_title": "Transmission Genetics",
       "title": "Genetics of Behavior",
-      "printed_page_start": 148
+      "printed_page_start": 148,
+      "sections": [
+        {
+          "number": "8.1",
+          "title": "Genes and Behavior",
+          "printed_page": 149
+        },
+        {
+          "number": "8.2",
+          "title": "Sleep",
+          "printed_page": 150
+        },
+        {
+          "number": "8.3",
+          "title": "Intelligence and Intellectual Disability",
+          "printed_page": 151
+        },
+        {
+          "number": "8.4",
+          "title": "Drug Addiction",
+          "printed_page": 152
+        },
+        {
+          "number": "8.5",
+          "title": "Mood Disorders",
+          "printed_page": 155
+        },
+        {
+          "number": "8.6",
+          "title": "Schizophrenia",
+          "printed_page": 156
+        },
+        {
+          "number": "8.7",
+          "title": "Autism",
+          "printed_page": 159
+        }
+      ]
     },
     {
       "number": 9,
       "part_number": 3,
       "part_title": "DNA and Chromosomes",
       "title": "DNA Structure and Replication",
-      "printed_page_start": 165
+      "printed_page_start": 165,
+      "sections": [
+        {
+          "number": "9.1",
+          "title": "Experiments Identify and Describe the Genetic Material",
+          "printed_page": 166
+        },
+        {
+          "number": "9.2",
+          "title": "DNA Structure",
+          "printed_page": 170
+        },
+        {
+          "number": "9.3",
+          "title": "DNA Replication—Maintaining Genetic Information",
+          "printed_page": 174
+        },
+        {
+          "number": "9.4",
+          "title": "Sequencing DNA",
+          "printed_page": 177
+        }
+      ]
     },
     {
       "number": 10,

@@ -1,0 +1,41 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* GENETICS OF BEHAVIOUR
+left side
+** Causal pathway
+*** DNA variation affects RNA or protein
+*** Proteins shape neuronal development and signalling
+*** Circuits integrate neural activity and experience
+*** Behaviour reflects genes and environment
+** Synaptic signalling
+*** Calcium triggers vesicle release
+*** Neurotransmitter binds receptors
+*** Reuptake and enzymes clear signal
+*** Plasticity changes synaptic strength
+** Sleep and circadian timing
+*** SCN is central circadian pacemaker
+*** Light entrains daily rhythms
+*** PER2 variants can alter sleep timing
+*** Orexin stabilises wakefulness
+right side
+** Complex phenotypes
+*** Intelligence is multidimensional
+*** Addiction involves reward and control circuits
+*** Mood and psychotic disorders are polygenic
+*** Autism has heterogeneous genetic architecture
+** Study designs
+*** Family, twin and adoption studies
+*** GWAS and polygenic analyses
+*** Exome or genome sequencing
+*** Trio analysis identifies de novo variants
+** Interpretation safeguards
+*** Association does not establish causation
+*** Heritability is population-specific
+*** HLA association is not a standalone diagnosis
+*** A variant does not determine behaviour or destiny
+@endmindmap

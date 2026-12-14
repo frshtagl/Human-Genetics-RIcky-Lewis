@@ -1,0 +1,31 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* GWAS TO POLYGENIC RISK
+left side
+** Study design
+*** Define phenotype and sampling frame
+*** Choose cases, controls or quantitative trait
+*** Control ancestry and relatedness
+*** Pre-register analysis where possible
+** Data quality
+*** Genotype and sample quality control
+*** Remove duplicates and close relatives as needed
+*** Account for population stratification
+*** Correct for multiple testing
+right side
+** Interpret association
+*** Signal may tag a variant through LD
+*** Fine-map candidate causal variants
+*** Replicate in independent cohorts
+*** Add functional evidence for mechanism
+** Polygenic risk score
+*** Combine weighted variant effects
+*** Usually estimates relative risk
+*** Validate and calibrate in target population
+*** Not a diagnosis or deterministic forecast
+@endmindmap

@@ -1,0 +1,39 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* PCR AND DNA SEQUENCING
+left side
+** PCR components
+*** Template DNA
+*** Forward and reverse primers
+*** Thermostable DNA polymerase
+*** dNTPs, buffer and magnesium
+** PCR cycle
+*** Denaturation separates strands
+*** Annealing allows primer binding
+*** Extension synthesises new DNA
+*** Ideal doubling: starting copies times 2 to the cycle count
+** PCR controls
+*** Positive control checks assay function
+*** Negative control detects contamination
+*** Primer specificity and efficiency matter
+right side
+** Sanger sequencing
+*** Chain-terminating ddNTPs lack 3-prime OH
+*** Fragments separated by capillary electrophoresis
+*** Useful for targeted sequence confirmation
+** Next-generation sequencing
+*** Library preparation and massively parallel reads
+*** Depth measures reads at a position
+*** Coverage describes fraction of target assessed
+*** Mapping and variant calling require QC
+** Interpretation
+*** Confirm reference build and transcript
+*** Review allele balance and read quality
+*** Variant detection is not pathogenicity
+*** Negative result reflects assay limitations
+@endmindmap

@@ -87,9 +87,34 @@ impl LocalStore {
                 page_id TEXT NOT NULL,
                 updated_at INTEGER NOT NULL
             );
+
+            CREATE TABLE IF NOT EXISTS preferences (
+                key TEXT PRIMARY KEY NOT NULL,
+                value TEXT NOT NULL
+            );
             ",
         )?;
         Ok(Self { connection })
+    }
+
+    pub fn preference(&self, key: &str) -> Result<Option<String>> {
+        self.connection
+            .query_row(
+                "SELECT value FROM preferences WHERE key = ?1",
+                [key],
+                |row| row.get(0),
+            )
+            .optional()
+    }
+
+    pub fn set_preference(&self, key: &str, value: &str) -> Result<()> {
+        self.connection.execute(
+            "INSERT INTO preferences (key, value)
+             VALUES (?1, ?2)
+             ON CONFLICT(key) DO UPDATE SET value = excluded.value",
+            params![key, value],
+        )?;
+        Ok(())
     }
 
     pub fn rebuild_search_index(&mut self, manifest: &BookManifest) -> Result<()> {
@@ -329,7 +354,7 @@ mod tests {
 
     #[test]
     fn fts5_finds_a_page_and_keeps_its_location() {
-        let mut store = LocalStore::in_memory().expect("in-memory database");
+        let store = LocalStore::in_memory().expect("in-memory database");
         store
             .connection
             .execute(
@@ -365,6 +390,43 @@ mod tests {
         assert_eq!(hits.len(), 1);
         assert_eq!(hits[0].id, "study-ch01");
         assert!(hits[0].excerpt.contains("[Transcription]"));
+    }
+
+    #[test]
+    fn bookmarks_can_be_saved_updated_and_removed() {
+        let store = LocalStore::in_memory().expect("in-memory database");
+        store
+            .add_bookmark("study-ch01", Some("High-yield study chapter"))
+            .expect("save bookmark");
+
+        let saved = store.bookmarks().expect("read saved bookmark");
+        assert_eq!(saved.len(), 1);
+        assert_eq!(saved[0].page_id, "study-ch01");
+        assert_eq!(saved[0].note.as_deref(), Some("High-yield study chapter"));
+
+        store
+            .add_bookmark("study-ch01", Some("Updated note"))
+            .expect("update existing bookmark");
+        let updated = store.bookmarks().expect("read updated bookmark");
+        assert_eq!(updated.len(), 1);
+        assert_eq!(updated[0].note.as_deref(), Some("Updated note"));
+
+        store
+            .remove_bookmark("study-ch01")
+            .expect("remove bookmark");
+        assert!(store.bookmarks().expect("read empty bookmarks").is_empty());
+    }
+
+    #[test]
+    fn ui_preferences_persist_and_update() {
+        let store = LocalStore::in_memory().expect("in-memory database");
+        assert_eq!(store.preference("dark_mode").unwrap(), None);
+        store.set_preference("dark_mode", "true").unwrap();
+        store.set_preference("reading_font_size", "19").unwrap();
+        assert_eq!(store.preference("dark_mode").unwrap().as_deref(), Some("true"));
+        assert_eq!(store.preference("reading_font_size").unwrap().as_deref(), Some("19"));
+        store.set_preference("dark_mode", "false").unwrap();
+        assert_eq!(store.preference("dark_mode").unwrap().as_deref(), Some("false"));
     }
 
     #[test]

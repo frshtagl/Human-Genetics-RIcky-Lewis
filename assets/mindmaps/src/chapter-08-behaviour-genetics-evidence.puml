@@ -1,0 +1,33 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* BEHAVIOURAL GENETICS: EVIDENCE AND LIMITS
+left side
+** Family-based designs
+*** Family studies identify familial clustering
+*** Twin studies compare MZ and DZ concordance
+*** Adoption studies compare biological and rearing relatives
+*** No design removes every confounder
+** Genetic architecture
+*** Rare variants can have larger effects
+*** Common variants often have small effects
+*** Common psychiatric risk is usually highly polygenic
+*** Rare high-impact variants or CNVs can cause some syndromic neurodevelopmental conditions
+*** Overlapping features do not make a syndrome equivalent to autism or schizophrenia
+*** De novo variants need phenotype and functional review
+right side
+** Gene and environment
+*** Gene-environment interaction changes effect by context
+*** Gene-environment correlation links genotype and exposure
+*** Development and experience alter neural circuits
+*** Circadian and reward pathways are examples
+** Responsible interpretation
+*** Heritability is population-specific
+*** Association is not individual prediction
+*** A genetic result does not define identity or conduct
+*** Avoid deterministic or stigmatising claims
+@endmindmap

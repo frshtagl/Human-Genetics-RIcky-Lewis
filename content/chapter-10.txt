@@ -1,24 +1,219 @@
 CHAPTER 10 — GENE ACTION: FROM DNA TO PROTEIN
 
-CORE IDEA
-A gene is expressed when information in DNA is used to make a functional RNA or protein. The information flow is DNA → RNA → protein, with reverse transcription occurring in some biological systems.
+CHAPTER SNAPSHOT
+Gene expression converts information stored in DNA into functional RNA and, for protein-coding genes, polypeptides. Transcription makes RNA, RNA processing produces mature transcripts, translation decodes mRNA codons, and folding and processing create functional proteins. Each stage has its own accuracy checks and regulatory steps. Some genes produce functional RNA as their final product and are not translated.
 
-10.1 THE GENETIC CODE
-• A codon is a three-base mRNA unit. AUG usually initiates translation and codes for methionine.
-• UAA, UAG and UGA are stop codons. The code is degenerate because several codons can specify one amino acid, but each codon has one meaning.
-• Reading frame begins at the start codon. Insertions or deletions that are not multiples of three can cause a frameshift.
+LEARNING OUTCOMES
+1. Explain the relationship between proteins and amino acids.
+2. Explain the relationship between genes and proteins.
+3. List the major types of RNA molecules and their functions.
+4. Explain the importance of transcription factors.
+5. List the steps of transcription.
+6. Discuss how researchers deduced the genetic code.
+7. List the steps of protein synthesis.
+8. Define the four components of a protein's shape.
+9. Explain the importance of protein folding.
+10. Explain how proteins are targeted, modified and degraded.
 
-10.2 TRANSCRIPTION
-RNA polymerase binds a promoter, locally unwinds DNA and synthesizes RNA 5′→3′ using the template strand. The coding strand resembles RNA except that DNA has T where RNA has U. In eukaryotes, the primary transcript receives a 5′ cap, a 3′ poly-A tail and intron removal by splicing.
+10.1 THE IMPORTANCE OF PROTEINS
+Proteins perform structural, transport, signalling, immune, contractile and catalytic roles. Enzymes accelerate biochemical reactions; receptors detect signals; antibodies bind antigens; cytoskeletal proteins support cell shape and movement. The function of a protein depends on its amino-acid sequence and the three-dimensional structure that sequence can form.
 
-10.3 RNA PROCESSING AND SPLICING
-Exons remain in mature mRNA; introns are removed. Alternative splicing allows one gene to produce multiple mRNAs and proteins. Small regulatory RNAs can reduce translation or promote mRNA degradation.
+10.1.1 Amino acids and peptide bonds
+Amino acids are the building blocks of proteins. Each common amino acid has a central alpha carbon attached to an amino group, a carboxyl group, a hydrogen atom and a distinctive R group. The R group determines chemical properties such as charge, polarity, size and hydrophobicity. Twenty standard amino acids are commonly used to build human proteins. Nine are essential in the human diet because the body cannot synthesise enough of them to meet physiological needs.
 
-10.4 TRANSLATION
-Ribosomes read mRNA codons while tRNAs deliver amino acids through complementary anticodons. Translation proceeds through initiation, elongation and termination. Protein folding, cleavage and chemical modification can alter the final product.
+Amino acids join through peptide bonds. A peptide bond links the carboxyl carbon of one residue to the amino nitrogen of the next. In a ribosome, the growing chain transfers from the P-site tRNA to the amino group on the A-site aminoacyl-tRNA. Repeated peptide-bond formation creates a polypeptide. By convention, the sequence is written from the amino (N) terminus to the carboxyl (C) terminus. Ribosomes add each new amino acid to the C-terminal end of the growing chain.
 
-10.5 MUTATIONS AND GENE ACTION
-A DNA change may be silent, missense, nonsense, a splice-site change or a frameshift. Its effect depends on the altered sequence, protein domain, dosage and cellular context. Regulatory variants can change when, where or how strongly a gene is expressed.
+Dietary proteins are digested into amino acids and small peptides that are absorbed and reused. Intact dietary proteins do not simply become the same proteins in the consumer's tissues; cells assemble their own proteins according to gene-expression instructions.
 
-EXAM LINKS
-Promoter = DNA binding site for transcription machinery. Enhancer = regulatory DNA that can act at a distance. Template strand = copied during transcription. Always identify the strand being read.
+10.1.2 Protein structure
+Protein structure is commonly described at four levels:
+• Primary structure: the linear amino-acid sequence.
+• Secondary structure: local arrangements such as alpha helices and beta sheets, stabilised mainly by backbone hydrogen bonds.
+• Tertiary structure: the overall three-dimensional conformation of one polypeptide, stabilised by hydrophobic interactions, hydrogen bonds, ionic interactions, van der Waals forces and sometimes disulfide bonds.
+• Quaternary structure: the arrangement of two or more polypeptide subunits. When a tetramer separates into four still-folded chains, it loses its quaternary structure while each chain retains its tertiary fold.
+
+The chemical properties of R groups influence how a chain folds. Hydrophobic side chains often become buried away from water, while polar or charged groups can interact with water or other molecules. A change in amino-acid sequence can alter folding, stability, binding or catalytic activity. Denaturation disrupts higher-order structure and function; it does not necessarily break the peptide bonds of the primary sequence.
+
+10.2 TRANSCRIPTION COPIES THE INFORMATION IN DNA
+Transcription synthesises RNA using one DNA strand as a template. RNA polymerase reads the template strand 3′→5′ and synthesises RNA 5′→3′ by adding ribonucleotides to the 3′ end. The RNA sequence is complementary to the template strand and resembles the coding DNA strand, except that uracil (U) replaces thymine (T).
+
+Major RNA types include:
+• Messenger RNA (mRNA) carries coding information to ribosomes.
+• Transfer RNA (tRNA) carries amino acids and uses an anticodon to recognise mRNA codons.
+• Ribosomal RNA (rRNA) forms structural and catalytic parts of ribosomes.
+• Small nuclear RNA (snRNA) participates in pre-mRNA splicing.
+• Small nucleolar RNA (snoRNA) helps process and modify ribosomal RNA.
+• MicroRNA (miRNA), small interfering RNA (siRNA) and long noncoding RNA (lncRNA) participate in gene regulation. Their mechanisms are developed further in Chapter 11.
+
+Transcription factors bind particular DNA sequences and regulate transcription. General transcription factors help assemble the transcription machinery at a promoter. Sequence-specific activators and repressors bind regulatory DNA and influence the rate of transcription. Enhancers can act at a distance through DNA looping and protein interactions; silencers and repressive complexes can reduce transcription. Chromatin accessibility also influences whether transcription machinery can reach DNA; see Chapter 11.
+
+10.2.1 STEPS OF TRANSCRIPTION
+1. Initiation: RNA polymerase and required transcription factors assemble at a promoter; the DNA locally opens to expose the template strand.
+2. Elongation: RNA polymerase moves along the template and adds complementary ribonucleotides to the growing RNA.
+3. Termination: transcription ends and the RNA transcript is released.
+
+10.2.2 Eukaryotic RNA polymerases
+Eukaryotic cells use several nuclear RNA polymerases with different roles. RNA polymerase I produces the large precursor that is processed into most ribosomal RNAs. RNA polymerase II produces pre-mRNAs and many regulatory RNAs. RNA polymerase III produces tRNAs, 5S rRNA and some other small RNAs. The polymerase used depends on the type of gene being transcribed.
+
+RNA polymerase II initiation requires general transcription factors at the core promoter and is influenced by sequence-specific transcription factors, mediator proteins and chromatin regulators. Activators can increase recruitment or activity of the transcription machinery; repressors can reduce it. Enhancers may be upstream, downstream or within introns and can act at a distance. The effect depends on the cell type and the combination of regulatory proteins present.
+
+10.2.3 RNA processing and export
+Most eukaryotic pre-mRNA undergoes several processing steps before translation:
+• 5′ capping: a modified guanine cap is added to the 5′ end. It protects the RNA, helps nuclear export and supports translation initiation.
+• Splicing: introns are removed and exons are joined by the spliceosome, a complex containing snRNAs and proteins.
+• 3′ cleavage and polyadenylation: the transcript is cleaved and a poly-A tail is added. The tail supports RNA stability, export and translation.
+
+The processed mRNA is packaged with proteins and exported through a nuclear pore to the cytoplasm. Not all RNA is translated: rRNA, tRNA and many regulatory RNAs function as RNA molecules. Alternative splicing can create different mature transcripts from one gene; its regulatory mechanisms and examples are developed in Chapter 11.
+
+10.3 TRANSLATION OF A PROTEIN
+Translation converts the nucleotide sequence of mRNA into an amino-acid sequence. The genetic code is read in triplets called codons. There are 64 possible codons: 61 specify amino acids and three signal termination. The code is triplet, non-overlapping and degenerate: several codons can specify the same amino acid, but each standard codon has one meaning in a given genetic code. The code is nearly universal, with known exceptions including mitochondrial codes.
+
+AUG is the usual start codon in human cytosolic translation and encodes methionine. UAA, UAG and UGA are stop codons. A codon is on mRNA; the complementary three-base anticodon is on tRNA. In the classic poly-U experiment, an RNA made entirely of uracil directed synthesis of a chain of phenylalanines. In a triplet code the only possible codon on that RNA is UUU, so the result assigned UUU to phenylalanine. It left the meanings of other codons open.
+
+10.3.1 STEPS OF PROTEIN SYNTHESIS
+1. Initiation: the small ribosomal subunit, initiation factors and initiator methionine-tRNA assemble on mRNA. The large subunit then joins to form a functional ribosome.
+2. Elongation: aminoacyl-tRNAs enter the ribosome, codon–anticodon pairing is checked, peptide bonds form and the ribosome moves along the mRNA.
+3. Termination: a stop codon enters the decoding site; a release factor recognises it and promotes release of the completed polypeptide.
+
+The ribosome reads mRNA 5′→3′. The polypeptide grows from its N terminus toward its C terminus. The ribosome maintains the reading frame so each set of three nucleotides is read as one codon. A coding insertion or deletion not divisible by three can shift the reading frame; see Chapter 12.
+
+10.3.2 tRNA charging and codon recognition
+Each tRNA carries an anticodon and an amino-acid attachment site. Aminoacyl-tRNA synthetases attach the correct amino acid to its corresponding tRNA using ATP. These enzymes recognise structural features of tRNAs and amino acids, and many have editing functions that remove an incorrectly attached amino acid. Accurate tRNA charging is essential because the ribosome mainly checks codon–anticodon pairing; it does not independently verify that the attached amino acid matches the codon.
+
+The genetic code is degenerate, so more than one codon can specify the same amino acid. Wobble pairing at the third position of a codon allows some tRNAs to recognise more than one synonymous codon. This flexibility reduces the number of distinct tRNAs required without making the code random.
+
+10.3.3 The ribosome and the translation cycle
+A typical eukaryotic cytosolic ribosome contains a small 40S subunit and a large 60S subunit, which together form an 80S ribosome. The ribosome contains rRNA and proteins. The rRNA in the large subunit catalyses peptide-bond formation, so the ribosome is a ribozyme: an RNA-based catalyst.
+
+Three tRNA-binding sites coordinate translation:
+• A site (aminoacyl): receives the incoming charged tRNA.
+• P site (peptidyl): holds the tRNA carrying the growing polypeptide.
+• E site (exit): accommodates the uncharged tRNA before it leaves.
+
+During elongation, codon recognition brings the correct charged tRNA into the A site. The growing peptide is transferred to the amino acid on that tRNA. The ribosome then translocates by one codon, moving tRNAs through the A, P and E sites. Elongation factors and GTP help drive and regulate this cycle. Several ribosomes can translate the same mRNA simultaneously; this arrangement is called a polyribosome or polysome.
+
+10.3.4 Eukaryotic initiation and a worked codon example
+In many eukaryotic mRNAs, initiation begins when the small ribosomal subunit and initiation factors associate with the 5′ cap. The complex scans the RNA until it encounters an AUG start codon in a suitable surrounding sequence, often described by the Kozak consensus. The large ribosomal subunit then joins. This is a common mechanism, although alternative initiation strategies also exist.
+
+Worked example: consider the mRNA sequence 5′-AUG GAA UGG UAA-3′. Read from the 5′ end in triplets: AUG encodes methionine, GAA encodes glutamate, UGG encodes tryptophan, and UAA is a stop codon. The resulting short polypeptide is Met–Glu–Trp. The stop codon does not add an amino acid; it recruits a release factor.
+
+10.4 PROCESSING A PROTEIN
+A newly synthesised polypeptide is not always a functional protein. It must acquire the correct conformation, may need chemical modification or cleavage, and must reach the correct cellular location. Protein processing helps determine activity, stability, localisation and interactions.
+
+10.4.1 Folding and molecular chaperones
+Protein folding often begins while the polypeptide is still being synthesised. Hydrophobic interactions, hydrogen bonds, ionic interactions, van der Waals forces and disulfide bonds can contribute to the final structure. The cellular environment, molecular partners and chemical modifications also influence folding.
+
+Molecular chaperones, including heat-shock protein families, bind exposed regions of newly made or stress-damaged proteins. They reduce inappropriate aggregation and provide opportunities for correct folding. Chaperones assist the process but do not specify the amino-acid sequence or guarantee that every protein will fold successfully. Disulfide bonds are especially important for many secreted and membrane proteins and commonly form in the oxidising environment of the endoplasmic reticulum (ER), rather than the reducing cytosol.
+
+10.4.2 Protein targeting and post-translational modification
+Proteins contain targeting signals that direct them to particular cellular compartments. Many secreted and membrane proteins begin with an N-terminal signal peptide. The signal recognition particle (SRP) recognises this emerging sequence and directs the ribosome to the rough ER, where translation continues as the polypeptide enters or inserts into the membrane. The protein may then undergo folding, disulfide-bond formation and glycosylation in the ER, followed by additional processing and sorting in the Golgi apparatus.
+
+Other targeting signals direct proteins to the nucleus, mitochondria, peroxisomes or other compartments. Nuclear localisation signals are recognised by import machinery; mitochondrial targeting sequences help guide proteins into mitochondria. A protein's destination is therefore determined not only by its amino-acid sequence but also by cellular targeting systems.
+
+Common post-translational modifications include:
+• Phosphorylation: addition of phosphate groups, often regulating enzyme activity and signalling.
+• Glycosylation: addition and processing of carbohydrate groups, important for folding, stability, recognition and trafficking.
+• Acetylation and methylation: chemical modifications that can alter protein activity, interactions or localisation.
+• Lipidation: attachment of lipid groups that can help associate proteins with membranes.
+• Proteolytic cleavage: removal of signal peptides or cleavage of precursor proteins into active products, as in proinsulin processing.
+• Ubiquitination and SUMOylation: attachment of small proteins that can alter degradation, localisation or molecular interactions.
+
+10.4.3 Protein quality control and degradation
+Cells monitor newly synthesised proteins and remove many that are irreversibly misfolded, damaged or no longer needed. Misfolded proteins in the ER can be retained and directed through ER-associated degradation (ERAD), in which they are returned to the cytosol, tagged with ubiquitin and degraded by the proteasome. Ubiquitin is attached through an enzyme cascade; the resulting tag can signal proteasomal degradation, although ubiquitination also has non-degradative roles.
+
+The proteasome breaks selected proteins into short peptides. Lysosomes and autophagy pathways degrade larger complexes, aggregates and cellular components. Protein quality control protects cells from the accumulation of dysfunctional proteins, but it can also affect disease when a variant causes a protein to fold incorrectly and be degraded before reaching its normal destination. For example, the common CFTR p.Phe508del variant destabilises CFTR folding; much of the protein is retained by cellular quality-control systems and degraded rather than reaching the cell surface in sufficient amounts.
+
+HIGH-YIELD COMPARISON
+| Process or structure | Main event | Key point |
+| --- | --- | --- |
+| Transcription | DNA template is copied into RNA | RNA is synthesised 5′→3′ |
+| RNA processing | Capping, splicing and polyadenylation | Produces mature mRNA for export |
+| Translation | mRNA codons direct amino-acid order | Ribosome reads mRNA 5′→3′ |
+| Aminoacyl-tRNA synthetase | Attaches an amino acid to the correct tRNA | Uses ATP and proofreading |
+| Ribosomal A/P/E sites | Receive, hold and release tRNAs | Coordinate codon decoding and peptide growth |
+| Protein folding | Polypeptide acquires conformation | Chaperones assist but do not encode the fold |
+| Protein targeting | Signal sequences direct cellular destination | SRP directs many nascent proteins to rough ER |
+| Protein degradation | Ubiquitin–proteasome or lysosome/autophagy pathways | Regulates protein quality and abundance |
+
+COMMON EXAM TRAPS
+• RNA polymerase reads the DNA template 3′→5′ but synthesises RNA 5′→3′.
+• The coding DNA strand resembles RNA but contains T rather than U.
+• RNA polymerase II produces most pre-mRNA; polymerases I and III have different major products.
+• Introns are removed and exons joined during splicing; alternative splicing is developed in Chapter 11.
+• The mRNA codon and tRNA anticodon are not the same sequence.
+• Aminoacyl-tRNA synthetases charge tRNAs; ribosomes do not attach amino acids to tRNAs.
+• The ribosome reads mRNA 5′→3′ and the polypeptide grows N→C.
+• Stop codons recruit release factors, not tRNAs.
+• rRNA catalyses peptide-bond formation; the ribosome is a ribozyme.
+• Not every protein has quaternary structure.
+• Chaperones assist folding but do not determine the amino-acid sequence.
+• A signal peptide can direct a nascent protein to the rough ER; not every protein enters the secretory pathway.
+• Ubiquitination can mark proteins for degradation but also has non-degradative signalling roles.
+• Gene expression can change without DNA-sequence mutation.
+
+ACTIVE RECALL
+1. What distinguishes common amino acids? Answer: Their R groups.
+2. Which RNA carries amino acids to ribosomes? Answer: tRNA.
+3. What do transcription factors do? Answer: Bind regulatory DNA and influence transcription.
+4. Which nuclear RNA polymerase produces most pre-mRNA? Answer: RNA polymerase II.
+5. What is the function of aminoacyl-tRNA synthetases? Answer: They attach the correct amino acid to its corresponding tRNA using ATP.
+6. What do the ribosomal A, P and E sites do? Answer: They receive charged tRNA, hold the peptidyl-tRNA and release uncharged tRNA.
+7. Why is the ribosome called a ribozyme? Answer: rRNA in the large subunit catalyses peptide-bond formation.
+8. How does SRP help target a protein? Answer: It recognises an emerging signal peptide and directs the ribosome to the rough ER.
+9. What is the difference between a chaperone and a proteasome? Answer: A chaperone assists folding; the proteasome degrades selected proteins.
+10. Why can CFTR p.Phe508del reduce cell-surface CFTR? Answer: The variant destabilises folding, leading to ER retention and degradation.
+
+MCQ SELF-TEST
+
+1. Which component distinguishes one common amino acid from another? A. Central carbon B. R group C. Amino group D. Peptide bond
+Answer: B. The R group varies among amino acids and determines many of their chemical properties.
+
+2. A promoter variant prevents RNA polymerase II from assembling with general transcription factors. Which step is directly impaired? A. Transcription initiation B. Transcription elongation C. Pre-mRNA splicing D. Transcription termination
+Answer: A. The promoter recruits the machinery that starts RNA synthesis. Elongation requires a transcript that has already begun.
+
+3. Which enzyme attaches the correct amino acid to its corresponding tRNA? A. DNA ligase B. Aminoacyl-tRNA synthetase C. RNA polymerase D. Peptidyl transferase
+Answer: B. Aminoacyl-tRNA synthetases use ATP to charge tRNAs and many include editing functions to improve accuracy.
+
+4. An enzyme is active only as a tetramer. Its four subunits retain their individual folds after separating, but activity is lost. Which structural level was disrupted by their separation? A. Primary B. Secondary C. Quaternary D. Tertiary
+Answer: C. Quaternary structure describes how separate chains assemble. Each individual chain still has its tertiary fold.
+
+5. Which RNA and function are correctly paired at the ribosome? A. mRNA — carries an amino acid to the A site B. tRNA — supplies the sequence of codons C. rRNA — pairs an anticodon with each mRNA codon D. rRNA — catalyses peptide-bond formation
+Answer: D. Large-subunit rRNA forms the catalytic centre. The mRNA supplies codons, and a charged tRNA pairs its anticodon with a codon while carrying an amino acid.
+
+6. In the classic poly-U experiment, the only RNA template contained repeating U bases and the product contained only phenylalanine. Which conclusion does this observation support? A. Phenylalanine has only one codon B. UUU serves as the usual start codon C. UUU is the anticodon on the tRNA that delivered phenylalanine D. UUU specifies phenylalanine
+Answer: D. Every triplet on this template is UUU, so its product identifies the amino acid specified by UUU. The experiment does not test any other triplet.
+
+7. Which molecule directs many newly synthesised secreted proteins to the rough ER? A. Sec61 translocon B. KDEL receptor C. Signal recognition particle D. COPII coat
+Answer: C. SRP recognises an emerging signal peptide and directs the ribosome–nascent chain complex to the ER membrane.
+
+8. Which pathway commonly degrades many short-lived cytosolic or nuclear proteins tagged with polyubiquitin chains? A. Proteasome B. Lysosome C. Autophagosome D. Calpain-dependent proteolysis
+Answer: A. The proteasome degrades many polyubiquitinated cytosolic and nuclear proteins into peptides; lysosomal and autophagic pathways handle other selected or bulk cellular cargo.
+
+GLOSSARY
+Amino acid — Organic molecule used as a protein building block.
+Anticodon — Three-base tRNA sequence that pairs with an mRNA codon.
+Codon — Three-base mRNA sequence specifying an amino acid or stop.
+Elongation — Stage of transcription or translation in which the RNA or polypeptide chain grows.
+Kozak sequence — Eukaryotic mRNA context around a start codon that influences translation initiation.
+Molecular chaperone — Protein that assists folding and reduces inappropriate aggregation.
+Peptide bond — Covalent bond joining amino acids.
+Polypeptide — Chain of amino acids linked by peptide bonds.
+Polyribosome (polysome) — Multiple ribosomes translating one mRNA at the same time.
+Proteasome — Protein-degradation complex that breaks down selected tagged proteins.
+Ribosome — RNA–protein complex that translates mRNA into a polypeptide.
+Ribozyme — RNA molecule or RNA-containing complex with catalytic activity.
+Signal recognition particle (SRP) — Complex that recognises many ER signal peptides and directs ribosomes to the ER.
+Transcription — Synthesis of RNA using DNA as a template.
+Translation — Synthesis of a polypeptide using mRNA as a template.
+Ubiquitin — Small protein attached to target proteins to alter their fate, often marking them for degradation.
+
+SELECTED REFERENCES
+• Supplied Human Genetics textbook, Chapter 10, “Gene Action: From DNA to Protein,” sections 10.1–10.4.
+• Alberts B, Johnson A, Lewis J, et al. [Molecular Biology of the Cell, Chapter 6: How Cells Read the Genome: From DNA to Protein](https://www.ncbi.nlm.nih.gov/books/NBK21050/).
+• NCBI Bookshelf, [From DNA to RNA](https://www.ncbi.nlm.nih.gov/sites/books/NBK26887/).
+• NCBI Bookshelf, [From RNA to Protein](https://www.ncbi.nlm.nih.gov/books/NBK26829/).
+• NHGRI, [Genetic Code Cracked](https://www.genome.gov/25520300/online-education-kit-1966-genetic-code-cracked).
+• NHGRI, [Talking Glossary of Genomic and Genetic Terms](https://www.genome.gov/genetics-glossary).
+
+EDITORIAL NOTE
+The section order and learning outcomes follow the supplied Chapter 10. The explanations are original study notes, not a replacement for the source textbook. Alternative splicing and RNA-based regulation are cross-referenced to Chapter 11; mutation consequences and reading-frame changes are cross-referenced to Chapter 12.

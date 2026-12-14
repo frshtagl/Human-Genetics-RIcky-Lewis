@@ -1,0 +1,31 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* SEX DEVELOPMENT AND DSD DIFFERENTIAL
+left side
+** Chromosomal and gonadal signals
+*** 46,XX and 46,XY are common patterns
+*** SRY helps activate the SOX9 testis pathway
+*** WNT4, RSPO1 and FOXL2 support ovarian pathways
+*** Gonadal differentiation is a gene network
+** Hormone production
+*** Sertoli cells produce AMH
+*** Leydig cells produce testosterone
+*** 5-alpha-reductase forms DHT
+*** Hormones act through receptors
+right side
+** Duct and external development
+*** AMH promotes Müllerian regression
+*** Testosterone supports Wolffian development
+*** DHT supports external genital development
+*** Androgen receptor transmits androgen signals
+** Mechanism-based examples
+*** CAIS: androgen receptor response impaired
+*** 5-alpha-reductase deficiency: DHT reduced
+*** 21-hydroxylase deficiency: adrenal androgens rise
+*** Interpret chromosomes, gonads, hormones and anatomy
+@endmindmap

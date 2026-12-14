@@ -1,0 +1,31 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* CHROMOSOME ARCHITECTURE AND TESTING
+left side
+** Chromatin organisation
+*** DNA wraps histone octamers
+*** Nucleosomes form chromatin
+*** Condensin helps chromosome compaction
+*** Cohesin holds sister chromatids together
+** Chromosome landmarks
+*** Centromere assembles the kinetochore
+*** Telomeres protect chromosome ends
+*** p arm is short; q arm is long
+*** Banding patterns support chromosome identification
+right side
+** Segregation safeguards
+*** Spindle checkpoint delays anaphase
+*** Cohesin is released in ordered steps
+*** Kinetochore attachment guides movement
+*** Errors can produce aneuploidy or mosaicism
+** Choose the test
+*** Karyotype: large number and structure changes
+*** FISH: targeted probe-defined regions
+*** Microarray: genome-wide copy-number changes
+*** Sequencing: small variants and selected structural changes
+@endmindmap

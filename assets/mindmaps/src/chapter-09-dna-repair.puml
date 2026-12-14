@@ -1,0 +1,37 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* REPLICATION FIDELITY AND GENOME STABILITY
+left side
+** Replication accuracy
+*** Correct base selection
+*** 3′→5′ exonuclease proofreading
+*** Mismatch repair after synthesis
+*** Origins licensed once per cell cycle
+** Replication stress
+*** Stalled forks and exposed single-stranded DNA
+*** RPA recruits ATR–CHK1 signalling
+*** ATM responds to double-strand breaks
+*** Cell-cycle arrest and fork stabilisation
+right side
+** Damage and repair overview
+*** BER: small altered bases
+*** NER: bulky helix-distorting lesions
+*** MMR: escaped replication mismatches
+*** HR and NHEJ: double-strand breaks
+*** Fanconi network: interstrand crosslinks
+*** Detailed repair pathways: Chapter 12
+** Damage tolerance
+*** Translesion polymerases bypass lesions
+*** POLH / polymerase eta
+*** XP-V: NER intact, TLS impaired
+** Genome stability outcomes
+*** Persistent lesions can become mutations
+*** Checkpoints, senescence or apoptosis
+*** BRCA1/2 and homologous recombination
+*** Lynch syndrome and mismatch repair
+@endmindmap

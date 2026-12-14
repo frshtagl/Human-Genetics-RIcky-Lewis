@@ -1,0 +1,39 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+* GENE MUTATION AND DNA REPAIR
+** Nature and interpretation of variants
+*** Mutation, mutant, variant and polymorphism
+*** Germline, somatic and gonadal mosaicism
+*** VAF counts reads in the sampled tissue
+**** Germ-cell involvement needs separate evidence
+*** Five-tier clinical classification and VUS
+** Examples and molecular effects
+*** Beta-globin: HbS versus beta-thalassaemia
+*** Collagen triple-helix variants
+*** Allelic diseases and genotype-phenotype relationships
+** Mutation mechanisms
+*** Spontaneous DNA damage and replication errors
+*** UV, ionising radiation and chemical mutagens
+** Mutation types
+*** Transitions, transversions and codon effects
+*** Nonsense-mediated decay
+*** Exon skipping: count missing coding bases
+**** Multiple of three: downstream frame preserved
+**** Other lengths: downstream frame shifts
+*** Copy-number variants and unequal crossing-over
+*** Repeat expansions: HTT, FMR1 and DMPK
+*** Pseudogenes and transposons
+*** Position and conditional effects
+** DNA repair and damage response
+*** Direct reversal and photoreactivation distinction
+*** Base excision repair
+*** Nucleotide excision repair
+*** Mismatch repair and Lynch syndrome
+*** Homologous recombination versus NHEJ
+*** ATM and p53 damage response
+*** Repair-deficiency syndromes
+@endmindmap

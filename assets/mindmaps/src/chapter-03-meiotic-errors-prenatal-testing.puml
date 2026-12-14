@@ -1,0 +1,31 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* MEIOTIC ERRORS AND PRENATAL TESTING
+left side
+** Meiotic segregation errors
+*** Meiosis I: homologs fail to separate
+*** Meiosis II: sister chromatids fail to separate
+*** Anaphase lag can lose a chromosome
+*** Postzygotic mitotic errors can cause mosaicism
+** Chromosome outcomes
+*** Trisomy: one extra chromosome
+*** Monosomy: one missing chromosome
+*** Aneuploidy differs from polyploidy
+*** Tissue distribution affects mosaic phenotype
+right side
+** Screening
+*** cfDNA pregnancy fraction is mainly placental
+*** Common targets: trisomies 21, 18 and 13
+*** Positive or no-call needs counselling
+*** Screening estimates risk, not diagnosis
+** Diagnostic options
+*** CVS samples chorionic villi from placenta
+*** Amniocentesis samples amniotic-fluid fetal cells
+*** Karyotype, microarray or molecular testing
+*** Confined placental mosaicism can mislead
+@endmindmap

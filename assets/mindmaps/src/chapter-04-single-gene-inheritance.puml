@@ -1,0 +1,40 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam ArrowColor #64748B
+* SINGLE-GENE INHERITANCE
+left side
+** Genes & alleles
+*** Locus, allele, genotype, phenotype
+*** Homozygous, heterozygous, hemizygous
+*** Dominance describes a phenotype relationship
+*** Penetrance = probability; expressivity = range
+** Mendelian transmission
+*** Segregation: one allele per gamete
+*** Monohybrid cross: gametes combine at fertilisation
+*** Genotype ratio: 1:2:1 for Aa × Aa
+*** Phenotype ratio depends on dominance and penetrance
+right side
+** Probability & recurrence
+*** Product rule: AND; independent events
+*** Sum rule: OR; mutually exclusive events
+*** Conditional probability updates risk
+*** Each conception is a new event
+*** Unaffected sibling of AR case: 2/3 carrier
+** Inheritance patterns
+*** AD: vertical; both sexes; father-to-son possible
+*** AR: affected siblings; carrier parents
+*** XLR: often males; no father-to-son transmission
+*** XLD: affected father → all daughters, no sons
+*** Y-linked: father → sons
+*** mtDNA: maternal transmission; heteroplasmy
+** Pedigree analysis
+*** Define phenotype; read the legend
+*** Track sex, generations and male-to-male transmission
+*** Vertical vs horizontal clustering
+*** Consider age, penetrance, de novo variants, mosaicism
+*** Pedigree suggests; molecular testing confirms
+@endmindmap

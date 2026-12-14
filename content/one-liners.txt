@@ -1,11 +1,13 @@
 # chapter|chapter title|topic|high-yield one-liner
-1|The Information in a Human Genome|Genome scale|The haploid human nuclear genome contains 23 chromosomes and about 3.2 billion base pairs; most nucleated somatic cells are diploid with 46 chromosomes.
+# Cross-checked high-yield additions — 12 December 2026
+# Supplied textbook chapters 10–13: high-yield revision facts
+1|The Information in a Human Genome|Genome scale|The haploid human nuclear genome contains 23 chromosomes and approximately 3.1–3.2 billion base pairs, depending on the reference assembly and sequence counted; most nucleated somatic cells are diploid with 46 chromosomes.
 1|The Information in a Human Genome|Coding and noncoding DNA|Only a small fraction of the human genome directly encodes protein, while noncoding regions include essential regulatory elements, introns, structural sequences and genes for functional RNAs.
 1|The Information in a Human Genome|Gene structure|A typical protein-coding gene contains exons and introns plus regulatory DNA; mature RNA processing removes introns and joins retained exons.
 1|The Information in a Human Genome|Genome expression|Nearly all nucleated cells share essentially the same genome, but cell identity arises because different genes are regulated and expressed in different cell types.
 1|The Information in a Human Genome|Central dogma|Transcription copies information from DNA into RNA, and translation reads messenger-RNA codons to assemble a polypeptide at a ribosome.
-1|The Information in a Human Genome|Genetic code|A codon is a three-nucleotide mRNA sequence; the genetic code is degenerate because several codons can specify the same amino acid, but each codon has only one usual meaning.
-1|The Information in a Human Genome|Alleles and loci|A locus is a gene or genomic position, whereas alleles are alternative DNA sequence versions at that locus; a diploid person usually carries two autosomal alleles.
+1|The Information in a Human Genome|Genetic code|A codon is a three-nucleotide mRNA sequence; the code is degenerate, and each codon has one defined meaning within a specified genetic code, although mitochondrial and some microbial codes differ from the standard code.
+1|The Information in a Human Genome|Alleles and loci|A locus is a defined genomic position or region, whereas alleles are alternative DNA sequence versions at that locus; a diploid person usually carries two autosomal alleles.
 1|The Information in a Human Genome|Genotype and phenotype|Genotype describes the genetic constitution being considered, while phenotype is the observable outcome produced by genotype interacting with development and environment.
 1|The Information in a Human Genome|Sequence variation|A single-nucleotide variant changes one DNA base, whereas a copy-number variant changes the number of copies of a larger DNA segment.
 1|The Information in a Human Genome|Variant interpretation|A DNA variant is not automatically pathogenic: interpretation depends on population frequency, molecular consequence, segregation, functional evidence and the clinical context.
@@ -31,6 +33,19 @@
 2|Cells|Stem-cell potency|Totipotent cells can generate all embryonic and extraembryonic lineages, pluripotent cells can form nearly all body cell types, and multipotent cells have a more restricted developmental range.
 2|Cells|Stem-cell properties|A stem cell is defined by self-renewal and the ability to produce differentiated descendants; potency and self-renewal are related but distinct properties.
 2|Cells|Microbiome|The microbiota are the microorganisms in a body site, while the microbiome commonly includes those organisms together with their genes and functional context.
+2|Cells|Nucleosome structure|A nucleosome contains about 147 base pairs of DNA wrapped around a histone octamer containing two copies each of H2A, H2B, H3 and H4.
+2|Cells|Chromatin regulation|Histone modifications, DNA methylation and chromatin-remodelling complexes alter DNA accessibility and help regulate transcription without changing the DNA sequence.
+2|Cells|Centromere and kinetochore|The centromere is the chromosome region where the kinetochore assembles, providing the attachment site for spindle microtubules during chromosome segregation.
+2|Cells|Cohesin|Cohesin holds sister chromatids together after DNA replication, and separase-mediated cohesin cleavage permits their separation at anaphase.
+2|Cells|Condensin|Condensin complexes organize and compact chromatin into mitotic chromosomes so duplicated DNA can be segregated accurately.
+2|Cells|Stem-cell division|Asymmetric stem-cell division produces one self-renewing stem cell and one differentiating daughter, whereas symmetric division can expand or reduce the stem-cell pool.
+2|Cells|Stem-cell niche|A stem-cell niche is the local cellular and extracellular environment that supplies signals controlling stem-cell survival, quiescence, self-renewal and differentiation.
+2|Cells|Hematopoietic stem cells|Hematopoietic stem cells self-renew and generate the myeloid and lymphoid blood-cell lineages, making them multipotent rather than pluripotent.
+2|Cells|Stem-cell signalling|Wnt, Notch and BMP pathways influence stem-cell fate in tissue-specific contexts; none acts as a universal on-off switch for stemness.
+2|Cells|Induced pluripotent stem cells|Induced pluripotent stem cells are reprogrammed from differentiated cells using transcription factors, but genomic instability and residual epigenetic memory remain important quality concerns.
+2|Cells|Organoids|Organoids are self-organizing three-dimensional cultures that reproduce selected structural or functional features of tissues, not complete miniature organs.
+2|Cells|Telomeres and telomerase — Chromosome-end maintenance|Telomeres protect linear chromosome ends, while telomerase extends telomeric repeats in germline cells, selected stem/progenitor populations and many cancers.
+2|Cells|Chromosome count versus DNA content — Cell-cycle distinction|DNA replication doubles DNA content and sister chromatids but not chromosome count; a typical diploid human cell in G2 has 46 chromosomes and 92 chromatids.
 3|Meiosis, Development and Aging|Purpose of meiosis|Meiosis reduces the chromosome complement from diploid to haploid so fertilization can restore diploidy without doubling chromosome number each generation.
 3|Meiosis, Development and Aging|Two meiotic divisions|DNA replicates once before meiosis I; meiosis I separates homologous chromosomes, and meiosis II separates sister chromatids without another S phase between them.
 3|Meiosis, Development and Aging|Crossing over|During prophase I, nonsister chromatids of homologous chromosomes exchange corresponding DNA segments, creating recombinant chromosomes with new allele combinations.
@@ -48,6 +63,28 @@
 3|Meiosis, Development and Aging|Prenatal diagnosis|Chorionic villus sampling tests placental villus tissue, whereas amniocentesis tests amniotic fluid containing fetal cells and biochemical information.
 3|Meiosis, Development and Aging|Parental age|Increasing maternal age is associated with greater risk of some meiotic chromosome errors, while increasing paternal age is associated with more de novo single-nucleotide variants on average.
 3|Meiosis, Development and Aging|Progeria and aging|Hutchinson-Gilford progeria usually results from an LMNA variant that produces progerin, illustrating one pathway of accelerated-aging features rather than ordinary aging itself.
+4|Single-Gene Inheritance|Gene, locus and allele|A gene is a functional genomic region, a locus is its physical genomic position, and an allele is one sequence version at that locus.
+4|Single-Gene Inheritance|Segregation|For a typical autosomal locus, homologous chromosomes separate in meiosis I so each gamete receives one of the two parental alleles.
+4|Single-Gene Inheritance|Zygosity terms|Homozygous means two matching alleles, heterozygous means two different alleles, and hemizygous means only one copy of the locus is present.
+4|Single-Gene Inheritance|Compound heterozygosity|A compound heterozygote carries two different pathogenic variants in the same gene, usually one on each homolog in trans.
+4|Single-Gene Inheritance|Dominance is phenotypic|Dominance describes the phenotype of a heterozygote under stated conditions; it does not mean that an allele is stronger, more common or more biologically active.
+4|Single-Gene Inheritance|Autosomal dominant risk|If one parent is heterozygous for an autosomal dominant variant and the other parent does not carry it, each conception has a 50% transmission probability, subject to the family model.
+4|Single-Gene Inheritance|Autosomal dominant pedigree|Autosomal dominant disorders often appear in successive generations and affect both sexes; father-to-son transmission is possible because the gene is autosomal.
+4|Single-Gene Inheritance|Autosomal recessive risk|When both parents are carriers of the same autosomal recessive condition, each conception has a 25% affected, 50% carrier and 25% non-carrier probability.
+4|Single-Gene Inheritance|Unaffected sibling carrier risk|If both parents are carriers of an autosomal recessive condition, an unaffected sibling of an affected child has a 2/3 probability of being a carrier, assuming the usual model.
+4|Single-Gene Inheritance|X-linked recessive pedigree|X-linked recessive traits often affect XY individuals more frequently and show no direct father-to-son transmission because fathers pass a Y chromosome to sons.
+4|Single-Gene Inheritance|Affected father and X-linked recessive|With an affected father and a mother who does not carry the familial X-linked recessive variant, all daughters inherit the paternal variant and are carriers, while sons do not inherit his X.
+4|Single-Gene Inheritance|X-linked dominant pedigree|An affected father transmits an X-linked dominant variant to all daughters and no sons; a heterozygous affected mother has a 50% transmission probability per child.
+4|Single-Gene Inheritance|Y-linked inheritance|A Y-linked variant passes from an affected father to all his sons and to none of his daughters.
+4|Single-Gene Inheritance|Mitochondrial inheritance|Mitochondrial DNA is usually inherited from the mother, so an affected mother may transmit a variant to children of either sex while an affected father does not normally transmit it.
+4|Single-Gene Inheritance|De novo variants|A de novo pathogenic variant can explain an affected child born to unaffected parents; recurrence is usually low but is not zero because parental germline mosaicism can occur.
+4|Single-Gene Inheritance|Penetrance and expressivity|Penetrance asks whether a genotype produces the associated phenotype, whereas expressivity describes the range or severity among people who express it.
+4|Single-Gene Inheritance|Age-dependent penetrance|A person who is unaffected at one age may later develop a late-onset phenotype, so pedigree interpretation must account for age-dependent penetrance.
+4|Single-Gene Inheritance|Dominant disease mechanisms|Dominant disorders can result from haploinsufficiency, dominant-negative interference, gain of function, toxic gain of function or dosage sensitivity.
+4|Single-Gene Inheritance|Anticipation|Anticipation is earlier onset or increased severity in successive generations and can occur when unstable DNA-repeat expansions grow during transmission.
+4|Single-Gene Inheritance|Genomic imprinting|Genomic imprinting causes parent-of-origin-specific gene expression through epigenetic marks such as DNA methylation rather than a change in the DNA sequence.
+4|Single-Gene Inheritance|Independent recurrence risk|For a standard Mendelian model, each pregnancy has its own transmission probabilities; a previous unaffected child does not use up or reduce the next pregnancy's risk.
+4|Single-Gene Inheritance|Pedigrees as evidence|A pedigree suggests an inheritance model but is not a molecular diagnosis; small families, phenocopies, de novo variants and reduced penetrance can mislead pattern recognition.
 5|Beyond Mendel's Laws|Lethal alleles|A lethal genotype removes an expected offspring class, so the ratio among surviving offspring can differ from the Mendelian ratio at conception.
 5|Beyond Mendel's Laws|Incomplete dominance|In incomplete dominance, the heterozygote has an intermediate phenotype; this describes a phenotype relationship and does not imply that either allele is absent.
 5|Beyond Mendel's Laws|Codominance|In codominance, both allelic products are detectably expressed in the heterozygote, as with A and B antigens in the AB blood group.
@@ -130,9 +167,9 @@
 9|DNA Structure and Replication|Complementary pairing|A pairs with T through two hydrogen bonds and G pairs with C through three, supporting accurate copying and complementary strand formation.
 9|DNA Structure and Replication|Antiparallel strands|The two DNA strands run in opposite chemical orientations, one 5-prime to 3-prime and the other 3-prime to 5-prime.
 9|DNA Structure and Replication|DNA bond types|Phosphodiester bonds form the covalent sugar-phosphate backbone, whereas hydrogen bonds connect complementary bases across the two strands.
-9|DNA Structure and Replication|Chromatin packaging|DNA wraps around histone octamers to form nucleosomes, and higher-order chromatin folding organizes long DNA molecules within the nucleus.
+9|DNA Structure and Replication|CTCF and cohesin — Chromatin loop domains|CTCF and cohesin help organise chromatin loop domains that bring distant DNA regions into proximity and influence gene regulation.
 9|DNA Structure and Replication|Semiconservative replication|Semiconservative replication produces daughter DNA molecules that each contain one parental strand and one newly synthesized strand.
-9|DNA Structure and Replication|Replication initiation|Replication begins at origins where helicase unwinds DNA, topoisomerases relieve torsional strain and single-strand-binding proteins stabilize exposed templates.
+9|DNA Structure and Replication|Origin recognition — Replication initiation|Origin-recognition proteins bind replication origins and recruit the machinery that licenses and activates DNA synthesis.
 9|DNA Structure and Replication|Primer requirement|Primase synthesizes short RNA primers because DNA polymerases cannot begin a new strand de novo and require an existing 3-prime hydroxyl group.
 9|DNA Structure and Replication|Polymerase direction|DNA polymerase adds nucleotides only to a 3-prime end, so new DNA is synthesized in the 5-prime to 3-prime direction while the template is read 3-prime to 5-prime.
 9|DNA Structure and Replication|Leading strand|The leading strand is synthesized continuously toward the replication fork because its template orientation permits ongoing 5-prime to 3-prime extension.
@@ -143,46 +180,604 @@
 9|DNA Structure and Replication|PCR|PCR selectively amplifies a target DNA region through repeated denaturation, primer annealing and extension using a thermostable DNA polymerase such as Taq.
 9|DNA Structure and Replication|Sanger sequencing|Sanger sequencing uses chain-terminating dideoxynucleotides to generate DNA fragments whose terminal bases reveal the sequence after size separation.
 9|DNA Structure and Replication|Next-generation sequencing|Next-generation sequencing reads millions of DNA fragments in parallel, greatly increasing sequencing throughput compared with traditional single-fragment methods.
-10|Gene Action: From DNA to Protein|Genetic code|The genetic code is degenerate but unambiguous.
-10|Gene Action: From DNA to Protein|Transcription|RNA polymerase synthesizes RNA 5′→3′ using the template strand.
-10|Gene Action: From DNA to Protein|Splicing|Alternative splicing allows one gene to produce multiple transcript isoforms.
-10|Gene Action: From DNA to Protein|Translation|Ribosomes read mRNA codons while tRNAs deliver amino acids.
-10|Gene Action: From DNA to Protein|Start codon|AUG usually initiates translation.
-10|Gene Action: From DNA to Protein|Frameshift|A non-triplet insertion or deletion changes downstream codons.
-10|Gene Action: From DNA to Protein|Promoter|A promoter helps recruit transcription machinery.
-10|Gene Action: From DNA to Protein|Enhancer|An enhancer can regulate transcription from a distance.
-10|Gene Action: From DNA to Protein|Stop codons|UAA, UAG and UGA terminate translation.
-10|Gene Action: From DNA to Protein|Regulatory variant|A noncoding variant can alter gene expression.
-11|Gene Expression and Epigenetics|Epigenetics|Epigenetic regulation changes gene activity without changing DNA sequence.
-11|Gene Expression and Epigenetics|DNA methylation|Promoter CpG methylation is often associated with reduced transcription.
-11|Gene Expression and Epigenetics|Histone acetylation|Histone acetylation commonly loosens chromatin.
-11|Gene Expression and Epigenetics|Chromatin|Euchromatin is relatively open; heterochromatin is relatively compact.
-11|Gene Expression and Epigenetics|Imprinting|Expression can depend on parental origin.
-11|Gene Expression and Epigenetics|X-inactivation|X-inactivation balances X-linked dosage in many female mammalian cells.
-11|Gene Expression and Epigenetics|Barr body|A Barr body is a largely inactive X chromosome.
-11|Gene Expression and Epigenetics|Noncoding RNA|miRNAs can reduce translation or promote transcript degradation.
-11|Gene Expression and Epigenetics|Environment|Nutrition, stress and toxins can influence epigenetic states.
-11|Gene Expression and Epigenetics|Reversibility|Many epigenetic marks are potentially reversible.
-12|Gene Mutation|Mutation|A mutation is a heritable change in DNA sequence or chromosome structure.
-12|Gene Mutation|Germline|Germline variants can enter the next generation; somatic variants affect cell lineages.
-12|Gene Mutation|Substitution|A base substitution may be silent, missense or nonsense.
-12|Gene Mutation|Frameshift|A non-triplet insertion or deletion shifts the reading frame.
-12|Gene Mutation|Base-excision repair|Base-excision repair removes small chemically altered bases.
-12|Gene Mutation|Nucleotide-excision repair|Nucleotide-excision repair removes bulky lesions.
-12|Gene Mutation|Mismatch repair|Mismatch repair corrects replication errors.
-12|Gene Mutation|Penetrance|Penetrance is the proportion of carriers who show the phenotype.
-12|Gene Mutation|Expressivity|Expressivity describes the degree of phenotype.
-12|Gene Mutation|Driver|A driver mutation contributes to cancer-cell growth or survival.
-13|Chromosomes|Centromere|The centromere is important for kinetochore attachment.
+1|The Information in a Human Genome|Reference genome — Coordinate framework|A reference genome provides a shared coordinate system for describing variants; it is a model sequence and does not represent every allele carried by every person.
+1|The Information in a Human Genome|Exons and untranslated regions — RNA structure|Exons remain in mature RNA, but their untranslated regions are not translated into amino-acid sequence.
+1|The Information in a Human Genome|Alternative splicing — Transcript diversity|Alternative splicing combines exons in different patterns so one gene can produce multiple transcript and protein isoforms.
+1|The Information in a Human Genome|Promoter versus enhancer — Promoter-enhancer distinction|Promoters help position transcription machinery near a transcription start site, whereas enhancers can regulate transcription from a distance and in a cell-type-specific manner.
+1|The Information in a Human Genome|Regulatory variant — Expression effect|A regulatory variant can change transcription-factor binding or chromatin activity and alter gene expression without changing the encoded protein sequence.
+1|The Information in a Human Genome|Small insertion and deletion — Variant class|A small insertion or deletion changes the number of nucleotides in a local sequence; its coding effect depends partly on whether the length is a multiple of three.
+1|The Information in a Human Genome|Missense variant — Missense effect|A missense variant substitutes one amino acid for another; its effect depends on residue conservation, protein structure, domain and biological context.
+1|The Information in a Human Genome|Nonsense variant — Nonsense-mediated decay|A nonsense variant introduces a premature termination codon and may produce a truncated protein or trigger nonsense-mediated mRNA decay.
+1|The Information in a Human Genome|Frameshift variant — Reading frame|A coding insertion or deletion not divisible by three shifts the downstream reading frame and commonly changes the resulting amino-acid sequence.
+1|The Information in a Human Genome|Splice-site variant — RNA processing|A splice-altering variant can cause exon skipping, intron retention or use of a cryptic splice site, changing the mature transcript.
+1|The Information in a Human Genome|Haplotype — Allele phase|A haplotype is a set of alleles on the same chromosome that tend to be inherited together; phasing identifies which variants lie on each homolog.
+1|The Information in a Human Genome|Pseudogene — Genome annotation|A pseudogene resembles a functional gene but has lost some or all normal protein-coding capacity; some pseudogenes can still be transcribed or influence regulation.
+1|The Information in a Human Genome|Repetitive DNA — Genome composition|Repeated DNA includes tandem repeats and interspersed elements; repeat expansion or insertion can alter gene function and genome stability.
+1|The Information in a Human Genome|Telomeres — Chromosome ends|Telomeres are repetitive DNA-protein structures that protect linear chromosome ends from degradation, end-to-end fusion and inappropriate DNA-damage responses.
+1|The Information in a Human Genome|Mitochondrial genome — Genome compartment|Human mitochondrial DNA is a small circular genome encoding 13 oxidative-phosphorylation proteins, 22 tRNAs and 2 rRNAs; mitochondrial disease can also arise from nuclear genes.
+2|Cells|Cell-cycle checkpoints — Cell-cycle control|G1/S, G2/M and spindle-assembly checkpoints delay progression when DNA integrity, replication or chromosome attachment is not adequate.
+2|Cells|Pluripotency network — OCT4, SOX2 and NANOG|OCT4, SOX2 and NANOG form a central transcriptional network that helps maintain pluripotent identity in embryonic and induced pluripotent stem cells.
+3|Meiosis, Development and Aging|Homologous chromosomes — Homologous pair|Homologous chromosomes carry the same genes at corresponding loci but may carry different alleles; one homolog is inherited from each parent.
+3|Meiosis, Development and Aging|Sister chromatids — Chromatid terminology|Sister chromatids are duplicated copies of one chromosome joined after DNA replication; they separate during mitosis or meiosis II.
+3|Meiosis, Development and Aging|Synapsis — Prophase I|During prophase I, homologous chromosomes pair along their length through the synaptonemal complex, enabling recombination between homologs.
+3|Meiosis, Development and Aging|Chiasmata — Recombination|Chiasmata are visible connections between homologous chromosomes that reflect crossover events and help hold homologs together until meiosis I separation.
+3|Meiosis, Development and Aging|Meiosis I nondisjunction — Meiosis I segregation|If homologous chromosomes fail to separate in meiosis I, all four resulting gametes are typically aneuploid: two with an extra chromosome and two missing it.
+3|Meiosis, Development and Aging|Meiosis II nondisjunction — Meiosis II segregation|If sister chromatids fail to separate in one meiosis II division, the usual outcome is two normal gametes, one with an extra chromosome and one missing it.
+3|Meiosis, Development and Aging|Aneuploidy — Chromosome number|Aneuploidy is the gain or loss of individual chromosomes, such as trisomy or monosomy; it is distinct from a change in complete chromosome-set number.
+3|Meiosis, Development and Aging|Postzygotic mosaicism — Developmental genetics|A postzygotic mitotic variant can create genetically distinct cell populations in one individual; the phenotype depends partly on the tissues and proportion of affected cells.
+3|Meiosis, Development and Aging|Oocyte meiotic arrest — Oocyte meiotic timing|Primary oocytes remain arrested in prophase I for years, while the ovulated secondary oocyte usually remains arrested in metaphase II until fertilization.
+3|Meiosis, Development and Aging|Gametogenesis outcome — Sex-specific division|A typical primary spermatocyte produces four functional sperm, whereas a primary oocyte produces one large ovum and small polar bodies through unequal cytokinesis.
+3|Meiosis, Development and Aging|Random fertilization — Genetic diversity|Random fertilization combines one genetically distinct sperm with one genetically distinct egg and adds variation beyond crossing over and independent assortment.
+3|Meiosis, Development and Aging|Blastocyst lineages — Blastocyst cell lineages|The blastocyst inner cell mass gives rise to the embryo proper, whereas trophoblast lineages contribute to the fetal component of the placenta.
+3|Meiosis, Development and Aging|Cleavage — Cleavage divisions|Cleavage consists of rapid mitotic divisions after fertilization that increase cell number without a corresponding increase in the overall size of the early conceptus.
+3|Meiosis, Development and Aging|Germ-layer derivatives — Germ-layer fate|Ectoderm forms much of the nervous system and epidermis, mesoderm contributes to muscle, bone and blood, and endoderm forms much of the gut and respiratory lining.
+4|Single-Gene Inheritance|Autosomal-dominant recurrence — AD recurrence risk|For a heterozygous affected parent and an unaffected non-carrier partner, each conception has a 50% chance of inheriting the variant, assuming full penetrance.
+4|Single-Gene Inheritance|Consanguinity — shared ancestral alleles|Consanguinity increases the chance that both partners carry the same rare recessive allele inherited from a shared ancestor.
+4|Single-Gene Inheritance|X-linked recessive carrier mother — XLR carrier recurrence|With a carrier mother and unaffected father, each son has a 50% chance of being affected and each daughter has a 50% chance of being a carrier.
+4|Single-Gene Inheritance|X-linked recessive affected father — XLR father transmission|An affected father transmits his X chromosome to every daughter and his Y chromosome to every son; there is no father-to-son transmission of an X-linked variant.
+4|Single-Gene Inheritance|X-linked dominant affected father — XLD father transmission|An affected father transmits an X-linked dominant variant to all daughters and none of his sons, assuming the variant is present in his only X chromosome.
+4|Single-Gene Inheritance|Bayesian pedigree reasoning — Conditional probability|Bayesian risk calculation updates a prior probability using the likelihood of observed family history or test results to obtain a posterior probability.
+4|Single-Gene Inheritance|De novo recurrence — Germline mosaicism|A de novo variant usually implies a low recurrence risk for the parents, but germline mosaicism means the risk is not necessarily zero.
+4|Single-Gene Inheritance|Reduced penetrance — Pedigree interpretation|Reduced or age-dependent penetrance can make a dominant condition appear to skip a generation even when the variant is transmitted.
+5|Beyond Mendel's Laws|Incomplete dominance ratio — Incomplete dominance ratio|In incomplete dominance, the heterozygote has an intermediate phenotype; the genotype ratio for a simple heterozygote cross remains 1:2:1.
+5|Beyond Mendel's Laws|Codominant expression — Codominant phenotype|In codominance, both allelic products are detectably expressed in the heterozygote, as with the A and B antigens in the AB blood group.
+5|Beyond Mendel's Laws|Epistatic interaction — Gene interaction|Epistasis occurs when variation at one locus modifies or masks the phenotypic effect of variation at another locus.
+5|Beyond Mendel's Laws|Allelic heterogeneity — Allelic variation|Allelic heterogeneity means different pathogenic variants in the same gene can cause the same or related clinical phenotypes.
+5|Beyond Mendel's Laws|Locus heterogeneity — Locus variation|Locus heterogeneity means variants in different genes can produce similar or clinically indistinguishable phenotypes.
+5|Beyond Mendel's Laws|Pleiotropic effects — Genotype-phenotype|Pleiotropy describes one gene influencing multiple phenotypic traits, often because its product acts in several tissues or biological pathways.
+5|Beyond Mendel's Laws|Recombination fraction — Linkage analysis|A recombination fraction near 50% is consistent with unlinked loci or loci far apart on the same chromosome; it cannot distinguish those possibilities by itself.
+5|Beyond Mendel's Laws|Complementation test — Gene mapping|In a classical complementation test, two recessive mutations that fail to restore the normal phenotype when combined often affect the same gene, subject to biological exceptions.
+6|Matters of Sex|SRY pathway activation — Gonadal differentiation|In the usual testis-development pathway, SRY activity promotes SOX9 and supporting-cell differentiation in the bipotential gonad.
+6|Matters of Sex|Anti-Mullerian hormone — Mullerian duct regression|Sertoli cells in the developing testes produce anti-Mullerian hormone, which promotes regression of the Mullerian ducts.
+6|Matters of Sex|Testosterone and Wolffian ducts — Wolffian duct development|Testosterone produced by fetal Leydig cells supports development of Wolffian-duct structures such as the epididymis, vas deferens and seminal vesicles.
+6|Matters of Sex|Dihydrotestosterone — DHT synthesis|Conversion of testosterone to dihydrotestosterone by 5-alpha-reductase is important for typical development of external male genitalia and the prostate.
+6|Matters of Sex|Complete androgen insensitivity — Androgen receptor resistance|Complete androgen insensitivity usually involves a 46,XY individual with testes and androgen-receptor resistance; anti-Mullerian hormone action means a uterus is typically absent.
+6|Matters of Sex|5-alpha-reductase deficiency — Reduced DHT synthesis|Reduced conversion of testosterone to dihydrotestosterone can cause undervirilization of external genitalia in a 46,XY individual despite testosterone production.
+6|Matters of Sex|Turner syndrome — 45,X phenotype|Turner syndrome classically involves 45,X and is associated with short stature and gonadal dysgenesis, although mosaic karyotypes also occur.
+6|Matters of Sex|Klinefelter syndrome — 47,XXY phenotype|Klinefelter syndrome classically involves 47,XXY and is associated with testicular dysfunction, hypergonadotropic hypogonadism and frequent infertility.
+6|Matters of Sex|X-inactivation mosaicism — Dosage compensation|In typical XX somatic cells, one X chromosome is largely inactivated early in development, creating a mosaic of cell lineages with different active X chromosomes.
+6|Matters of Sex|Barr body count — Cytogenetics|In the usual rule, the number of Barr bodies equals the number of X chromosomes minus one; genes in pseudoautosomal regions and other escape genes remain expressed.
+6|Matters of Sex|Pseudoautosomal regions — Sex chromosomes|Pseudoautosomal regions on X and Y chromosomes share homologous sequence and recombine during meiosis, so genes in these regions do not follow ordinary X-linked inheritance.
+6|Matters of Sex|Imprinting reset — Parent-of-origin effects|Genomic imprint marks are erased and re-established during germ-cell development according to the sex of the transmitting parent.
+7|Complex Traits|Narrow-sense heritability — Narrow-sense h2|Narrow-sense heritability is the proportion of phenotypic variance attributable to additive genetic variance in a defined population and environment.
+7|Complex Traits|Broad-sense heritability — Broad-sense H2|Broad-sense heritability includes total genetic variance, including additive, dominance and epistatic components, relative to phenotypic variance.
+7|Complex Traits|Heritability is population-specific — Population-specific estimate|Heritability describes variation in a particular population and environment; it does not estimate how genetic an individual person or trait is.
+7|Complex Traits|High heritability and modifiability — Trait modifiability|A highly heritable trait can still respond strongly to environmental or medical intervention because heritability is not a measure of immutability.
+7|Complex Traits|GWAS interpretation — Association studies|A genome-wide association study identifies statistical associations between variants and a trait; the associated marker is not automatically the causal variant or gene.
+7|Complex Traits|Genome-wide significance — Statistical threshold|A commonly used GWAS significance threshold is P less than 5 x 10^-8 to account for many tested variants, although study design and ancestry context matter.
+7|Complex Traits|Population stratification confounding — GWAS confounding|Population stratification can create spurious genetic associations when allele frequencies and trait distributions both differ across ancestry-related groups.
+7|Complex Traits|Linkage disequilibrium — Fine-mapping|A GWAS marker may tag a nearby causal variant through linkage disequilibrium, so association alone does not identify the functional change.
+7|Complex Traits|P-value versus effect size — Statistical interpretation|A small P-value indicates evidence against a null model under its assumptions; it does not show that the effect is large or clinically useful.
+7|Complex Traits|Polygenic risk score — Risk prediction|A polygenic risk score combines many alleles weighted by estimated effects and requires calibration and validation in the population where it is used.
+7|Complex Traits|Gene-environment interaction — Complex traits|A gene-environment interaction occurs when the effect of a genetic difference on a phenotype varies across environmental exposures or contexts.
+7|Complex Traits|Twin-study concordance — Family studies|Higher concordance in monozygotic than dizygotic twins can support genetic influence, but it does not by itself separate genes from all shared environmental effects.
+7|Complex Traits|Sources of missing heritability — Research interpretation|Missing heritability can reflect rare variants, structural variation, non-additive effects, gene-environment interaction, measurement error and limits of study design.
+8|Genetics of Behavior|Polygenic behaviour — Behavioural genetics|Most behavioural traits arise from many genetic influences of small or context-dependent effect interacting with development, learning and environment.
+8|Genetics of Behavior|Neurotransmitter release — Vesicle exocytosis|At a chemical synapse, presynaptic calcium entry triggers synaptic-vesicle fusion and neurotransmitter release into the synaptic cleft.
+8|Genetics of Behavior|Neurotransmitter clearance — Signal termination|Neurotransmitter signalling is terminated or reshaped by reuptake, enzymatic degradation, diffusion and receptor regulation.
+8|Genetics of Behavior|CNS and PNS myelin — Neurobiology|Oligodendrocytes form myelin in the central nervous system, whereas Schwann cells form myelin around peripheral-nerve axons.
+8|Genetics of Behavior|Suprachiasmatic nucleus — Circadian biology|The suprachiasmatic nucleus in the hypothalamus is a central circadian pacemaker that receives retinal light information and helps synchronise daily rhythms.
+8|Genetics of Behavior|PER2 and sleep timing — Circadian genetics|Certain rare PER2 variants can alter circadian timing and cause familial advanced sleep phase, which is distinct from ordinary morning preference.
+8|Genetics of Behavior|Orexin and wakefulness — Sleep-wake regulation|Orexin, also called hypocretin, helps stabilise wakefulness; loss of orexin-producing neurons is strongly linked to narcolepsy type 1.
+8|Genetics of Behavior|HLA and narcolepsy — Association interpretation|HLA-DQB1*06:02 is strongly associated with narcolepsy type 1 but is not sufficient by itself to diagnose the disorder.
+8|Genetics of Behavior|General intelligence factor — Psychometrics|The general intelligence factor g is a statistical construct summarising correlations among cognitive tasks, not a single gene or brain region.
+8|Genetics of Behavior|Heritability and intelligence — Intelligence heritability|Heritability estimates for cognitive measures describe population variation under particular conditions and do not determine an individual's potential.
+8|Genetics of Behavior|Tolerance dependence addiction — Clinical distinction|Tolerance, physical dependence and addiction are related but distinct concepts; none should be inferred from a single gene variant.
+8|Genetics of Behavior|Psychiatric genetic architecture — Complex disease|Many psychiatric conditions are highly polygenic, with risk shaped by numerous common and rare variants plus developmental and environmental influences.
+8|Genetics of Behavior|De novo variants in trios — Genetic analysis|Trio sequencing can identify variants present in a child but absent from both parents, yet de novo status alone does not establish pathogenicity.
+9|DNA Structure and Replication|Griffith transformation — Griffith experiment|Griffith demonstrated a heritable transforming principle in bacteria but did not identify its chemical nature as DNA.
+9|DNA Structure and Replication|Avery-MacLeod-McCarty — Avery-DNase evidence|Avery, MacLeod and McCarty showed that destroying DNA with DNase abolished bacterial transformation, supporting DNA as the transforming principle.
+9|DNA Structure and Replication|Hershey-Chase experiment — Hershey-Chase labelling|The Hershey-Chase experiment used labelled bacteriophage DNA and protein to show that DNA entered bacteria and directed production of new viruses.
+9|DNA Structure and Replication|GC-content calculation — Chargaff application|In double-stranded DNA, 40% GC means 20% G, 20% C, 30% A and 30% T.
+9|DNA Structure and Replication|Meselson-Stahl experiment — Replication evidence|Meselson and Stahl used density labelling to provide evidence that DNA replication is semiconservative.
+9|DNA Structure and Replication|DNA polymerase proofreading — 3′→5′ exonuclease|Many replicative DNA polymerases remove a mismatched terminal nucleotide through 3′→5′ exonuclease proofreading before synthesis continues.
+9|DNA Structure and Replication|Replication licensing — MCM helicase loading|Eukaryotic origins are licensed before S phase by loading MCM2–7 helicase; origin firing is restricted so each DNA segment is copied once per cell cycle.
+9|DNA Structure and Replication|Replication bubble convergence — Bidirectional forks|Replication bubbles expand bidirectionally from origins, and neighbouring forks converge to complete chromosome replication.
+9|DNA Structure and Replication|Sanger capillary electrophoresis — Fragment readout|Capillary electrophoresis separates fluorescently labelled Sanger fragments by length, and the terminal dye identifies the final base in each fragment.
+1|The Information in a Human Genome|Pangenome reference — Representation scope|A pangenome represents multiple haplotypes and alternative sequence paths, improving representation of variation that a single linear reference may not capture.
+1|The Information in a Human Genome|T2T-CHM13 — Near-complete assembly|The T2T-CHM13 assembly resolved many previously incomplete regions, including centromeric and acrocentric sequences, but it is not a universal representation of human diversity.
+1|The Information in a Human Genome|Reference bias — Linear-reference limitation|Mapping reads only to one linear reference can under-represent alternate sequences and structural variants that are absent from that reference.
+1|The Information in a Human Genome|Enhancer looping — Three-dimensional regulation|Enhancers can influence distant promoters through transcription-factor binding and three-dimensional chromatin contacts.
+1|The Information in a Human Genome|Promoter CpG methylation — Context-dependent regulation|Promoter CpG methylation is often associated with reduced transcription, but its effect depends on genomic location and cellular context.
+1|The Information in a Human Genome|Mitochondrial inheritance — Maternal transmission|Mitochondrial DNA is usually inherited maternally; many mitochondrial disorders, however, arise from nuclear-gene variants and follow Mendelian inheritance.
+1|The Information in a Human Genome|Somatic mosaicism — Tissue distribution|A postzygotic variant may occur in only a subset of cells, so detection depends on tissue distribution and assay sensitivity.
+1|The Information in a Human Genome|Structural variants — Genome-scale changes|Structural variants include larger deletions, duplications, inversions, insertions and translocations; repeat expansions are often treated as a distinct repeat-length variant class.
+1|The Information in a Human Genome|Gene–disease validity — Causal interpretation|A rare variant is not automatically causal; the gene must have a credible disease association and the patient's phenotype and inheritance pattern must fit.
+1|The Information in a Human Genome|Variant reclassification — Evidence updates|Variant classifications can change when population, segregation, functional or clinical evidence improves.
+2|Cells|Lipids versus polymers — Biomolecule classification|Lipids are one of the four major biological molecule classes, but they are generally not covalent polymers of repeating monomer units like polypeptides, polynucleotides and polysaccharides.
+2|Cells|G1/S checkpoint — Cell-cycle control|The G1/S checkpoint integrates growth and DNA-damage signals before DNA replication.
+2|Cells|Cyclin–CDK transitions — Cell-cycle control|Cyclin-dependent kinase activity changes across the cell cycle to coordinate DNA replication, mitosis and checkpoints.
+2|Cells|Nuclear lamina — Nuclear support and chromatin|The nuclear lamina is a lamin-protein meshwork beneath the inner nuclear membrane that supports nuclear shape, organizes chromatin and influences gene expression.
+2|Cells|Motile cilia — Microtubule-based movement|Most motile cilia have a 9+2 microtubule axoneme; dynein-driven movement propels cells or moves fluid across epithelial surfaces.
+2|Cells|Primary cilia — Sensory signalling|Primary cilia are usually non-motile 9+0 structures that detect extracellular signals and help coordinate cellular and developmental responses.
+2|Cells|Ion channels — Selective membrane pores|Ion channels form selective pores that allow ions to move down electrochemical gradients; channel-gene variants can cause channelopathies.
+2|Cells|Mitophagy — Mitochondrial quality control|Mitophagy is selective autophagic removal of damaged or dysfunctional mitochondria and helps maintain mitochondrial quality.
+2|Cells|JAK/STAT signalling — Cytokine response|JAK/STAT pathways transmit signals from many cytokine receptors to regulate survival, proliferation and lineage decisions in stem and progenitor cells.
+2|Cells|Residual pluripotent cells — Cell therapy safety|Residual undifferentiated pluripotent cells in a cell product can create tumour risk, so identity and purity testing matter.
+3|Meiosis, Development and Aging|Synaptonemal complex — Homolog pairing|The synaptonemal complex aligns homologous chromosomes during prophase I and supports orderly recombination.
+3|Meiosis, Development and Aging|Chiasmata — Crossover-associated pairing|Chiasmata are crossover-associated connections that help maintain homolog pairing until meiosis I segregation.
+3|Meiosis, Development and Aging|PCSK9 — Familial hypercholesterolaemia|Specific PCSK9 gain-of-function variants increase LDL-receptor degradation and can cause familial hypercholesterolaemia; loss-of-function variants lower LDL-C by preserving more hepatic LDL receptors.
+3|Meiosis, Development and Aging|Meiosis II nondisjunction — Sister-chromatid segregation|In the simple model, meiosis II nondisjunction produces two normal and two abnormal gametes because sister chromatids fail to separate in one cell.
+3|Meiosis, Development and Aging|Postzygotic mosaicism — Tissue distribution|A mitotic chromosome error after fertilisation can produce genetically distinct cell lines within one individual.
+3|Meiosis, Development and Aging|cfDNA biological source — Placental DNA|The pregnancy-associated cfDNA fraction in maternal blood is derived mainly from placental trophoblast cells.
+3|Meiosis, Development and Aging|cfDNA screening — Screening versus diagnosis|cfDNA is screening for selected aneuploidies, not a diagnostic fetal-cell test.
+3|Meiosis, Development and Aging|Positive cfDNA result — Diagnostic follow-up|A positive cfDNA result should prompt genetic counselling and discussion of confirmatory diagnostic testing.
+3|Meiosis, Development and Aging|Confined placental mosaicism — Prenatal testing|Confined placental mosaicism can make placental screening or CVS results differ from fetal chromosome status.
+3|Meiosis, Development and Aging|Oocyte cohesin aging — Meiotic segregation|Age-related loss of cohesin and altered spindle function can weaken chromosome segregation in long-arrested oocytes.
+4|Single-Gene Inheritance|Reduced penetrance — Product rule|For independent events that must both occur, multiply probabilities; linked loci require a recombination-aware model.
+4|Single-Gene Inheritance|Reduced penetrance — Sum rule|For mutually exclusive alternative outcomes, add their probabilities.
+4|Single-Gene Inheritance|Reduced penetrance — Bayesian update|Bayesian reasoning updates a prior probability using the likelihood of new family, laboratory or phenotype evidence.
+4|Single-Gene Inheritance|Reduced penetrance — 2/3 conditional carrier risk|An unaffected sibling has a 2/3 carrier probability only under standard assumptions of two carrier parents and full penetrance.
+4|Single-Gene Inheritance|Reduced penetrance — Penetrance-adjusted risk|Transmission probability and clinical risk differ when penetrance is incomplete or age-dependent.
+4|Single-Gene Inheritance|Reduced penetrance — Pseudodominance|An autosomal-recessive condition can appear in successive generations when an affected person has children with a carrier partner.
+4|Single-Gene Inheritance|Reduced penetrance — Germline mosaicism recurrence|A negative blood test in a parent cannot exclude germline mosaicism, which can explain recurrence of an apparently de novo variant.
+4|Single-Gene Inheritance|Reduced penetrance — VUS clinical use|A variant of uncertain significance is not a positive molecular diagnosis and should not alone guide irreversible decisions.
+4|Single-Gene Inheritance|Reduced penetrance — Assay detection limits|A negative genetic test reduces risk only for variant classes and genomic regions the assay reliably detects.
+4|Single-Gene Inheritance|Reduced penetrance — Posterior probability|A test result changes disease probability according to pretest probability, sensitivity and specificity; it does not replace clinical assessment.
+5|Beyond Mendel's Laws|Complementation test — Semidominant gene dosage|Familial hypercholesterolaemia can show autosomal-dominant or semidominant gene-dosage effects; biallelic disease is often more severe.
+5|Beyond Mendel's Laws|Complementation test — Mitochondrial gene count|Human mitochondrial DNA encodes 37 genes: 13 proteins, 22 tRNAs and 2 rRNAs.
+5|Beyond Mendel's Laws|Complementation test — Nuclear-encoded mitochondrial proteins|Most mitochondrial proteins are encoded by nuclear genes, synthesised in the cytosol and imported into mitochondria.
+5|Beyond Mendel's Laws|Complementation test — Heteroplasmy threshold|A mitochondrial phenotype often appears when mutant mtDNA exceeds a tissue-specific functional threshold.
+5|Beyond Mendel's Laws|Complementation test — Oocyte mitochondrial bottleneck|Random partitioning and replication of mtDNA during germline development can shift heteroplasmy between a mother and her children.
+5|Beyond Mendel's Laws|Complementation test — Recombination fraction formula|Recombination fraction equals recombinant offspring divided by all informative offspring in a suitable linkage cross.
+5|Beyond Mendel's Laws|Complementation test — 50 percent recombination ceiling|A recombination fraction near 50% shows no detectable linkage and cannot distinguish unlinked from very distant loci.
+5|Beyond Mendel's Laws|Complementation test — LOD likelihood ratio|A LOD score is a base-10 logarithm of a likelihood ratio; +3 corresponds to 1000:1 evidence under the tested model.
+5|Beyond Mendel's Laws|Complementation test — Linkage versus disequilibrium|Linkage measures family co-segregation; linkage disequilibrium measures non-random allele association in populations.
+5|Beyond Mendel's Laws|Complementation test — Marker versus causal variant|A linked or associated marker can tag a nearby causal variant without itself altering phenotype.
+6|Matters of Sex|Imprinting reset — AMH source and action|Sertoli-cell anti-Müllerian hormone promotes Müllerian-duct regression in typical testicular development.
+6|Matters of Sex|Imprinting reset — Testosterone target|Leydig-cell testosterone supports Wolffian-duct development through androgen-receptor signalling.
+6|Matters of Sex|Imprinting reset — DHT target|Dihydrotestosterone, formed by 5-alpha-reductase, is especially important for external genital and prostate development.
+6|Matters of Sex|Imprinting reset — Androgen receptor mechanism|Complete androgen insensitivity reflects impaired androgen-receptor response despite androgen production.
+6|Matters of Sex|Imprinting reset — CAIS mechanism|In complete androgen insensitivity, testes and AMH are present, but target tissues cannot respond normally to testosterone or DHT.
+6|Matters of Sex|Imprinting reset — 5α-reductase mechanism|5-alpha-reductase type 2 deficiency reduces DHT formation while testosterone production and androgen-receptor function may be preserved.
+6|Matters of Sex|Imprinting reset — 21-hydroxylase mechanism|21-hydroxylase deficiency can increase adrenal androgen production and virilise external genitalia in some 46,XX infants.
+6|Matters of Sex|Imprinting reset — Barr body rule|The usual cytological rule is approximately one Barr body fewer than the number of X chromosomes, with biological exceptions.
+6|Matters of Sex|Imprinting reset — X-inactivation reactivation|The inactive X is reactivated during female germ-cell development; X inactivation is not a permanent maternal imprint.
+6|Matters of Sex|Imprinting reset — Imprinting reset|Genomic imprints are erased and re-established during gametogenesis according to the sex of the gamete producer.
+7|Complex Traits|Sources of missing heritability — Heritability equation|Broad-sense heritability is V(G)/V(P), whereas narrow-sense heritability is V(A)/V(P) under the specified model.
+7|Complex Traits|Sources of missing heritability — Heritability is not destiny|Heritability describes population variance in a defined environment, not an individual's genetic percentage or immutability.
+7|Complex Traits|Sources of missing heritability — GWAS genome-wide threshold|A conventional GWAS threshold is often P < 5 × 10⁻⁸, but study design and analysis determine the appropriate threshold.
+7|Complex Traits|Sources of missing heritability — Population stratification control|Ancestry-related structure can create spurious GWAS associations unless design and statistics account for it.
+7|Complex Traits|Sources of missing heritability — Linkage disequilibrium tagging|A GWAS marker may tag a causal variant through linkage disequilibrium rather than being causal itself.
+7|Complex Traits|Sources of missing heritability — Posterior fine-mapping|Fine-mapping combines association evidence and variant correlations to assign probabilities to candidate causal variants.
+7|Complex Traits|Sources of missing heritability — PRS calibration|A polygenic risk score needs validation and calibration in the population and clinical context where it will be used.
+7|Complex Traits|Sources of missing heritability — Gene-environment correlation|Gene-environment correlation occurs when genetic differences are statistically related to environments people experience or select.
+7|Complex Traits|Sources of missing heritability — Equal environments assumption|Twin-study estimates depend partly on assumptions about environmental similarity and sampling, not only genetic relatedness.
+7|Complex Traits|Sources of missing heritability — Threshold liability|A threshold trait can appear categorical despite many genetic and environmental influences on continuous liability.
+8|Genetics of Behavior|De novo variants in trios — Concordance interpretation|Higher MZ than DZ concordance can support genetic influence but does not identify one causal gene or prove determinism.
+8|Genetics of Behavior|De novo variants in trios — G×E interaction model|A gene-environment interaction occurs when a genetic effect differs across environments or an exposure effect differs by genotype.
+8|Genetics of Behavior|De novo variants in trios — Gene-environment correlation|Gene-environment correlation means genetic differences can influence or correlate with environments people encounter.
+8|Genetics of Behavior|De novo variants in trios — Circadian entrainment|Light reaching retinal pathways helps entrain the suprachiasmatic nucleus, the central circadian pacemaker.
+8|Genetics of Behavior|De novo variants in trios — PER2 phenotype specificity|Rare PER2 variants can alter circadian timing in familial advanced sleep phase but do not explain every morning-type preference.
+8|Genetics of Behavior|De novo variants in trios — Orexin wake stability|Orexin/hypocretin signalling helps stabilise wakefulness; its loss is central to narcolepsy type 1 biology.
+8|Genetics of Behavior|De novo variants in trios — Psychiatric polygenicity|Common psychiatric conditions usually involve many small-effect variants plus developmental and environmental influences.
+8|Genetics of Behavior|De novo variants in trios — Trio sequencing inference|Trio sequencing compares a child with both biological parents to identify de novo and inherited variants; de novo does not prove causation.
+8|Genetics of Behavior|De novo variants in trios — C4A evidence level|C4A-related complement activity is a leading model of synaptic pruning in schizophrenia, not a complete explanation.
+8|Genetics of Behavior|De novo variants in trios — Behavioural genetic determinism|Behavioural genetic associations do not determine an individual's identity, conduct, potential or future.
+9|DNA Structure and Replication|Replication stress — ATR checkpoint|Stalled replication forks expose single-stranded DNA that recruits RPA and activates ATR signalling to stabilise the fork and coordinate cell-cycle control.
+9|DNA Structure and Replication|ATM versus ATR — Damage signalling|ATM signalling is prominent after double-strand breaks, whereas ATR responds strongly to stalled forks and exposed single-stranded DNA.
+9|DNA Structure and Replication|Translesion synthesis — Damage tolerance|Translesion polymerases can bypass a DNA lesion so replication continues; this tolerates damage rather than removing it.
+9|DNA Structure and Replication|XP variant — POLH polymerase eta|XP-V results from POLH deficiency affecting DNA polymerase eta; unlike most XP groups, core nucleotide-excision repair is intact.
+9|DNA Structure and Replication|Fanconi pathway — Interstrand crosslinks|The Fanconi-anemia network coordinates repair of interstrand crosslinks that block strand separation and replication.
+9|DNA Structure and Replication|Eukaryotic primer removal — RNase H and FEN1|RNase H and FEN1 help remove RNA primers from eukaryotic lagging-strand fragments before gap filling and ligation.
+9|DNA Structure and Replication|Sanger electropherogram — Heterozygous peaks|Two overlapping peaks at one position in a clean Sanger trace can indicate a heterozygous variant, but trace quality and mixed-template artefacts must be considered.
+9|DNA Structure and Replication|Nanopore sequencing — Ionic current|Nanopore sequencing infers DNA sequence from changes in ionic current as a DNA molecule passes through a nanopore.
+9|DNA Structure and Replication|STR profiling — Repeat-count loci|Short tandem repeat profiles compare repeat counts across multiple loci and support identity testing when interpreted with appropriate population reference data.
+9|DNA Structure and Replication|NGS library adapters — Fragment preparation|Adapters attach known sequences to DNA fragments, enabling platform binding, amplification and sequencing.
+10|Gene Action: From DNA to Protein|Amino acid|Each common amino acid has an amino group, carboxyl group, hydrogen and distinctive R group.
+10|Gene Action: From DNA to Protein|Essential amino acids|Nine amino acids are essential in the human diet.
+10|Gene Action: From DNA to Protein|Peptide bond|Peptide bonds join amino acids into polypeptide chains.
+10|Gene Action: From DNA to Protein|Gene-to-protein|Genes provide information determining a protein's amino-acid sequence.
+10|Gene Action: From DNA to Protein|mRNA|Messenger RNA carries the coding message from DNA to ribosomes.
+10|Gene Action: From DNA to Protein|tRNA|Transfer RNA carries amino acids and recognises mRNA codons using an anticodon.
+10|Gene Action: From DNA to Protein|rRNA|Ribosomal RNA is a structural and catalytic component of ribosomes.
+10|Gene Action: From DNA to Protein|snRNA|Small nuclear RNA participates in pre-mRNA splicing.
+10|Gene Action: From DNA to Protein|Transcription factors|Transcription factors bind DNA and help regulate transcription.
+10|Gene Action: From DNA to Protein|Promoter|A promoter helps position transcription machinery near a transcription start site.
+10|Gene Action: From DNA to Protein|Enhancer|An enhancer can influence transcription from a distance.
+10|Gene Action: From DNA to Protein|Transcription stages|Transcription proceeds through initiation, elongation and termination.
+10|Gene Action: From DNA to Protein|RNA direction|RNA polymerase reads DNA template 3′→5′ and synthesises RNA 5′→3′.
+10|Gene Action: From DNA to Protein|5-prime cap|The 5′ cap supports mRNA stability, export and translation initiation.
+10|Gene Action: From DNA to Protein|Splicing|Splicing removes introns and joins exons in pre-mRNA.
+10|Gene Action: From DNA to Protein|Alternative splicing|Alternative splicing can produce different mature transcripts from one gene.
+10|Gene Action: From DNA to Protein|Codon|A codon is a three-nucleotide mRNA unit.
+10|Gene Action: From DNA to Protein|Start codon|AUG is the usual translation start codon and encodes methionine.
+10|Gene Action: From DNA to Protein|Stop codons|UAA, UAG and UGA are the three standard stop codons.
+10|Gene Action: From DNA to Protein|Deciphering UUU|Poly-U RNA yielded a chain of phenylalanines, identifying UUU as a phenylalanine codon.
+10|Gene Action: From DNA to Protein|Primary structure|Primary protein structure is the linear amino-acid sequence.
+10|Gene Action: From DNA to Protein|Secondary structure|Alpha helices and beta sheets are common secondary structures.
+10|Gene Action: From DNA to Protein|Tertiary structure|Tertiary structure is the overall three-dimensional conformation of one polypeptide.
+10|Gene Action: From DNA to Protein|Quaternary structure|Quaternary structure is the association of multiple polypeptide subunits.
+10|Gene Action: From DNA to Protein|Protein folding|Protein conformation is essential for biological function.
+11|Gene Expression and Epigenetics|Transcriptome|The supplied textbook defines the transcriptome as the collection of mRNA molecules in a cell.
+11|Gene Expression and Epigenetics|Housekeeping genes|Housekeeping genes support basic cellular functions in many cell types.
+11|Gene Expression and Epigenetics|Tissue-specific expression|Different tissues express different suites of genes.
+11|Gene Expression and Epigenetics|Developmental expression|Gene expression changes as cells and organs develop.
+11|Gene Expression and Epigenetics|Placenta|Placental cells express genes involved in invasion, blood supply, hormones and immune modulation.
+11|Gene Expression and Epigenetics|Single-cell transcriptomics|Single-cell transcriptomics distinguishes expression profiles among cell populations.
+11|Gene Expression and Epigenetics|Globin-chain switching|Embryonic, fetal and adult haemoglobins have different globin-chain compositions.
+11|Gene Expression and Epigenetics|Cell differentiation|Cell specialisation involves selective activation and repression of genes.
+11|Gene Expression and Epigenetics|Epigenetic|Epigenetic changes influence gene activity without altering DNA base sequence.
+11|Gene Expression and Epigenetics|Histones|Histone proteins package DNA into chromatin.
+11|Gene Expression and Epigenetics|Histone acetylation|Histone acetylation is often associated with more open chromatin.
+11|Gene Expression and Epigenetics|Histone methylation|Histone methylation can activate or repress depending on residue and context.
+11|Gene Expression and Epigenetics|Chromatin remodelling|Chromatin remodelling changes nucleosome organisation and DNA accessibility.
+11|Gene Expression and Epigenetics|MicroRNA|MicroRNAs can reduce translation or promote degradation of target RNAs.
+11|Gene Expression and Epigenetics|Microprotein|A microprotein is a small protein, distinct from a microRNA.
+11|Gene Expression and Epigenetics|Exon|An exon is retained in mature RNA after splicing.
+11|Gene Expression and Epigenetics|Intron|An intron is removed from pre-mRNA during splicing.
+11|Gene Expression and Epigenetics|Alternative splicing|Alternative splicing varies exon inclusion and can generate multiple transcript isoforms.
+11|Gene Expression and Epigenetics|Noncoding DNA|Noncoding DNA includes regulatory sequences, introns, repeats and RNA genes.
+11|Gene Expression and Epigenetics|Endogenous retroviral DNA|Endogenous retroviral sequences are inherited remnants of ancient viral integrations.
+11|Gene Expression and Epigenetics|Repeated DNA|Repeated DNA sequences occur in tandem or interspersed arrangements.
+11|Gene Expression and Epigenetics|Tandem repeats|Tandem repeats are repeated DNA units located adjacent to one another.
+11|Gene Expression and Epigenetics|Long noncoding RNA|Long noncoding RNAs can influence gene regulation and chromatin.
+11|Gene Expression and Epigenetics|Gene expression over time|Gene expression varies with tissue, developmental stage and environmental signals.
+12|Gene Mutation|Mutation|A mutation is a change in genetic material.
+12|Gene Mutation|Mutant|A mutant is an organism, cell or allele carrying a mutation.
+12|Gene Mutation|Polymorphism|A polymorphism is a relatively common DNA variant; frequency alone does not prove harmlessness.
+12|Gene Mutation|Germline mutation|A germline mutation can be transmitted to offspring.
+12|Gene Mutation|Somatic mutation|A somatic mutation arises in a non-reproductive cell lineage.
+12|Gene Mutation|Gonadal mosaicism|Gonadal mosaicism means only a subset of reproductive cells carries a variant.
+12|Gene Mutation|Sickle-cell disease|A beta-globin single-base substitution can cause sickle-cell disease.
+12|Gene Mutation|Beta-thalassaemia|Some beta-globin variants reduce or prevent production of beta-globin chains.
+12|Gene Mutation|Collagen genes|Variants in collagen genes can affect connective tissues.
+12|Gene Mutation|Allelic disease|Different variants in one gene can cause distinct disorders.
+12|Gene Mutation|Spontaneous mutation|Spontaneous mutations can arise from replication errors or chemical DNA damage.
+12|Gene Mutation|Induced mutation|Induced mutations arise after exposure to mutagens.
+12|Gene Mutation|Deamination|Deamination is a chemical change that removes an amino group from a base.
+12|Gene Mutation|Depurination|Depurination removes a purine base from DNA.
+12|Gene Mutation|UV mutagenesis|Ultraviolet radiation can produce pyrimidine dimers.
+12|Gene Mutation|Transition|A transition substitutes purine for purine or pyrimidine for pyrimidine.
+12|Gene Mutation|Transversion|A transversion substitutes a purine for a pyrimidine or vice versa.
+12|Gene Mutation|Exon skipping and frame|After an internal exon is skipped, count the missing coding bases: multiples of three preserve the downstream frame.
+12|Gene Mutation|Frameshift|A non-triplet coding indel can change the downstream reading frame.
+12|Gene Mutation|Pseudogene|A pseudogene resembles a functional gene but has lost some normal protein-coding capacity.
+12|Gene Mutation|Transposon|A transposon is a mobile DNA element that can disrupt coding or regulatory DNA.
+12|Gene Mutation|Conditional mutation|A conditional mutation has an observable effect only under particular conditions.
+12|Gene Mutation|Base excision repair|Base excision repair removes many small chemically altered bases.
+12|Gene Mutation|Nucleotide excision repair|Nucleotide excision repair removes bulky helix-distorting lesions such as UV photoproducts.
+12|Gene Mutation|Mismatch repair|Mismatch repair corrects replication mismatches and small insertion-deletion loops.
+13|Chromosomes|Chromosome|A chromosome is DNA associated with proteins.
+13|Chromosomes|Sister chromatids|A replicated chromosome consists of two sister chromatids joined at the centromere.
+13|Chromosomes|Centromere|The centromere is the major chromosome constriction and site of kinetochore assembly.
+13|Chromosomes|Kinetochore|The kinetochore enables spindle attachment to a chromosome.
 13|Chromosomes|Telomere|Telomeres protect chromosome ends.
-13|Chromosomes|Mitosis|Mitosis generally preserves chromosome number.
-13|Chromosomes|Meiosis|Meiosis produces haploid gametes after one replication and two divisions.
-13|Chromosomes|Crossing-over|Crossing-over exchanges DNA between homologous chromosomes.
-13|Chromosomes|Nondisjunction|Nondisjunction is failure of chromosome separation.
+13|Chromosomes|Euchromatin|Euchromatin is generally less condensed and often gene-rich.
+13|Chromosomes|Heterochromatin|Heterochromatin is more condensed and often enriched in repetitive sequences.
+13|Chromosomes|p arm|The p arm is the short chromosome arm.
+13|Chromosomes|q arm|The q arm is the long chromosome arm.
+13|Chromosomes|Metacentric|A metacentric chromosome has a centromere near the middle.
+13|Chromosomes|Submetacentric|A submetacentric chromosome has an off-centre centromere.
+13|Chromosomes|Acrocentric|An acrocentric chromosome has a centromere near one end.
+13|Chromosomes|Karyotype|A karyotype arranges chromosomes into homologous pairs.
+13|Chromosomes|G-banding|G-banding reveals characteristic chromosome light and dark bands.
+13|Chromosomes|FISH|FISH uses fluorescent DNA probes to detect selected chromosome regions.
+13|Chromosomes|Chromosomal microarray|Chromosomal microarray detects many copy-number gains and losses.
 13|Chromosomes|Aneuploidy|Aneuploidy is gain or loss of individual chromosomes.
-13|Chromosomes|Deletion|A deletion removes a chromosome segment.
-13|Chromosomes|Duplication|A duplication creates extra segment copies.
-13|Chromosomes|Inversion|An inversion reverses a chromosome segment.
-13|Chromosomes|Translocation|A translocation moves DNA between chromosome locations.
-13|Chromosomes|Mosaicism|Mosaicism results from genetically different cell lines in one zygote.
-13|Chromosomes|Microarray|Microarray detects many copy-number changes at high resolution.
+13|Chromosomes|Polyploidy|Polyploidy is the presence of extra complete chromosome sets.
+13|Chromosomes|Nondisjunction|Nondisjunction is failure of homologues or sister chromatids to separate.
+13|Chromosomes|Meiosis I error|Meiosis I nondisjunction involves homologous chromosomes.
+13|Chromosomes|Meiosis II error|Meiosis II nondisjunction involves sister chromatids.
+13|Chromosomes|Trisomy 21|Trisomy 21 is Down syndrome.
+13|Chromosomes|Balanced rearrangement|A balanced rearrangement has no net gain or loss at the test's resolution.
+13|Chromosomes|Robertsonian translocation|A Robertsonian translocation involves fusion of long arms of two acrocentric chromosomes.
+13|Chromosomes|Paracentric inversion|A paracentric inversion does not include the centromere.
+13|Chromosomes|Pericentric inversion|A pericentric inversion includes the centromere.
+13|Chromosomes|Isochromosome|An isochromosome has two copies of one arm and lacks the other arm.
+13|Chromosomes|Ring chromosome|A ring chromosome forms when broken chromosome ends join.
+13|Chromosomes|UPD|Uniparental disomy is inheritance of both copies of a chromosome or segment from one parent.
+1|The Information in a Human Genome|Nuclear chromosome complement|Most human nucleated somatic cells carry 22 pairs of autosomes plus one pair of sex chromosomes, whereas mature red blood cells lack a nucleus.
+1|The Information in a Human Genome|Mitochondrial heteroplasmy — Tissue threshold|Heteroplasmy is the coexistence of different mitochondrial DNA sequence types in a cell or tissue; the proportion can vary among tissues and influence phenotype.
+1|The Information in a Human Genome|Penetrance and expressivity — Phenotypic variability|Penetrance is the proportion of people with a genotype who express the associated phenotype; variable expressivity describes differences in features or severity among affected people.
+1|The Information in a Human Genome|Gene–environment interaction — Context dependence|A gene–environment interaction occurs when the effect of a genetic variant differs across environmental contexts, or an exposure has different effects across genotypes.
+1|The Information in a Human Genome|Haplotype phasing — Cis versus trans|Phasing determines which variants lie on the same chromosome homolog; parental testing can help assign parent-of-origin and distinguish variants in cis from variants in trans.
+1|The Information in a Human Genome|Untranslated regions|The 5′ and 3′ untranslated regions are transcribed but not translated, and variants in them can alter RNA stability, localization or translation efficiency.
+1|The Information in a Human Genome|CpG island|CpG islands are regions enriched for CpG dinucleotides, often near gene promoters, where methylation state can influence transcription.
+1|The Information in a Human Genome|Cis-regulatory element|A cis-regulatory element is a DNA sequence, such as an enhancer or silencer, that regulates a gene on the same DNA molecule.
+1|The Information in a Human Genome|Trans-acting factor|A trans-acting factor is a diffusible molecule, commonly a transcription factor or regulatory RNA, that binds or acts on target genes.
+1|The Information in a Human Genome|Genome assembly|Genome assembly reconstructs longer chromosome sequences from overlapping sequencing reads or long molecules.
+1|The Information in a Human Genome|Genome annotation|Genome annotation assigns biological features to an assembled sequence, including genes, transcripts, repeats, regulatory elements and variant consequences.
+1|The Information in a Human Genome|Reference build|A genomic coordinate is meaningful only relative to a specified reference assembly, because the same locus can have different coordinates across builds.
+1|The Information in a Human Genome|Exome capture|Exome sequencing enriches protein-coding exons but can miss many regulatory, deep-intronic, repeat-rich and structural variants.
+1|The Information in a Human Genome|Genome sequencing blind spot|Whole-genome sequencing broadens sequence coverage but does not guarantee detection of every repeat expansion, complex rearrangement, mosaic variant or epigenetic change.
+1|The Information in a Human Genome|Short tandem repeat|A short tandem repeat is a short DNA motif repeated consecutively, and variation in repeat number is useful in identity testing and linkage studies.
+1|The Information in a Human Genome|Copy-number dosage|A copy-number variant changes the number of copies of a DNA segment and may alter phenotype through gene dosage or disruption of regulatory context.
+1|The Information in a Human Genome|Hardy–Weinberg equilibrium — population calculation|Under Hardy–Weinberg assumptions, p+q=1 and p²+2pq+q²=1; for a fully penetrant autosomal recessive condition, q² estimates affected frequency and 2pq estimates carrier frequency.
+1|The Information in a Human Genome|Expression quantitative trait locus|An expression quantitative trait locus is a genetic variant statistically associated with gene-expression level, but association alone does not prove the causal regulatory mechanism.
+1|The Information in a Human Genome|Ancestry inference|Genetic ancestry estimates patterns of shared population history from sampled markers and should not be treated as a direct measure of social identity or race.
+1|The Information in a Human Genome|ClinVar and ClinGen|ClinVar aggregates submitted interpretations of specific variants, whereas ClinGen curates gene-disease validity and other forms of genomic evidence.
+2|Cells|Nuclear envelope|The nuclear envelope is a double membrane continuous with the endoplasmic reticulum and separates nuclear transcription from cytoplasmic translation.
+2|Cells|Nuclear pore complex|Nuclear pore complexes regulate selective transport of proteins and RNA between the nucleus and cytoplasm.
+2|Cells|Signal peptide — Rough-ER targeting|An N-terminal signal peptide on many secreted and membrane proteins is recognized by the signal-recognition particle, directing the translating ribosome to the rough ER.
+2|Cells|Mannose-6-phosphate — Lysosomal enzyme sorting|Many lysosomal hydrolases receive a mannose-6-phosphate tag in the Golgi, allowing receptor-mediated sorting toward endosomes and lysosomes.
+2|Cells|Endosomal sorting|Endosomes sort internalised cargo; some receptors and membrane components are recycled to the cell surface, while selected cargo is delivered to lysosomes.
+2|Cells|Lysosomal function|Lysosomes contain acid hydrolases that digest macromolecules delivered by endocytosis, phagocytosis or autophagy.
+2|Cells|Peroxisomal function|Peroxisomes carry out selected oxidative reactions, including very-long-chain fatty-acid oxidation, and use catalase to remove hydrogen peroxide.
+2|Cells|Mitochondrial inheritance context|Mitochondria generate much of the cell's ATP through oxidative phosphorylation, but most mitochondrial proteins are encoded by nuclear genes.
+2|Cells|Microtubules|Microtubules are tubulin polymers that form the mitotic spindle and provide tracks for intracellular transport.
+2|Cells|Actin filaments|Actin microfilaments support cell shape, migration, muscle contraction and the contractile ring used in cytokinesis.
+2|Cells|Intermediate filaments|Intermediate filaments provide mechanical strength to cells and tissues and include keratins, vimentin and nuclear lamins.
+2|Cells|Sodium-potassium pump|The Na⁺/K⁺-ATPase uses ATP to move three sodium ions out and two potassium ions into the cell per cycle, maintaining electrochemical gradients.
+2|Cells|Facilitated diffusion|Facilitated diffusion moves solutes down their electrochemical gradient through channels or carriers without directly consuming ATP.
+2|Cells|Osmosis|Osmosis is the net movement of water across a selectively permeable membrane toward the compartment with the higher effective solute concentration.
+2|Cells|Endocytosis and exocytosis|Endocytosis brings material into cells in membrane vesicles, whereas exocytosis releases vesicle contents or inserts membrane components at the cell surface.
+2|Cells|Receptor tyrosine kinase|Ligand binding can activate receptor tyrosine kinases by promoting dimerization and phosphorylation that recruits intracellular signalling proteins.
+2|Cells|Actin-myosin contractile ring — Cytokinesis|In animal cells, an actin-myosin contractile ring constricts the cell membrane to help divide the cytoplasm during cytokinesis.
+2|Cells|Autophagic recycling|Macroautophagy encloses cellular material in autophagosomes that fuse with lysosomes, allowing damaged components to be degraded and recycled.
+3|Meiosis, Development and Aging|Synapsis|Synapsis is the close pairing of homologous chromosomes during prophase I, allowing aligned loci to participate in recombination.
+3|Meiosis, Development and Aging|Tetrad|A tetrad contains two homologous chromosomes and their four chromatids during meiosis I.
+3|Meiosis, Development and Aging|Chiasma|A chiasma is the visible connection between homologous chromatids that reflects a crossover and helps maintain pairing until anaphase I.
+3|Meiosis, Development and Aging|Pachytene stage|Crossing over between nonsister chromatids occurs during the pachytene stage of prophase I.
+3|Meiosis, Development and Aging|Metaphase I orientation|At metaphase I, each homologous pair orients independently of other pairs, generating different maternal-paternal chromosome combinations.
+3|Meiosis, Development and Aging|Reductional versus equational division|Meiosis I is reductional because homologs separate, whereas meiosis II is equational because sister chromatids separate.
+3|Meiosis, Development and Aging|Meiosis I nondisjunction|Failure of homologous chromosomes to separate in meiosis I produces gametes with both homologs or neither copy of that chromosome.
+3|Meiosis, Development and Aging|Meiosis II nondisjunction|Failure of sister chromatids to separate in meiosis II produces one gamete with an extra chromatid, one with a missing chromatid and two unaffected gametes for that chromosome.
+3|Meiosis, Development and Aging|Polar bodies|Polar bodies receive excess chromosome sets during oogenesis and usually degenerate, allowing the oocyte to retain most of the cytoplasm.
+3|Meiosis, Development and Aging|Primary oocyte arrest|Primary oocytes begin meiosis before birth and remain arrested in prophase I until individual oocytes resume maturation after puberty.
+3|Meiosis, Development and Aging|Secondary oocyte arrest|The secondary oocyte usually arrests at metaphase II and completes meiosis only after fertilization.
+3|Meiosis, Development and Aging|Spermatogenic output|One primary spermatocyte typically produces four haploid spermatids after meiosis, although later maturation is required to form functional sperm.
+3|Meiosis, Development and Aging|Oogenic output|One primary oocyte typically produces one large functional ovum and small polar bodies because cytoplasm is distributed unequally.
+3|Meiosis, Development and Aging|Morula|The morula is a compact ball of blastomeres formed by cleavage before the blastocyst cavity develops.
+3|Meiosis, Development and Aging|Blastocyst|The blastocyst contains an inner cell mass that contributes to the embryo and an outer trophoblast lineage that contributes to much of the placenta.
+3|Meiosis, Development and Aging|Trophoblast versus inner cell mass|Trophoblast cells support implantation and placental development, whereas inner-cell-mass cells give rise to the embryo proper and associated extraembryonic lineages.
+3|Meiosis, Development and Aging|Gastrulation|Gastrulation reorganizes the early embryo into ectoderm, mesoderm and endoderm, the three primary germ layers.
+3|Meiosis, Development and Aging|Neurulation|Neurulation forms the neural tube from ectoderm, establishing the early structure that develops into the brain and spinal cord.
+3|Meiosis, Development and Aging|Gestational dating|Gestational age is conventionally counted from the last menstrual period and is approximately two weeks greater than post-fertilization age in a typical cycle.
+4|Single-Gene Inheritance|Monohybrid genotypic ratio|A heterozygote-by-heterozygote monohybrid cross gives a 1:2:1 genotypic ratio under complete segregation and equal gamete viability.
+4|Single-Gene Inheritance|Test-cross logic|A test cross mates an individual with a dominant phenotype to a homozygous recessive partner to reveal whether the unknown individual is heterozygous.
+4|Single-Gene Inheritance|Product rule|The probability of independent events occurring together is found by multiplying their individual probabilities.
+4|Single-Gene Inheritance|Sum rule|The probability of mutually exclusive routes to the same outcome is found by adding the probabilities of those routes.
+4|Single-Gene Inheritance|Complement rule|The probability that an event occurs is one minus the probability that it does not occur.
+4|Single-Gene Inheritance|Conditional probability|Conditional probability recalculates risk after information such as an unaffected test result, age or family history is known.
+4|Single-Gene Inheritance|Pedigree vertical pattern|A dominant trait often appears in successive generations, but reduced penetrance, small families and de novo variants can obscure the pattern.
+4|Single-Gene Inheritance|Pedigree horizontal pattern|An autosomal recessive condition often clusters among siblings while parents are unaffected carriers.
+4|Single-Gene Inheritance|Father-to-son clue|Father-to-son transmission excludes X-linked inheritance for that transmission because a father gives his Y chromosome, not his X chromosome, to a son.
+4|Single-Gene Inheritance|X-linked recessive transmission|A heterozygous mother has a one-half probability of transmitting the variant X chromosome to each son, conditional on the son being conceived.
+4|Single-Gene Inheritance|X-linked dominant affected father|An affected father transmits his X chromosome to all daughters and to none of his sons, assuming the variant is present in his only X chromosome.
+4|Single-Gene Inheritance|Mitochondrial recurrence|Maternal mitochondrial transmission does not imply identical severity among children because heteroplasmy levels and tissue distribution can differ.
+4|Single-Gene Inheritance|De novo versus inherited|A de novo variant is newly detected in the child relative to parental blood samples, but parental germline mosaicism can still affect recurrence risk.
+4|Single-Gene Inheritance|Compound-heterozygous phase|Two pathogenic variants in one recessive disease gene usually cause disease when they are in trans on opposite homologs rather than in cis on one homolog.
+4|Single-Gene Inheritance|Cis and trans|Two variants in cis occupy the same chromosome copy, whereas variants in trans occupy opposite homologous chromosome copies.
+4|Single-Gene Inheritance|Reduced penetrance|Reduced penetrance means some people with a disease-associated genotype do not show the associated phenotype.
+4|Single-Gene Inheritance|Age-dependent penetrance — advanced exam distinction|Age-dependent penetrance means the probability of expressing a genotype-associated phenotype changes as an individual gets older.
+4|Single-Gene Inheritance|VUS management|A variant of uncertain significance should not be treated as a confirmed pathogenic result or used alone to direct irreversible clinical management.
+4|Single-Gene Inheritance|Negative-test interpretation|A negative genetic test lowers risk only to the extent that the assay can detect the relevant variant classes and genes.
+4|Single-Gene Inheritance|Carrier-screening limits|A negative carrier screen reduces but does not eliminate carrier probability because no panel detects every possible pathogenic variant.
+5|Beyond Mendel's Laws|Lethal genotype ratio|A recessive lethal genotype can change a 1:2:1 conception ratio into a 2:1 ratio among surviving offspring.
+5|Beyond Mendel's Laws|ABO allelic relationship|The ABO blood group illustrates multiple alleles and codominance because IA and IB are both expressed in an IAIB individual.
+5|Beyond Mendel's Laws|Recessive epistasis ratio|In a classic two-locus recessive epistasis model, a 9:3:4 phenotypic ratio arises when homozygosity at one locus masks the second locus.
+5|Beyond Mendel's Laws|Dominant epistasis ratio|A classic dominant epistasis model can produce a 12:3:1 ratio when one dominant allele masks expression at another locus.
+5|Beyond Mendel's Laws|Pleiotropy — advanced exam distinction|Pleiotropy occurs when variation in one gene influences multiple traits or organ systems.
+5|Beyond Mendel's Laws|Allelic heterogeneity|Allelic heterogeneity means different pathogenic variants in the same gene can cause the same or related phenotypes.
+5|Beyond Mendel's Laws|Locus heterogeneity|Locus heterogeneity means pathogenic variants in different genes can produce a similar clinical phenotype.
+5|Beyond Mendel's Laws|Phenocopy — advanced exam distinction|A phenocopy is an environmentally caused phenotype that resembles a genetically determined condition.
+5|Beyond Mendel's Laws|Penetrance versus expressivity|Penetrance asks whether a phenotype is present, whereas expressivity describes the degree or pattern of phenotype among those who express it.
+5|Beyond Mendel's Laws|Mitochondrial bottleneck — advanced exam distinction|The mitochondrial bottleneck sharply samples and redistributes mtDNA molecules during oogenesis, contributing to different heteroplasmy levels among siblings.
+5|Beyond Mendel's Laws|Heteroplasmy threshold|A mitochondrial phenotype often appears only when the proportion of mutant mtDNA in a tissue exceeds a tissue-specific functional threshold.
+5|Beyond Mendel's Laws|Replicative segregation|Random partitioning and replication of mitochondria during cell division can cause daughter cells to acquire different heteroplasmy levels.
+5|Beyond Mendel's Laws|Maternal mtDNA transmission|Most human mtDNA is inherited from the mother, so affected fathers generally do not transmit their mtDNA variant to offspring.
+5|Beyond Mendel's Laws|Recombination fraction|Recombination frequency is the number of recombinant offspring divided by the total informative offspring, multiplied by 100 percent.
+5|Beyond Mendel's Laws|Centimorgan interpretation|One centimorgan corresponds to a one-percent recombination frequency over a short interval, but map distance and observed recombination fraction diverge over long intervals.
+5|Beyond Mendel's Laws|Double-crossover effect|Undetected double crossovers can restore parental marker combinations and cause two-point mapping to underestimate the true genetic distance.
+5|Beyond Mendel's Laws|LOD score threshold|A LOD score of at least 3 is conventionally considered evidence supporting linkage, whereas a score at or below minus 2 is evidence against linkage under the tested model.
+5|Beyond Mendel's Laws|Linkage versus disequilibrium|Linkage describes physical proximity and co-segregation within families, whereas linkage disequilibrium describes non-random allele association in a population.
+5|Beyond Mendel's Laws|Marker versus causal variant|A linked marker can track a disease allele through a family without being the functional variant that causes the disease.
+5|Beyond Mendel's Laws|Haplotype association|A haplotype can tag a disease-associated region through linkage disequilibrium even when the causal variant has not yet been identified.
+6|Matters of Sex|Anti-Müllerian hormone|Sertoli cells in the developing testes produce anti-Müllerian hormone, which promotes regression of Müllerian duct structures.
+6|Matters of Sex|Testosterone action|Leydig-cell testosterone supports development of Wolffian duct derivatives such as the epididymis, vas deferens and seminal vesicles.
+6|Matters of Sex|Dihydrotestosterone action|Dihydrotestosterone, produced from testosterone by 5-alpha-reductase, is important for typical development of external male genitalia and the prostate.
+6|Matters of Sex|Complete androgen insensitivity|Complete androgen insensitivity results from impaired androgen-receptor function in an individual with a typically male-range androgen environment and 46,XY chromosomes.
+6|Matters of Sex|5-alpha-reductase deficiency|5-alpha-reductase type 2 deficiency reduces conversion of testosterone to DHT and can alter external genital development in 46,XY individuals.
+6|Matters of Sex|21-hydroxylase deficiency|21-hydroxylase deficiency reduces cortisol synthesis, often increases adrenal androgen production and can cause virilization in 46,XX fetuses.
+6|Matters of Sex|Müllerian duct derivatives|Müllerian ducts normally contribute to the uterus, fallopian tubes and upper vagina when anti-Müllerian hormone signalling is absent.
+6|Matters of Sex|Wolffian duct derivatives|Wolffian ducts persist and differentiate under testosterone signalling into major internal male reproductive ducts.
+6|Matters of Sex|Pseudoautosomal inheritance|Genes in pseudoautosomal regions of X and Y chromosomes can recombine and may show inheritance patterns unlike genes in non-recombining sex-chromosome regions.
+6|Matters of Sex|Barr body count|The usual number of Barr bodies in a somatic cell equals the number of X chromosomes minus one, although some genes escape X inactivation.
+6|Matters of Sex|Escape from X inactivation|Some X-linked genes escape inactivation and remain expressed from both X chromosomes, contributing to dosage differences between karyotypes.
+6|Matters of Sex|Skewed X inactivation|Skewed X inactivation occurs when one parental X chromosome is inactive in a larger-than-expected proportion of cells and can modify carrier phenotypes.
+6|Matters of Sex|Clonal X inactivation|Once an X chromosome is inactivated in an early embryonic cell, the same inactive X is usually maintained in its descendant cell lineage.
+6|Matters of Sex|Genomic imprinting — advanced exam distinction|Genomic imprinting is parent-of-origin-specific gene expression caused by epigenetic marks established in the germline and maintained after fertilization.
+6|Matters of Sex|Prader-Willi mechanism|Prader-Willi syndrome results from loss of expression of paternally expressed genes in the 15q11-q13 region.
+6|Matters of Sex|Angelman mechanism|Angelman syndrome commonly results from loss of maternal UBE3A expression in relevant neurons, although several molecular mechanisms can produce the syndrome.
+6|Matters of Sex|Imprint resetting — advanced exam distinction|Most genomic imprints are erased and re-established during gametogenesis according to the sex of the parent producing the gamete.
+6|Matters of Sex|Sex-limited trait|A sex-limited trait is expressed anatomically in only one sex even though genes influencing it may be present in both sexes.
+6|Matters of Sex|Sex-influenced trait|A sex-influenced trait can occur in both sexes but may show different dominance relationships or expression under different hormonal environments.
+6|Matters of Sex|Sex-chromosome dosage|Sex-chromosome aneuploidy can alter phenotype through gene dosage, escape from X inactivation and pseudoautosomal gene expression.
+7|Complex Traits|Additive genetic variance|Additive genetic variance reflects the summed average effects of alleles and is the component most directly captured by narrow-sense heritability.
+7|Complex Traits|Dominance variance|Dominance variance arises from interactions between alleles at the same locus and is distinct from additive genetic variance.
+7|Complex Traits|Gene-environment interaction|Gene-environment interaction occurs when the effect of a genetic variant differs across environmental exposures or the effect of an exposure differs by genotype.
+7|Complex Traits|Gene-environment correlation|Gene-environment correlation occurs when genetic differences are associated with the environments people experience, select or evoke.
+7|Complex Traits|Broad-sense heritability|Broad-sense heritability is the proportion of phenotypic variance attributable to total genetic variance in a specified population and environment.
+7|Complex Traits|Narrow-sense heritability|Narrow-sense heritability is the proportion of phenotypic variance attributable specifically to additive genetic variance.
+7|Complex Traits|Heritability equation|In a simple variance model, broad-sense heritability is H² = Vg/Vp, while narrow-sense heritability is h² = Va/Vp.
+7|Complex Traits|Twin concordance — advanced exam distinction|Concordance compares how often both members of a twin pair show a trait and is not itself identical to heritability.
+7|Complex Traits|Monozygotic versus dizygotic twins|Monozygotic twins share nearly all inherited sequence variation, whereas dizygotic twins share on average about half of segregating autosomal alleles.
+7|Complex Traits|Equal-environments assumption|Classical twin estimates rely partly on the assumption that trait-relevant environmental similarity does not systematically differ in a way that biases monozygotic-dizygotic comparisons.
+7|Complex Traits|Adoption-study logic|Adoption studies compare resemblance to biological and adoptive relatives to help separate inherited influences from shared rearing environments.
+7|Complex Traits|Manhattan plot — visual interpretation|A Manhattan plot places genomic position on the x-axis and −log10(P) on the y-axis; a conventional threshold is often P < 5 × 10⁻⁸, and peak height reflects statistical evidence rather than effect size or causality.
+7|Complex Traits|Linkage-disequilibrium tagging|A GWAS marker can associate with a trait because it is correlated through linkage disequilibrium with a nearby causal variant.
+7|Complex Traits|Population stratification — advanced exam distinction|Population stratification can create spurious genetic associations when ancestry-related allele-frequency differences correlate with the phenotype.
+7|Complex Traits|Fine-mapping|Fine-mapping uses statistical evidence and linkage-disequilibrium patterns to prioritize a smaller set of variants that may explain a GWAS signal.
+7|Complex Traits|Polygenic score construction|A polygenic score commonly sums risk alleles weighted by effect estimates from an association study, but its accuracy depends on the training data and target population.
+7|Complex Traits|Risk-score calibration|A polygenic score is calibrated when predicted risks agree with observed outcome frequencies in the population where it is used.
+7|Complex Traits|Ancestry portability|A polygenic score trained in one ancestry group may perform less accurately in another because allele frequencies, linkage disequilibrium and effect estimates can differ.
+7|Complex Traits|Liability threshold|A liability-threshold model treats an apparently categorical disease as the outcome of an underlying continuous liability that exceeds a threshold.
+7|Complex Traits|Heritability is not individual destiny|A high heritability estimate describes variation within a defined population and environment, not the fraction of an individual's trait caused by genes.
+8|Genetics of Behavior|Presynaptic vesicle release|Neurotransmission commonly begins when an action potential opens presynaptic calcium channels and triggers synaptic-vesicle fusion.
+8|Genetics of Behavior|Postsynaptic receptor response|A neurotransmitter changes target-cell activity by binding ligand-gated ion channels or G-protein-coupled receptors on the postsynaptic membrane.
+8|Genetics of Behavior|Signal termination|Synaptic signalling ends through neurotransmitter reuptake, enzymatic degradation or diffusion away from the synaptic cleft.
+8|Genetics of Behavior|Mesolimbic dopamine pathway|The mesolimbic dopamine pathway, including projections from the ventral tegmental area to the nucleus accumbens, contributes to reward learning and motivational salience.
+8|Genetics of Behavior|Tolerance versus dependence|Tolerance is a reduced response after repeated exposure, whereas physical dependence is adaptation that can produce withdrawal when exposure stops.
+8|Genetics of Behavior|Withdrawal|Withdrawal symptoms arise when physiological adaptations to repeated drug exposure are unmasked by reducing or stopping the substance.
+8|Genetics of Behavior|Suprachiasmatic nucleus|The suprachiasmatic nucleus of the hypothalamus is the central circadian pacemaker that synchronizes daily rhythms to environmental light cues.
+8|Genetics of Behavior|Melatonin timing|Melatonin secretion from the pineal gland is regulated by circadian signals and commonly rises in darkness to help signal biological night.
+8|Genetics of Behavior|PER2 phenotype|Some PER2 variants are associated with familial advanced sleep phase, illustrating how clock-gene variation can shift sleep timing.
+8|Genetics of Behavior|Orexin function|Orexin, also called hypocretin, stabilizes wakefulness by coordinating arousal systems across the brain.
+8|Genetics of Behavior|Narcolepsy type 1|Narcolepsy type 1 is commonly associated with loss of orexin-producing hypothalamic neurons and may include cataplexy.
+8|Genetics of Behavior|General intelligence factor|The g factor summarizes shared variance across different cognitive tests but does not capture every dimension of cognition or ability.
+8|Genetics of Behavior|Intellectual-disability diagnosis|Intellectual disability requires deficits in intellectual and adaptive functioning with onset during the developmental period, not an IQ score alone.
+8|Genetics of Behavior|Common and rare psychiatric risk|Common psychiatric disorders are usually polygenic, while rare high-impact variants or copy-number changes can explain some syndromic neurodevelopmental conditions; both architectures can coexist.
+8|Genetics of Behavior|Depression and bipolar distinction|Major depressive disorder involves depressive episodes without a history of mania, whereas bipolar disorders include manic or hypomanic episodes.
+8|Genetics of Behavior|Schizophrenia complement association|Common variation in the complement component C4A has been associated with schizophrenia risk and provides a candidate link to synaptic pruning, not a single-gene explanation.
+8|Genetics of Behavior|Synaptic pruning|Synaptic pruning removes or refines neural connections during development and is influenced by activity-dependent and immune-related pathways.
+8|Genetics of Behavior|Neurexin-neuroligin interaction|Neurexins and neuroligins are synaptic adhesion proteins that help organize communication across the synaptic cleft.
+8|Genetics of Behavior|Trio sequencing — advanced exam distinction|Trio sequencing analyzes a child and both biological parents to identify de novo variants and improve interpretation of inherited variants.
+8|Genetics of Behavior|Behavioural-genetic interpretation|A genetic association with behaviour does not establish inevitability because development, learning, social context and gene-environment interplay also shape outcomes.
+9|DNA Structure and Replication|Phosphodiester backbone|Adjacent DNA nucleotides are joined by 3′-5′ phosphodiester bonds that create the sugar-phosphate backbone.
+9|DNA Structure and Replication|GC content — Melting temperature|GC-rich DNA generally has a higher melting temperature than AT-rich DNA, although sequence context, length and salt conditions also matter.
+9|DNA Structure and Replication|DNA grooves|The major and minor grooves expose chemical patterns of base pairs that allow DNA-binding proteins to recognize particular sequences.
+9|DNA Structure and Replication|Nucleosome core|A nucleosome consists of DNA wrapped around a histone octamer containing two copies each of H2A, H2B, H3 and H4.
+9|DNA Structure and Replication|Helicase|DNA helicase uses energy to separate the parental strands at a replication fork.
+9|DNA Structure and Replication|Topoisomerase|Topoisomerases relieve torsional strain ahead of replication forks by transiently cutting and resealing DNA strands.
+9|DNA Structure and Replication|Single-strand DNA-binding proteins|Single-strand DNA-binding proteins stabilize unwound DNA and reduce re-annealing or formation of secondary structures.
+9|DNA Structure and Replication|Sequence alignment — Reference mapping|Sequencing reads are aligned to a reference genome before variant calling; repetitive regions and poor coverage can cause ambiguous mapping.
+9|DNA Structure and Replication|Variant calling — Read evidence|Variant callers combine read depth, allele balance, mapping quality and base quality; a software call alone does not establish pathogenicity.
+9|DNA Structure and Replication|Okazaki fragments|Okazaki fragments are short DNA segments synthesized discontinuously on the lagging strand and later joined into a continuous strand.
+9|DNA Structure and Replication|DNA ligase|DNA ligase seals nicks in the sugar-phosphate backbone after primer replacement and other DNA-repair steps.
+9|DNA Structure and Replication|Telomerase|Telomerase uses an internal RNA template to extend chromosome ends and is active in germline, stem and many cancer cells.
+9|DNA Structure and Replication|PCR amplification — Ideal doubling and plateau|With ideal efficiency, PCR target copies double each cycle, but real reactions plateau as reagents become limiting and products re-anneal.
+9|DNA Structure and Replication|PCR specificity|PCR specificity depends strongly on primer sequence, annealing conditions and the absence of contaminating template.
+9|DNA Structure and Replication|RT-qPCR distinction|Reverse-transcription quantitative PCR first converts RNA to cDNA and then measures amplification in real time, whereas qPCR alone starts from DNA.
+9|DNA Structure and Replication|Short-read versus long-read — Repetitive regions|Short reads are high-throughput but may not resolve long repeats or complex rearrangements; long reads can span these regions.
+9|DNA Structure and Replication|Phred quality score — Base-call confidence|A Phred Q score is −10 log10 of the base-call error probability; Q30 corresponds to approximately 0.1% error probability.
+9|DNA Structure and Replication|Read depth versus breadth|Read depth is the number of reads covering a base or region, whereas breadth of coverage is the fraction of the target adequately covered.
+9|DNA Structure and Replication|Allele dropout — Primer-binding variant|A variant in a PCR primer-binding site can prevent one allele from amplifying, creating apparent homozygosity or a false-negative result.
+9|DNA Structure and Replication|STR mixtures — Contributors and stutter|Forensic STR mixtures can contain alleles from multiple contributors, and PCR stutter must be considered during statistical interpretation.
+10|Gene Action: From DNA to Protein|Template strand|RNA polymerase reads the DNA template strand 3′ to 5′ and synthesizes an RNA molecule complementary to it in the 5′ to 3′ direction.
+10|Gene Action: From DNA to Protein|Coding strand|The coding DNA strand has the same sequence as the RNA transcript except that DNA contains thymine where RNA contains uracil.
+10|Gene Action: From DNA to Protein|RNA polymerase II|In eukaryotes, RNA polymerase II transcribes most protein-coding genes into precursor messenger RNA.
+10|Gene Action: From DNA to Protein|Promoter recognition|General transcription factors assemble at many eukaryotic promoters to position RNA polymerase II and initiate transcription.
+10|Gene Action: From DNA to Protein|Transcription initiation|Transcription initiation requires local DNA opening and assembly of the transcription machinery at a promoter.
+10|Gene Action: From DNA to Protein|Transcription elongation|During elongation, RNA polymerase moves along the template strand and extends the growing RNA chain by adding ribonucleotides to its 3′ end.
+10|Gene Action: From DNA to Protein|Transcription termination|Eukaryotic RNA polymerase II transcription terminates after cleavage and processing signals are transcribed, followed by release of the RNA and polymerase.
+10|Gene Action: From DNA to Protein|Pre-mRNA|A eukaryotic pre-mRNA commonly contains both exons and introns and must be processed before it becomes mature messenger RNA.
+10|Gene Action: From DNA to Protein|Polyadenylation|Cleavage followed by addition of a poly-A tail helps protect many eukaryotic mRNAs and supports nuclear export and translation.
+10|Gene Action: From DNA to Protein|RNA processing sequence|Eukaryotic mRNA maturation commonly includes 5′ capping, intron removal, exon joining and 3′ end cleavage with polyadenylation.
+10|Gene Action: From DNA to Protein|Triplet code capacity|A three-base codon read from four RNA bases permits 64 possible codons, enough to encode 20 amino acids and termination signals.
+10|Gene Action: From DNA to Protein|Degenerate genetic code|The genetic code is degenerate because several codons can specify the same amino acid.
+10|Gene Action: From DNA to Protein|Unambiguous genetic code|The code is unambiguous because a given codon specifies only one amino acid or a stop signal in a particular genetic code.
+10|Gene Action: From DNA to Protein|Non-overlapping code|The standard protein-coding reading frame is read in successive non-overlapping triplets, with each nucleotide assigned to one codon in that frame.
+10|Gene Action: From DNA to Protein|Near universality|The genetic code is nearly universal across organisms, although mitochondria and a few other systems use well-established codon exceptions.
+10|Gene Action: From DNA to Protein|Open reading frame|An open reading frame is a stretch of codons in one reading frame that begins at a start site and continues until an in-frame stop codon.
+10|Gene Action: From DNA to Protein|Wobble pairing|Flexible pairing at the third codon position allows some tRNAs to recognize more than one synonymous codon.
+10|Gene Action: From DNA to Protein|tRNA charging|Aminoacyl-tRNA synthetases attach the correct amino acid to its corresponding tRNA using ATP, helping maintain translation accuracy.
+10|Gene Action: From DNA to Protein|Aminoacyl-tRNA synthetase specificity|Aminoacyl-tRNA synthetases recognize identity features on tRNAs and often proofread amino-acid selection before forming the charged tRNA.
+10|Gene Action: From DNA to Protein|Ribosomal A site|The ribosomal A site accepts the incoming aminoacyl-tRNA whose anticodon matches the next mRNA codon.
+10|Gene Action: From DNA to Protein|Ribosomal P site|The ribosomal P site holds the tRNA carrying the growing polypeptide chain during elongation.
+10|Gene Action: From DNA to Protein|Ribosomal E site|The ribosomal E site is the exit site through which an uncharged tRNA leaves the ribosome.
+10|Gene Action: From DNA to Protein|Translation initiation complex|Translation initiation positions the small ribosomal subunit, initiator tRNA and mRNA so the start codon enters the correct reading frame.
+10|Gene Action: From DNA to Protein|Translation elongation cycle|Translation elongation repeats aminoacyl-tRNA entry, peptide-bond formation and ribosome translocation along the mRNA.
+10|Gene Action: From DNA to Protein|Peptidyl transferase|The ribosomal peptidyl-transferase centre catalyzes peptide-bond formation and is formed primarily by ribosomal RNA.
+10|Gene Action: From DNA to Protein|Release factors|A release factor recognizes an in-frame stop codon in the ribosomal A site and triggers hydrolysis to release the completed polypeptide.
+10|Gene Action: From DNA to Protein|Polypeptide direction|Ribosomes synthesize polypeptides from the amino terminus toward the carboxyl terminus while reading mRNA from 5′ to 3′.
+10|Gene Action: From DNA to Protein|Signal peptide|An N-terminal signal peptide can direct a newly synthesized protein to the endoplasmic reticulum for entry into the secretory pathway.
+10|Gene Action: From DNA to Protein|Free versus ER-bound ribosomes|Free and ER-bound ribosomes are structurally equivalent, but the emerging protein's targeting signals determine where translation proceeds.
+10|Gene Action: From DNA to Protein|Co-translational translocation|Many secreted and membrane proteins enter or insert into the endoplasmic reticulum while they are still being translated.
+10|Gene Action: From DNA to Protein|Molecular chaperones|Molecular chaperones assist proteins in reaching or maintaining appropriate conformations without specifying the final amino-acid sequence.
+10|Gene Action: From DNA to Protein|Disulfide bonds|Disulfide bonds form between cysteine side chains and can stabilize the tertiary or quaternary structure of proteins.
+10|Gene Action: From DNA to Protein|Protein glycosylation|Glycosylation adds carbohydrate groups to proteins and can influence folding, stability, trafficking and cell recognition.
+10|Gene Action: From DNA to Protein|Ubiquitin-proteasome pathway|Ubiquitin tagging can direct selected proteins to the proteasome for controlled degradation and protein-quality regulation.
+10|Gene Action: From DNA to Protein|Prion propagation|A prion is a misfolded protein conformation that can induce the same abnormal conformation in other copies of the protein.
+11|Gene Expression and Epigenetics|Epigenetic definition|Epigenetic regulation changes gene activity or chromatin state without changing the underlying DNA base sequence.
+11|Gene Expression and Epigenetics|DNA methylation|DNA methylation commonly occurs at cytosines in CpG sites and can reduce transcription when present at many gene promoters.
+11|Gene Expression and Epigenetics|CpG-island methylation|Methylation of a promoter-associated CpG island can recruit repressive proteins and reduce access of transcription machinery.
+11|Gene Expression and Epigenetics|Histone acetylation — advanced exam distinction|Histone acetylation often loosens chromatin by reducing positive charge on lysine residues and is commonly associated with active transcription.
+11|Gene Expression and Epigenetics|Histone deacetylases|Histone deacetylases remove acetyl groups from histones and can promote a more compact, transcriptionally repressive chromatin state.
+11|Gene Expression and Epigenetics|Histone methylation — advanced exam distinction|Histone methylation can activate or repress transcription depending on which residue is modified and the number of methyl groups added.
+11|Gene Expression and Epigenetics|Histone-mark context|H3K4 trimethylation is commonly associated with active promoters, whereas H3K27 trimethylation is commonly associated with repression.
+11|Gene Expression and Epigenetics|Chromatin remodelling — advanced exam distinction|ATP-dependent chromatin-remodelling complexes reposition or restructure nucleosomes to alter access to DNA.
+11|Gene Expression and Epigenetics|Mitotic epigenetic memory|Some epigenetic states are copied through mitosis, helping daughter cells maintain a stable tissue-specific expression program.
+11|Gene Expression and Epigenetics|Placental gene expression|Placental development requires temporally and spatially regulated expression of genes controlling trophoblast differentiation, invasion, nutrient exchange and hormone production.
+11|Gene Expression and Epigenetics|Trophoblast differentiation|Trophoblast lineages differentiate into specialized placental cell types that support implantation and exchange between maternal and fetal compartments.
+11|Gene Expression and Epigenetics|Globin switching|Globin-chain expression changes during development from embryonic to fetal and then adult haemoglobin patterns.
+11|Gene Expression and Epigenetics|Fetal haemoglobin|Fetal haemoglobin contains α and γ globin chains and has higher oxygen affinity than adult haemoglobin containing β chains.
+11|Gene Expression and Epigenetics|Transcriptome scope|The transcriptome is the complete set of RNA transcripts in a cell or tissue under defined conditions, including coding and noncoding RNAs.
+11|Gene Expression and Epigenetics|RNA-sequencing interpretation|RNA-seq estimates transcript abundance from sequenced RNA-derived reads, but results depend on library design, mapping, normalization and sample composition.
+11|Gene Expression and Epigenetics|Postmortem transcriptomics|Postmortem RNA profiles can change after death and may help estimate time since death, but the signal depends on tissue, preservation and sampling conditions.
+11|Gene Expression and Epigenetics|MicroRNA biogenesis|Many microRNAs are processed from longer precursors by Drosha and Dicer before loading into an Argonaute-containing silencing complex.
+11|Gene Expression and Epigenetics|MicroRNA target recognition|A microRNA often binds partially complementary sequences in a target mRNA's 3′ UTR and can repress translation or promote transcript degradation.
+11|Gene Expression and Epigenetics|RNA-induced silencing complex|The RNA-induced silencing complex uses a guide RNA, often a microRNA, to recognize target transcripts and regulate their expression.
+11|Gene Expression and Epigenetics|Long noncoding RNA — advanced exam distinction|Long noncoding RNAs are transcripts longer than about 200 nucleotides that can influence chromatin, transcription, RNA processing or molecular scaffolding.
+11|Gene Expression and Epigenetics|Small nuclear RNA|Small nuclear RNAs are core components of spliceosomal complexes that recognize splice sites and catalyze pre-mRNA splicing.
+11|Gene Expression and Epigenetics|Microprotein size|Microproteins are short proteins, often fewer than 100 amino acids, that can arise from small open reading frames overlooked by older gene-annotation thresholds.
+11|Gene Expression and Epigenetics|Microprotein versus microRNA|A microprotein is a translated peptide, whereas a microRNA is a short noncoding RNA that regulates target transcripts.
+11|Gene Expression and Epigenetics|Small open reading frames|Small open reading frames can encode functional peptides even when they occur within regions previously annotated as noncoding.
+11|Gene Expression and Epigenetics|Exon skipping|Exon skipping removes one or more exons from a mature transcript and can change the protein sequence or reading frame.
+11|Gene Expression and Epigenetics|Intron retention|Intron retention occurs when an intron remains in a mature RNA and may alter translation, transcript stability or nuclear retention.
+11|Gene Expression and Epigenetics|Alternative 5-prime splice site|Use of alternative 5′ splice sites changes the start boundary of an exon and can produce transcripts with different coding sequences.
+11|Gene Expression and Epigenetics|Alternative 3-prime splice site|Use of alternative 3′ splice sites changes the end boundary of an exon and can alter the encoded protein sequence.
+11|Gene Expression and Epigenetics|Alternative polyadenylation|Alternative polyadenylation selects different transcript cleavage sites and can change 3′ UTR length and post-transcriptional regulation.
+11|Gene Expression and Epigenetics|Transcript and protein isoforms|Different transcripts from one gene do not necessarily produce distinct proteins because some transcript differences lie outside the coding sequence.
+11|Gene Expression and Epigenetics|Intronic regulatory function|Introns can contain enhancers, silencers, splice-regulatory motifs and noncoding RNA genes, so intronic variants are not automatically neutral.
+11|Gene Expression and Epigenetics|Noncoding RNA function|Noncoding RNAs can regulate transcription, RNA processing, translation, chromatin organization or protein activity without encoding a conventional protein.
+11|Gene Expression and Epigenetics|LINE elements|Long interspersed nuclear elements are autonomous retrotransposons that encode proteins needed for their own RNA-mediated copying and insertion.
+11|Gene Expression and Epigenetics|SINE elements|Short interspersed nuclear elements are non-autonomous retrotransposons that use proteins supplied by other mobile elements to spread.
+11|Gene Expression and Epigenetics|Alu elements|Alu elements are primate-specific SINEs that make up a substantial fraction of the human genome and can influence recombination and gene regulation.
+11|Gene Expression and Epigenetics|Endogenous retroviral DNA — advanced exam distinction|Endogenous retroviral sequences are remnants of ancient retroviral integrations that became inherited components of the genome and can sometimes be co-opted for host functions.
+12|Gene Mutation|DNA damage versus mutation|DNA damage is a chemical or structural lesion, whereas a mutation is a permanent sequence change that remains after replication or repair.
+12|Gene Mutation|Synonymous variant limitation|A synonymous coding variant does not change the encoded amino acid but can still affect splicing, mRNA stability or translation efficiency.
+12|Gene Mutation|Missense consequence|A missense variant changes one amino acid, and its effect depends on residue conservation, protein domain, biochemical change and functional context.
+12|Gene Mutation|Nonsense consequence|A nonsense variant converts an amino-acid codon into a premature stop codon and may produce a shortened protein or trigger transcript decay.
+12|Gene Mutation|Nonsense-mediated decay|Nonsense-mediated decay removes many transcripts containing premature termination codons, reducing production of potentially harmful truncated proteins.
+12|Gene Mutation|Frameshift consequence|An insertion or deletion not divisible by three changes the downstream reading frame and often introduces a premature stop codon.
+12|Gene Mutation|In-frame indel|An insertion or deletion divisible by three preserves the downstream reading frame but adds or removes one or more amino acids.
+12|Gene Mutation|Splice donor and acceptor|Variants at the canonical splice donor or acceptor sites can disrupt intron removal and cause exon skipping, intron retention or cryptic splice-site use.
+12|Gene Mutation|Exon-skipping consequence|A splice-altering variant may cause exon skipping, and the clinical effect depends partly on whether the skipped sequence preserves the reading frame.
+12|Gene Mutation|Regulatory variant|A promoter or enhancer variant can change the amount, timing or tissue distribution of gene expression without altering the encoded amino-acid sequence.
+12|Gene Mutation|Repeat-expansion disease|An expanding-repeat disorder occurs when a short repeated DNA motif increases beyond a disease-associated range and disrupts gene or RNA function.
+12|Gene Mutation|Anticipation|Anticipation is the tendency for some repeat-expansion disorders to show earlier onset or increased severity in successive generations.
+12|Gene Mutation|Dynamic mutation|A dynamic mutation is an unstable repeat sequence whose copy number can change during gametogenesis or development.
+12|Gene Mutation|CAG polyglutamine expansion|Expansion of CAG repeats in coding regions can lengthen polyglutamine tracts and cause toxic protein effects in disorders such as Huntington disease.
+12|Gene Mutation|Fragile X mechanism|A large CGG repeat expansion in the FMR1 gene can promote promoter methylation and transcriptional silencing in fragile X syndrome.
+12|Gene Mutation|Copy-number variant mechanism|A copy-number variant can arise through unequal recombination, replication-based mechanisms or repair of DNA breaks and may change gene dosage.
+12|Gene Mutation|Unequal crossing over|Misalignment of homologous repeated sequences during meiosis can produce reciprocal deletion and duplication products through unequal crossing over.
+12|Gene Mutation|Tandem duplication|A tandem duplication places an extra copy next to the original sequence and can alter gene dosage or disrupt normal gene structure.
+12|Gene Mutation|Transposon insertion|A transposable element can disrupt a coding region, alter splicing or bring regulatory sequences that change expression of a nearby gene.
+12|Gene Mutation|Mutational hotspot|A mutational hotspot is a sequence context or genomic region where variants arise more frequently than expected from the local background rate.
+12|Gene Mutation|Oxidative DNA lesion|Reactive oxygen species can oxidize DNA bases, creating lesions that may mispair during replication if not repaired.
+12|Gene Mutation|UV pyrimidine dimer|Ultraviolet radiation can create covalent pyrimidine dimers that distort DNA and are normally removed by nucleotide excision repair in humans.
+12|Gene Mutation|Alkylating mutagen|Alkylating agents add chemical groups to DNA bases and can cause mispairing, replication blocks or strand damage.
+12|Gene Mutation|Double-strand break repair choice|A DNA double-strand break can be repaired by homologous recombination or end joining, with different template requirements and mutational risks.
+12|Gene Mutation|Homologous recombination pathway|Homologous recombination uses an intact homologous sequence as a template and is generally more accurate when an appropriate sister chromatid is available.
+12|Gene Mutation|End-joining pathway|Non-homologous end joining directly rejoins DNA ends and can repair breaks rapidly but may introduce small insertions or deletions.
+12|Gene Mutation|Damage-tolerance synthesis|Translesion DNA polymerases can bypass some unrepaired lesions, allowing replication to continue at the cost of increased error risk.
+12|Gene Mutation|p53 damage response|The p53 pathway can pause the cell cycle to permit repair or promote apoptosis or senescence when genomic damage is too severe.
+12|Gene Mutation|Repair-deficiency cancer risk|Inherited defects in DNA-repair pathways can increase mutation accumulation and predispose to particular cancers or photosensitivity syndromes.
+12|Gene Mutation|Mosaic variant allele fraction|With diploid cells, one altered copy per positive cell and unbiased sampling, the fraction of variant-positive cells is approximately twice the VAF.
+12|Gene Mutation|Pathogenicity categories|The five common clinical variant categories are pathogenic, likely pathogenic, uncertain significance, likely benign and benign.
+12|Gene Mutation|Variant classification versus diagnosis|A variant classification describes the evidence for a variant's pathogenicity, whereas a clinical diagnosis also requires fit with the patient's phenotype and context.
+12|Gene Mutation|Repeat instability mechanism|Repeat instability is influenced by repeat length, motif, sequence interruptions, genomic context and the tissue or parental origin of the allele.
+12|Gene Mutation|Mutation position effect|The phenotypic effect of a variant depends on its position, affected transcript, protein domain, splicing context and the biological role of the altered sequence.
+12|Gene Mutation|DNA-repair pathway specificity|Base excision repair primarily handles small damaged bases, nucleotide excision repair removes bulky helix-distorting lesions and mismatch repair corrects replication mismatches.
+13|Chromosomes|Metaphase chromosome preparation|Classical karyotyping commonly arrests dividing cells in metaphase because chromosomes are condensed enough to be visualized and arranged.
+13|Chromosomes|Human acrocentric chromosomes|The human acrocentric autosomes are chromosomes 13, 14, 15, 21 and 22, which contain nucleolar-organizer regions on their short arms.
+13|Chromosomes|CENP-A|CENP-A is a histone H3 variant that marks centromeric chromatin and helps specify kinetochore assembly.
+13|Chromosomes|Karyotype notation|Standard cytogenetic notation reports chromosome number, sex-chromosome complement and detected structural changes using internationally agreed conventions.
+13|Chromosomes|G-banding — advanced exam distinction|G-banding produces reproducible light and dark chromosome bands that help identify individual chromosomes and large structural abnormalities.
+13|Chromosomes|Fluorescence in situ hybridization|FISH uses fluorescently labelled probes to detect selected DNA sequences or chromosome regions in cells or tissue.
+13|Chromosomes|Chromosomal microarray — advanced exam distinction|Chromosomal microarray detects genome-wide gains and losses of DNA and is commonly used to investigate copy-number changes.
+13|Chromosomes|Microarray blind spot|A conventional chromosomal microarray generally cannot identify a balanced translocation or inversion because no net DNA gain or loss is present.
+13|Chromosomes|Targeted FISH limitation|FISH answers a targeted question defined by the selected probe and can miss abnormalities outside the probe's genomic target.
+13|Chromosomes|Karyotype resolution|Karyotype detects large chromosome-level changes but usually has lower resolution for small copy-number variants than chromosomal microarray.
+13|Chromosomes|Mosaicism detection|Detection of chromosome mosaicism depends on the proportion of abnormal cells sampled, tissue source, number of cells examined and assay sensitivity.
+13|Chromosomes|Trisomy and monosomy|Trisomy is the presence of three copies of one chromosome, whereas monosomy is the presence of only one copy of that chromosome.
+13|Chromosomes|Polyploidy — advanced exam distinction|Polyploidy is the presence of more than two complete chromosome sets, such as triploidy, rather than gain or loss of one chromosome.
+13|Chromosomes|Meiotic nondisjunction timing|A meiosis I nondisjunction error involves homologous chromosomes, whereas a meiosis II error involves sister chromatids.
+13|Chromosomes|Mosaic trisomy|Mosaic trisomy arises after fertilization when some cell lineages acquire an extra chromosome, so phenotype depends partly on tissue distribution.
+13|Chromosomes|Turner syndrome|Turner syndrome is associated with complete or partial absence of one sex chromosome in a phenotypic female and has variable clinical expression.
+13|Chromosomes|Klinefelter syndrome|Klinefelter syndrome most commonly involves a 47,XXY karyotype and can affect testicular function, fertility and androgen levels.
+13|Chromosomes|Sex-chromosome aneuploidy|Sex-chromosome aneuploidies such as 47,XXX and 47,XYY often have variable or subtle phenotypes because dosage compensation and gene escape modify effects.
+13|Chromosomes|Trisomy 13 and 18|Trisomy 13 and trisomy 18 are major autosomal aneuploidies that commonly cause severe congenital anomalies and high prenatal or early-life mortality.
+13|Chromosomes|Translocation Down syndrome|Translocation Down syndrome results from extra chromosome 21 material attached to another chromosome rather than a separate third chromosome 21.
+13|Chromosomes|Reciprocal translocation|A reciprocal translocation exchanges segments between two non-homologous chromosomes and may be balanced in the carrier but produce unbalanced gametes.
+13|Chromosomes|Robertsonian translocation — advanced exam distinction|A Robertsonian translocation joins the long arms of two acrocentric chromosomes, often leaving a carrier with 45 chromosomes but no major dosage loss.
+13|Chromosomes|Balanced-carrier reproductive risk|A balanced translocation carrier can be clinically unaffected yet have increased risk of infertility, miscarriage or offspring with an unbalanced chromosome complement.
+13|Chromosomes|Inversion crossover risk|Crossing over within an inversion loop can generate recombinant chromatids with duplications or deletions, especially for pericentric inversions.
+13|Chromosomes|Paracentric and pericentric inversions|A paracentric inversion excludes the centromere, whereas a pericentric inversion includes the centromere and changes the relative lengths of chromosome arms.
+13|Chromosomes|Isochromosome formation|An isochromosome contains two copies of one chromosome arm and lacks the other arm, producing partial monosomy and partial trisomy.
+13|Chromosomes|Ring chromosome formation|A ring chromosome can form after terminal chromosome breaks and end joining, and may be unstable during cell division.
+13|Chromosomes|Uniparental heterodisomy|Uniparental heterodisomy occurs when both homologous chromosome copies are inherited from one parent and can disrupt imprinted gene expression.
+13|Chromosomes|Uniparental isodisomy|Uniparental isodisomy occurs when both copies are duplicates of one parental homolog and can reveal a recessive pathogenic variant.
+13|Chromosomes|Trisomy rescue|Trisomy rescue can restore a two-copy chromosome state by loss of one chromosome, but may leave uniparental disomy in the surviving cell line.
+13|Chromosomes|Chromothripsis|Chromothripsis is a catastrophic event in which one or a few chromosomes fragment and are reassembled in a highly rearranged pattern.
