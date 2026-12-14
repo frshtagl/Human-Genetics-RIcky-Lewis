@@ -58,7 +58,7 @@
 
 **Mapping coverage:** 138/138 questions across the 11 MCQ chapters. Each question is linked to one primary chapter learning outcome and one assessed topic. Difficulty is a teaching-design estimate (Basic / Intermediate / Advanced), not an empirical psychometric statistic. It should be revisited after student response data are available.
 
-The machine-readable mapping is maintained in `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv`. Objective numbers refer to the numbered or bulleted learning outcomes in each chapter's current learning-objective block. For Chapters 1 and 4–9, these are the numbered or bulleted objectives; for Chapters 10–13, they follow the supplied textbook learning-outcome sequence.
+The machine-readable mapping is maintained in `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv`. Objective numbers refer to the numbered or bulleted learning outcomes in each chapter's current learning-objective block. Chapter 12 now explicitly includes a fifteenth outcome on cautious VUS interpretation, so C12-Q08 maps to LO15 rather than being forced into an unrelated mutation-mechanism outcome. For Chapters 1 and 4–9, these are the numbered or bulleted objectives; for Chapters 10–13, they follow the supplied textbook learning-outcome sequence.
 
 ### Provisional difficulty distribution
 
