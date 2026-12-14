@@ -507,10 +507,10 @@ Answer: D. A father transmits his Y chromosome, not his X chromosome, to a son.
 6. A dominant disease caused by insufficient product from one functional gene copy is: A. Codominance B. Complementation C. Haploinsufficiency D. Independent assortment
 Answer: C. One functional copy does not supply enough product for normal function.
 
-7. An altered protein that interferes with the normal protein made by the other allele demonstrates: A. Haploinsufficiency B. Dominant-negative effect C. Recessive inheritance by definition D. Genetic drift
+7. An altered protein that interferes with the normal protein made by the other allele demonstrates: A. Haploinsufficiency B. Dominant-negative effect C. Gain-of-function effect D. Recessive loss-of-function effect
 Answer: B. The altered product disrupts the function of the normal product.
 
-8. A variant present in some parental germ cells but absent from sampled parental blood is an example of: A. Germline mosaicism B. Linkage equilibrium C. Complete penetrance D. Codominance
+8. A variant present in some parental germ cells but absent from sampled parental blood is an example of: A. Germline mosaicism B. Somatic mosaicism confined to a non-reproductive tissue C. Constitutional heterozygosity present in essentially all cells D. Parent-of-origin-dependent gene expression
 Answer: A. Gonadal mosaicism can create recurrence risk even when blood testing is negative.
 
 9. Two different pathogenic variants in the same gene, one on each homolog, are: A. Compound heterozygous B. Homozygous C. Hemizygous D. Hemizygous dominant
@@ -519,7 +519,7 @@ Answer: A. The two different alleles are in trans and can produce a recessive di
 10. The probability of two independent carrier-by-carrier pregnancies both producing an affected child is: A. 1/4 B. 1/8 C. 1/16 D. 1/2
 Answer: C. Multiply 1/4 by 1/4.
 
-11. A mother carrying a pathogenic mitochondrial DNA variant may transmit it to: A. Sons only B. Children of any sex, with variable mutant load and expression C. Daughters only D. No children
+11. A mother carrying a pathogenic mitochondrial DNA variant may transmit it to: A. Children of both sexes, with the same mutant load in every child B. Children of any sex, with variable mutant load and expression C. Daughters only, because sons cannot inherit mitochondrial DNA D. Only children who show symptoms at birth
 Answer: B. Mitochondrial DNA is usually maternally inherited. Heteroplasmy and the mitochondrial bottleneck can produce different mutant loads and clinical expression among offspring.
 
 12. Which mechanism is associated with an altered protein having increased or new activity? A. Gain of function B. Loss of function C. Haploinsufficiency only D. Nondisjunction
@@ -534,13 +534,13 @@ Answer: C. Every test has limits in coverage, variant detection and interpretati
 15. A father with an X-linked variant transmits his variant-bearing X chromosome to: A. All sons B. Half of sons C. Half of daughters D. All daughters
 Answer: D. Daughters receive the father's X chromosome in the usual XX/XY model.
 
-16. Which is the best definition of a phenocopy? A. Two variants in the same gene B. A variant that is always benign C. An environmental or different cause that produces a similar phenotype D. A chromosome inherited from one parent only
+16. Which is the best definition of a phenocopy? A. Variable expressivity of the same pathogenic variant B. Incomplete penetrance of an inherited pathogenic variant C. An environmental or different cause that produces a similar phenotype D. A de novo variant in the gene usually associated with the disorder
 Answer: C. Similar clinical appearances can arise from different causes.
 
-17. A pedigree is best considered: A. Definitive proof of a specific variant B. A substitute for laboratory testing C. A way to determine penetrance from one individual D. A hypothesis-generating family record that must be interpreted with clinical and molecular evidence
+17. A pedigree is best considered: A. A graphical record that proves a specific variant is pathogenic by itself B. A substitute for molecular testing and clinical examination C. A complete measure of penetrance from one individual D. A hypothesis-generating family record that must be interpreted with clinical and molecular evidence
 Answer: D. Pedigrees support hypotheses but rarely prove the molecular diagnosis alone.
 
-18. Genomic imprinting means: A. All genes are expressed equally from both parents B. Mitochondrial DNA is replicated only in the father C. Expression of selected genes depends on parent of origin D. Every allele is silenced after fertilization
+18. Genomic imprinting means: A. Random monoallelic expression unrelated to parental origin B. Maternal inheritance of mitochondrial DNA C. Expression of selected genes depends on parent of origin D. X-chromosome inactivation
 Answer: C. Parent-of-origin marks regulate expression at selected loci.
 
 19. If an unaffected sibling's carrier probability is 2/3 and the reproductive partner's carrier probability for the same gene is 1/20, the affected-child risk is: A. 1/120 B. 1/20 C. 1/40 D. 1/60
