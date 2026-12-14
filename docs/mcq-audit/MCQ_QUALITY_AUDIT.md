@@ -54,14 +54,35 @@
 | C07-Q04 | Replaced a low-priority incidence definition with Manhattan-plot interpretation. |
 | C09-Q03 | Replaced a repeated purine recall item with nucleosome/chromatin packaging. |
 
+## Second-pass learning-outcome map and provisional difficulty labels
+
+**Mapping coverage:** 138/138 questions across the 11 MCQ chapters. Each question is linked to one primary chapter learning outcome and one assessed topic. Difficulty is a teaching-design estimate (Basic / Intermediate / Advanced), not an empirical psychometric statistic. It should be revisited after student response data are available.
+
+The machine-readable mapping is maintained in `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv`. Objective numbers refer to the numbered or bulleted learning outcomes in each chapter's current learning-objective block. For Chapters 1 and 4–9, these are the numbered or bulleted objectives; for Chapters 10–13, they follow the supplied textbook learning-outcome sequence.
+
+### Provisional difficulty distribution
+
+| Difficulty | Questions | Interpretation |
+|---|---:|---|
+| Basic | 51 | Core definition, recognition or single-step recall |
+| Intermediate | 77 | Application, comparison or interpretation |
+| Advanced | 10 | Multi-step reasoning, probability or nuanced mechanism |
+
+### Mapping rules
+
+- Each question receives one primary learning outcome, even when it reinforces additional outcomes.
+- The topic label describes the principal skill or knowledge tested, not every concept in the distractors.
+- “Basic” does not mean unimportant; it identifies a foundational retrieval task.
+- Difficulty labels are provisional until reviewed against an examination blueprint and learner performance.
+- Chapters 2 and 3 are excluded from the MCQ map because their short-answer exercises are a distinct assessment format.
+
 ## Remaining quality work
 
 This is a first-pass scientific/key audit, not the end of assessment design. The following work remains:
 
-1. Map every question to an explicit chapter learning outcome and topic.
-2. Complete a second-pass review of distractor difficulty and avoid options that are still too easy for advanced learners.
-3. Assign Basic, Intermediate or Advanced difficulty labels.
-4. Compare question weighting against the intended examination blueprint.
-5. Recheck clinical recommendations or classifications whenever the relevant source guidance changes.
+1. Complete a second-pass review of distractor difficulty and avoid options that are still too easy for advanced learners.
+2. Compare question weighting against the intended examination blueprint.
+3. Validate provisional difficulty labels against learner performance when response data become available.
+4. Recheck clinical recommendations or classifications whenever the relevant source guidance changes.
 
-**Status:** First-pass scientific review complete. Learning-outcome mapping and second-pass assessment calibration remain in progress.
+**Status:** First-pass scientific review complete; learning-outcome mapping and provisional difficulty labels are recorded for all 138 questions. Second-pass distractor calibration, examination-blueprint weighting and psychometric validation remain in progress.
