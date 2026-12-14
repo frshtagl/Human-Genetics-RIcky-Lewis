@@ -786,8 +786,8 @@ Answer: B. Different loci can produce a similar phenotype.
 8. Two recessive conditions caused by defects in different genes can produce an unaffected child through: A. Linkage B. Complementation C. Crossing over D. Heteroplasmy
 Answer: B. Each parent may provide a functional allele at the gene defective in the other parent.
 
-9. The Bombay phenotype is caused by a defect that prevents production of: A. Hemoglobin B. Rh antigen C. LDL receptor D. H antigen
-Answer: D. H antigen is required as the precursor for A and B antigens on red cells.
+9. The Bombay phenotype is caused by a defect that prevents production of: A. A antigen B. B antigen C. Rh antigen D. H antigen
+Answer: D. H antigen is the precursor required for A and B antigen expression on red cells; without it, A or B antigens cannot be displayed there.
 
 10. mtDNA is usually inherited from: A. Father only B. Both parents equally C. Mother D. Neither parent
 Answer: C. The oocyte supplies almost all mitochondria to the embryo.

@@ -304,8 +304,8 @@ MCQ SELF-TEST
 1. A trait influenced by several genes and environmental exposures is best described as: A. complex or multifactorial B. strictly Y-linked C. necessarily mitochondrial D. always autosomal recessive
 Answer: A. A complex trait includes both genetic and environmental influences. It need not follow a simple Mendelian ratio.
 
-2. A QTL is: A. a complete chromosome B. a protein that causes obesity C. a genomic region contributing to quantitative variation D. a measure of disease prevalence
-Answer: C. QTLs are genomic regions associated with quantitative variation.
+2. A quantitative trait locus (QTL) is: A. a single causal gene proven to determine a quantitative trait B. a protein that directly measures phenotypic variance C. a genomic region associated with variation in a quantitative trait D. a clinical cutoff used to convert a continuous trait into a diagnosis
+Answer: C. A QTL is a genomic region associated with quantitative variation; it may contain or tag one or more contributing variants and is not necessarily a proven single causal gene.
 
 3. What does a heritability estimate describe in a defined population? A. It is the percentage of one person's trait caused by genes. B. It is fixed for all populations. C. A high value proves the environment is irrelevant. D. It estimates the genetic contribution to phenotypic variance in a specified population and environment.
 Answer: D. Heritability is population- and environment-specific variance attribution, not individual determinism.
@@ -325,8 +325,8 @@ Answer: D. A PRS is a relative-risk estimate and must be validated in an appropr
 8. Which hormone is produced mainly by adipose tissue and signals energy stores? A. Leptin B. Ghrelin C. Insulin-like growth factor only D. Melatonin
 Answer: A. Leptin is secreted mainly by adipocytes and provides information about energy stores.
 
-9. Which design compares people with a condition to matched people without it? A. Affected-sibling study only B. Single-family pedigree only C. Randomised drug trial D. Case-control study
-Answer: D. Case-control studies compare cases and controls, often matched on relevant characteristics.
+9. Which design compares people with a condition to a suitable group without the condition, often selecting participants according to outcome status? A. Prospective cohort study B. Cross-sectional study C. Randomised controlled trial D. Case-control study
+Answer: D. Case-control studies select participants by outcome status and compare prior exposures or characteristics between cases and controls.
 
 10. A rapid rise in obesity prevalence over one generation most strongly indicates: A. a rapid change in the human genome B. environmental and social changes interacting with inherited susceptibility C. that genes do not influence weight D. that BMI directly measures genotype
 Answer: B. Gene frequencies do not usually change enough in one generation to explain a large population shift; environmental changes can alter expression of inherited susceptibility.

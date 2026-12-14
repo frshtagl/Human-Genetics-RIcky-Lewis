@@ -449,7 +449,7 @@ Why it matters: Crosslinks block strand separation and can stall replication for
 
 MCQ SELF-TEST
 
-1. Griffith's experiment demonstrated: A. the exact structure of DNA B. bacterial transformation by a heritable factor C. semiconservative replication D. the sequence of a human chromosome
+1. Griffith's experiment demonstrated: A. that DNA replication is semiconservative B. bacterial transformation by a heritable factor C. the double-helical structure of DNA D. that the genetic code is read in triplets
 Answer: B. Griffith showed that a heritable transforming principle could convert live non-virulent bacteria into virulent bacteria.
 
 2. In the Avery–MacLeod–McCarty experiment, transformation was abolished by: A. DNase B. protease C. ligase D. helicase
@@ -476,7 +476,7 @@ Answer: C. Helicase unwinds the double helix and separates the parental strands.
 9. Which sequence gives the correct order of a typical PCR cycle? A. Extension, denaturation, annealing B. Annealing, extension, denaturation C. Replication, translation, transcription D. Denaturation, annealing, extension
 Answer: D. PCR cycles through denaturation, annealing and extension.
 
-10. Sanger sequencing depends on: A. protein digestion B. radioactive sulfur incorporation C. methylation of histones D. ddNTP chain termination
+10. Sanger sequencing depends on: A. DNA ligase joining fragments after polymerase extension B. DNA polymerase proofreading removing mismatched bases C. restriction endonucleases cutting at specific recognition sites D. incorporation of dideoxynucleotides lacking a 3′-OH to terminate chain extension
 Answer: D. A ddNTP lacks the 3′-OH required for further extension, terminating the chain.
 
 11. Next-generation sequencing is characterised by: A. sequencing one DNA molecule only B. no computational analysis C. massively parallel sequencing of many fragments D. reading only RNA

@@ -183,11 +183,11 @@ Answer: D. The large-subunit rRNA provides the catalytic activity for peptide-bo
 6. What happens when a stop codon enters the ribosomal decoding site? A. A stop tRNA adds an amino acid B. DNA replication begins C. The ribosome changes the reading frame D. A release factor promotes polypeptide release
 Answer: D. Stop codons are recognised by release factors, which promote release of the completed polypeptide.
 
-7. Which molecule directs many newly synthesised secreted proteins to the rough ER? A. DNA polymerase B. Histone H3 C. Signal recognition particle D. Telomerase
+7. Which molecule directs many newly synthesised secreted proteins to the rough ER? A. Sec61 translocon B. KDEL receptor C. Signal recognition particle D. COPII coat
 Answer: C. SRP recognises an emerging signal peptide and directs the ribosome–nascent chain complex to the ER membrane.
 
-8. Which pathway commonly degrades selected ubiquitinated proteins? A. Proteasome B. Spliceosome C. Ribosome D. Nucleosome
-Answer: A. The proteasome recognises many ubiquitin-tagged proteins and degrades them into peptides.
+8. Which pathway commonly degrades many short-lived cytosolic or nuclear proteins tagged with polyubiquitin chains? A. Proteasome B. Lysosome C. Autophagosome D. Spliceosome
+Answer: A. The proteasome degrades many polyubiquitinated cytosolic and nuclear proteins into peptides; lysosomal and autophagic pathways handle other selected or bulk cellular cargo.
 
 GLOSSARY
 Amino acid — Organic molecule used as a protein building block.

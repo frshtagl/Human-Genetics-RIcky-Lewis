@@ -545,8 +545,8 @@ Answer: C. Parent-of-origin marks regulate expression at selected loci.
 19. If an unaffected sibling's carrier probability is 2/3 and the reproductive partner's carrier probability for the same gene is 1/20, the affected-child risk is: A. 1/120 B. 1/20 C. 1/40 D. 1/60
 Answer: A. Multiply 2/3 × 1/20 × 1/4.
 
-20. Which statement about a VUS is correct? A. It is equivalent to a pathogenic variant B. It indicates insufficient evidence for confident classification at the time of assessment C. It should automatically guide irreversible treatment D. It proves that the patient has the disease
-Answer: B. A VUS is an uncertain classification, not a positive molecular diagnosis.
+20. Two relatives carry the same pathogenic variant but show different severity of the associated condition. This is best described as: A. Incomplete penetrance B. Variable expressivity C. Locus heterogeneity D. Anticipation
+Answer: B. Variable expressivity describes differences in severity or clinical features among people who express a condition associated with the same genetic cause.
 
 GLOSSARY
 Allele — one version of a DNA sequence at a locus.

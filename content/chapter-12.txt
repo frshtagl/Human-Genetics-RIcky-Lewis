@@ -182,8 +182,8 @@ Answer: B. A lesion can be repaired before it becomes a fixed sequence change.
 2. Which molecular event causes the classic sickle-cell HbS change? A. Loss of all alpha-globin genes B. Expansion of a CAG repeat C. Beta-globin p.Glu6Val substitution D. Deletion of the entire HBB gene
 Answer: C. The substitution of valine for glutamic acid promotes polymerisation of deoxygenated HbS.
 
-3. A four-base insertion occurs in a coding exon. What is the most likely immediate consequence? A. In-frame deletion B. Synonymous substitution C. DNA methylation D. Frameshift
-Answer: D. Four is not divisible by three, so the insertion shifts the downstream reading frame.
+3. A single-nucleotide substitution changes a codon so that it specifies a different amino acid without creating a stop codon. This is a: A. Nonsense variant B. Frameshift variant C. Synonymous variant D. Missense variant
+Answer: D. A missense variant changes the encoded amino acid; a nonsense variant creates a stop codon, whereas a frameshift alters the downstream reading frame.
 
 4. Which repeat expansion is associated with promoter hypermethylation and reduced FMR1 expression in fragile X syndrome? A. CAG in HTT B. CGG in FMR1 C. CTG in DMPK D. GAA in FXN
 Answer: B. A full FMR1 CGG expansion is commonly associated with promoter hypermethylation and transcriptional silencing.

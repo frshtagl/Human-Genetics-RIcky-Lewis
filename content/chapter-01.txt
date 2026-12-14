@@ -968,14 +968,14 @@ Answer: B. Ribosomes translate mRNA into a polypeptide.
 15. Which of the following is a functional RNA? A. tRNA B. Glycogen C. Cholesterol D. Collagen
 Answer: A. Transfer RNA delivers amino acids during translation.
 
-16. A one-base deletion in a protein-coding region will often: A. Always leave the protein unchanged B. Shift the reading frame C. Duplicate the entire chromosome D. Convert DNA directly into lipid
-Answer: B. A one-base deletion usually shifts the codon reading frame downstream of the deletion.
+16. A one-base deletion in a protein-coding region will often: A. Produce a synonymous substitution without changing the reading frame B. Shift the reading frame downstream of the deletion C. Remove one amino acid while preserving the reading frame D. Alter promoter methylation without changing the DNA sequence
+Answer: B. Because one base is not a multiple of three, the deletion usually shifts the reading frame for downstream codons.
 
 17. A DNA variant is: A. Always pathogenic B. Always inherited C. A sequence difference that requires interpretation D. Always a protein change
 Answer: C. A variant may be benign, pathogenic or uncertain and may or may not alter a protein.
 
-18. A variant detected in a tumour but not in sampled blood may be: A. Somatic B. Always inherited C. A mitochondrial haplogroup D. An allele frequency
-Answer: A. Tumour-acquired somatic variants may be absent from blood, although testing limitations matter.
+18. A variant detected in a tumour but not in sampled blood may be: A. A tumour-acquired somatic variant B. A constitutional germline variant present in most tissues C. A common polymorphism shared across the body D. A variant confined to the maternal mitochondrial lineage
+Answer: A. A tumour-acquired somatic variant may be absent from sampled blood, although assay sensitivity and tissue sampling limitations must be considered.
 
 19. Which statement about heritability is correct? A. It is a population-level estimate under defined conditions. B. It is the percentage of one person's trait caused by genes. C. It never changes between populations. D. It proves that the environment is unimportant.
 Answer: A. Heritability describes variation within a specified population and environment.
