@@ -103,7 +103,7 @@ A short module may omit sections that genuinely do not apply. Do not add filler 
 - Make the stem self-contained. State relevant population, assay, reference, inheritance model, denominator, age or experimental conditions whenever they affect the answer.
 - Avoid trick wording that tests reading speed rather than genetics. A difficult item should be difficult because the reasoning is meaningful.
 - Explain why the correct answer is correct and why the most tempting alternatives fail. For calculations, show the working and state the assumptions.
-- Map each question to a primary learning outcome, a C2/C3 cognitive level and a Basic/Intermediate/Advanced difficulty label in `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv`.
+- Map each question to a primary learning outcome and Basic/Intermediate/Advanced difficulty in `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv`; record its C2/C3 cognitive level in `docs/mcq-audit/MCQ_COGNITIVE_LEVEL_MAP.csv`.
 - Balance correct-answer positions across A–D; do not create predictable answer-letter cycles.
 - Review scientific correctness, option quality, ambiguity, duplication, answer-key agreement and learning-outcome coverage before calling a chapter complete.
 - Preserve existing short-answer practice when adding an MCQ section to a chapter; the two assessment formats serve different purposes.

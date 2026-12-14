@@ -19,12 +19,9 @@ Then verify the live repository state through GitHub.
 - Repository: frshtagl/Human-Genetics-RIcky-Lewis
 - Default branch: main
 - Approved development branch: genetics-depth-foundation
-- Open PR: #1, “Polish genetics chapters and native reading experience”
-- PR base: main
-- PR head: genetics-depth-foundation
-- Latest Rust-verified development head: 3b54daf808de3c05bbb09d29f5ed1db2bef53223.
-- PR #1 is open and GitHub reports mergeable=false.
-- Live comparison: main is 9 commits ahead and genetics-depth-foundation is 124 commits ahead of their common ancestor.
+- PR #1, “Polish genetics chapters and native reading experience”, was merged into `main` on 15 December 2026; the newer drawer UI is now on the repository default branch.
+- The Chapter 1 C2/C3 MCQ upgrade is being developed on `genetics-depth-foundation` and requires a new reviewed promotion PR after CI passes.
+- Always verify the current branch head, main head and PR state before further work.
 
 Do not commit directly to main. Do not force-push, reset shared history, merge/close/retarget PR #1 or replace the development branch without explicit owner authorization. Work on genetics-depth-foundation unless the owner changes direction.
 
@@ -83,7 +80,7 @@ The visual-refinement commit makes the masthead title flexible, slightly raises 
 ## 5.2 Content-quality audit branch (14 December 2026)
 
 - Review branch: `codex/content-quality-upgrade`, created from the approved `genetics-depth-foundation` baseline to isolate course-content changes from reader UI work.
-- The approved development branch contains 138 MCQs across Chapters 1 and 4–13. A separate reader-UI branch reported 160 parsed questions; do not copy that count into the approved branch or its release metadata.
+- The approved MCQ baseline contained 138 questions across Chapters 1 and 4–13 before the new chapter-by-chapter upgrade. The separate reader-UI branch once reported 160 parsed questions; do not copy that count into release metadata unless the current parser verifies it.
 - This upgrade restores explicit Chapter 2 and Chapter 3 learning outcomes; adds a Chapter 1 Hardy–Weinberg calculation, Chapter 3 adult-onset disease coverage, Chapter 7 Manhattan-plot interpretation and Chapter 8 common-versus-rare psychiatric genetics; updates the corresponding three existing mindmaps and high-yield one-liners; corrects an ambiguous maternal mtDNA question; and reorders existing MCQ options to remove predictable answer-letter cycles.
 - Phase 1 follow-up: corrected Chapter 2's four-class biomolecule heading and explicitly distinguished lipid classification from polymer structure; clarified the PCSK9 gain-of-function versus loss-of-function mechanisms and the inherited, early-life nature of familial hypercholesterolaemia in Chapter 3; added short-answer practice, high-yield points, references and aligned One-liners; reorganised the research source index into Chapters 1–13; corrected stale nine-chapter documentation; and separated automated MCQ structural checks from the still-pending full item-level content audit.
 - MCQ first-pass review: all 138 questions in Chapters 1 and 4–13 were checked for scientific correctness, best answer and explanation. No incorrect keys were identified. Three repeated assessment targets and twelve distractor sets were revised in commit `4b365c4192fb19b8e80967b06ded11f3653b6478`; all answer letters were preserved. See `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`. Question-to-learning-outcome mapping, difficulty labels and second-pass distractor calibration remain in progress.
@@ -157,7 +154,15 @@ Continue the master plan step by step. Make small tested changes, update the han
 - Chapter 1 is the first completed upgrade. Its 25 stable MCQ IDs remain intact; all 25 items were rewritten for contextual reasoning/application (9 C2, 16 C3), with 9 Intermediate and 16 Advanced items. All 16 Chapter 1 learning outcomes are mapped. Correct-answer positions are balanced A/B/C/D = 6/7/6/6.
 - Each Chapter 1 explanation now states the reasoning and addresses tempting distractors. Topics include sequence orientation, GC content, exon/UTR distinctions, genomics, exome limitations, alternative splicing, mitochondrial heteroplasmy, chromosome/chromatid counting, reference bias, pangenomes, differentiation, pharmacogenetics, transcription, frameshifts, somatic variants, VUS, Hardy–Weinberg, allele frequencies, heritability, metagenomics, forensic STRs, ancestry, consent and polygenic scores.
 - The source format remains compatible with `all_quiz_questions()`: each item has four inline A–D choices and an inline `Answer:` explanation. No parser or UI schema change was required for Chapter 1.
-- `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv` now includes a `cognitive_level` column. Chapter 1 is tagged C2/C3; other existing chapters are explicitly marked Pending until their chapter-level audit is completed.
+- `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv` retains its validator-required four-column schema. The new `docs/mcq-audit/MCQ_COGNITIVE_LEVEL_MAP.csv` tags Chapter 1 as C2/C3 and marks other existing chapters Pending until their chapter-level audit is completed.
 - Chapters 2 and 3 currently contain short-answer exercises and no MCQ bank. The owner now requests MCQs for all chapters. Preserve the short-answer work and add separate MCQ sections when those chapters are reached; update parser tests that currently expect no MCQs in Chapters 2–3.
 - Next sequence: Chapter 2, then Chapter 3, then Chapters 4–13 in order. For each chapter, first inspect learning outcomes and existing assessment, then rewrite/rebalance items, update mapping and audit log, validate parsed count/answers, and run Rust/CI checks before proceeding to the next chapter.
 - Do not inflate question counts just to increase volume. Retain useful existing questions and stable IDs; add items only where learning-outcome coverage or a meaningful application task is missing.
+
+
+## 5.4 CI correction after Chapter 1 MCQ upgrade
+
+- The first Chapter 1 content commit was `da83eb30f9f8daed40785f61034a4f8e48a47ea9`.
+- The first validation run failed before Rust compilation because `scripts/validate-study-assets.py` requires the exact four-column header `question_id,chapter_learning_outcome,difficulty,assessed_topic` in `MCQ_LEARNING_OUTCOME_MAP.csv`.
+- Do not change that validated schema. Restore its four-column structure and store C2/C3 metadata in the separate `MCQ_COGNITIVE_LEVEL_MAP.csv` file. Rerun all checks after this correction.
+- This was an audit-metadata schema failure, not an Android packaging or Rust source error. No release build from the failed run should be treated as valid.

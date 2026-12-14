@@ -26,7 +26,7 @@ Latest Rust-verified development commit: 3b54daf808de3c05bbb09d29f5ed1db2bef5322
 - Native text/table rendering, adjustable reading font size, bookmarks and FTS5 search.
 - Light/dark mode and teal, violet and amber accent palettes.
 - Full-screen mindmap image viewer with zoom and scroll-based panning.
-- Interactive Quiz with all 138 existing MCQs from Chapters 1 and 4–13, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2–3 retain separate short-answer exercises.
+- Interactive Quiz with the existing MCQ bank from Chapters 1 and 4–13, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. A new chapter-by-chapter C2/C3 quality upgrade is underway; Chapters 2–3 will gain MCQs while retaining their short-answer exercises.
 - Default application UI baseline: the newer expandable global study drawer, seven navigation destinations, chapter/section jumps, dark/light mode, teal/violet/amber palettes, and one-question-at-a-time Quiz with chapter filtering and previous/next controls. Do not restore the older navigation layout.
 - Android compile/target SDK: API 36 (build-tools 36.0.0).
 
@@ -184,3 +184,8 @@ The owner has requested a full-bank quality upgrade across all thirteen chapters
 5. Update parser tests and chapter filters when Chapters 2 and 3 gain MCQs. Keep the Quiz offline and preserve the existing one-question-at-a-time interface.
 
 Do not increase question counts without a learning-outcome or application-coverage reason.
+
+
+### CI correction — 15 December 2026
+
+The first Chapter 1 upgrade commit failed the shared asset validator because the existing `MCQ_LEARNING_OUTCOME_MAP.csv` validator requires its exact four-column schema. Preserve that file's schema and keep cognitive-level tags in the separate `MCQ_COGNITIVE_LEVEL_MAP.csv`. The failed validation occurred before Rust compilation or Android packaging; rerun the complete workflow after the schema correction.

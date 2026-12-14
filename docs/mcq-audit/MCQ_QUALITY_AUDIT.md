@@ -133,7 +133,7 @@ This is a first-pass scientific/key audit, not the end of assessment design. The
 - Rebuilt distractors around identifiable misconceptions rather than obviously unrelated alternatives.
 - Expanded each explanation to justify the correct answer and discriminate between the tempting alternatives.
 - Preserved four options, one best answer, stable question numbering and the existing app parser format.
-- Added explicit C2/C3 tags and retained difficulty and learning-outcome mapping in `MCQ_LEARNING_OUTCOME_MAP.csv`.
+- Added explicit C2/C3 tags in `MCQ_COGNITIVE_LEVEL_MAP.csv`; learning-outcome and difficulty mapping remain in `MCQ_LEARNING_OUTCOME_MAP.csv` with its validated schema.
 
 ### Coverage and accuracy checks
 
