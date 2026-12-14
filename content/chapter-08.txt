@@ -299,28 +299,28 @@ Answer: C. A synapse is the specialised junction through which a neuron communic
 2. Which structure acts as a central circadian pacemaker? A. Suprachiasmatic nucleus B. Cerebellum C. Hippocampus only D. Spinal cord
 Answer: A. The suprachiasmatic nucleus in the hypothalamus coordinates central circadian timing using environmental light information.
 
-3. PER2 is associated with: A. X inactivation B. familial advanced sleep phase in some families C. mitochondrial inheritance D. DNA ligation
+3. Certain PER2 variants have been reported in families with: A. Familial delayed sleep phase B. familial advanced sleep phase in some families C. Narcolepsy type 1 D. Restless legs syndrome
 Answer: B. Certain PER2 variants alter circadian timing and can cause familial advanced sleep phase.
 
 4. Cataplexy is: A. a brief loss of muscle tone, often triggered by emotion B. temporary inability to move when falling asleep or waking C. recurrent irresistible episodes of sleep D. a hallucination occurring only during full wakefulness
 Answer: A. Cataplexy is a brief loss of muscle tone, often triggered by strong emotion, and is characteristic of narcolepsy type 1.
 
-5. Tolerance means: A. withdrawal after stopping a drug B. needing a larger amount to achieve a similar effect after repeated exposure C. compulsive use despite harm D. a genetic test result
+5. Tolerance means: A. Withdrawal symptoms after dose reduction or cessation B. needing a larger amount to achieve a similar effect after repeated exposure C. Compulsive use despite significant harm D. An increased response to the same dose after repeated exposure
 Answer: B. Tolerance is a reduced response after repeated exposure; dependence and addiction are different concepts.
 
 6. Which statement about heritability of intelligence is correct? A. It proves intelligence cannot change. B. It is the percentage of IQ caused by one gene. C. It measures only school performance. D. It is a population-level estimate that depends on population and environment.
 Answer: D. Heritability estimates the genetic contribution to variation in a specified population and environment; it does not establish immutability.
 
-7. Which statement best describes bipolar disorder? A. It consists only of short mood changes during a day. B. It is identical to schizophrenia. C. It is always caused by one dominant gene. D. It can include episodes of depression and mania or hypomania.
+7. Which statement best describes bipolar disorder? A. Rapid mood changes within hours are sufficient to define the disorder B. It is defined by persistent psychosis without mood episodes C. Most cases are caused by one highly penetrant dominant variant D. It can include episodes of depression and mania or hypomania.
 Answer: D. Bipolar disorder includes episodes of depression and mania or hypomania.
 
 8. Which complement protein is specifically implicated in a model of excessive synaptic pruning in schizophrenia? A. C4A B. C1q C. C3 D. C5b-9
 Answer: A. C4A is a complement component implicated in a leading synaptic-pruning model; this is a proposed risk mechanism, not a complete explanation of schizophrenia.
 
-9. Trio sequencing compares: A. three unrelated affected adults B. three chromosomes from one cell C. an affected child and both biological parents D. only mitochondrial DNA
+9. Trio sequencing compares: A. Two affected siblings and one unaffected sibling B. One affected individual and one biological parent C. an affected child and both biological parents D. An affected individual and an unrelated matched control
 Answer: C. Trio analysis sequences the affected child and both biological parents, helping identify de novo and inherited variants.
 
-10. Neurexins and neuroligins are involved in: A. nucleotide synthesis B. synaptic adhesion and organisation C. haemoglobin production D. steroid conversion
+10. Neurexins and neuroligins are involved in: A. Pre- and postsynaptic adhesion and synapse organisation B. synaptic adhesion and organisation C. Chromosome segregation during meiosis D. Collagen assembly in connective tissue
 Answer: B. Neurexins and neuroligins are synaptic adhesion proteins that help organise communication between neurons.
 
 GLOSSARY
