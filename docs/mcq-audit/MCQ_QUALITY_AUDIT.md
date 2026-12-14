@@ -76,13 +76,31 @@ The machine-readable mapping is maintained in `docs/mcq-audit/MCQ_LEARNING_OUTCO
 - Difficulty labels are provisional until reviewed against an examination blueprint and learner performance.
 - Chapters 2 and 3 are excluded from the MCQ map because their short-answer exercises are a distinct assessment format.
 
+## Targeted second-pass distractor calibration
+
+A targeted second-pass calibration has now revised **29 question sets** across Chapters 1, 4, 6, 7, 8, 10, 11, 12 and 13. The purpose was to replace obviously unrelated or implausible alternatives with distractors drawn from neighbouring concepts, common misconceptions or closely related methods. The correct option letter, question count and answer-key entry were preserved.
+
+| Chapter | Questions revised | Main calibration focus |
+|---|---|---|
+| 1 | Q07, Q08, Q15, Q22, Q24, Q25 | Exon/splicing distinctions, RNA function, genomic methods, consent and differentiation |
+| 4 | Q07, Q08, Q11, Q16, Q17, Q18 | Dominant mechanisms, mosaicism, mitochondrial transmission, phenocopy, pedigree evidence and imprinting |
+| 6 | Q07, Q08 | XIST function and parent-of-origin disorders |
+| 7 | Q01 | Complex versus single-gene, environment-only and mitochondrial traits |
+| 8 | Q03, Q05, Q07, Q09, Q10 | Circadian phenotypes, tolerance, bipolar disorder, trio design and synaptic proteins |
+| 10 | Q04, Q05, Q06, Q08 | Ribosomal sites, ribozyme activity, termination and protein degradation |
+| 11 | Q02, Q06, Q07 | DNA methylation, RNA processing and microprotein/miRNA distinction |
+| 12 | Q05 | Distinguishing major DNA-repair pathways |
+| 13 | Q02 | Cytogenetic versus dosage and sequencing methods |
+
+This is a targeted improvement pass, **not a claim that all distractors are now psychometrically calibrated**. The remaining bank-wide review should assess ambiguity, option plausibility, cueing, difficulty balance and examination blueprint coverage.
+
 ## Remaining quality work
 
 This is a first-pass scientific/key audit, not the end of assessment design. The following work remains:
 
-1. Complete a second-pass review of distractor difficulty and avoid options that are still too easy for advanced learners.
+1. Complete the remaining question-by-question review of ambiguity, option plausibility, cueing and distractor quality; 29 targeted question sets have already been revised in the second pass.
 2. Compare question weighting against the intended examination blueprint.
 3. Validate provisional difficulty labels against learner performance when response data become available.
 4. Recheck clinical recommendations or classifications whenever the relevant source guidance changes.
 
-**Status:** First-pass scientific review complete; learning-outcome mapping and provisional difficulty labels are recorded for all 138 questions. Second-pass distractor calibration, examination-blueprint weighting and psychometric validation remain in progress.
+**Status:** First-pass scientific review complete; learning-outcome mapping and provisional difficulty labels are recorded for all 138 questions; 29 targeted distractor sets have received a second-pass revision. Full bank-wide distractor calibration, examination-blueprint weighting and psychometric validation remain in progress.
