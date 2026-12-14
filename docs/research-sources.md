@@ -18,6 +18,7 @@ The built-in study notes were written as original explanations based on the supp
 - NCBI Bookshelf, [Cell Biology](https://www.ncbi.nlm.nih.gov/books/NBK518839/) — National Library of Medicine overview updated September 25, 2025; covers organelles, cell cycle, cell death, differentiation, stem cells, membrane transport and signalling.
 - NCBI Bookshelf, [Cell Membranes](https://www.ncbi.nlm.nih.gov/books/NBK9928/) — phospholipid bilayers, membrane proteins, transport and signalling.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — chromosome, chromatin, nucleotide, ribosome and related terms.
+- National Institute of Environmental Health Sciences (NIEHS), [Microbiome](https://www.niehs.nih.gov/health/topics/science/microbiome) — body-site-specific microbial communities, host and environmental interactions, and effects of diet, medication and environmental exposures; last reviewed January 29, 2026.
 
 ## Chapter 3 — Meiosis, development and aging
 
@@ -29,6 +30,10 @@ The built-in study notes were written as original explanations based on the supp
 - CDC, [About Birth Defects](https://www.cdc.gov/birth-defects/about/index.html) — definitions and the multifactorial nature of birth defects.
 - Review, [Parental mosaicism for apparent de novo genetic variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC9995893/) — age-related patterns in de novo variants and the importance of interpreting population-level risks carefully.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — haploid, diploid, chromosome and genetic variation.
+- NIDDK, [Risk Factors for Type 2 Diabetes](https://www.niddk.nih.gov/Health-Information/Diabetes/Overview/Risk-Factors-Type-2-Diabetes) — inherited, age-related and modifiable risk factors.
+- CDC, [Heart Disease Risk Factors](https://www.cdc.gov/heart-disease/risk-factors/) — age, family history, medical conditions and lifestyle contributors to cardiovascular risk.
+- National Institute on Aging, [Alzheimer's Disease Genetics Fact Sheet](https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet) — APOE risk variants and rare familial early-onset variants.
+- National Cancer Institute, [The Genetics of Cancer](https://www.cancer.gov/about-cancer/causes-prevention/genetics) — somatic changes, inherited predisposition and environmental exposures.
 
 ## Chapter 4–5 — Inheritance and clinical interpretation
 - GeneReviews, [Glossary: Homoplasmy and Heteroplasmy](https://www.ncbi.nlm.nih.gov/books/NBK5191/) — definitions of mitochondrial DNA homoplasmy and heteroplasmy.
