@@ -488,50 +488,50 @@ SHORT-ANSWER QUESTIONS
 
 MCQ SELF-TEST
 
-1. The physical basis of Mendel's law of segregation is: A. Separation of homologous chromosomes during meiosis I B. DNA replication during S phase C. Separation of sister chromatids during mitosis only D. Random fertilization alone
-Answer: A. Homologous chromosomes carrying the two alleles separate during meiosis I.
+1. The physical basis of Mendel's law of segregation is: A. DNA replication during S phase B. Separation of homologous chromosomes during meiosis I C. Separation of sister chromatids during mitosis only D. Random fertilization alone
+Answer: B. Homologous chromosomes carrying the two alleles separate during meiosis I.
 
-2. A heterozygous autosomal dominant individual has children with a non-carrier partner. The transmission probability per pregnancy is: A. 25% B. 50% C. 75% D. 100%
-Answer: B. Each gamete from the heterozygous parent has a 1/2 probability of carrying the variant.
+2. A heterozygous autosomal dominant individual has children with a non-carrier partner. The transmission probability per pregnancy is: A. 25% B. 75% C. 100% D. 50%
+Answer: D. Each gamete from the heterozygous parent has a 1/2 probability of carrying the variant.
 
-3. Two heterozygous carriers of a fully penetrant autosomal recessive condition have a child. The probability of an affected genotype is: A. 1/2 B. 1/3 C. 1/4 D. 3/4
-Answer: C. The affected genotype requires inheritance of the pathogenic allele from both parents.
+3. Two heterozygous carriers of a fully penetrant autosomal recessive condition have a child. The probability of an affected genotype is: A. 1/2 B. 1/3 C. 3/4 D. 1/4
+Answer: D. The affected genotype requires inheritance of the pathogenic allele from both parents.
 
-4. The carrier probability for an unaffected sibling of an affected individual in a typical autosomal recessive family with two confirmed carrier parents is: A. 1/4 B. 1/2 C. 3/4 D. 2/3
-Answer: D. Excluding the affected genotype leaves three equally likely genotype combinations, two of which are carriers.
+4. The carrier probability for an unaffected sibling of an affected individual in a typical autosomal recessive family with two confirmed carrier parents is: A. 2/3 B. 1/4 C. 1/2 D. 3/4
+Answer: A. Excluding the affected genotype leaves three equally likely genotype combinations, two of which are carriers.
 
-5. Which observation is incompatible with transmission of the same X-linked variant from father to son? A. Affected father and affected son through the father's X chromosome B. Affected mother and affected son C. Affected father and affected daughter D. Carrier mother and affected son
-Answer: A. A father transmits his Y chromosome, not his X chromosome, to a son.
+5. Which observation is incompatible with transmission of the same X-linked variant from father to son? A. Affected mother and affected son B. Affected father and affected daughter C. Carrier mother and affected son D. Affected father and affected son through the father's X chromosome
+Answer: D. A father transmits his Y chromosome, not his X chromosome, to a son.
 
-6. A dominant disease caused by insufficient product from one functional gene copy is: A. Codominance B. Haploinsufficiency C. Complementation D. Independent assortment
-Answer: B. One functional copy does not supply enough product for normal function.
+6. A dominant disease caused by insufficient product from one functional gene copy is: A. Codominance B. Complementation C. Haploinsufficiency D. Independent assortment
+Answer: C. One functional copy does not supply enough product for normal function.
 
-7. An altered protein that interferes with the normal protein made by the other allele demonstrates: A. Haploinsufficiency B. Recessive inheritance by definition C. Dominant-negative effect D. Genetic drift
-Answer: C. The altered product disrupts the function of the normal product.
+7. An altered protein that interferes with the normal protein made by the other allele demonstrates: A. Haploinsufficiency B. Dominant-negative effect C. Recessive inheritance by definition D. Genetic drift
+Answer: B. The altered product disrupts the function of the normal product.
 
-8. A variant present in some parental germ cells but absent from sampled parental blood is an example of: A. Linkage equilibrium B. Complete penetrance C. Codominance D. Germline mosaicism
-Answer: D. Gonadal mosaicism can create recurrence risk even when blood testing is negative.
+8. A variant present in some parental germ cells but absent from sampled parental blood is an example of: A. Germline mosaicism B. Linkage equilibrium C. Complete penetrance D. Codominance
+Answer: A. Gonadal mosaicism can create recurrence risk even when blood testing is negative.
 
 9. Two different pathogenic variants in the same gene, one on each homolog, are: A. Compound heterozygous B. Homozygous C. Hemizygous D. Hemizygous dominant
 Answer: A. The two different alleles are in trans and can produce a recessive disorder.
 
-10. The probability of two independent carrier-by-carrier pregnancies both producing an affected child is: A. 1/4 B. 1/16 C. 1/8 D. 1/2
-Answer: B. Multiply 1/4 by 1/4.
+10. The probability of two independent carrier-by-carrier pregnancies both producing an affected child is: A. 1/4 B. 1/8 C. 1/16 D. 1/2
+Answer: C. Multiply 1/4 by 1/4.
 
-11. A parent with a pathogenic mitochondrial DNA variant may transmit it to: A. Sons only B. Children of any sex, with variable transmission and expression C. Daughters only D. No children
-Answer: B. Maternal transmission occurs to children of any sex; heteroplasmy makes expression variable.
+11. A mother carrying a pathogenic mitochondrial DNA variant may transmit it to: A. Sons only B. Children of any sex, with variable mutant load and expression C. Daughters only D. No children
+Answer: B. Mitochondrial DNA is usually maternally inherited. Heteroplasmy and the mitochondrial bottleneck can produce different mutant loads and clinical expression among offspring.
 
-12. Which mechanism is associated with an altered protein having increased or new activity? A. Loss of function B. Haploinsufficiency only C. Gain of function D. Nondisjunction
-Answer: C. Gain-of-function variants increase, alter or misregulate activity.
+12. Which mechanism is associated with an altered protein having increased or new activity? A. Gain of function B. Loss of function C. Haploinsufficiency only D. Nondisjunction
+Answer: A. Gain-of-function variants increase, alter or misregulate activity.
 
-13. A family history that appears to skip a generation may be explained by: A. Reduced penetrance B. Small family size C. Late onset D. All of the above
-Answer: D. Each can obscure an otherwise dominant pattern.
+13. A family history that appears to skip a generation may be explained by: A. Reduced penetrance B. All of the above C. Small family size D. Late onset
+Answer: B. Each can obscure an otherwise dominant pattern.
 
-14. A negative exome result: A. Means no variant was identified within the test's technical and interpretive scope B. Excludes all genetic disease C. Excludes every structural variant D. Proves the condition is environmental
-Answer: A. Every test has limits in coverage, variant detection and interpretation.
+14. A negative exome result: A. Excludes all genetic disease B. Excludes every structural variant C. Means no variant was identified within the test's technical and interpretive scope D. Proves the condition is environmental
+Answer: C. Every test has limits in coverage, variant detection and interpretation.
 
-15. A father with an X-linked variant transmits his variant-bearing X chromosome to: A. All sons B. All daughters C. Half of sons D. Half of daughters
-Answer: B. Daughters receive the father's X chromosome in the usual XX/XY model.
+15. A father with an X-linked variant transmits his variant-bearing X chromosome to: A. All sons B. Half of sons C. Half of daughters D. All daughters
+Answer: D. Daughters receive the father's X chromosome in the usual XX/XY model.
 
 16. Which is the best definition of a phenocopy? A. Two variants in the same gene B. A variant that is always benign C. An environmental or different cause that produces a similar phenotype D. A chromosome inherited from one parent only
 Answer: C. Similar clinical appearances can arise from different causes.
@@ -539,14 +539,14 @@ Answer: C. Similar clinical appearances can arise from different causes.
 17. A pedigree is best considered: A. Definitive proof of a specific variant B. A substitute for laboratory testing C. A way to determine penetrance from one individual D. A hypothesis-generating family record that must be interpreted with clinical and molecular evidence
 Answer: D. Pedigrees support hypotheses but rarely prove the molecular diagnosis alone.
 
-18. Genomic imprinting means: A. Expression of selected genes depends on parent of origin B. All genes are expressed equally from both parents C. Mitochondrial DNA is replicated only in the father D. Every allele is silenced after fertilization
-Answer: A. Parent-of-origin marks regulate expression at selected loci.
+18. Genomic imprinting means: A. All genes are expressed equally from both parents B. Mitochondrial DNA is replicated only in the father C. Expression of selected genes depends on parent of origin D. Every allele is silenced after fertilization
+Answer: C. Parent-of-origin marks regulate expression at selected loci.
 
-19. If an unaffected sibling's carrier probability is 2/3 and the reproductive partner's carrier probability for the same gene is 1/20, the affected-child risk is: A. 1/20 B. 1/120 C. 1/40 D. 1/60
-Answer: B. Multiply 2/3 × 1/20 × 1/4.
+19. If an unaffected sibling's carrier probability is 2/3 and the reproductive partner's carrier probability for the same gene is 1/20, the affected-child risk is: A. 1/120 B. 1/20 C. 1/40 D. 1/60
+Answer: A. Multiply 2/3 × 1/20 × 1/4.
 
-20. Which statement about a VUS is correct? A. It is equivalent to a pathogenic variant B. It should automatically guide irreversible treatment C. It indicates insufficient evidence for confident classification at the time of assessment D. It proves that the patient has the disease
-Answer: C. A VUS is an uncertain classification, not a positive molecular diagnosis.
+20. Which statement about a VUS is correct? A. It is equivalent to a pathogenic variant B. It indicates insufficient evidence for confident classification at the time of assessment C. It should automatically guide irreversible treatment D. It proves that the patient has the disease
+Answer: B. A VUS is an uncertain classification, not a positive molecular diagnosis.
 
 GLOSSARY
 Allele — one version of a DNA sequence at a locus.
