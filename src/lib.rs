@@ -870,6 +870,16 @@ mod chapter_navigation_tests {
     }
 
     #[test]
+    fn reader_icon_decodes_at_its_design_size() {
+        let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .join("assets/human-genetics-icon.png");
+        let size = slint::Image::load_from_path(&path)
+            .expect("The shared reader icon must be a complete PNG")
+            .size();
+        assert_eq!((size.width, size.height), (384, 384));
+    }
+
+    #[test]
     fn chapter_two_keeps_its_verified_section_and_stem_cell_hierarchy() {
         let chapter = chapters().into_iter().find(|chapter| chapter.number == 2)
             .expect("Chapter 2 is embedded");

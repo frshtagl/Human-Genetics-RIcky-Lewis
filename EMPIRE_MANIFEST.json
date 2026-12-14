@@ -4,7 +4,7 @@
   "last_updated": "2026-12-14",
   "last_verified_at": "2026-12-14T12:01:56.012Z",
   "last_verified_commit": "db9056f8a55e3f28b0f9baf4847d79f01ca82402",
-  "last_commit_summary": "All 138 MCQs are mapped to chapter learning outcomes and provisional difficulty labels; the CI validator checks complete IDs, outcome ranges and difficulty values. Twenty-nine targeted distractor sets were revised without changing the bank size or answer positions. Chapter 4 Q13 now tests two-generation transmission with age-specific penetrance, and Q15 now tests maternal X-linked transmission and carrier-daughter risk to avoid overlap with Q05. The latest content tree requires fresh CI verification; full-bank distractor calibration, examination-blueprint weighting and physical-device QA remain pending.",
+  "last_commit_summary": "Maps fit the live preview or full-screen canvas and zoom from that overview. The shared reader icon was restored from its SVG. Slint 1.19 phone-width rendering covered the Chapter 4 quiz and map overlay. Physical-device gesture checks remain pending.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -312,7 +312,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "All 138 MCQs are mapped to chapter learning outcomes and provisional difficulty labels; the CI validator checks complete IDs, outcome ranges and difficulty values. Twenty-nine targeted distractor sets were revised without changing the bank size or answer positions. Chapter 4 Q13 now tests two-generation transmission with age-specific penetrance, and Q15 now tests maternal X-linked transmission and carrier-daughter risk to avoid overlap with Q05. The latest content tree requires fresh CI verification; full-bank distractor calibration, examination-blueprint weighting and physical-device QA remain pending.",
+    "last_commit_summary": "Maps fit the live preview or full-screen canvas and zoom from that overview. The shared reader icon was restored from its SVG. Slint 1.19 phone-width rendering covered the Chapter 4 quiz and map overlay. Physical-device gesture checks remain pending.",
     "checklist": [
       {
         "step": 1,
