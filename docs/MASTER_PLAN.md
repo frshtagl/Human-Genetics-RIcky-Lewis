@@ -104,6 +104,9 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Remove duplicate One-liners and enforce exactly 60 unique statements per chapter in CI.
 - [x] Complete a focused structural, learning-outcome, reference and assessment audit of Chapters 1–9; Chapter 4 is independently authored and was reviewed against its own objective map because no source chapter PDF is included.
 - [x] Review Chapters 2, 3 and 5 structural conventions; expand Chapter 2 learning outcomes and restore source-aligned Chapter 3 outcomes.
+- [x] Correct Chapter 2's four-class biological-molecule explanation, distinguish lipid classification from covalent polymer structure, and add aligned active recall, high-yield and One-liner material.
+- [x] Correct Chapter 3's PCSK9 gain-of-function/loss-of-function distinction and clarify the inherited early-life LDL-C elevation of familial hypercholesterolaemia; add a self-test, high-yield point and references.
+- [x] Reorganise the research-source index into chapter order, add the missing Chapter 6 source section, and align content-format documentation with thirteen chapters and 780 One-liners.
 - [x] Validate the 138-question bank's parser structure and answer-position distribution through automated regression checks; correct the ambiguous maternal mtDNA stem and rebalance answer positions.
 - [ ] Complete and record an item-by-item scientific review of all 138 MCQs for one defensible answer, distractor plausibility, explanation accuracy, duplication and learning-outcome coverage.
 - [ ] Introduce stable concept IDs and section-level cross-chapter links after the complete content audit.

@@ -2,9 +2,9 @@
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
   "last_updated": "2026-12-14",
-  "last_verified_at": "2026-12-14T11:34:09.029Z",
-  "last_verified_commit": "19c92e90a34e42af9d94d15dbd5d158c261c0cd9",
-  "last_commit_summary": "Final course-content tree validated successfully: Rust all-target checks and tests passed; all 25 mindmap sources rendered/validated; 780 one-liners validated; AAB release contract and manifest schema passed; Android arm64 APK built and artifact uploaded successfully. The 138-question bank and all chapter-content invariants remain intact. A new signed AAB was not produced on this review branch.",
+  "last_verified_at": "2026-12-14T12:01:56.012Z",
+  "last_verified_commit": "db9056f8a55e3f28b0f9baf4847d79f01ca82402",
+  "last_commit_summary": "Phase 1 course-content review commit db9056f8a55e3f28b0f9baf4847d79f01ca82402 passed Rust all-target checks and tests (run 49279614814), all 25 mindmap and 780 One-liner validations, AAB release-contract validation, manifest schema validation, PDF importer syntax and local book configuration. Android arm64 APK build and artifact upload passed (run 49279614741; artifact 16746994001; 12,845,476 bytes). PR #5 remains open and unmerged. No new signed AAB was produced on this review branch. The full item-by-item scientific/distractor audit of the 138 MCQs and physical-device QA remain pending.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -272,7 +272,8 @@
     "The owner explicitly approved chapter-wide PlantUML mindmaps, an image-style open/zoom/pan viewer and expanded chapter-wise One-liners. These are in scope; do not add chapters beyond Chapter 13 or unrelated study systems without approval.",
     "When expanding Quiz, parse the existing MCQ formats in Chapters 1 and 4–13, verify every option and answer key, and retain explanations. Do not misclassify the short-answer self-tests in Chapters 2 and 3 or invent answers.",
     "Do not switch the visible Quiz UI to the full 138-question model as a reveal-all list; add chapter filtering and per-question selection/feedback/score first.",
-    "Keep the Quiz in per-question selection mode with chapter filtering and feedback; do not regress to reveal-all answers. Keep Chapters 2–3 short-answer exercises distinct. The current Quiz is untimed."
+    "Keep the Quiz in per-question selection mode with chapter filtering and feedback; do not regress to reveal-all answers. Keep Chapters 2–3 short-answer exercises distinct. The current Quiz is untimed.",
+    "Automated MCQ parser and answer-position checks are structural only. Do not describe all 138 MCQs as scientifically reviewed until a question-by-question audit log records the stem, key, distractors, explanation and learning-outcome alignment."
   ],
   "verified_milestones": [
     {
@@ -311,7 +312,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Final course-content tree validated successfully: Rust all-target checks and tests passed; all 25 mindmap sources rendered/validated; 780 one-liners validated; AAB release contract and manifest schema passed; Android arm64 APK built and artifact uploaded successfully. The 138-question bank and all chapter-content invariants remain intact. A new signed AAB was not produced on this review branch.",
+    "last_commit_summary": "Phase 1 course-content review commit db9056f8a55e3f28b0f9baf4847d79f01ca82402 passed Rust all-target checks and tests (run 49279614814), all 25 mindmap and 780 One-liner validations, AAB release-contract validation, manifest schema validation, PDF importer syntax and local book configuration. Android arm64 APK build and artifact upload passed (run 49279614741; artifact 16746994001; 12,845,476 bytes). PR #5 remains open and unmerged. No new signed AAB was produced on this review branch. The full item-by-item scientific/distractor audit of the 138 MCQs and physical-device QA remain pending.",
     "checklist": [
       {
         "step": 1,
@@ -430,8 +431,8 @@
       },
       {
         "step": 24,
-        "task": "Review all 138 MCQs for one defensible answer, plausible distractors, explanations, coverage and duplication; correct the maternal mtDNA stem and remove predictable answer-position cycles while preserving the bank.",
-        "status": "completed"
+        "task": "Complete and record an item-by-item scientific review of all 138 MCQs for one defensible answer, distractor plausibility, explanation accuracy, duplication and learning-outcome coverage. Automated parsing and answer-position checks are complete but do not constitute a full content audit.",
+        "status": "pending"
       },
       {
         "step": 25,
