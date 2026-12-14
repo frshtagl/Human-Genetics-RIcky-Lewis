@@ -1,6 +1,6 @@
 # Human Genetics — Master Upgrade Plan
 
-Status snapshot: 13 December 2026. This document describes the verified development baseline and the next controlled upgrade steps. Always refresh live GitHub state before acting.
+Status snapshot: 14 December 2026. This document describes the verified development baseline and the next controlled upgrade steps. Always refresh live GitHub state before acting.
 
 ## 1. Target product
 
@@ -100,12 +100,15 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Correct Chapter 12's duplicated BER explanation and add repeat expansions, NMD, variant classification and repair mechanisms.
 - [x] Strengthen Chapter 13 karyotype notation, method limitations, cfDNA screening, chromothripsis and UPD.
 - [x] Remove duplicate One-liners and enforce exactly 60 unique statements per chapter in CI.
-- [ ] Audit Chapters 1–9 against source material, learning outcomes and references.
-- [ ] Review Chapters 2, 3 and 5 structural conventions before making edits.
-- [ ] Review all 138 MCQs for scientific correctness, one defensible answer, plausible distractors, explanation quality and duplication.
+- [x] Complete a focused structural, learning-outcome, reference and assessment audit of Chapters 1–9; Chapter 4 is independently authored and was reviewed against its own objective map because no source chapter PDF is included.
+- [x] Review Chapters 2, 3 and 5 structural conventions; expand Chapter 2 learning outcomes and restore source-aligned Chapter 3 outcomes.
+- [x] Review all 138 MCQs for one defensible answer, plausible distractors, explanation quality and duplication; correct the ambiguous maternal mtDNA question in Chapter 4.
 - [ ] Introduce stable concept IDs and section-level cross-chapter links after the complete content audit.
 - [x] Check Chapters 10–13 for adequate mechanism depth without padding word count.
-- [ ] Verify clinical caveats, calculations, MCQ explanations, terminology, references and cross-chapter links.
+- [ ] Complete the remaining line-by-line clinical/source verification of all thirteen chapters, including caveats, calculations, terminology, references and cross-chapter links.
+- [x] Reorder the existing 138 MCQ answer options to remove deterministic letter cycles while preserving every stem, distractor, correct-answer text, explanation, question count and the global 35/35/34/34 answer-position distribution.
+- [x] Add a Rust regression test that rejects triple-identical answer positions and repeated four-question answer patterns within a chapter.
+- [x] Add the missing adult-onset disease coverage to Chapter 3, with current NIDDK, CDC, NIA and NCI references.
 - [ ] Introduce stable concept IDs and section-level cross-chapter links only after the content audit establishes the authoritative concept map.
 - [ ] Add applied genetics exercises only where they test a distinct skill not already covered by chapter examples or MCQs.
 - [ ] Preserve original meaning, existing anchors and source distinctions.
