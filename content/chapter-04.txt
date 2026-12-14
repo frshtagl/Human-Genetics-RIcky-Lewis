@@ -20,6 +20,7 @@ By the end of this chapter, you should be able to:
 • Explain why dominant disease can result from haploinsufficiency, dominant-negative effects or gain-of-function variants.
 • Recognize de novo variants, germline mosaicism, variable penetrance, anticipation, imprinting and other exceptions that can mislead pedigree interpretation.
 • Communicate the difference between a Mendelian transmission probability and an individual's probability of developing disease.
+• Explain why a negative genetic test, including a negative exome result, does not exclude every genetic diagnosis.
 
 CHAPTER SNAPSHOT
 A single-gene disorder is associated primarily with variation in one gene, but its inheritance pattern is determined by several interacting features:
