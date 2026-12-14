@@ -431,7 +431,7 @@
       },
       {
         "step": 24,
-        "task": "Complete the second-pass MCQ quality review: map all 138 questions to learning outcomes, assign difficulty labels, and assess remaining distractor quality and duplication. The first-pass scientific/key review of all 138 questions, three repeated-target revisions and twelve distractor improvements are recorded in docs/mcq-audit/MCQ_QUALITY_AUDIT.md.",
+        "task": "Complete the second-pass MCQ quality review: map all 138 questions to learning outcomes, assign difficulty labels, and assess remaining distractor quality and duplication. The first-pass scientific/key review, three repeated-target revisions, twelve distractor improvements and three learning-outcome coverage refinements are recorded in docs/mcq-audit/MCQ_QUALITY_AUDIT.md.",
         "status": "in_progress"
       },
       {

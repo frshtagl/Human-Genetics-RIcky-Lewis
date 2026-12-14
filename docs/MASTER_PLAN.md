@@ -28,7 +28,7 @@ Latest Rust-verified development commit: 3b54daf808de3c05bbb09d29f5ed1db2bef5322
 - Full-screen mindmap image viewer with zoom and scroll-based panning.
 - Interactive Quiz with all 138 existing MCQs from Chapters 1 and 4–13, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2–3 retain separate short-answer exercises.
 
-Assessment-quality status: the first-pass scientific/key review of all 138 MCQs is documented in `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`; no incorrect correct-answer keys were identified. Three repeated assessment targets and twelve distractor sets were improved. Learning-outcome mapping, difficulty labels and second-pass distractor calibration remain in progress.
+Assessment-quality status: the first-pass scientific/key review of all 138 MCQs is documented in `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`; no incorrect correct-answer keys were identified. Three repeated targets, twelve distractor sets and three under-tested learning-outcome items were improved. Question-to-objective mapping, difficulty labels and second-pass distractor calibration remain in progress.
 - Optional private local textbook package; private PDFs and extracted pages remain outside the public repository.
 
 Latest verified checks and Android artifacts (not all from the same commit):
@@ -109,6 +109,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Reorganise the research-source index into chapter order, add the missing Chapter 6 source section, and align content-format documentation with thirteen chapters and 780 One-liners.
 - [x] Validate the 138-question bank's parser structure and answer-position distribution through automated regression checks; correct the ambiguous maternal mtDNA stem and rebalance answer positions.
 - [x] Complete a first-pass scientific/key review of all 138 MCQs; record coverage and revisions in `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`.
+- [x] Refocus three under-tested questions to cover epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging without increasing the 138-question bank.
 - [ ] Complete question-to-learning-outcome mapping, difficulty labels and second-pass distractor calibration for all 138 MCQs.
 - [ ] Introduce stable concept IDs and section-level cross-chapter links after the complete content audit.
 - [x] Check Chapters 10–13 for adequate mechanism depth without padding word count.
