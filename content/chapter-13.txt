@@ -192,7 +192,7 @@ MCQ SELF-TEST
 1. What does 47,XX,+21 indicate? A. 45 chromosomes and one X B. 47 chromosomes, XX complement and an extra chromosome 21 C. 46 chromosomes with a balanced translocation D. 47 chromosomes with an extra X
 Answer: B. The first number is the total chromosome count, XX is the sex-chromosome complement, and +21 identifies the extra chromosome.
 
-2. Which method is generally best suited to detect a balanced reciprocal translocation? A. Chromosomal microarray alone B. Whole-exome sequencing alone C. Routine biochemical testing D. Karyotyping
+2. Which method is generally best suited to detect a balanced reciprocal translocation? A. A. Chromosomal microarray alone B. Whole-exome sequencing alone C. SNP genotyping array alone D. Karyotyping
 Answer: D. Karyotyping can display large balanced exchanges; a dosage-only microarray generally cannot detect a balanced translocation.
 
 3. A positive cfDNA screen for trisomy 21 should be interpreted as: A. A definitive fetal diagnosis B. Proof of a maternal chromosome disorder C. A screening result that needs diagnostic confirmation D. A normal karyotype
