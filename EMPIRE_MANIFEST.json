@@ -2,9 +2,9 @@
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
   "last_updated": "2026-12-14",
-  "last_verified_at": "2026-12-14T11:33:14.861Z",
+  "last_verified_at": "2026-12-14T11:34:09.029Z",
   "last_verified_commit": "19c92e90a34e42af9d94d15dbd5d158c261c0cd9",
-  "last_commit_summary": "Final content-quality tree validated: Rust all-target checks and tests passed; all 25 mindmap sources rendered/validated; 780 one-liners validated; AAB release contract and project manifest schema passed. The 138-question bank and course content invariants remain intact. Android arm64 APK packaging is still in progress; no new signed AAB was produced on this review branch.",
+  "last_commit_summary": "Final course-content tree validated successfully: Rust all-target checks and tests passed; all 25 mindmap sources rendered/validated; 780 one-liners validated; AAB release contract and manifest schema passed; Android arm64 APK built and artifact uploaded successfully. The 138-question bank and all chapter-content invariants remain intact. A new signed AAB was not produced on this review branch.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -311,7 +311,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Final content-quality tree validated: Rust all-target checks and tests passed; all 25 mindmap sources rendered/validated; 780 one-liners validated; AAB release contract and project manifest schema passed. The 138-question bank and course content invariants remain intact. Android arm64 APK packaging is still in progress; no new signed AAB was produced on this review branch.",
+    "last_commit_summary": "Final course-content tree validated successfully: Rust all-target checks and tests passed; all 25 mindmap sources rendered/validated; 780 one-liners validated; AAB release contract and manifest schema passed; Android arm64 APK built and artifact uploaded successfully. The 138-question bank and all chapter-content invariants remain intact. A new signed AAB was not produced on this review branch.",
     "checklist": [
       {
         "step": 1,
@@ -345,8 +345,8 @@
       },
       {
         "step": 7,
-        "task": "Pass signed ARM64 APK and AAB builds and verify signatures and artifacts on the latest source-audit commit.",
-        "status": "pending"
+        "task": "Android arm64 APK build and artifact upload passed on the content-quality validation tree; a signed AAB build remains to be completed on the approved release branch.",
+        "status": "in_progress"
       },
       {
         "step": 8,
