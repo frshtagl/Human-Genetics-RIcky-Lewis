@@ -342,10 +342,10 @@ Answer: B. The gene can be autosomal or sex-linked; expression is restricted to 
 6. What is the main function of X inactivation? A. To remove one X chromosome from every cell. B. To change DNA sequence in the inactive X. C. To prevent meiosis. D. To balance expression of many X-linked genes in cells with more than one X.
 Answer: D. X inactivation reduces the dosage difference for many X-linked genes. It does not remove the chromosome or change its DNA sequence.
 
-7. The XIST gene is important because it: A. encodes a hormone receptor. B. activates SRY. C. repairs Y-chromosome deletions. D. produces RNA that helps coat and silence the X chromosome from which it is transcribed.
+7. The XIST gene is important because it: A. Encodes a protein that activates transcription from both X chromosomes B. Recruits SRY to the X chromosome C. Encodes an enzyme that reactivates the inactive X chromosome D. produces RNA that helps coat and silence the X chromosome from which it is transcribed.
 Answer: D. XIST is a long non-coding RNA that helps establish silencing across the X chromosome.
 
-8. Prader-Willi syndrome classically results from loss of: A. the normally active paternal contribution in the imprinted chromosome 15 region. B. the maternal mitochondrial genome. C. both X chromosomes. D. the Y-chromosome AZF region.
+8. Prader-Willi syndrome classically results from loss of: A. the normally active paternal contribution in the imprinted chromosome 15 region. B. Loss of maternal UBE3A expression in neurons C. Deletion of the short arm of chromosome 5 D. A maternally inherited mitochondrial DNA deletion
 Answer: A. The syndrome reflects loss of expression of genes that are normally active from the paternal chromosome 15 contribution.
 
 9. Which statement best distinguishes genomic imprinting from anticipation? A. Imprinting is caused only by DNA deletion. B. Imprinting changes expression according to parental origin; anticipation often reflects repeat expansion across generations. C. Anticipation is parent-specific methylation. D. They are identical terms.
