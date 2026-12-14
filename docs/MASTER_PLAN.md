@@ -28,7 +28,7 @@ Latest Rust-verified development commit: 3b54daf808de3c05bbb09d29f5ed1db2bef5322
 - Full-screen mindmap image viewer with zoom and scroll-based panning.
 - Interactive Quiz with all 138 existing MCQs from Chapters 1 and 4–13, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2–3 retain separate short-answer exercises.
 
-Assessment-quality status: the 138-question bank passes parser-structure and answer-position regression checks. A complete, documented item-by-item scientific review of every stem, correct answer, distractor and explanation remains pending; do not describe the bank as fully content-audited until that review is recorded.
+Assessment-quality status: the first-pass scientific/key review of all 138 MCQs is documented in `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`; no incorrect correct-answer keys were identified. Three repeated assessment targets and twelve distractor sets were improved. Learning-outcome mapping, difficulty labels and second-pass distractor calibration remain in progress.
 - Optional private local textbook package; private PDFs and extracted pages remain outside the public repository.
 
 Latest verified checks and Android artifacts (not all from the same commit):
@@ -108,7 +108,8 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Correct Chapter 3's PCSK9 gain-of-function/loss-of-function distinction and clarify the inherited early-life LDL-C elevation of familial hypercholesterolaemia; add a self-test, high-yield point and references.
 - [x] Reorganise the research-source index into chapter order, add the missing Chapter 6 source section, and align content-format documentation with thirteen chapters and 780 One-liners.
 - [x] Validate the 138-question bank's parser structure and answer-position distribution through automated regression checks; correct the ambiguous maternal mtDNA stem and rebalance answer positions.
-- [ ] Complete and record an item-by-item scientific review of all 138 MCQs for one defensible answer, distractor plausibility, explanation accuracy, duplication and learning-outcome coverage.
+- [x] Complete a first-pass scientific/key review of all 138 MCQs; record coverage and revisions in `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`.
+- [ ] Complete question-to-learning-outcome mapping, difficulty labels and second-pass distractor calibration for all 138 MCQs.
 - [ ] Introduce stable concept IDs and section-level cross-chapter links after the complete content audit.
 - [x] Check Chapters 10–13 for adequate mechanism depth without padding word count.
 - [ ] Complete the remaining line-by-line clinical/source verification of all thirteen chapters, including caveats, calculations, terminology, references and cross-chapter links.

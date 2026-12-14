@@ -273,7 +273,7 @@
     "When expanding Quiz, parse the existing MCQ formats in Chapters 1 and 4–13, verify every option and answer key, and retain explanations. Do not misclassify the short-answer self-tests in Chapters 2 and 3 or invent answers.",
     "Do not switch the visible Quiz UI to the full 138-question model as a reveal-all list; add chapter filtering and per-question selection/feedback/score first.",
     "Keep the Quiz in per-question selection mode with chapter filtering and feedback; do not regress to reveal-all answers. Keep Chapters 2–3 short-answer exercises distinct. The current Quiz is untimed.",
-    "Automated MCQ parser and answer-position checks are structural only. Do not describe all 138 MCQs as scientifically reviewed until a question-by-question audit log records the stem, key, distractors, explanation and learning-outcome alignment."
+    "The first-pass scientific/key review of all 138 MCQs is recorded in docs/mcq-audit/MCQ_QUALITY_AUDIT.md. Do not describe learning-outcome mapping, difficulty labelling or second-pass distractor calibration as complete until those are recorded."
   ],
   "verified_milestones": [
     {
@@ -431,8 +431,8 @@
       },
       {
         "step": 24,
-        "task": "Complete and record an item-by-item scientific review of all 138 MCQs for one defensible answer, distractor plausibility, explanation accuracy, duplication and learning-outcome coverage. Automated parsing and answer-position checks are complete but do not constitute a full content audit.",
-        "status": "pending"
+        "task": "Complete the second-pass MCQ quality review: map all 138 questions to learning outcomes, assign difficulty labels, and assess remaining distractor quality and duplication. The first-pass scientific/key review of all 138 questions, three repeated-target revisions and twelve distractor improvements are recorded in docs/mcq-audit/MCQ_QUALITY_AUDIT.md.",
+        "status": "in_progress"
       },
       {
         "step": 25,
