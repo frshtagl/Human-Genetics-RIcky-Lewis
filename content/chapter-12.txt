@@ -189,7 +189,7 @@ Answer: D. A missense variant changes the encoded amino acid; a nonsense variant
 4. Which repeat expansion is associated with promoter hypermethylation and reduced FMR1 expression in fragile X syndrome? A. CAG in HTT B. CGG in FMR1 C. CTG in DMPK D. GAA in FXN
 Answer: B. A full FMR1 CGG expansion is commonly associated with promoter hypermethylation and transcriptional silencing.
 
-5. Which pathway primarily removes bulky UV-induced DNA photoproducts in human cells? A. BER B. Translation C. NER D. NHEJ
+5. Which pathway primarily removes bulky UV-induced DNA photoproducts in human cells? A. BER B. Mismatch repair C. NER D. Non-homologous end joining
 Answer: C. Nucleotide excision repair removes a short DNA segment containing the helix-distorting lesion.
 
 6. A family has a pathogenic variant in a mismatch-repair gene and microsatellite instability in a tumour. Which syndrome is most directly associated with this pattern? A. Xeroderma pigmentosum B. Fragile X syndrome C. Sickle-cell disease D. Lynch syndrome
