@@ -24,8 +24,8 @@ concurrency:
 
 env:
   CARGO_TERM_COLOR: always
-  ANDROID_PLATFORM: "android-35"
-  ANDROID_BUILD_TOOLS: "35.0.0"
+  ANDROID_PLATFORM: "android-36"
+  ANDROID_BUILD_TOOLS: "36.0.0"
   ANDROID_NDK_VERSION: "30.0.16248370"
   CARGO_NDK_PLATFORM: "26"
   RUST_TARGET: "aarch64-linux-android"
@@ -127,7 +127,7 @@ jobs:
           # cargo-ndk sets ANDROID_PLATFORM to the native API level (26) for
           # its nested Cargo build. Slint's android-build helper also reads
           # ANDROID_PLATFORM to locate android.jar, so pin ANDROID_JAR to the
-          # installed compile SDK (API 35) while keeping the NDK minimum at 26.
+          # installed compile SDK (API 36) while keeping the NDK minimum at 26.
           echo "ANDROID_JAR=${ANDROID_JAR_PATH}" >> "$GITHUB_ENV"
           echo "ANDROID_HOME=${SDK_ROOT}" >> "$GITHUB_ENV"
           echo "ANDROID_SDK_ROOT=${SDK_ROOT}" >> "$GITHUB_ENV"
@@ -204,17 +204,17 @@ jobs:
             fi
           done
 
-          KEYSTORE_PATH="$RUNNER_TEMP/human-genetics-upload.jks"
+          KEYSTORE_PATH="$RUNNER_TEMP/human-genetics-upload.p12"
           printf '%s' "$ANDROID_UPLOAD_KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE_PATH"
           chmod 600 "$KEYSTORE_PATH"
 
-          keytool -list \
+          keytool -list -storetype PKCS12 \
             -keystore "$KEYSTORE_PATH" \
             -storepass "$ANDROID_UPLOAD_STORE_PASSWORD" \
             -alias "$ANDROID_UPLOAD_KEY_ALIAS" >/dev/null
 
           mkdir -p dist
-          keytool -export -rfc \
+          keytool -export -rfc -storetype PKCS12 \
             -keystore "$KEYSTORE_PATH" \
             -storepass "$ANDROID_UPLOAD_STORE_PASSWORD" \
             -alias "$ANDROID_UPLOAD_KEY_ALIAS" \
