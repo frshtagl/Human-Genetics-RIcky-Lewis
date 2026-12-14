@@ -320,7 +320,7 @@ Answer: A. C4A is a complement component implicated in a leading synaptic-prunin
 9. Trio sequencing compares: A. Two affected siblings and one unaffected sibling B. One affected individual and one biological parent C. an affected child and both biological parents D. An affected individual and an unrelated matched control
 Answer: C. Trio analysis sequences the affected child and both biological parents, helping identify de novo and inherited variants.
 
-10. Neurexins and neuroligins are involved in: A. Pre- and postsynaptic adhesion and synapse organisation B. synaptic adhesion and organisation C. Chromosome segregation during meiosis D. Collagen assembly in connective tissue
+10. Neurexins and neuroligins are involved in: A. A. Vesicular packaging and release of neurotransmitters B. synaptic adhesion and organisation C. Chromosome segregation during meiosis D. Collagen assembly in connective tissue
 Answer: B. Neurexins and neuroligins are synaptic adhesion proteins that help organise communication between neurons.
 
 GLOSSARY
