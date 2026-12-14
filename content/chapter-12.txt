@@ -176,29 +176,29 @@ ACTIVE RECALL
 
 MCQ SELF-TEST
 
-1. Which statement best distinguishes DNA damage from mutation? A. Damage is a lesion that may be repaired; mutation is a permanent sequence change B. Damage is always inherited C. Mutation is always harmful D. Damage only affects proteins
-Answer: A. A lesion can be repaired before it becomes a fixed sequence change.
+1. Which statement best distinguishes DNA damage from mutation? A. Damage is always inherited B. Damage is a lesion that may be repaired; mutation is a permanent sequence change C. Mutation is always harmful D. Damage only affects proteins
+Answer: B. A lesion can be repaired before it becomes a fixed sequence change.
 
-2. Which molecular event causes the classic sickle-cell HbS change? A. Loss of all alpha-globin genes B. Beta-globin p.Glu6Val substitution C. Expansion of a CAG repeat D. Deletion of the entire HBB gene
-Answer: B. The substitution of valine for glutamic acid promotes polymerisation of deoxygenated HbS.
+2. Which molecular event causes the classic sickle-cell HbS change? A. Loss of all alpha-globin genes B. Expansion of a CAG repeat C. Beta-globin p.Glu6Val substitution D. Deletion of the entire HBB gene
+Answer: C. The substitution of valine for glutamic acid promotes polymerisation of deoxygenated HbS.
 
-3. A four-base insertion occurs in a coding exon. What is the most likely immediate consequence? A. In-frame deletion B. Synonymous substitution C. Frameshift D. DNA methylation
-Answer: C. Four is not divisible by three, so the insertion shifts the downstream reading frame.
+3. A four-base insertion occurs in a coding exon. What is the most likely immediate consequence? A. In-frame deletion B. Synonymous substitution C. DNA methylation D. Frameshift
+Answer: D. Four is not divisible by three, so the insertion shifts the downstream reading frame.
 
-4. Which repeat expansion is associated with promoter hypermethylation and reduced FMR1 expression in fragile X syndrome? A. CAG in HTT B. CTG in DMPK C. CGG in FMR1 D. GAA in FXN
-Answer: C. A full FMR1 CGG expansion is commonly associated with promoter hypermethylation and transcriptional silencing.
+4. Which repeat expansion is associated with promoter hypermethylation and reduced FMR1 expression in fragile X syndrome? A. CAG in HTT B. CGG in FMR1 C. CTG in DMPK D. GAA in FXN
+Answer: B. A full FMR1 CGG expansion is commonly associated with promoter hypermethylation and transcriptional silencing.
 
-5. Which pathway primarily removes bulky UV-induced DNA photoproducts in human cells? A. BER B. Translation C. NHEJ D. NER
-Answer: D. Nucleotide excision repair removes a short DNA segment containing the helix-distorting lesion.
+5. Which pathway primarily removes bulky UV-induced DNA photoproducts in human cells? A. BER B. Translation C. NER D. NHEJ
+Answer: C. Nucleotide excision repair removes a short DNA segment containing the helix-distorting lesion.
 
-6. A family has a pathogenic variant in a mismatch-repair gene and microsatellite instability in a tumour. Which syndrome is most directly associated with this pattern? A. Lynch syndrome B. Xeroderma pigmentosum C. Fragile X syndrome D. Sickle-cell disease
-Answer: A. Lynch syndrome is associated with inherited mismatch-repair defects and microsatellite instability.
+6. A family has a pathogenic variant in a mismatch-repair gene and microsatellite instability in a tumour. Which syndrome is most directly associated with this pattern? A. Xeroderma pigmentosum B. Fragile X syndrome C. Sickle-cell disease D. Lynch syndrome
+Answer: D. Lynch syndrome is associated with inherited mismatch-repair defects and microsatellite instability.
 
-7. Which statement best distinguishes homologous recombination from non-homologous end joining? A. HR repairs only RNA B. HR uses a homologous template; NHEJ directly rejoins DNA ends C. NHEJ always uses a sister chromatid D. Both pathways remove UV dimers
-Answer: B. HR can copy information from an intact homologous template, whereas NHEJ joins the broken ends directly.
+7. Which statement best distinguishes homologous recombination from non-homologous end joining? A. HR uses a homologous template; NHEJ directly rejoins DNA ends B. HR repairs only RNA C. NHEJ always uses a sister chromatid D. Both pathways remove UV dimers
+Answer: A. HR can copy information from an intact homologous template, whereas NHEJ joins the broken ends directly.
 
-8. A clinical laboratory reports a variant of uncertain significance (VUS). What is the most appropriate interpretation? A. It confirms the suspected disease B. It is automatically benign C. It should not be used alone for clinical decision-making D. It proves the gene is unrelated to disease
-Answer: C. A VUS reflects insufficient evidence for a pathogenic or benign classification and must be interpreted with the clinical context.
+8. A clinical laboratory reports a variant of uncertain significance (VUS). What is the most appropriate interpretation? A. It should not be used alone for clinical decision-making B. It confirms the suspected disease C. It is automatically benign D. It proves the gene is unrelated to disease
+Answer: A. A VUS reflects insufficient evidence for a pathogenic or benign classification and must be interpreted with the clinical context.
 
 GLOSSARY
 Allelic disease — Different disorders caused by different variants in the same gene.
