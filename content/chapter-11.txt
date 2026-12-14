@@ -147,7 +147,7 @@ MCQ SELF-TEST
 1. Which statement best describes the broad modern use of “transcriptome”? A. All DNA in a cell B. All proteins in plasma C. Only ribosomal proteins D. All RNA transcripts detected in a cell or tissue
 Answer: D. In broad usage, transcriptome includes coding and noncoding RNA transcripts; some textbooks use the narrower mRNA definition.
 
-2. A promoter CpG island becomes heavily methylated. What is the most likely general consequence? A. Increased transcription in every context B. A frameshift mutation C. Reduced transcription through altered factor binding and recruitment of repressive proteins D. Automatic chromosome duplication
+2. A promoter CpG island becomes heavily methylated. What is the most likely general consequence? A. Increased promoter accessibility and transcription B. No effect because DNA methylation occurs only in introns C. Reduced transcription through altered factor binding and recruitment of repressive proteins D. Immediate deletion of the methylated promoter
 Answer: C. Promoter-associated CpG methylation is commonly linked to repression, although the effect depends on genomic context.
 
 3. Which histone mark is commonly associated with active promoters? A. H3K27me3 B. H3K4me3 C. H3K9me3 D. DNA 5mC at a promoter
@@ -159,10 +159,10 @@ Answer: B. DNMT1 preferentially recognises hemi-methylated DNA and helps copy th
 5. Which sequence correctly describes canonical animal miRNA processing? A. Dicer → Drosha → Exportin-5 → ribosome B. DNMT1 → TET → spliceosome C. Drosha–DGCR8 → Exportin-5 → Dicer → Argonaute/RISC D. RNA polymerase → proteasome → ribosome
 Answer: C. The pri-miRNA is processed in the nucleus, exported as a precursor, cut by Dicer and loaded into Argonaute/RISC.
 
-6. A splice-site variant causes an exon to be skipped. Which process has been directly altered? A. Pre-mRNA splicing B. DNA replication C. Chromosome segregation D. Protein glycosylation
+6. A splice-site variant causes an exon to be skipped. Which process has been directly altered? A. Pre-mRNA splicing B. RNA editing C. Polyadenylation D. Translation initiation
 Answer: A. Splice-site changes can alter exon recognition and produce abnormal transcript isoforms.
 
-7. Which statement correctly distinguishes a microprotein from a microRNA? A. A microprotein is a translated short polypeptide; a microRNA is a noncoding RNA B. Both are DNA sequences C. A microRNA is a histone D. A microprotein is a spliceosome
+7. Which statement correctly distinguishes a microprotein from a microRNA? A. A microprotein is a translated short polypeptide; a microRNA is a noncoding RNA B. A noncoding RNA that base-pairs with target mRNAs C. A histone variant that changes chromatin structure D. A spliceosomal small nuclear RNA
 Answer: A. Microproteins arise from translated small open reading frames, whereas miRNAs regulate target RNAs.
 
 8. Which statement about LINEs and SINEs is correct? A. Both are always protein-coding genes B. SINEs encode their own reverse transcriptase C. LINEs are tandem repeats at telomeres D. LINEs are autonomous retrotransposons; SINEs use machinery supplied by other elements
