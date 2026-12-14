@@ -2,7 +2,9 @@
 
 The built-in study notes were written as original explanations based on the supplied chapter topics and checked against the following authoritative educational references. They are intended for learning, not clinical decision-making.
 
-## Chapter 1 — DNA, genes and genomics
+## Chapter 1 — DNA, genes, genomics and population genetics
+
+### Core DNA, gene and genomics references
 
 - National Human Genome Research Institute (NHGRI), [DNA Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet) — DNA, chromosomes, nuclear and mitochondrial DNA, and genome organization.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — alleles, chromosomes, exome, genome, genotype, phenotype, gene regulation and related terminology.
@@ -13,114 +15,7 @@ The built-in study notes were written as original explanations based on the supp
 - Centers for Disease Control and Prevention (CDC), [Genetics Basics](https://www.cdc.gov/genomics-and-health/about/) — DNA, genes, chromosomes and the relationship between genetics and health.
 - MedlinePlus Genetics, [What is DNA?](https://medlineplus.gov/genetics/understanding/basics/dna/) and [What is genetic testing?](https://medlineplus.gov/genetics/understanding/testing/genetictesting/) — accessible explanations of DNA and the scope and limitations of genetic testing.
 
-## Chapter 2 — Cells
-
-- NCBI Bookshelf, [Cell Biology](https://www.ncbi.nlm.nih.gov/books/NBK518839/) — National Library of Medicine overview updated September 25, 2025; covers organelles, cell cycle, cell death, differentiation, stem cells, membrane transport and signalling.
-- NCBI Bookshelf, [Cell Membranes](https://www.ncbi.nlm.nih.gov/books/NBK9928/) — phospholipid bilayers, membrane proteins, transport and signalling.
-- NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — chromosome, chromatin, nucleotide, ribosome and related terms.
-- National Institute of Environmental Health Sciences (NIEHS), [Microbiome](https://www.niehs.nih.gov/health/topics/science/microbiome) — body-site-specific microbial communities, host and environmental interactions, and effects of diet, medication and environmental exposures; last reviewed January 29, 2026.
-
-## Chapter 3 — Meiosis, development and aging
-
-- NCBI Bookshelf, [Meiosis](https://www.ncbi.nlm.nih.gov/books/NBK26840/) — chromosome pairing, crossing over, reductional and equational divisions.
-- NCBI Bookshelf, [Embryology, Week 1](https://www.ncbi.nlm.nih.gov/books/NBK554562/) and [Embryology, Fertilization](https://www.ncbi.nlm.nih.gov/books/NBK542186/) — fertilization, cleavage, morula, blastocyst and early development.
-- OpenStax, [Embryonic Development](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development) — gastrulation, implantation, and embryonic/fetal period terminology.
-- MedlinePlus Genetics, [Inheritance Patterns](https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/) — inheritance concepts, including mitochondrial inheritance.
-- MedlinePlus Genetics, [Hutchinson-Gilford Progeria Syndrome](https://medlineplus.gov/genetics/condition/hutchinson-gilford-progeria-syndrome/) — LMNA variants and the abnormal lamin A protein.
-- CDC, [About Birth Defects](https://www.cdc.gov/birth-defects/about/index.html) — definitions and the multifactorial nature of birth defects.
-- Review, [Parental mosaicism for apparent de novo genetic variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC9995893/) — age-related patterns in de novo variants and the importance of interpreting population-level risks carefully.
-- NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — haploid, diploid, chromosome and genetic variation.
-- NIDDK, [Risk Factors for Type 2 Diabetes](https://www.niddk.nih.gov/Health-Information/Diabetes/Overview/Risk-Factors-Type-2-Diabetes) — inherited, age-related and modifiable risk factors.
-- CDC, [Heart Disease Risk Factors](https://www.cdc.gov/heart-disease/risk-factors/) — age, family history, medical conditions and lifestyle contributors to cardiovascular risk.
-- National Institute on Aging, [Alzheimer's Disease Genetics Fact Sheet](https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet) — APOE risk variants and rare familial early-onset variants.
-- National Cancer Institute, [The Genetics of Cancer](https://www.cancer.gov/about-cancer/causes-prevention/genetics) — somatic changes, inherited predisposition and environmental exposures.
-
-## Chapter 4–5 — Inheritance and clinical interpretation
-- GeneReviews, [Glossary: Homoplasmy and Heteroplasmy](https://www.ncbi.nlm.nih.gov/books/NBK5191/) — definitions of mitochondrial DNA homoplasmy and heteroplasmy.
-
-- ClinGen, [Variant Classification Guidance](https://www.clinicalgenome.org/tools/clingen-variant-classification-guidance) — expert recommendations for applying ACMG/AMP variant interpretation criteria; page updated July 2025.
-- Richards et al., [ACMG/AMP Standards and Guidelines for the Interpretation of Sequence Variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/) — five-tier classification framework and the principle that a VUS should not be used as a clinical decision-making result.
-- GeneReviews, [Primary Mitochondrial Disorders Overview](https://www.ncbi.nlm.nih.gov/books/NBK1224/) — mtDNA and nuclear causes, maternal transmission, heteroplasmy and tissue-specific threshold effects.
-
-## Application and implementation references
-
-- Slint, [Rust documentation](https://docs.rs/slint/latest/slint/) and [ListView documentation](https://docs.slint.dev/latest/docs/slint/reference/std-widgets/views/listview/) — native UI and model-backed lists.
-- Slint, [Image element](https://docs.slint.dev/latest/docs/slint/reference/elements/image/) and [Image types](https://docs.slint.dev/latest/docs/slint/reference/property-types/images/) — local image rendering and supported formats.
-
-## Editorial rules
-
-- Prefer current, authoritative sources for definitions and biological mechanisms.
-- Distinguish association from causation and risk from certainty.
-- Do not describe every DNA variant as harmful.
-- Treat population-level age-related risks as statistical patterns, not individual predictions.
-- Keep clinical testing and treatment decisions within the scope of qualified healthcare professionals.
-
-
-## Chapter 5 — Beyond Mendel's Laws
-
-- NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — allele, epistasis, polygenic traits, haplotypes and related terms.
-- GeneReviews, [Achondroplasia](https://www.ncbi.nlm.nih.gov/books/NBK1152/) — FGFR3 mechanism, de novo variants, inheritance and reproductive risks; updated 2026.
-- Morgan et al., [Genome-wide study of hair colour in UK Biobank explains most of the SNP heritability](https://www.nature.com/articles/s41467-018-07691-z), *Nature Communications* (2018) — MC1R and additional modifier loci in hair pigmentation.
-- NCBI Bookshelf, [The ABO Blood Group](https://www.ncbi.nlm.nih.gov/books/NBK2267/) and [The Hh Blood Group](https://www.ncbi.nlm.nih.gov/books/NBK2268/) — ABO codominance, H-antigen synthesis and the Bombay phenotype.
-- MedlinePlus Genetics, [Reduced Penetrance and Variable Expressivity](https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/) — definitions and clinical examples.
-- GeneReviews, [Familial Hypercholesterolemia](https://www.ncbi.nlm.nih.gov/books/NBK174884/) — LDLR, APOB and PCSK9 mechanisms; heterozygous and biallelic disease.
-- National Lipid Association, [Update on Familial Hypercholesterolemia: Expert Clinical Consensus](https://www.lipidjournal.com/article/S1933-2874(26)00010-3/fulltext), *Journal of Clinical Lipidology* (2026) — current semidominant/gene-dosage framing.
-- NCBI Bookshelf, [Genetic Testing](https://www.ncbi.nlm.nih.gov/books/NBK425801/) — allelic heterogeneity, locus heterogeneity, penetrance and variable expressivity.
-- MedlinePlus Genetics, [Mitochondrial DNA](https://medlineplus.gov/genetics/chromosome/mitochondrial-dna/) — 37 mtDNA genes, oxidative phosphorylation and heteroplasmy.
-- GeneReviews, [Primary Mitochondrial Disorders Overview](https://www.ncbi.nlm.nih.gov/books/NBK1224/) — mtDNA and nuclear causes, inheritance patterns and clinical interpretation.
-- GeneReviews, [MELAS](https://www.ncbi.nlm.nih.gov/books/NBK1233/) — MT-TL1 variants, heteroplasmy, tissue distribution and threshold effects.
-- NIH, [LDlink: Understanding Linkage Disequilibrium](https://ldlink.nih.gov/help) — population-level LD, haplotypes and LD measures.
-- NCBI Bookshelf, [Mapping Genomes](https://www.ncbi.nlm.nih.gov/books/NBK21116/) — recombination, linkage maps and LOD-score analysis.
-- Nature Genetics, [Guidance for estimating penetrance of monogenic disease-causing variants in population cohorts](https://www.nature.com/articles/s41588-024-01842-3) (2024) — ascertainment bias and population-based penetrance estimation.
-
-## Chapter 5 editorial checks
-
-- Correct OCR errors in the supplied PDF's MC1R references; do not use MC7R or MCIR.
-- Describe complete dominance as a phenotype relationship, not proof that the recessive allele is never expressed.
-- Describe familial hypercholesterolemia with its gene-dosage and semidominant features rather than presenting it as a universal simple incomplete-dominance model.
-- Distinguish mtDNA disorders from mitochondrial disorders caused by nuclear-gene variants.
-- Treat mitochondrial mutation-rate comparisons as context-dependent.
-- Explain that a LOD score measures statistical evidence for linkage, not physical distance.
-- Distinguish physical linkage within families from linkage disequilibrium in populations.
-
-
-## Chapter 4 — Single-gene inheritance
-
-- MedlinePlus Genetics, [Inheritance Patterns](https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/) — autosomal dominant/recessive, X-linked, Y-linked, codominant and mitochondrial inheritance.
-- OpenStax Biology 2e, [Laws of Inheritance](https://openstax.org/books/biology/pages/12-3-laws-of-inheritance) — segregation, independent assortment, probability and extensions of Mendelian inheritance.
-- NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — allele, genotype, phenotype, haplotype, linkage and related terminology.
-- GeneReviews, [Huntington Disease](https://www.ncbi.nlm.nih.gov/books/NBK1305/) — HTT CAG repeat ranges, anticipation, parent-of-origin instability and predictive testing.
-- NHGRI, [Duchenne Muscular Dystrophy](https://www.genome.gov/Genetic-Disorders/Duchenne-Muscular-Dystrophy) — X-linked inheritance and manifestations in carrier females.
-- CDC, [Genetic Testing](https://www.cdc.gov/genomics-and-health/counseling-testing/genetic-testing.html) — test selection, secondary findings and the difference between clinical and direct-to-consumer testing.
-- ACMG/AMP, [Standards and Guidelines for the Interpretation of Sequence Variants](https://pubmed.ncbi.nlm.nih.gov/25741868/) — five-tier variant classification and evidence framework.
-- ClinGen, [Gene-Disease Validity SOP Version 12](https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedures-version-12/) — current framework for evaluating evidence that variation in a gene causes a disease; released February 2026.
-
-## Master curriculum — cross-cutting references
-
-- NCBI Bookshelf, [Molecular Biology of the Cell](https://www.ncbi.nlm.nih.gov/books/NBK21054/) — DNA replication, repair, recombination, transcription, RNA processing and translation.
-- HGVS, [General Variant Description Recommendations](https://hgvs-nomenclature.org/stable/recommendations/general/) — reference sequences and standardized variant descriptions at DNA, RNA and protein levels.
-- ClinGen, [Gene-Disease Validity Curation](https://www.clinicalgenome.org/curation-activities/gene-disease-validity/) — evidence-based gene–disease relationships.
-- ClinGen, [Dosage Sensitivity Curation](https://www.clinicalgenome.org/curation-activities/dosage-sensitivity/) — haploinsufficiency and triplosensitivity evidence.
-- CPIC, [Clinical Pharmacogenetics Implementation Consortium Guidelines](https://www.clinpgx.org/cpic/guidelines) — use of available genotype results to guide selected medication decisions.
-- National Cancer Institute, [Cancer Genetics Overview](https://www.cancer.gov/publications/pdq/information-summaries/genetics/overview-hp-pdq) — germline and somatic variation and hereditary cancer concepts.
-- NCBI Bookshelf, [Genetic Testing: Current Approaches](https://www.ncbi.nlm.nih.gov/books/NBK279899/) — strengths and limitations of sequencing, chromosomal microarray and other test modalities.
-- NHGRI, [Educational Resources](https://www.genome.gov/About-Genomics/Educational-Resources) — genomics education and healthcare-provider resources.
-- Nature Reviews Genetics, [Principles and methods for transferring polygenic risk scores across global populations](https://www.nature.com/articles/s41576-023-00637-2) (2024) — ancestry-related limits to polygenic score transferability.
-- EMBL-EBI, [Evaluating Polygenic Score Performance](https://www.ebi.ac.uk/training/online/courses/polygenic-scores-pgs-catalog/pgs-development-and-evaluation/evaluating-pgs-performance/) — population composition, ancestry and model-performance considerations.
-- ClinGen, [Gene-Disease Validity SOP Version 12](https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedures-version-12/) (2026) — updated gene–disease evidence curation framework.
-
-## Chapter 4 editorial checks
-
-- A 50% transmission probability is not automatically a 50% probability of clinical disease when penetrance is incomplete or age-dependent.
-- An unaffected sibling's 2/3 carrier probability applies only under the stated fully penetrant autosomal recessive carrier-parent model.
-- Do not claim that heterozygous females are always asymptomatic in X-linked disorders.
-- Do not assume that a negative parental blood test excludes germline mosaicism.
-- Distinguish mitochondrial DNA disorders from disorders caused by nuclear genes encoding mitochondrial proteins.
-- A VUS is not a positive molecular diagnosis; variant classification and patient-level diagnosis are distinct.
-- A negative test only addresses variant classes within that assay's validated technical and interpretive scope.
-
-
-## Expanded Chapter 1 — genome architecture, sequencing and global genomics
+### Expanded genome architecture, sequencing and pangenome references
 
 - NHGRI, [DNA Sequencing Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet) — sequencing principles, technology development and the scale of the human genome.
 - NHGRI, [Human Genome Project Fact Sheet](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project) — HGP milestones, the limitations of early assemblies and the 2022 T2T completion milestone.
@@ -136,7 +31,11 @@ The built-in study notes were written as original explanations based on the supp
 - NHGRI, [Informed Consent](https://www.genome.gov/about-genomics/policy-issues/Informed-Consent) — consent considerations for long-term storage, data sharing, unexpected findings and familial implications.
 - NIH Human Microbiome Project, [HMP resources](https://www.hmpdacc.org/hmp/hmp/) and [About the Human Microbiome](https://www.hmpdacc.org/ihmp/overview/) — marker-gene and shotgun metagenomic approaches to microbial communities.
 
-## Chapter 1 editorial checks
+### Population-genetics supplement
+
+- OpenStax, [Biology 2e, Section 19.1: Population Evolution](https://openstax.org/books/biology-2e/pages/19-1-population-evolution) — Hardy–Weinberg equilibrium, genotype-frequency equations and illustrative carrier-frequency calculations.
+
+### Editorial checks
 
 - State genome size as an approximate haploid nuclear genome length; do not confuse it with the diploid DNA content of a typical somatic cell.
 - Distinguish the exome from the whole genome and specify that clinical exome capture and coverage vary by assay.
@@ -151,8 +50,19 @@ The built-in study notes were written as original explanations based on the supp
 - Explain that metagenomic associations do not by themselves prove causation.
 - Preserve informed consent, privacy, family implications, group-level risks and equitable representation as core genomics ethics topics.
 
+## Chapter 2 — Cells, biological molecules, stem cells and chromosome architecture
 
-## Chapter 2 — Stem-cell biology and chromosome architecture
+### Core cell biology references
+
+- NCBI Bookshelf, [Cell Biology](https://www.ncbi.nlm.nih.gov/books/NBK518839/) — National Library of Medicine overview updated September 25, 2025; covers organelles, cell cycle, cell death, differentiation, stem cells, membrane transport and signalling.
+- NCBI Bookshelf, [Cell Membranes](https://www.ncbi.nlm.nih.gov/books/NBK9928/) — phospholipid bilayers, membrane proteins, transport and signalling.
+- NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — chromosome, chromatin, nucleotide, ribosome and related terms.
+- National Institute of Environmental Health Sciences (NIEHS), [Microbiome](https://www.niehs.nih.gov/health/topics/science/microbiome) — body-site-specific microbial communities, host and environmental interactions, and effects of diet, medication and environmental exposures; last reviewed January 29, 2026.
+
+- OpenStax, [Biology, Section 3.1: Synthesis of Biological Macromolecules](https://openstax.org/books/biology/pages/3-1-synthesis-of-biological-macromolecules) — broad classification of the four biological molecule groups and the distinction between monomer/polymer synthesis.
+- Runnels CM, Lanier KA, Williams JK, et al. [Folding, Assembly, and Persistence: The Essential Nature and Origins of Biopolymers](https://doi.org/10.1007/s00239-018-9876-2). *Journal of Molecular Evolution*. 2018;86:598–610 — the three principal biopolymer classes and why lipids are not covalent polymers of repeating monomers.
+
+### Stem-cell and chromosome architecture references
 
 - National Institutes of Health, [Stem Cell Basics](https://stemcells.nih.gov/info/basics/stc-basics/) — self-renewal, potency, embryonic and adult stem cells, iPSC reprogramming, laboratory characterization, disease modelling and translational limitations.
 - International Society for Stem Cell Research, [Guidelines for Stem Cell Research and Clinical Translation, Version 1.2 (August 2025)](https://www.isscr.org/resources/guidelines-for-stem-cell-research) — scientific and ethical principles for stem-cell research and clinical translation; the August 2025 Version 1.2 update is targeted to stem-cell-based embryo models (SCBEMs), while other sections remain as published in 2021.
@@ -180,8 +90,24 @@ The built-in study notes were written as original explanations based on the supp
 - Do not describe a balanced chromosome rearrangement as automatically harmless.
 - Explain that karyotype, FISH, chromosomal microarray and sequencing are complementary methods with different detection limits.
 
+## Chapter 3 — Meiosis, development, prenatal genetics and aging
 
-## Chapter 3 — Meiosis, prenatal genetics and aging
+### Core meiosis, development and aging references
+
+- NCBI Bookshelf, [Meiosis](https://www.ncbi.nlm.nih.gov/books/NBK26840/) — chromosome pairing, crossing over, reductional and equational divisions.
+- NCBI Bookshelf, [Embryology, Week 1](https://www.ncbi.nlm.nih.gov/books/NBK554562/) and [Embryology, Fertilization](https://www.ncbi.nlm.nih.gov/books/NBK542186/) — fertilization, cleavage, morula, blastocyst and early development.
+- OpenStax, [Embryonic Development](https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development) — gastrulation, implantation, and embryonic/fetal period terminology.
+- MedlinePlus Genetics, [Inheritance Patterns](https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/) — inheritance concepts, including mitochondrial inheritance.
+- MedlinePlus Genetics, [Hutchinson-Gilford Progeria Syndrome](https://medlineplus.gov/genetics/condition/hutchinson-gilford-progeria-syndrome/) — LMNA variants and the abnormal lamin A protein.
+- CDC, [About Birth Defects](https://www.cdc.gov/birth-defects/about/index.html) — definitions and the multifactorial nature of birth defects.
+- Review, [Parental mosaicism for apparent de novo genetic variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC9995893/) — age-related patterns in de novo variants and the importance of interpreting population-level risks carefully.
+- NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — haploid, diploid, chromosome and genetic variation.
+- NIDDK, [Risk Factors for Type 2 Diabetes](https://www.niddk.nih.gov/Health-Information/Diabetes/Overview/Risk-Factors-Type-2-Diabetes) — inherited, age-related and modifiable risk factors.
+- CDC, [Heart Disease Risk Factors](https://www.cdc.gov/heart-disease/risk-factors/) — age, family history, medical conditions and lifestyle contributors to cardiovascular risk.
+- National Institute on Aging, [Alzheimer's Disease Genetics Fact Sheet](https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet) — APOE risk variants and rare familial early-onset variants.
+- National Cancer Institute, [The Genetics of Cancer](https://www.cancer.gov/about-cancer/causes-prevention/genetics) — somatic changes, inherited predisposition and environmental exposures.
+
+### Prenatal genetics and aging references
 
 - Society for Maternal-Fetal Medicine, Consult Series #74: Cell-free DNA screening for aneuploidies: Updated guidance (first published 18 November 2025; ACOG-endorsed). https://doi.org/10.1002/pmf2.70139 — cfDNA screening for trisomies 21, 18 and 13; opt-in sex-chromosome screening; no routine general-population microdeletion screening; counselling and diagnostic follow-up for positive or nonreportable results.
 - Huang W, Li X, Yang H, Huang H. The impact of maternal age on aneuploidy in oocytes. Ageing Research Reviews. 2024;97:102292. https://doi.org/10.1016/j.arr.2024.102292 — cohesin, spindle, kinetochore, checkpoint and metabolic mechanisms in oocyte aneuploidy.
@@ -190,7 +116,110 @@ The built-in study notes were written as original explanations based on the supp
 
 Editorial caveat: cfDNA is screening, not diagnosis; the pregnancy-associated fraction is mainly placental. CVS samples placenta, so confined placental mosaicism can complicate interpretation. Maternal-age effects on oocyte aneuploidy involve interacting mechanisms and should not be reduced to a deterministic individual prediction.
 
+- GeneReviews, [Familial Hypercholesterolemia](https://www.ncbi.nlm.nih.gov/books/NBK174884/) — PCSK9 gain-of-function variants as a cause of familial hypercholesterolaemia and the contrasting LDL-lowering effect of loss-of-function variants.
+
+### Editorial checks
+
+- Distinguish PCSK9 gain-of-function variants, which can cause familial hypercholesterolaemia, from loss-of-function variants, which lower LDL-C by increasing hepatic LDL-receptor availability.
+- Do not imply familial hypercholesterolaemia is an adult-onset disorder; LDL-C elevation is present from birth, although atherosclerotic complications may appear prematurely.
+
+Editorial caveat: cfDNA is screening, not diagnosis; the pregnancy-associated fraction is mainly placental. CVS samples placenta, so confined placental mosaicism can complicate interpretation. Maternal-age effects on oocyte aneuploidy involve interacting mechanisms and should not be reduced to a deterministic individual prediction.
+
+## Chapter 4 — Single-gene inheritance
+
+### References
+
+- MedlinePlus Genetics, [Inheritance Patterns](https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/) — autosomal dominant/recessive, X-linked, Y-linked, codominant and mitochondrial inheritance.
+- OpenStax Biology 2e, [Laws of Inheritance](https://openstax.org/books/biology/pages/12-3-laws-of-inheritance) — segregation, independent assortment, probability and extensions of Mendelian inheritance.
+- NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — allele, genotype, phenotype, haplotype, linkage and related terminology.
+- GeneReviews, [Huntington Disease](https://www.ncbi.nlm.nih.gov/books/NBK1305/) — HTT CAG repeat ranges, anticipation, parent-of-origin instability and predictive testing.
+- NHGRI, [Duchenne Muscular Dystrophy](https://www.genome.gov/Genetic-Disorders/Duchenne-Muscular-Dystrophy) — X-linked inheritance and manifestations in carrier females.
+- CDC, [Genetic Testing](https://www.cdc.gov/genomics-and-health/counseling-testing/genetic-testing.html) — test selection, secondary findings and the difference between clinical and direct-to-consumer testing.
+- ACMG/AMP, [Standards and Guidelines for the Interpretation of Sequence Variants](https://pubmed.ncbi.nlm.nih.gov/25741868/) — five-tier variant classification and evidence framework.
+- ClinGen, [Gene-Disease Validity SOP Version 12](https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedures-version-12/) — current framework for evaluating evidence that variation in a gene causes a disease; released February 2026.
+
+### Editorial checks
+
+- A 50% transmission probability is not automatically a 50% probability of clinical disease when penetrance is incomplete or age-dependent.
+- An unaffected sibling's 2/3 carrier probability applies only under the stated fully penetrant autosomal recessive carrier-parent model.
+- Do not claim that heterozygous females are always asymptomatic in X-linked disorders.
+- Do not assume that a negative parental blood test excludes germline mosaicism.
+- Distinguish mitochondrial DNA disorders from disorders caused by nuclear genes encoding mitochondrial proteins.
+- A VUS is not a positive molecular diagnosis; variant classification and patient-level diagnosis are distinct.
+- A negative test only addresses variant classes within that assay's validated technical and interpretive scope.
+
+## Chapter 5 — Beyond Mendel's Laws
+
+### References
+
+- NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — allele, epistasis, polygenic traits, haplotypes and related terms.
+- GeneReviews, [Achondroplasia](https://www.ncbi.nlm.nih.gov/books/NBK1152/) — FGFR3 mechanism, de novo variants, inheritance and reproductive risks; updated 2026.
+- Morgan et al., [Genome-wide study of hair colour in UK Biobank explains most of the SNP heritability](https://www.nature.com/articles/s41467-018-07691-z), *Nature Communications* (2018) — MC1R and additional modifier loci in hair pigmentation.
+- NCBI Bookshelf, [The ABO Blood Group](https://www.ncbi.nlm.nih.gov/books/NBK2267/) and [The Hh Blood Group](https://www.ncbi.nlm.nih.gov/books/NBK2268/) — ABO codominance, H-antigen synthesis and the Bombay phenotype.
+- MedlinePlus Genetics, [Reduced Penetrance and Variable Expressivity](https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/) — definitions and clinical examples.
+- GeneReviews, [Familial Hypercholesterolemia](https://www.ncbi.nlm.nih.gov/books/NBK174884/) — LDLR, APOB and PCSK9 mechanisms; heterozygous and biallelic disease.
+- National Lipid Association, [Update on Familial Hypercholesterolemia: Expert Clinical Consensus](https://www.lipidjournal.com/article/S1933-2874(26)00010-3/fulltext), *Journal of Clinical Lipidology* (2026) — current semidominant/gene-dosage framing.
+- NCBI Bookshelf, [Genetic Testing](https://www.ncbi.nlm.nih.gov/books/NBK425801/) — allelic heterogeneity, locus heterogeneity, penetrance and variable expressivity.
+- MedlinePlus Genetics, [Mitochondrial DNA](https://medlineplus.gov/genetics/chromosome/mitochondrial-dna/) — 37 mtDNA genes, oxidative phosphorylation and heteroplasmy.
+- GeneReviews, [Primary Mitochondrial Disorders Overview](https://www.ncbi.nlm.nih.gov/books/NBK1224/) — mtDNA and nuclear causes, inheritance patterns and clinical interpretation.
+- GeneReviews, [MELAS](https://www.ncbi.nlm.nih.gov/books/NBK1233/) — MT-TL1 variants, heteroplasmy, tissue distribution and threshold effects.
+- NIH, [LDlink: Understanding Linkage Disequilibrium](https://ldlink.nih.gov/help) — population-level LD, haplotypes and LD measures.
+- NCBI Bookshelf, [Mapping Genomes](https://www.ncbi.nlm.nih.gov/books/NBK21116/) — recombination, linkage maps and LOD-score analysis.
+- Nature Genetics, [Guidance for estimating penetrance of monogenic disease-causing variants in population cohorts](https://www.nature.com/articles/s41588-024-01842-3) (2024) — ascertainment bias and population-based penetrance estimation.
+
+### Editorial checks
+
+- Correct OCR errors in the supplied PDF's MC1R references; do not use MC7R or MCIR.
+- Describe complete dominance as a phenotype relationship, not proof that the recessive allele is never expressed.
+- Describe familial hypercholesterolemia with its gene-dosage and semidominant features rather than presenting it as a universal simple incomplete-dominance model.
+- Distinguish mtDNA disorders from mitochondrial disorders caused by nuclear-gene variants.
+- Treat mitochondrial mutation-rate comparisons as context-dependent.
+- Explain that a LOD score measures statistical evidence for linkage, not physical distance.
+- Distinguish physical linkage within families from linkage disequilibrium in populations.
+
+## Chapter 6 — Sex development, X-inactivation and genomic imprinting
+
+- MedlinePlus Genetics, [SRY gene](https://medlineplus.gov/genetics/gene/sry/) — the role of SRY in typical testicular development.
+- MedlinePlus Genetics, [Androgen insensitivity syndrome](https://medlineplus.gov/genetics/condition/androgen-insensitivity-syndrome/) — androgen-receptor signalling and its role in 46,XY sex development.
+- MedlinePlus Genetics, [5-alpha reductase deficiency](https://medlineplus.gov/genetics/condition/5-alpha-reductase-deficiency/) — impaired conversion of testosterone to dihydrotestosterone.
+- MedlinePlus Genetics, [X chromosome and X inactivation](https://medlineplus.gov/genetics/chromosome/x/) — X-linked gene dosage and X-chromosome inactivation.
+- MedlinePlus Genetics, [Genomic imprinting and uniparental disomy](https://medlineplus.gov/genetics/understanding/inheritance/updimprinting/) — parent-of-origin-specific expression and uniparental disomy.
+- MedlinePlus Genetics, [Prader-Willi syndrome](https://medlineplus.gov/genetics/condition/prader-willi-syndrome/) and [Angelman syndrome](https://medlineplus.gov/genetics/condition/angelman-syndrome/) — clinical examples of parent-of-origin effects.
+
+### Editorial safeguards
+
+- Treat 46,XX and 46,XY as common developmental pathways, not exhaustive descriptions of every individual.
+- Distinguish chromosome complement, gonadal development, hormone synthesis, hormone response, internal/external anatomy, gender identity and sexual orientation.
+- Distinguish androgen-receptor insensitivity from impaired 5-alpha-reductase conversion of testosterone to dihydrotestosterone.
+- Explain X inactivation as a cell-level dosage-compensation process and note that some genes escape inactivation.
+- Distinguish parent-of-origin imprinting effects from the different molecular mechanisms that can produce uniparental disomy or an imprinting defect.
+
+## Chapter 7 — Complex traits and GWAS interpretation
+
+### References
+
+- EMBL-EBI GWAS Catalog Training, [What are genome-wide association studies (GWAS)?](https://www.ebi.ac.uk/training/online/courses/gwas-catalogue-exploring-snp-trait-associations/what-is-gwas-catalog/what-are-genome-wide-association-studies-gwas/) — Manhattan plot axes, p-values, linkage disequilibrium and why association does not identify a causal variant.
+
+## Chapter 8 — Genetics of behavior and psychiatric risk
+
+### References
+
+- NIMH, [Guidance for Applicants Following the Report of the National Advisory Mental Health Council Workgroup on Genomics](https://www.nimh.nih.gov/research/research-funded-by-nimh/policies/guidance-for-applicants-following-the-report-of-the-national-advisory-mental-health-council-workgroup-on-genomics) — common polygenic psychiatric risk, rare high-impact variants and the distinction between genetic syndromes and psychiatric diagnoses.
+- NIMH, [Decoding the Mind: Basic Science Revolutionizes Treatment of Mental Illnesses](https://www.nimh.nih.gov/about/director/messages/2024/decoding-the-mind-basic-science-revolutionizes-treatment-of-mental-illnesses) — common and rare genetic contributions to mental disorders, with emphasis on probabilistic rather than deterministic risk.
+
+## Chapter 9 — DNA damage and repair
+
+### References and editorial caveat
+
+- Alberts B, et al. Molecular Biology of the Cell. NCBI Bookshelf, DNA Repair. https://www.ncbi.nlm.nih.gov/books/NBK26879/ — overview of DNA lesions, repair pathways and human disease links.
+- GeneReviews, Xeroderma Pigmentosum. https://www.ncbi.nlm.nih.gov/books/NBK1397/ — nucleotide-excision repair defects and the POLH-related XP variant.
+- GeneReviews, Lynch Syndrome. https://www.ncbi.nlm.nih.gov/books/NBK1211/ — inherited mismatch-repair defects and cancer predisposition.
+
+Editorial caveat: BER, NER, MMR, HR, NHEJ, Fanconi-pathway repair and translesion synthesis are distinct but coordinated processes. A variant in a repair gene is not by itself a diagnosis; gene-disease validity, variant classification, inheritance and phenotype remain necessary.
+
 ## Chapter 10 — Gene action: from DNA to protein
+
+### References
 
 - Alberts B, Johnson A, Lewis J, et al. [Molecular Biology of the Cell, Chapter 6: How Cells Read the Genome: From DNA to Protein](https://www.ncbi.nlm.nih.gov/books/NBK21050/) — central dogma, transcription, RNA processing, translation, protein folding and quality control.
 - NCBI Bookshelf, [From DNA to RNA](https://www.ncbi.nlm.nih.gov/sites/books/NBK26887/) — transcription, template/coding strands and RNA production.
@@ -213,6 +242,8 @@ Editorial caveat: cfDNA is screening, not diagnosis; the pregnancy-associated fr
 - Keep the One-liners and MCQ answer explanations consistent with the chapter mechanisms.
 
 ## Chapter 11 — Gene expression and epigenetics
+
+### References and editorial checks
 
 - NHGRI, [Epigenomics Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet) — DNA methylation, histone modification, tissue-specific gene regulation and the distinction between mitotic maintenance and germline reprogramming.
 - Rolls W, Wilson MD, Sproul D. [Using human disease mutations to understand de novo DNA methyltransferase function](https://doi.org/10.1042/BST20231017). *Biochemical Society Transactions* (2024) — DNMT3A/3B de novo methylation, DNMT1 maintenance and the relevance of methylation machinery to human disease.
@@ -239,34 +270,9 @@ Editorial caveat: cfDNA is screening, not diagnosis; the pregnancy-associated fr
 - Do not imply that all noncoding DNA has a known function or that endogenous retroviral sequences indicate infection.
 - Date or qualify percentages and genome-composition estimates because they depend on assembly and annotation.
 
-## Chapter 13 — Chromosomes
-
-- National Human Genome Research Institute, [Chromosome Abnormalities Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Chromosome-Abnormalities-Fact-Sheet) — chromosome structure, numerical and structural abnormalities, and cytogenetic methods.
-- Society for Maternal-Fetal Medicine, [Consult Series #74: Cell-free DNA screening for aneuploidies: Updated guidance](https://publications.smfm.org/publications/620-society-for-maternal-fetal-medicine-consult-series-74cell/) (2025) — current guidance on cfDNA screening scope, counselling and follow-up.
-- [Prenatal cell-free DNA screening of chromosome abnormalities: ACMG/CAP technical standard](https://pmc.ncbi.nlm.nih.gov/articles/PMC13772124/) (2025) — laboratory interpretation, placental mosaicism, confirmation and reporting of screening results.
-- Riggs ER, et al. [Technical standards for the interpretation and reporting of constitutional copy-number variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC7313390/). *Genetics in Medicine* (2020) — ACMG/ClinGen CNV interpretation.
-- GeneReviews, [Prader-Willi Syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1330/) — imprinting, maternal UPD15 and molecular diagnosis.
-- GeneReviews, [Angelman Syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1144/) — maternal UBE3A expression, paternal UPD15 and molecular mechanisms.
-
-### Chapter 13 editorial checks
-
-- Preserve the distinction between chromosome number, chromosome structure and parent-of-origin.
-- Use standard karyotype notation and explain each component; do not treat a notation example as a diagnosis without context.
-- Distinguish aneuploidy from polyploidy and meiosis I from meiosis II nondisjunction.
-- Explain mosaicism as tissue-dependent; a blood result may not represent every tissue.
-- Distinguish karyotype, FISH, chromosomal microarray and cfDNA by what each can and cannot detect.
-- State clearly that cfDNA is screening, not diagnosis; positive results require diagnostic confirmation.
-- Explain that chromosomal microarray generally misses balanced translocations and inversions without dosage change.
-- Distinguish reciprocal, insertional and Robertsonian translocations.
-- Explain why a balanced rearrangement can still disrupt genes or affect reproduction.
-- Distinguish paracentric and pericentric inversions and their different crossover products.
-- Include chromothripsis as a complex structural event, not a routine point mutation.
-- Distinguish heterodisomy from isodisomy and describe rescue mechanisms accurately.
-- Explain both imprinting-related and recessive-variant consequences of UPD.
-- Do not imply that Prader-Willi syndrome or Angelman syndrome is caused only by UPD; deletion and imprinting-defect mechanisms also exist.
-- Date prenatal screening recommendations and direct readers to current professional guidance.
-
 ## Chapter 12 — Gene mutation
+
+### References and editorial checks
 
 - Richards S, et al. [Standards and guidelines for the interpretation of sequence variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/). *Genetics in Medicine* (2015) — ACMG/AMP five-tier classification, evidence framework, and the distinction between variant pathogenicity and diagnosis in an individual.
 - Riggs ER, et al. [Technical standards for the interpretation and reporting of constitutional copy-number variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC7313390/). *Genetics in Medicine* (2020) — ACMG/ClinGen framework for constitutional CNV interpretation.
@@ -295,24 +301,68 @@ Editorial caveat: cfDNA is screening, not diagnosis; the pregnancy-associated fr
 - Do not imply that all repair-gene variants produce the same syndrome or cancer risk.
 - Cross-reference Chapter 9 for detailed HR/NHEJ mechanisms and Chapter 13 for chromosome-scale rearrangements.
 
-## Chapter 9 — DNA damage and repair
+## Chapter 13 — Chromosomes
 
-- Alberts B, et al. Molecular Biology of the Cell. NCBI Bookshelf, DNA Repair. https://www.ncbi.nlm.nih.gov/books/NBK26879/ — overview of DNA lesions, repair pathways and human disease links.
-- GeneReviews, Xeroderma Pigmentosum. https://www.ncbi.nlm.nih.gov/books/NBK1397/ — nucleotide-excision repair defects and the POLH-related XP variant.
-- GeneReviews, Lynch Syndrome. https://www.ncbi.nlm.nih.gov/books/NBK1211/ — inherited mismatch-repair defects and cancer predisposition.
+### References and editorial checks
 
-Editorial caveat: BER, NER, MMR, HR, NHEJ, Fanconi-pathway repair and translesion synthesis are distinct but coordinated processes. A variant in a repair gene is not by itself a diagnosis; gene-disease validity, variant classification, inheritance and phenotype remain necessary.
+- National Human Genome Research Institute, [Chromosome Abnormalities Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Chromosome-Abnormalities-Fact-Sheet) — chromosome structure, numerical and structural abnormalities, and cytogenetic methods.
+- Society for Maternal-Fetal Medicine, [Consult Series #74: Cell-free DNA screening for aneuploidies: Updated guidance](https://publications.smfm.org/publications/620-society-for-maternal-fetal-medicine-consult-series-74cell/) (2025) — current guidance on cfDNA screening scope, counselling and follow-up.
+- [Prenatal cell-free DNA screening of chromosome abnormalities: ACMG/CAP technical standard](https://pmc.ncbi.nlm.nih.gov/articles/PMC13772124/) (2025) — laboratory interpretation, placental mosaicism, confirmation and reporting of screening results.
+- Riggs ER, et al. [Technical standards for the interpretation and reporting of constitutional copy-number variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC7313390/). *Genetics in Medicine* (2020) — ACMG/ClinGen CNV interpretation.
+- GeneReviews, [Prader-Willi Syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1330/) — imprinting, maternal UPD15 and molecular diagnosis.
+- GeneReviews, [Angelman Syndrome](https://www.ncbi.nlm.nih.gov/books/NBK1144/) — maternal UBE3A expression, paternal UPD15 and molecular mechanisms.
 
+### Chapter 13 editorial checks
 
-## Chapter 1 — Population-genetics supplement
+- Preserve the distinction between chromosome number, chromosome structure and parent-of-origin.
+- Use standard karyotype notation and explain each component; do not treat a notation example as a diagnosis without context.
+- Distinguish aneuploidy from polyploidy and meiosis I from meiosis II nondisjunction.
+- Explain mosaicism as tissue-dependent; a blood result may not represent every tissue.
+- Distinguish karyotype, FISH, chromosomal microarray and cfDNA by what each can and cannot detect.
+- State clearly that cfDNA is screening, not diagnosis; positive results require diagnostic confirmation.
+- Explain that chromosomal microarray generally misses balanced translocations and inversions without dosage change.
+- Distinguish reciprocal, insertional and Robertsonian translocations.
+- Explain why a balanced rearrangement can still disrupt genes or affect reproduction.
+- Distinguish paracentric and pericentric inversions and their different crossover products.
+- Include chromothripsis as a complex structural event, not a routine point mutation.
+- Distinguish heterodisomy from isodisomy and describe rescue mechanisms accurately.
+- Explain both imprinting-related and recessive-variant consequences of UPD.
+- Do not imply that Prader-Willi syndrome or Angelman syndrome is caused only by UPD; deletion and imprinting-defect mechanisms also exist.
+- Date prenatal screening recommendations and direct readers to current professional guidance.
 
-- OpenStax, [Biology 2e, Section 19.1: Population Evolution](https://openstax.org/books/biology-2e/pages/19-1-population-evolution) — Hardy–Weinberg equilibrium, genotype-frequency equations and illustrative carrier-frequency calculations.
+## Cross-cutting references and editorial guidance
 
-## Chapter 7 — Complex traits and GWAS interpretation
+### Inheritance and clinical interpretation (Chapters 4–5)
 
-- EMBL-EBI GWAS Catalog Training, [What are genome-wide association studies (GWAS)?](https://www.ebi.ac.uk/training/online/courses/gwas-catalogue-exploring-snp-trait-associations/what-is-gwas-catalog/what-are-genome-wide-association-studies-gwas/) — Manhattan plot axes, p-values, linkage disequilibrium and why association does not identify a causal variant.
+- GeneReviews, [Glossary: Homoplasmy and Heteroplasmy](https://www.ncbi.nlm.nih.gov/books/NBK5191/) — definitions of mitochondrial DNA homoplasmy and heteroplasmy.
 
-## Chapter 8 — Genetics of behavior and psychiatric risk
+- ClinGen, [Variant Classification Guidance](https://www.clinicalgenome.org/tools/clingen-variant-classification-guidance) — expert recommendations for applying ACMG/AMP variant interpretation criteria; page updated July 2025.
+- Richards et al., [ACMG/AMP Standards and Guidelines for the Interpretation of Sequence Variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/) — five-tier classification framework and the principle that a VUS should not be used as a clinical decision-making result.
+- GeneReviews, [Primary Mitochondrial Disorders Overview](https://www.ncbi.nlm.nih.gov/books/NBK1224/) — mtDNA and nuclear causes, maternal transmission, heteroplasmy and tissue-specific threshold effects.
 
-- NIMH, [Guidance for Applicants Following the Report of the National Advisory Mental Health Council Workgroup on Genomics](https://www.nimh.nih.gov/research/research-funded-by-nimh/policies/guidance-for-applicants-following-the-report-of-the-national-advisory-mental-health-council-workgroup-on-genomics) — common polygenic psychiatric risk, rare high-impact variants and the distinction between genetic syndromes and psychiatric diagnoses.
-- NIMH, [Decoding the Mind: Basic Science Revolutionizes Treatment of Mental Illnesses](https://www.nimh.nih.gov/about/director/messages/2024/decoding-the-mind-basic-science-revolutionizes-treatment-of-mental-illnesses) — common and rare genetic contributions to mental disorders, with emphasis on probabilistic rather than deterministic risk.
+### Master curriculum references
+
+- NCBI Bookshelf, [Molecular Biology of the Cell](https://www.ncbi.nlm.nih.gov/books/NBK21054/) — DNA replication, repair, recombination, transcription, RNA processing and translation.
+- HGVS, [General Variant Description Recommendations](https://hgvs-nomenclature.org/stable/recommendations/general/) — reference sequences and standardized variant descriptions at DNA, RNA and protein levels.
+- ClinGen, [Gene-Disease Validity Curation](https://www.clinicalgenome.org/curation-activities/gene-disease-validity/) — evidence-based gene–disease relationships.
+- ClinGen, [Dosage Sensitivity Curation](https://www.clinicalgenome.org/curation-activities/dosage-sensitivity/) — haploinsufficiency and triplosensitivity evidence.
+- CPIC, [Clinical Pharmacogenetics Implementation Consortium Guidelines](https://www.clinpgx.org/cpic/guidelines) — use of available genotype results to guide selected medication decisions.
+- National Cancer Institute, [Cancer Genetics Overview](https://www.cancer.gov/publications/pdq/information-summaries/genetics/overview-hp-pdq) — germline and somatic variation and hereditary cancer concepts.
+- NCBI Bookshelf, [Genetic Testing: Current Approaches](https://www.ncbi.nlm.nih.gov/books/NBK279899/) — strengths and limitations of sequencing, chromosomal microarray and other test modalities.
+- NHGRI, [Educational Resources](https://www.genome.gov/About-Genomics/Educational-Resources) — genomics education and healthcare-provider resources.
+- Nature Reviews Genetics, [Principles and methods for transferring polygenic risk scores across global populations](https://www.nature.com/articles/s41576-023-00637-2) (2024) — ancestry-related limits to polygenic score transferability.
+- EMBL-EBI, [Evaluating Polygenic Score Performance](https://www.ebi.ac.uk/training/online/courses/polygenic-scores-pgs-catalog/pgs-development-and-evaluation/evaluating-pgs-performance/) — population composition, ancestry and model-performance considerations.
+- ClinGen, [Gene-Disease Validity SOP Version 12](https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedures-version-12/) (2026) — updated gene–disease evidence curation framework.
+
+### Application and implementation references
+
+- Slint, [Rust documentation](https://docs.rs/slint/latest/slint/) and [ListView documentation](https://docs.slint.dev/latest/docs/slint/reference/std-widgets/views/listview/) — native UI and model-backed lists.
+- Slint, [Image element](https://docs.slint.dev/latest/docs/slint/reference/elements/image/) and [Image types](https://docs.slint.dev/latest/docs/slint/reference/property-types/images/) — local image rendering and supported formats.
+
+### General editorial rules
+
+- Prefer current, authoritative sources for definitions and biological mechanisms.
+- Distinguish association from causation and risk from certainty.
+- Do not describe every DNA variant as harmful.
+- Treat population-level age-related risks as statistical patterns, not individual predictions.
+- Keep clinical testing and treatment decisions within the scope of qualified healthcare professionals.

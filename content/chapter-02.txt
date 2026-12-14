@@ -46,13 +46,18 @@ Eukaryotic cells have a nucleus and specialized organelles. Human cells are euka
 2.2.3 Shared features of cells
 All cellular organisms store hereditary information in DNA. Cells use RNA in gene expression, ribosomes for protein synthesis, a plasma membrane and chemical reactions that capture and use energy. Ribosomes occur in both prokaryotes and eukaryotes; a nucleus is not required for protein synthesis.
 
-2.3 THE FOUR MAJOR CLASSES OF BIOLOGICAL MACROMOLECULES
+2.3 THE FOUR MAJOR CLASSES OF BIOLOGICAL MOLECULES
+Introductory biology texts commonly group carbohydrates, lipids, proteins and nucleic acids as the four major classes of biological molecules, sometimes collectively calling them biological macromolecules. The word “macromolecule” is used broadly in this classification: not every member is a polymer. Proteins are polypeptides made from amino acids, nucleic acids are polymers of nucleotides, and many carbohydrates occur as polysaccharides made from monosaccharides. Lipids are a chemically diverse group and are generally not covalent polymers built from repeating monomer units.
+
 2.3.1 Carbohydrates and lipids
-• Carbohydrates provide energy, energy storage and structural components.
-• Lipids form biological membranes, store energy and participate in signaling.
+• Carbohydrates include monosaccharides, disaccharides and polysaccharides; they provide energy, energy storage and structural components.
+• Lipids include triacylglycerols, phospholipids, steroids and waxes. Triacylglycerols contain glycerol esterified to three fatty acids; phospholipids are amphipathic membrane components, and steroids have a characteristic fused-ring structure.
+• Unlike polypeptides, polynucleotides and polysaccharides, ordinary cellular lipids are not generally covalent polymers of repeating monomer subunits.
+
 2.3.2 Proteins and nucleic acids
-• Proteins perform structural, transport, catalytic, regulatory and signaling functions.
-• Nucleic acids (DNA and RNA) store, transmit or help use genetic information.
+• Proteins are polymers of amino acids linked by peptide bonds and perform structural, transport, catalytic, regulatory and signaling functions.
+• Nucleic acids (DNA and RNA) are polymers of nucleotides that store, transmit or help use genetic information.
+
 2.3.3 Water and enzymes
 Water is the major chemical component of cells and is essential as a solvent and reaction medium. Enzymes, most of which are proteins, speed biochemical reactions by lowering activation energy; they do not change the overall energy balance of a reaction.
 
@@ -422,6 +427,7 @@ HIGH-YIELD FACTS TO MEMORIZE
 • The four major tissue classes are epithelial, connective, muscle and nervous.
 • Most nucleated somatic cells are diploid (46 nuclear chromosomes); mature gametes are haploid (23).
 • Prokaryotes lack a membrane-bound nucleus; eukaryotes have one.
+• Proteins, nucleic acids and polysaccharides have polymeric forms; lipids are a major biological molecule class but are generally not true polymers of repeating monomers.
 • Ribosomes occur in both prokaryotic and eukaryotic cells.
 • Rough ER supports synthesis and early processing of many secreted and membrane proteins.
 • Smooth ER supports lipid synthesis, detoxification and calcium storage in a tissue-dependent manner.
@@ -448,6 +454,7 @@ COMMON EXAM CONFUSIONS
 Mitosis versus cytokinesis: mitosis separates chromosomes; cytokinesis divides the cytoplasm.
 Apoptosis versus autophagy: apoptosis removes a cell through regulated death; autophagy recycles cellular components.
 Rough ER versus smooth ER: rough ER has ribosomes and supports many secreted/membrane protein pathways; smooth ER lacks ribosomes and supports lipid synthesis and other functions.
+Biological molecule classes versus polymers: lipids are included among the four major biological molecule classes, but ordinary cellular lipids are not generally covalent polymers of repeating monomers; proteins, nucleic acids and polysaccharides have polymeric forms.
 Stem cell versus progenitor: stem cells have durable self-renewal; progenitors are generally more restricted and have limited long-term self-renewal.
 Totipotent versus pluripotent: totipotent cells can generate embryonic and extraembryonic lineages; pluripotent cells generate the body's cell types from all three germ layers but not a complete organism alone.
 Microbiota versus microbiome: microbiota refers to the organisms; microbiome often includes their genetic and functional context.
@@ -505,6 +512,10 @@ Why it matters: Channel defects can disrupt neuronal or muscle excitability and 
 Answer: Many receive a mannose-6-phosphate tag in the Golgi, which is recognized by sorting receptors that direct them toward endosomes and lysosomes.
 Why it matters: Correct protein sorting is essential for intracellular digestion and recycling.
 
+13. Which three major biological molecule classes have polymeric forms, and how do lipids differ?
+Answer: Proteins, nucleic acids and polysaccharides are polymers of amino acids, nucleotides and monosaccharides, respectively. Lipids are a diverse class of biological molecules but are generally not covalent polymers of repeating monomer units.
+Why it matters: The four-class biological-molecule grouping should not be confused with the chemical definition of a polymer.
+
 
 GLOSSARY
 
@@ -543,6 +554,8 @@ SELECTED REFERENCES
 11. NCBI Bookshelf. Cell Membranes. https://www.ncbi.nlm.nih.gov/books/NBK9928/
 12. National Institute of Environmental Health Sciences. Microbiome. Last reviewed 29 January 2026. https://www.niehs.nih.gov/health/topics/science/microbiome
 13. National Human Genome Research Institute. Talking Glossary of Genetic Terms. https://www.genome.gov/genetics-glossary
+14. OpenStax. Biology, Section 3.1: Synthesis of Biological Macromolecules. https://openstax.org/books/biology/pages/3-1-synthesis-of-biological-macromolecules
+15. Runnels CM, Lanier KA, Williams JK, et al. Folding, Assembly, and Persistence: The Essential Nature and Origins of Biopolymers. Journal of Molecular Evolution. 2018;86:598–610. https://doi.org/10.1007/s00239-018-9876-2
 
 FURTHER READING
 For cell structure and membrane biology, see NCBI Bookshelf, Cell Biology and Cell Membranes. For stem-cell definitions, laboratory evaluation and translation, see NIH Stem Cell Basics and the ISSCR Guidelines (Version 1.2, August 2025). For chromosome architecture and cytogenetic methods, see Molecular Biology of the Cell, StatPearls Genetics: Chromosome Abnormalities, MedlinePlus Genetics and SMFM Consult Series #41. Full source list and editorial notes: docs/research-sources.md.

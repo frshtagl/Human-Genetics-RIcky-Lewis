@@ -200,14 +200,17 @@ Several conditions become more common with age, but “adult-onset” does not m
 
 | Condition | Genetic contribution | Other influences and interpretation |
 | --- | --- | --- |
-| Coronary artery disease | Many common variants contribute to susceptibility. Rare pathogenic variants in LDLR, APOB or PCSK9 can cause familial hypercholesterolaemia. | Age, blood pressure, cholesterol, diabetes, smoking, diet and physical activity influence risk. Family history raises risk but does not make disease inevitable. |
+| Coronary artery disease | Many common variants contribute to susceptibility. Rare pathogenic variants in LDLR or APOB, and specific gain-of-function pathogenic variants in PCSK9, can cause familial hypercholesterolaemia. Familial hypercholesterolaemia is inherited and elevates LDL-C from birth; its atherosclerotic complications may appear prematurely. | Age, blood pressure, cholesterol, diabetes, smoking, diet and physical activity influence risk. Family history raises risk but does not make disease inevitable. |
 | Type 2 diabetes | Many variants influence insulin secretion and insulin resistance; family history contributes to risk. | Age, adiposity, physical activity, diet, prediabetes and a history of gestational diabetes matter. Type 2 diabetes can also occur in children and young adults. |
 | Cancer | Most cancer-associated changes are acquired somatically over time. A minority of cases involve inherited predisposition variants, for example in BRCA1, BRCA2, APC or mismatch-repair genes. | Replication errors, tobacco smoke, ultraviolet radiation, infections and other exposures can contribute. Cancer itself is not inherited; an inherited predisposition can increase risk. |
 | Late-onset Alzheimer disease | APOE ε4 and many other variants modify risk. Rare pathogenic variants in APP, PSEN1 or PSEN2 cause some familial early-onset forms. | Age is a major risk factor; vascular health and other lifestyle or environmental factors also matter. APOE ε4 is a risk allele, not a deterministic test. |
 
+PCSK9 provides a useful example of why the functional direction of a variant matters. Gain-of-function variants increase PCSK9-mediated degradation of hepatic LDL receptors, reducing receptor availability and raising LDL-C. Loss-of-function variants reduce this degradation, leave more LDL receptors at the hepatocyte surface and lower LDL-C; they are associated with reduced coronary artery disease risk. Therefore, the phrase “a PCSK9 variant” is insufficient to predict the lipid phenotype without knowing its functional effect.
+
 The key genetics lesson is that a family history or risk allele changes probability; it does not guarantee that a person will develop a condition. These examples are revisited in Chapter 7 (complex traits), Chapter 12 (somatic and germline variants) and later clinical-genetics topics.
 
 HIGH-YIELD FACTS TO MEMORIZE
+• Specific PCSK9 gain-of-function variants can cause familial hypercholesterolaemia by increasing LDL-receptor degradation; loss-of-function variants lower LDL-C by preserving more hepatic LDL receptors.
 • Meiosis reduces the chromosome number; fertilization restores the diploid number.
 • Meiosis I separates homologous chromosomes; meiosis II separates sister chromatids.
 • Crossing over occurs in prophase I between nonsister chromatids of homologous chromosomes.
@@ -290,6 +293,10 @@ Why it matters: The risk is biological and probabilistic, not a prediction for a
 Answer: Family history can reflect inherited susceptibility and shared environment, but age, exposures, other health conditions and chance also influence risk.
 Why it matters: Many common adult-onset conditions are multifactorial rather than deterministic Mendelian disorders.
 
+13. How do gain-of-function and loss-of-function variants in PCSK9 affect LDL cholesterol differently?
+Answer: Gain-of-function variants increase LDL-receptor degradation and can raise LDL-C, causing familial hypercholesterolaemia. Loss-of-function variants reduce receptor degradation, increase hepatic LDL-receptor availability and lower LDL-C.
+Why it matters: The functional direction of a variant can determine whether it increases or decreases disease risk.
+
 
 GLOSSARY
 
@@ -322,5 +329,6 @@ SELECTED REFERENCES
 • Centers for Disease Control and Prevention. Heart Disease Risk Factors. Updated 2 December 2024. https://www.cdc.gov/heart-disease/risk-factors/
 • National Institute on Aging. Alzheimer's Disease Genetics Fact Sheet. https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet
 • National Cancer Institute. The Genetics of Cancer. https://www.cancer.gov/about-cancer/causes-prevention/genetics
+• GeneReviews. Familial Hypercholesterolemia. Last revision 30 January 2025. https://www.ncbi.nlm.nih.gov/books/NBK174884/ — gene-specific causes, PCSK9 gain-of-function variants, and the contrasting LDL-lowering effect of PCSK9 loss-of-function variants.
 
 Full source list and editorial notes: docs/research-sources.md.
