@@ -94,7 +94,7 @@ A targeted second-pass calibration has now revised **29 question sets** across C
 
 This is a targeted improvement pass, **not a claim that all distractors are now psychometrically calibrated**. The remaining bank-wide review should assess ambiguity, option plausibility, cueing, difficulty balance and examination blueprint coverage.
 
-Chapter 4 Q13 now assesses LO08 directly. Learners combine two transmissions with age-specific penetrance. The distractors represent inheritance alone, a calculation with one transmission, and penetrance conditional on inheritance.
+Chapter 4 Q13 now assesses LO08 directly. Learners combine two transmissions with age-specific penetrance. The distractors represent inheritance alone, a calculation with one transmission, and penetrance conditional on inheritance. C04-Q15 was also redesigned to test maternal X-linked transmission and carrier-daughter risk, reducing overlap with C04-Q05's father-to-son exclusion concept.
 
 ## Remaining quality work
 
