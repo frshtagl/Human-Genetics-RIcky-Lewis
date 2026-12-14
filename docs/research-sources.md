@@ -227,6 +227,9 @@ Editorial caveat: BER, NER, MMR, HR, NHEJ, Fanconi-pathway repair and translesio
 - NCBI Bookshelf, [From RNA to Protein](https://www.ncbi.nlm.nih.gov/books/NBK26829/) — codons, tRNA charging, aminoacyl-tRNA synthetases, ribosome A/P/E sites, translation accuracy and protein folding.
 - NHGRI, [Talking Glossary of Genomic and Genetic Terms](https://www.genome.gov/genetics-glossary) — standard definitions for gene expression and molecular genetics.
 
+- NHGRI, [Genetic Code Cracked](https://www.genome.gov/25520300/online-education-kit-1966-genetic-code-cracked) — interpretation of the poly-U experiment.
+- OpenStax, [Proteins](https://openstax.org/books/biology/pages/3-4-proteins) — levels of protein structure and subunit assembly.
+
 ### Chapter 10 editorial checks
 
 - Keep the directionality precise: polymerase reads DNA template 3′→5′ and synthesises RNA 5′→3′; ribosomes read mRNA 5′→3′ and polypeptides grow N→C.

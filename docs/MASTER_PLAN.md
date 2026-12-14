@@ -112,6 +112,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Complete a first-pass scientific/key review of all 138 MCQs; record coverage and revisions in `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`.
 - [x] Refocus four under-tested questions to cover Hardy–Weinberg carrier-frequency calculation, epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging without increasing the 138-question bank.
 - [x] Map all 138 MCQs to one primary chapter learning outcome and assessed topic; assign provisional Basic/Intermediate/Advanced difficulty labels in `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv`.
+- [x] Expand Chapter 10 MCQ coverage from four to seven objectives using existing question slots. Check Chapter 12 next for repeated repair targets and missing mechanism questions.
 - [ ] Complete second-pass distractor calibration and compare question weighting against the intended examination blueprint.
 - [ ] Introduce stable concept IDs and section-level cross-chapter links after the complete content audit.
 - [x] Check Chapters 10–13 for adequate mechanism depth without padding word count.

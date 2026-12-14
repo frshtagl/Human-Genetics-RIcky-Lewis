@@ -4,7 +4,7 @@
   "last_updated": "2026-12-14",
   "last_verified_at": "2026-12-14T12:01:56.012Z",
   "last_verified_commit": "db9056f8a55e3f28b0f9baf4847d79f01ca82402",
-  "last_commit_summary": "Maps fit the live preview or full-screen canvas and zoom from that overview. The shared reader icon was restored from its SVG. Slint 1.19 phone-width rendering covered the Chapter 4 quiz and map overlay. Physical-device gesture checks remain pending.",
+  "last_commit_summary": "Chapter 10 now assesses seven learning outcomes across eight MCQs. The map and one-liner bank reinforce the poly-U inference, and the notes distinguish subunit assembly from folding. The course has 138 MCQs, 780 one-liners and 25 map sources.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -312,7 +312,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Maps fit the live preview or full-screen canvas and zoom from that overview. The shared reader icon was restored from its SVG. Slint 1.19 phone-width rendering covered the Chapter 4 quiz and map overlay. Physical-device gesture checks remain pending.",
+    "last_commit_summary": "Chapter 10 now assesses seven learning outcomes across eight MCQs. The map and one-liner bank reinforce the poly-U inference, and the notes distinguish subunit assembly from folding. The course has 138 MCQs, 780 one-liners and 25 map sources.",
     "checklist": [
       {
         "step": 1,

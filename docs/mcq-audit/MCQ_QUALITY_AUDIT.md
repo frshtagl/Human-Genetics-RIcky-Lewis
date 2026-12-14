@@ -64,8 +64,8 @@ The machine-readable mapping is maintained in `docs/mcq-audit/MCQ_LEARNING_OUTCO
 
 | Difficulty | Questions | Interpretation |
 |---|---:|---|
-| Basic | 51 | Core definition, recognition or single-step recall |
-| Intermediate | 77 | Application, comparison or interpretation |
+| Basic | 47 | Core definition, recognition or single-step recall |
+| Intermediate | 81 | Application, comparison or interpretation |
 | Advanced | 10 | Multi-step reasoning, probability or nuanced mechanism |
 
 ### Mapping rules
@@ -95,6 +95,8 @@ A targeted second-pass calibration has now revised **29 question sets** across C
 This is a targeted improvement pass, **not a claim that all distractors are now psychometrically calibrated**. The remaining bank-wide review should assess ambiguity, option plausibility, cueing, difficulty balance and examination blueprint coverage.
 
 Chapter 4 Q13 now assesses LO08 directly. Learners combine two transmissions with age-specific penetrance. The distractors represent inheritance alone, a calculation with one transmission, and penetrance conditional on inheritance. C04-Q15 was also redesigned to test maternal X-linked transmission and carrier-daughter risk, reducing overlap with C04-Q05's father-to-son exclusion concept.
+
+Chapter 10 now uses eight items to assess seven distinct objectives (LO01, LO03, LO05, LO06, LO07, LO08 and LO10). Q02 asks which transcription step a promoter defect affects. Q04 distinguishes subunit assembly from folding, Q05 compares RNA functions, and Q06 asks which conclusion follows from the poly-U observation. Ribosomal sites and translation termination remain in the chapter and one-liners.
 
 ## Remaining quality work
 

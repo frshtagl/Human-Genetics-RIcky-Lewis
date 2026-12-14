@@ -383,7 +383,7 @@
 10|Gene Action: From DNA to Protein|Codon|A codon is a three-nucleotide mRNA unit.
 10|Gene Action: From DNA to Protein|Start codon|AUG is the usual translation start codon and encodes methionine.
 10|Gene Action: From DNA to Protein|Stop codons|UAA, UAG and UGA are the three standard stop codons.
-10|Gene Action: From DNA to Protein|Translation termination|A release factor recognises a stop codon and promotes polypeptide release.
+10|Gene Action: From DNA to Protein|Deciphering UUU|Poly-U RNA yielded a chain of phenylalanines, identifying UUU as a phenylalanine codon.
 10|Gene Action: From DNA to Protein|Primary structure|Primary protein structure is the linear amino-acid sequence.
 10|Gene Action: From DNA to Protein|Secondary structure|Alpha helices and beta sheets are common secondary structures.
 10|Gene Action: From DNA to Protein|Tertiary structure|Tertiary structure is the overall three-dimensional conformation of one polypeptide.
