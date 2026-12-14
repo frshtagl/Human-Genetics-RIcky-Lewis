@@ -31,14 +31,14 @@ if (releaseTaskRequested && !hasUploadSigning) {
 
 android {
     namespace = "com.frst.humangeneticsreader"
-    compileSdk = 35
-    buildToolsVersion = "35.0.0"
+    compileSdk = 36
+    buildToolsVersion = "36.0.0"
     ndkVersion = "30.0.16248370"
 
     defaultConfig {
         applicationId = "com.frst.humangeneticsreader"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 36
         versionCode = appVersionCode
         versionName = appVersionName
 
@@ -53,6 +53,7 @@ android {
         signingConfigs {
             create("release") {
                 storeFile = file(requireNotNull(uploadKeystorePath))
+                storeType = "PKCS12"
                 storePassword = requireNotNull(uploadStorePassword)
                 keyAlias = requireNotNull(uploadKeyAlias)
                 keyPassword = requireNotNull(uploadKeyPassword)
