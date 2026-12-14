@@ -64,9 +64,9 @@ The machine-readable mapping is maintained in `docs/mcq-audit/MCQ_LEARNING_OUTCO
 
 | Difficulty | Questions | Interpretation |
 |---|---:|---|
-| Basic | 47 | Core definition, recognition or single-step recall |
+| Basic | 46 | Core definition, recognition or single-step recall |
 | Intermediate | 81 | Application, comparison or interpretation |
-| Advanced | 10 | Multi-step reasoning, probability or nuanced mechanism |
+| Advanced | 11 | Multi-step reasoning, probability or nuanced mechanism |
 
 ### Mapping rules
 
@@ -97,6 +97,8 @@ This is a targeted improvement pass, **not a claim that all distractors are now 
 Chapter 4 Q13 now assesses LO08 directly. Learners combine two transmissions with age-specific penetrance. The distractors represent inheritance alone, a calculation with one transmission, and penetrance conditional on inheritance. C04-Q15 was also redesigned to test maternal X-linked transmission and carrier-daughter risk, reducing overlap with C04-Q05's father-to-son exclusion concept.
 
 Chapter 10 now uses eight items to assess seven distinct objectives (LO01, LO03, LO05, LO06, LO07, LO08 and LO10). Q02 asks which transcription step a promoter defect affects. Q04 distinguishes subunit assembly from folding, Q05 compares RNA functions, and Q06 asks which conclusion follows from the poly-U observation. Ribosomal sites and translation termination remain in the chapter and one-liners.
+
+Chapter 12 now assesses eight distinct outcomes in eight items. Q06 estimates mosaic cell fraction and asks what the tissue sample establishes about inheritance. Q07 compares coding exon losses. Q01 and Q03 now match the specific terms and substitution classes in their objectives. Q05 retains repair-pathway assessment, and all pathways remain in the comparison table.
 
 ## Remaining quality work
 

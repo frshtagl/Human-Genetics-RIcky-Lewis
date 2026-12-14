@@ -288,6 +288,9 @@ Editorial caveat: BER, NER, MMR, HR, NHEJ, Fanconi-pathway repair and translesio
 - GeneReviews, [Ataxia-Telangiectasia](https://www.ncbi.nlm.nih.gov/books/NBK26468/) — ATM-mediated double-strand-break signalling, checkpoints and apoptosis.
 - Alberts et al., [Molecular Biology of the Cell: DNA Repair](https://www.ncbi.nlm.nih.gov/books/NBK26879/) — DNA damage and major repair pathways.
 
+- MedlinePlus Genetics, [Gene variants and mosaicism](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/genemutation/) — somatic and germline lineages. The VAF examples use a hypothetical diploid model.
+- [EMQN best practice guidelines for genetic testing in dystrophinopathies](https://pmc.ncbi.nlm.nih.gov/articles/PMC7608854/) — reading-frame effects and exceptions when functional domains are lost.
+
 ### Chapter 12 editorial checks
 
 - Do not imply that every mutation is harmful or that every common polymorphism is benign.

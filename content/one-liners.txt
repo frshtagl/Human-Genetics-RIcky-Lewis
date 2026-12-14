@@ -430,7 +430,7 @@
 12|Gene Mutation|UV mutagenesis|Ultraviolet radiation can produce pyrimidine dimers.
 12|Gene Mutation|Transition|A transition substitutes purine for purine or pyrimidine for pyrimidine.
 12|Gene Mutation|Transversion|A transversion substitutes a purine for a pyrimidine or vice versa.
-12|Gene Mutation|Splice-site variant|A splice-site variant can cause exon skipping or intron retention.
+12|Gene Mutation|Exon skipping and frame|After an internal exon is skipped, count the missing coding bases: multiples of three preserve the downstream frame.
 12|Gene Mutation|Frameshift|A non-triplet coding indel can change the downstream reading frame.
 12|Gene Mutation|Pseudogene|A pseudogene resembles a functional gene but has lost some normal protein-coding capacity.
 12|Gene Mutation|Transposon|A transposon is a mobile DNA element that can disrupt coding or regulatory DNA.
@@ -744,7 +744,7 @@
 12|Gene Mutation|Damage-tolerance synthesis|Translesion DNA polymerases can bypass some unrepaired lesions, allowing replication to continue at the cost of increased error risk.
 12|Gene Mutation|p53 damage response|The p53 pathway can pause the cell cycle to permit repair or promote apoptosis or senescence when genomic damage is too severe.
 12|Gene Mutation|Repair-deficiency cancer risk|Inherited defects in DNA-repair pathways can increase mutation accumulation and predispose to particular cancers or photosensitivity syndromes.
-12|Gene Mutation|Mosaic variant allele fraction|A variant allele fraction below the expected heterozygous level can reflect mosaicism, copy-number change, sample mixture or technical bias and requires contextual interpretation.
+12|Gene Mutation|Mosaic variant allele fraction|With diploid cells, one altered copy per positive cell and unbiased sampling, the fraction of variant-positive cells is approximately twice the VAF.
 12|Gene Mutation|Pathogenicity categories|The five common clinical variant categories are pathogenic, likely pathogenic, uncertain significance, likely benign and benign.
 12|Gene Mutation|Variant classification versus diagnosis|A variant classification describes the evidence for a variant's pathogenicity, whereas a clinical diagnosis also requires fit with the patient's phenotype and context.
 12|Gene Mutation|Repeat instability mechanism|Repeat instability is influenced by repeat length, motif, sequence interruptions, genomic context and the tissue or parental origin of the allele.
