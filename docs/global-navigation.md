@@ -38,7 +38,7 @@ Work is isolated on codex/global-study-drawer, created from genetics-depth-found
 - Chapter rows identify the open study chapter; heading/subheading rows identify the last section selected from the drawer.
 - The last selected subsection's parent is automatically expanded when the drawer is reopened. This is a last-navigation indicator, not a claim to track the reader's live scroll position.
 - Drawer width uses a continuous narrow-screen proportion (86%, capped at 360 logical pixels) to avoid the previous width jump at 420 px.
-- Increase section/subsection text to 12 px and row heights to 44–48 px; increase drawer destinations and appearance actions to at least 44 px.
+- Keep section/subsection labels at 13 px and use a 52 px minimum row height. The row must grow from its wrapped label's measured preferred height plus 16 px; do not use fixed row heights or force wrapped Text to `height: 100%`.
 - Add one concise instruction explaining row tap versus plus-button expansion.
 - Remove the unused NavItem component and obsolete state/setters left behind by the removed chapter-local TOC card.
 - Add a unit test for expansion restoration when selecting a main heading, nested subsection, standalone heading or unknown target.
@@ -55,11 +55,21 @@ The first device screenshots exposed five runtime issues despite successful comp
 5. The three palette choices only changed accent colours and the selected palette was not persisted.
 
 Correction pass:
-- Replace the nested section tree with one source-ordered repeated list; non-matching rows have zero height and the list uses zero spacing.
-- Give drawer rows 62–64 px height and 13–14 px labels with a controlled line height.
+- Keep one source-ordered section index and use one `SectionNavRow` per entry. A `shown` property hides/collapses unrelated rows to zero height; do not add a second wrapper rectangle.
+- Derive each visible row's height from the wrapped label (`preferred-height + 16 px`) with a 52 px minimum. Remove fixed row heights and explicit `Text height: 100%`.
 - Set main text-first ScrollViews' content width to their viewport width and their content VerticalBoxes to 100% width; disable horizontal scrolling on those screens.
 - Keep the appearance card fixed above the independently scrolling chapter list.
 - Add complete Ocean, Violet and Amber light/dark palettes, explicit selected swatches, and persist the palette through the existing preferences table.
+- Make the three palette options share the available width instead of reserving 80 px each; verify the row fits a 320 dp phone without extending beyond the Appearance card.
 - Keep the original chapter content and study data unchanged.
 
-Validation must include Rust tests, signed APK/AAB builds, and a fresh Android screenshot. Do not claim visual verification from a successful compile alone.
+Validation must include Rust tests, signed APK/AAB builds, and fresh Android screenshots at narrow and standard phone widths. Do not claim visual verification from a successful compile alone.
+
+
+## Device screenshot follow-up — 14 December 2026
+
+The latest screenshots still show the first and last lines of wrapped chapter/section labels clipped. The code review confirms that both `SectionNavRow` and the per-section wrapper rectangle still impose fixed heights, so increasing only the inner row height cannot solve the issue. The Appearance palette row also extends beyond its card on the narrow phone width.
+
+The follow-up implementation removes both fixed-height constraints, measures each wrapped label to size its row, collapses unrelated source-ordered rows to zero height without an extra wrapper, and makes the palette buttons share the available width. Chapter data, block indices, navigation callbacks, theme persistence, reader content, and offline boundaries remain unchanged.
+
+Physical-device verification remains a release gate; green compile/package checks alone do not prove the visual fix.

@@ -7,12 +7,9 @@ use content::{StudyChapter, all_quiz_questions, chapters, format_study_body, one
 use slint::{ComponentHandle, Image, ModelRc, VecModel};
 use std::cell::RefCell;
 use std::collections::BTreeMap;
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 use std::rc::Rc;
 use storage::{LocalStore, SearchHit, StudySearchHit};
-
-#[cfg(target_os = "android")]
-use std::path::Path;
 
 slint::include_modules!();
 
@@ -35,13 +32,74 @@ struct AppState {
     search_targets: Vec<SearchTarget>,
     bookmark_targets: Vec<SearchTarget>,
     view_history: Vec<String>,
+    storage_warning: Option<String>,
+    book_package_warning: Option<String>,
+    quiz_questions: Vec<content::QuizQuestion>,
+    quiz_visible_indices: Vec<usize>,
+    quiz_current_position: usize,
+}
+
+fn open_store(
+    database_path: &Path,
+) -> Result<(LocalStore, Option<String>), Box<dyn std::error::Error>> {
+    match LocalStore::open(database_path) {
+        Ok(store) => Ok((store, None)),
+        Err(error) => {
+            eprintln!(
+                "Persistent local database could not be opened at {}: {error}",
+                database_path.display()
+            );
+            Ok((
+                LocalStore::in_memory()?,
+                Some(
+                    "Temporary storage active; bookmarks and settings will not persist"
+                        .to_string(),
+                ),
+            ))
+        }
+    }
+}
+
+fn set_app_status(
+    ui: &AppWindow,
+    state: &Rc<RefCell<AppState>>,
+    message: &str,
+) {
+    let warnings = {
+        let state_ref = state.borrow();
+        [
+            state_ref.storage_warning.clone(),
+            state_ref.book_package_warning.clone(),
+        ]
+        .into_iter()
+        .flatten()
+        .collect::<Vec<_>>()
+    };
+
+    let status = if warnings.is_empty() {
+        message.to_string()
+    } else if message.starts_with("Offline ·") {
+        warnings.join(" · ")
+    } else {
+        format!("{message} · {}", warnings.join(" · "))
+    };
+    ui.set_app_status(status.into());
 }
 
 fn model<T: Clone + 'static>(items: Vec<T>) -> ModelRc<T> {
     ModelRc::from(Rc::new(VecModel::from(items)))
 }
 
+fn one_liner_counts() -> BTreeMap<u32, usize> {
+    let mut counts = BTreeMap::new();
+    for line in one_liners() {
+        *counts.entry(line.chapter_number).or_insert(0) += 1;
+    }
+    counts
+}
+
 fn chapter_rows(chapters: &[StudyChapter]) -> ModelRc<ChapterRow> {
+    let counts = one_liner_counts();
     model(
         chapters
             .iter()
@@ -51,6 +109,11 @@ fn chapter_rows(chapters: &[StudyChapter]) -> ModelRc<ChapterRow> {
                 chapter_number: chapter.number as i32,
                 title: chapter.title.into(),
                 subtitle: chapter.subtitle.into(),
+                one_liner_label: format!(
+                    "ONE-LINERS · {}",
+                    counts.get(&chapter.number).copied().unwrap_or(0)
+                )
+                .into(),
                 index: index as i32,
             })
             .collect(),
@@ -95,26 +158,103 @@ fn one_liner_groups() -> ModelRc<OneLinerGroup> {
     )
 }
 
-fn quiz_question_rows() -> ModelRc<QuizRow> {
+fn quiz_question_rows(questions: &[content::QuizQuestion]) -> ModelRc<QuizRow> {
     model(
-        all_quiz_questions()
-            .into_iter()
-            .map(|question| QuizRow {
+        questions
+            .iter()
+            .enumerate()
+            .map(|(index, question)| QuizRow {
+                index: index as i32,
                 chapter: format!("CHAPTER {}", question.chapter_number).into(),
                 chapter_number: question.chapter_number as i32,
                 question_label: format!("QUESTION {}", question.question_number).into(),
-                question: question.question.into(),
-                stem: question.stem.into(),
+                question: question.question.clone().into(),
+                stem: question.stem.clone().into(),
                 option_a: question.options[0].clone().into(),
                 option_b: question.options[1].clone().into(),
                 option_c: question.options[2].clone().into(),
                 option_d: question.options[3].clone().into(),
                 correct_option: question.correct_option as i32,
-                explanation: question.explanation.into(),
-                answer: question.answer.into(),
+                explanation: question.explanation.clone().into(),
+                answer: question.answer.clone().into(),
             })
             .collect(),
     )
+}
+
+fn quiz_indices_for_filter(
+    questions: &[content::QuizQuestion],
+    chapter_filter: i32,
+) -> Vec<usize> {
+    questions
+        .iter()
+        .enumerate()
+        .filter_map(|(index, question)| {
+            (chapter_filter == 0 || question.chapter_number as i32 == chapter_filter)
+                .then_some(index)
+        })
+        .collect()
+}
+
+fn bounded_quiz_position(current: usize, count: usize, direction: i32) -> usize {
+    if count == 0 {
+        return 0;
+    }
+    let current = current.min(count - 1);
+    if direction < 0 {
+        current.saturating_sub(1)
+    } else {
+        current.saturating_add(1).min(count - 1)
+    }
+}
+
+fn set_quiz_filter(
+    ui: &AppWindow,
+    state: &Rc<RefCell<AppState>>,
+    chapter_filter: i32,
+) {
+    let (first_index, count) = {
+        let mut state_ref = state.borrow_mut();
+        state_ref.quiz_visible_indices =
+            quiz_indices_for_filter(&state_ref.quiz_questions, chapter_filter);
+        state_ref.quiz_current_position = 0;
+        (
+            state_ref.quiz_visible_indices.first().copied(),
+            state_ref.quiz_visible_indices.len(),
+        )
+    };
+
+    ui.set_quiz_current_question_index(first_index.map(|index| index as i32).unwrap_or(-1));
+    ui.set_quiz_current_position(0);
+    ui.set_quiz_question_count(count as i32);
+    let progress = if count == 0 {
+        "No MCQs in this chapter".to_string()
+    } else {
+        format!("QUESTION 1 OF {count}")
+    };
+    ui.set_quiz_progress_label(progress.into());
+}
+
+fn step_quiz_question(
+    ui: &AppWindow,
+    state: &Rc<RefCell<AppState>>,
+    direction: i32,
+) {
+    let (global_index, position, count) = {
+        let mut state_ref = state.borrow_mut();
+        let count = state_ref.quiz_visible_indices.len();
+        if count == 0 {
+            return;
+        }
+        let position =
+            bounded_quiz_position(state_ref.quiz_current_position, count, direction);
+        state_ref.quiz_current_position = position;
+        (state_ref.quiz_visible_indices[position], position, count)
+    };
+
+    ui.set_quiz_current_question_index(global_index as i32);
+    ui.set_quiz_current_position(position as i32);
+    ui.set_quiz_progress_label(format!("QUESTION {} OF {count}", position + 1).into());
 }
 
 fn source_label(manifest: &BookManifest, source_id: &str) -> String {
@@ -341,18 +481,13 @@ fn open_page(ui: &AppWindow, state: &Rc<RefCell<AppState>>, page_id: &str) {
         (
             page.clone(),
             index,
-            state_ref.book_dir.clone(),
             page_label(manifest, &page),
+            manifest.image_path(&state_ref.book_dir, &page),
         )
     };
 
-    let (page, index, book_dir, label) = page_context;
-    let image = page
-        .image
-        .as_ref()
-        .map(|relative_path| book_dir.join(relative_path))
-        .filter(|path| path.is_file())
-        .and_then(|path| Image::load_from_path(&path).ok());
+    let (page, index, label, image_path) = page_context;
+    let image = image_path.and_then(|path| Image::load_from_path(&path).ok());
 
     ui.set_page_label(label.into());
     ui.set_page_text(page.text.clone().into());
@@ -360,15 +495,19 @@ fn open_page(ui: &AppWindow, state: &Rc<RefCell<AppState>>, page_id: &str) {
     ui.set_page_image(image.unwrap_or_default());
     navigate_to(ui, state, "reader");
 
-    {
+    let save_result = {
         let mut state_ref = state.borrow_mut();
         state_ref.current_source_id = Some(page.source_id.clone());
         state_ref.current_page_id = Some(page.id.clone());
         state_ref.current_page_index = index;
         state_ref.resume_page_id = Some(page.id.clone());
-        let _ = state_ref
+        state_ref
             .store
-            .save_reading_position(&page.source_id, &page.id);
+            .save_reading_position(&page.source_id, &page.id)
+    };
+    if let Err(error) = save_result {
+        eprintln!("Could not save the original-page reading position: {error}");
+        set_app_status(ui, state, "Could not save the reading position");
     }
 }
 
@@ -405,14 +544,24 @@ fn search_library(ui: &AppWindow, state: &Rc<RefCell<AppState>>, query: &str) {
         return;
     }
 
-    let (study_hits, page_hits, chapters, manifest) = {
+    let (study_result, page_result, chapters, manifest) = {
         let state_ref = state.borrow();
         (
-            state_ref.store.search_study(query, 12).unwrap_or_default(),
-            state_ref.store.search(query, 12).unwrap_or_default(),
+            state_ref.store.search_study(query, 12),
+            state_ref.store.search(query, 12),
             state_ref.chapters.clone(),
             state_ref.manifest.clone(),
         )
+    };
+    let (study_hits, page_hits) = match (study_result, page_result) {
+        (Ok(study_hits), Ok(page_hits)) => (study_hits, page_hits),
+        (Err(error), _) | (_, Err(error)) => {
+            eprintln!("Local library search failed: {error}");
+            state.borrow_mut().search_targets.clear();
+            ui.set_search_results(model(Vec::<SearchRow>::new()));
+            set_app_status(ui, state, "Search could not access the local index");
+            return;
+        }
     };
 
     let mut targets = Vec::new();
@@ -477,13 +626,23 @@ fn open_target(ui: &AppWindow, state: &Rc<RefCell<AppState>>, target: SearchTarg
 }
 
 fn refresh_bookmarks(ui: &AppWindow, state: &Rc<RefCell<AppState>>) {
-    let (bookmarks, chapters, manifest) = {
+    let (bookmark_result, chapters, manifest) = {
         let state_ref = state.borrow();
         (
-            state_ref.store.bookmarks().unwrap_or_default(),
+            state_ref.store.bookmarks(),
             state_ref.chapters.clone(),
             state_ref.manifest.clone(),
         )
+    };
+    let bookmarks = match bookmark_result {
+        Ok(bookmarks) => bookmarks,
+        Err(error) => {
+            eprintln!("Could not read saved bookmarks: {error}");
+            state.borrow_mut().bookmark_targets.clear();
+            ui.set_bookmark_items(model(Vec::<BookmarkRow>::new()));
+            set_app_status(ui, state, "Saved items could not be loaded");
+            return;
+        }
     };
 
     let mut rows = Vec::new();
@@ -545,11 +704,14 @@ fn bookmark_current(ui: &AppWindow, state: &Rc<RefCell<AppState>>) {
         let result = state.borrow().store.add_bookmark(&target_id, note);
 
         if result.is_ok() {
-            ui.set_app_status("Bookmark saved".into());
+            set_app_status(ui, state, "Bookmark saved");
             refresh_bookmarks(ui, state);
         } else {
-            ui.set_app_status("Could not save bookmark".into());
+            eprintln!("Could not save bookmark: {}", result.unwrap_err());
+            set_app_status(ui, state, "Could not save bookmark");
         }
+    } else {
+        set_app_status(ui, state, "No current chapter or original page to save");
     }
 }
 
@@ -572,7 +734,7 @@ fn resume_reading(ui: &AppWindow, state: &Rc<RefCell<AppState>>) {
     if let Some(page_id) = page_id {
         open_page(ui, state, &page_id);
     } else {
-        ui.set_app_status("No original-page reading position saved yet".into());
+        set_app_status(ui, state, "No original-page reading position saved yet");
     }
 }
 
@@ -580,27 +742,50 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     std::fs::create_dir_all(&data_dir)?;
 
     let database_path = data_dir.join("reader.sqlite3");
-    let mut store = LocalStore::open(&database_path).or_else(|_| LocalStore::in_memory())?;
+    let (mut store, storage_warning) = open_store(&database_path)?;
     let study_chapters = chapters();
     let study_documents = search_documents(&study_chapters);
     store.rebuild_study_index(&study_documents)?;
 
     let manifest_path = book_dir.join("manifest.json");
-    let manifest = BookManifest::load(&manifest_path).ok();
+    let (manifest, book_package_warning) = match BookManifest::load(&manifest_path) {
+        Ok(manifest) => (Some(manifest), None),
+        Err(error) if manifest_path.exists() => {
+            eprintln!("Could not load local book package {}: {error}", manifest_path.display());
+            (
+                None,
+                Some(
+                    "Local book package is invalid; original pages are unavailable".to_string(),
+                ),
+            )
+        }
+        Err(_) => (None, None),
+    };
     if let Some(manifest) = manifest.as_ref() {
         store.rebuild_search_index(manifest)?;
     }
 
-    let resume_page_id = store
-        .last_reading_position()
-        .ok()
-        .flatten()
-        .map(|(_source_id, page_id)| page_id)
-        .filter(|page_id| {
-            manifest
-                .as_ref()
-                .is_some_and(|book| book.page(page_id).is_some())
-        });
+    let mut storage_warning = storage_warning;
+    let resume_page_id = match store.last_reading_position() {
+        Ok(position) => position
+            .map(|(_source_id, page_id)| page_id)
+            .filter(|page_id| {
+                manifest
+                    .as_ref()
+                    .is_some_and(|book| book.page(page_id).is_some())
+            }),
+        Err(error) => {
+            eprintln!("Could not restore the original-page reading position: {error}");
+            storage_warning.get_or_insert_with(|| {
+                "Local reading history could not be read".to_string()
+            });
+            None
+        }
+    };
+
+    let quiz_questions = all_quiz_questions();
+    let quiz_question_model = quiz_question_rows(&quiz_questions);
+    let quiz_visible_indices = (0..quiz_questions.len()).collect::<Vec<_>>();
 
     let status = if let Some(manifest) = manifest.as_ref() {
         format!(
@@ -628,6 +813,11 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
         search_targets: Vec::new(),
         bookmark_targets: Vec::new(),
         view_history: Vec::new(),
+        storage_warning,
+        book_package_warning,
+        quiz_questions,
+        quiz_visible_indices,
+        quiz_current_position: 0,
     }));
 
     let ui = AppWindow::new()?;
@@ -658,7 +848,12 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
             one_liners().len()
         ).into()
     );
-    ui.set_quiz_questions(quiz_question_rows());
+    let initial_quiz_count = state.borrow().quiz_visible_indices.len();
+    ui.set_quiz_questions(quiz_question_model);
+    ui.set_quiz_current_question_index(0);
+    ui.set_quiz_current_position(0);
+    ui.set_quiz_question_count(initial_quiz_count as i32);
+    ui.set_quiz_progress_label(format!("QUESTION 1 OF {initial_quiz_count}").into());
     ui.set_quiz_score_label("0 correct · 0 answered".into());
 
     let quiz_score = Rc::new(RefCell::new((0usize, 0usize)));
@@ -688,8 +883,26 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
             ui.set_quiz_score_label("0 correct · 0 answered".into());
         }
     });
-    ui.set_app_status(status.into());
+
+    let weak = ui.as_weak();
+    let state_for_quiz_filter = state.clone();
+    ui.on_quiz_filter_changed(move |chapter_filter| {
+        if let Some(ui) = weak.upgrade() {
+            set_quiz_filter(&ui, &state_for_quiz_filter, chapter_filter);
+        }
+    });
+
+    let weak = ui.as_weak();
+    let state_for_quiz_step = state.clone();
+    ui.on_quiz_step_requested(move |direction| {
+        if let Some(ui) = weak.upgrade() {
+            step_quiz_question(&ui, &state_for_quiz_step, direction);
+        }
+    });
+
+    set_app_status(&ui, &state, &status);
     ui.set_search_results(model(Vec::<SearchRow>::new()));
+    ui.set_search_query("".into());
     ui.set_bookmark_items(model(Vec::<BookmarkRow>::new()));
 
     select_chapter(&ui, &state, 0);
@@ -718,29 +931,50 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
         }
     });
 
+    let weak = ui.as_weak();
     let state_for_theme = state.clone();
     ui.on_dark_mode_changed(move |enabled| {
-        let _ = state_for_theme.borrow().store.set_preference(
+        let result = state_for_theme.borrow().store.set_preference(
             "dark_mode",
             if enabled { "true" } else { "false" },
         );
+        if let Err(error) = result {
+            eprintln!("Could not save dark-mode preference: {error}");
+            if let Some(ui) = weak.upgrade() {
+                set_app_status(&ui, &state_for_theme, "Could not save appearance preference");
+            }
+        }
     });
 
+    let weak = ui.as_weak();
     let state_for_palette = state.clone();
     ui.on_color_scheme_changed(move |scheme| {
         let safe_scheme = scheme.clamp(0, 2);
-        let _ = state_for_palette.borrow().store.set_preference(
+        let result = state_for_palette.borrow().store.set_preference(
             "color_scheme",
             &safe_scheme.to_string(),
         );
+        if let Err(error) = result {
+            eprintln!("Could not save palette preference: {error}");
+            if let Some(ui) = weak.upgrade() {
+                set_app_status(&ui, &state_for_palette, "Could not save appearance preference");
+            }
+        }
     });
 
+    let weak = ui.as_weak();
     let state_for_font = state.clone();
     ui.on_font_size_changed(move |size| {
-        let _ = state_for_font.borrow().store.set_preference(
+        let result = state_for_font.borrow().store.set_preference(
             "reading_font_size",
             &size.to_string(),
         );
+        if let Err(error) = result {
+            eprintln!("Could not save reading-size preference: {error}");
+            if let Some(ui) = weak.upgrade() {
+                set_app_status(&ui, &state_for_font, "Could not save reading preference");
+            }
+        }
     });
 
     let weak = ui.as_weak();
@@ -768,6 +1002,7 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     let state_for_search = state.clone();
     ui.on_search_request(move |query| {
         if let Some(ui) = weak.upgrade() {
+            ui.set_search_query(query.clone());
             search_library(&ui, &state_for_search, query.as_str());
         }
     });
@@ -793,6 +1028,43 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     ui.on_open_bookmark(move |index| {
         if let Some(ui) = weak.upgrade() {
             open_bookmark(&ui, &state_for_open_bookmark, index.max(0) as usize);
+        }
+    });
+
+    let weak = ui.as_weak();
+    let state_for_remove_bookmark = state.clone();
+    ui.on_remove_bookmark(move |index| {
+        if let Some(ui) = weak.upgrade() {
+            let target = state_for_remove_bookmark
+                .borrow()
+                .bookmark_targets
+                .get(index.max(0) as usize)
+                .cloned();
+            let bookmark_id = match target {
+                Some(SearchTarget::Study(chapter_index)) => state_for_remove_bookmark
+                    .borrow()
+                    .chapters
+                    .get(chapter_index)
+                    .map(|chapter| chapter.id.to_string()),
+                Some(SearchTarget::Page { page_id }) => Some(page_id),
+                None => None,
+            };
+            if let Some(bookmark_id) = bookmark_id {
+                let result = state_for_remove_bookmark
+                    .borrow()
+                    .store
+                    .remove_bookmark(&bookmark_id);
+                match result {
+                    Ok(()) => {
+                        set_app_status(&ui, &state_for_remove_bookmark, "Bookmark removed");
+                        refresh_bookmarks(&ui, &state_for_remove_bookmark);
+                    }
+                    Err(error) => {
+                        eprintln!("Could not remove bookmark: {error}");
+                        set_app_status(&ui, &state_for_remove_bookmark, "Could not remove bookmark");
+                    }
+                }
+            }
         }
     });
 
@@ -858,6 +1130,91 @@ mod chapter_navigation_tests {
     use super::*;
 
 
+
+    fn temporary_test_directory(label: &str) -> PathBuf {
+        let nonce = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("system clock is after the Unix epoch")
+            .as_nanos();
+        let path = std::env::temp_dir().join(format!(
+            "human-genetics-{label}-{}-{nonce}",
+            std::process::id()
+        ));
+        std::fs::create_dir_all(&path).expect("create temporary test directory");
+        path
+    }
+
+    #[test]
+    fn chapter_navigation_has_a_correct_one_liner_entry_for_every_chapter() {
+        let counts = one_liner_counts();
+        for chapter in chapters() {
+            let count = counts.get(&chapter.number).copied().unwrap_or(0);
+            assert_eq!(
+                count, 60,
+                "Chapter {} should expose its 60 one-liners in navigation",
+                chapter.number
+            );
+            assert_eq!(format!("ONE-LINERS · {count}"), "ONE-LINERS · 60");
+        }
+    }
+
+    #[test]
+    fn quiz_filter_keeps_all_questions_in_order_and_excludes_short_answer_chapters() {
+        let questions = all_quiz_questions();
+        let all = quiz_indices_for_filter(&questions, 0);
+        assert_eq!(all, (0..questions.len()).collect::<Vec<_>>());
+
+        for chapter in [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] {
+            let filtered = quiz_indices_for_filter(&questions, chapter);
+            assert!(!filtered.is_empty(), "chapter {chapter} should have MCQs");
+            assert!(
+                filtered
+                    .iter()
+                    .all(|index| questions[*index].chapter_number as i32 == chapter)
+            );
+        }
+        assert!(quiz_indices_for_filter(&questions, 2).is_empty());
+        assert!(quiz_indices_for_filter(&questions, 3).is_empty());
+    }
+
+    #[test]
+    fn quiz_navigation_clamps_at_first_and_last_question() {
+        assert_eq!(bounded_quiz_position(0, 4, -1), 0);
+        assert_eq!(bounded_quiz_position(0, 4, 1), 1);
+        assert_eq!(bounded_quiz_position(3, 4, 1), 3);
+        assert_eq!(bounded_quiz_position(9, 4, -1), 2);
+        assert_eq!(bounded_quiz_position(0, 0, 1), 0);
+    }
+
+    #[test]
+    fn persistent_store_failure_is_disclosed_when_memory_fallback_is_used() {
+        let directory = temporary_test_directory("storage-fallback");
+        let database_path = directory.join("reader.sqlite3");
+        std::fs::create_dir(&database_path).expect("create a directory at the database path");
+
+        let (store, warning) = open_store(&database_path).expect("memory fallback should open");
+        assert!(
+            warning
+                .as_deref()
+                .is_some_and(|message| message.contains("will not persist"))
+        );
+        store
+            .set_preference("test", "value")
+            .expect("temporary store remains usable");
+
+        std::fs::remove_dir_all(directory).expect("remove temporary test directory");
+    }
+
+    #[test]
+    fn persistent_store_opens_without_a_fallback_warning() {
+        let directory = temporary_test_directory("persistent-storage");
+        let database_path = directory.join("reader.sqlite3");
+
+        let (_store, warning) = open_store(&database_path).expect("persistent store should open");
+        assert!(warning.is_none());
+
+        std::fs::remove_dir_all(directory).expect("remove temporary test directory");
+    }
 
     #[test]
     fn drawer_reopens_with_the_selected_heading_context_expanded() {

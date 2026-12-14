@@ -71,6 +71,7 @@ component SectionNavRow inherits Rectangle {
     in property<bool> has-children: false;
     in property<bool> expanded: false;
     in property<bool> active: false;
+    in property<bool> shown: true;
     in property<bool> dark-mode: false;
     in property<color> text-color: #142638;
     in property<color> body-color: #26384a;
@@ -81,13 +82,19 @@ component SectionNavRow inherits Rectangle {
     callback toggled();
 
     width: 100%;
-    height: root.level == 1 ? 64px : root.level == 2 ? 64px : 62px;
+    // Measure wrapped labels; keep a 52px minimum touch target and 8px vertical padding.
+    out property<length> measured-height: row-label.preferred-height + 16px > 52px
+        ? row-label.preferred-height + 16px
+        : 52px;
+    height: root.shown ? root.measured-height : 0px;
+    visible: root.shown;
     background: root.active ? root.accent-soft-color : (root.level == 1 ? root.subtle-surface-color : transparent);
     border-radius: 8px;
 
     HorizontalBox {
         width: 100%;
         height: 100%;
+        padding: 0px;
         spacing: 4px;
 
         Rectangle {
@@ -97,18 +104,18 @@ component SectionNavRow inherits Rectangle {
         Rectangle {
             horizontal-stretch: 1;
             background: transparent;
-            HorizontalBox {
-                padding: 6px;
-                Text {
+            VerticalBox {
+                width: 100%;
+                height: 100%;
+                padding: 8px;
+                row-label := Text {
                     text: root.label;
                     color: root.active ? root.accent-color : (root.level == 1 ? root.text-color : root.body-color);
                     font-size: root.level == 1 ? 14px : 13px;
                     font-weight: root.active ? 750 : (root.level == 1 ? 700 : 550);
-                    line-height-factor: 1.1;
+                    line-height-factor: 1.15;
                     wrap: word-wrap;
-                    vertical-alignment: center;
                     width: 100%;
-                    height: 100%;
                 }
             }
             TouchArea {
@@ -122,6 +129,7 @@ component SectionNavRow inherits Rectangle {
             dark-mode: root.dark-mode;
             width: 44px;
             height: 44px;
+            cross-axis-self-alignment: center;
             clicked => { root.toggled(); }
         }
     }
@@ -167,7 +175,6 @@ component PaletteOption inherits Rectangle {
     in property<color> accent-soft-color: #e3f3f5;
     callback clicked();
 
-    width: 80px;
     height: 40px;
     background: root.selected ? root.accent-soft-color : root.surface-color;
     border-width: root.selected ? 2px : 1px;
@@ -534,6 +541,7 @@ export struct ChapterRow {
     chapter_number: int,
     title: string,
     subtitle: string,
+    one_liner_label: string,
     index: int,
 }
 
@@ -565,6 +573,7 @@ export struct OneLinerGroup {
 }
 
 export struct QuizRow {
+    index: int,
     chapter: string,
     chapter_number: int,
     question_label: string,
@@ -678,14 +687,22 @@ export component AppWindow inherits Window {
     in-out property<[QuizRow]> quiz-questions: [];
     in-out property<int> quiz-chapter-filter: 0;
     in-out property<int> quiz-reset-token: 0;
+    in-out property<int> quiz-current-question-index: -1;
+    in-out property<int> quiz-current-position: 0;
+    in-out property<int> quiz-question-count: 0;
+    in-out property<string> quiz-progress-label: "";
     in-out property<string> quiz-score-label: "0 correct · 0 answered";
     callback quiz-question-answered(bool);
     callback quiz-reset-requested();
+    callback quiz-filter-changed(int);
+    callback quiz-step-requested(int);
     changed quiz-chapter-filter => {
         root.quiz-reset-token += 1;
         root.quiz-reset-requested();
+        root.quiz-filter-changed(root.quiz-chapter-filter);
     }
     in-out property<[SearchRow]> search-results: [];
+    in-out property<string> search-query: "";
     in-out property<[BookmarkRow]> bookmark-items: [];
     in-out property<string> page-label: "Original textbook reader";
     in-out property<string> page-text: "";
@@ -711,6 +728,7 @@ export component AppWindow inherits Window {
     callback open-search-result(int);
     callback bookmark-current();
     callback open-bookmark(int);
+    callback remove-bookmark(int);
     callback previous-page();
     callback next-page();
     callback resume-reading();
@@ -789,6 +807,26 @@ export component AppWindow inherits Window {
             }
         }
 
+        Rectangle {
+            height: root.app-status == "" ? 0px : 34px;
+            visible: root.app-status != "";
+            background: root.subtle-surface-color;
+            HorizontalBox {
+                width: 100%;
+                height: 100%;
+                padding: 6px;
+                Text {
+                    text: root.app-status;
+                    color: root.muted-color;
+                    font-size: 10px;
+                    font-weight: 650;
+                    wrap: word-wrap;
+                    vertical-alignment: center;
+                    width: 100%;
+                }
+            }
+        }
+
         if root.active-view == "home" : ScrollView {
             width: 100%;
             vertical-stretch: 1;
@@ -810,7 +848,7 @@ export component AppWindow inherits Window {
                             spacing: 4px;
                             Text {
                                 text: "START HERE";
-                                color: root.accent-color;
+                                color: root.hero-muted-color;
                                 font-size: 10px;
                                 font-weight: 800;
                             }
@@ -1808,6 +1846,39 @@ export component AppWindow inherits Window {
             }
         }
 
+        if root.active-view == "mindmaps" : ScrollView {
+            width: 100%;
+            vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
+            VerticalBox {
+                width: 100%;
+                padding: 16px;
+                spacing: 8px;
+                Text {
+                    text: "Mindmaps";
+                    color: root.text-color;
+                    font-size: 23px;
+                    font-weight: 800;
+                }
+                Text {
+                    text: "Choose a chapter to open its offline visual guide.";
+                    color: root.body-color;
+                    wrap: word-wrap;
+                    width: 100%;
+                }
+                for chapter in root.chapters : SectionNavRow {
+                    label: chapter.number + "  " + chapter.title;
+                    text-color: root.text-color;
+                    subtle-surface-color: root.subtle-surface-color;
+                    selected => {
+                        root.select-chapter(chapter.index);
+                        root.mindmaps-expanded = true;
+                    }
+                }
+            }
+        }
+
         if root.active-view == "one-liners" : ScrollView {
             width: 100%;
             vertical-stretch: 1;
@@ -2016,6 +2087,7 @@ export component AppWindow inherits Window {
                             clicked => {
                                 root.quiz-reset-token += 1;
                                 root.quiz-reset-requested();
+                                root.quiz-filter-changed(root.quiz-chapter-filter);
                             }
                         }
                     }
@@ -2044,7 +2116,7 @@ export component AppWindow inherits Window {
                     }
                 }
                 for item in root.quiz-questions : QuizQuestionCard {
-                    visible: root.quiz-chapter-filter == 0 || root.quiz-chapter-filter == item.chapter_number;
+                    visible: root.quiz-current-question-index == item.index;
                     chapter-label: item.chapter;
                     question-label: item.question_label;
                     stem: item.stem;
@@ -2065,6 +2137,36 @@ export component AppWindow inherits Window {
                     accent-soft-color: root.accent-soft-color;
                     accent-text-color: root.accent-text-color;
                     answered(correct) => { root.quiz-question-answered(correct); }
+                }
+                if root.quiz-question-count > 0 : HorizontalBox {
+                    width: 100%;
+                    spacing: 8px;
+                    if root.quiz-current-position > 0 : ActionButton {
+                        label: "PREVIOUS";
+                        width: 92px;
+                        height: 44px;
+                        dark-mode: root.dark-mode;
+                        clicked => { root.quiz-step-requested(-1); }
+                    }
+                    Rectangle { horizontal-stretch: 1; }
+                    Text {
+                        text: root.quiz-progress-label;
+                        color: root.muted-color;
+                        font-size: 11px;
+                        font-weight: 750;
+                        vertical-alignment: center;
+                    }
+                    Rectangle { horizontal-stretch: 1; }
+                    if root.quiz-current-position + 1 < root.quiz-question-count : ActionButton {
+                        label: "NEXT";
+                        width: 76px;
+                        height: 44px;
+                        dark-mode: root.dark-mode;
+                        primary: true;
+                        accent-color: root.accent-color;
+                        accent-text-color: root.accent-text-color;
+                        clicked => { root.quiz-step-requested(1); }
+                    }
                 }
             }
         }
@@ -2108,6 +2210,7 @@ export component AppWindow inherits Window {
                         spacing: 8px;
                         LineEdit {
                             horizontal-stretch: 1;
+                            text <=> root.search-query;
                             placeholder-text: "Search genes, variants, pathways…";
                             input-type: search;
                             edited(text) => { root.search-request(text); }
@@ -2123,6 +2226,31 @@ export component AppWindow inherits Window {
                     VerticalBox {
                         width: 100%;
                         spacing: 9px;
+                        if root.search-results.length == 0 : Rectangle {
+                            background: root.surface-color;
+                            border-radius: 13px;
+                            border-width: 1px;
+                            border-color: root.border-color;
+                            VerticalBox {
+                                padding: 18px;
+                                spacing: 7px;
+                                Text {
+                                    text: root.search-query == "" ? "Start with a concept" : "No matches found";
+                                    color: root.text-color;
+                                    font-size: 15px;
+                                    font-weight: 750;
+                                }
+                                Text {
+                                    text: root.search-query == ""
+                                        ? "Search your study chapters for genes, pathways, variants or exam terms."
+                                        : "Try a shorter term or a related concept. Search covers built-in notes and any imported textbook pages.";
+                                    color: root.muted-color;
+                                    font-size: 13px;
+                                    wrap: word-wrap;
+                                    width: 100%;
+                                }
+                            }
+                        }
                         for result in root.search-results : Rectangle {
                             background: root.surface-color;
                             border-radius: 13px;
@@ -2254,6 +2382,13 @@ export component AppWindow inherits Window {
                             width: 60px;
                             height: 40px;
                             clicked => { root.open-bookmark(item.index); }
+                        }
+                        ActionButton {
+                            dark-mode: root.dark-mode;
+                            label: "REMOVE";
+                            width: 76px;
+                            height: 40px;
+                            clicked => { root.remove-bookmark(item.index); }
                         }
                     }
                 }
@@ -2481,8 +2616,11 @@ export component AppWindow inherits Window {
                                 }
                             }
                             HorizontalBox {
+                                width: 100%;
+                                padding: 0px;
                                 spacing: 6px;
                                 PaletteOption {
+                                    horizontal-stretch: 1;
                                     label: "OCEAN";
                                     selected: root.color-scheme == 0;
                                     swatch-color: root.dark-mode ? #50c5cf : #006b75;
@@ -2496,6 +2634,7 @@ export component AppWindow inherits Window {
                                     }
                                 }
                                 PaletteOption {
+                                    horizontal-stretch: 1;
                                     label: "VIOLET";
                                     selected: root.color-scheme == 1;
                                     swatch-color: root.dark-mode ? #b8a2ff : #7051c5;
@@ -2509,6 +2648,7 @@ export component AppWindow inherits Window {
                                     }
                                 }
                                 PaletteOption {
+                                    horizontal-stretch: 1;
                                     label: "AMBER";
                                     selected: root.color-scheme == 2;
                                     swatch-color: root.dark-mode ? #ffbd75 : #984d10;
@@ -2583,37 +2723,46 @@ export component AppWindow inherits Window {
                                 if root.drawer-expanded-chapter == chapter.index : VerticalBox {
                                     width: 100%;
                                     spacing: 0px;
-                                    // Keep the source order, but give non-visible rows zero height.
-                                    // This avoids hundreds of empty nested layouts and their vertical gaps.
-                                    for section in root.drawer-sections : Rectangle {
-                                        width: 100%;
-                                        height: section.chapter_index == chapter.index
+                                    // Keep one-liners attached to their own chapter in the drawer.
+                                    SectionNavRow {
+                                        label: chapter.one_liner_label;
+                                        level: 2;
+                                        active: root.active-view == "one-liners"
+                                            && root.one-liner-filter == chapter.chapter_number;
+                                        dark-mode: root.dark-mode;
+                                        text-color: root.text-color;
+                                        body-color: root.body-color;
+                                        accent-color: root.accent-color;
+                                        accent-soft-color: root.accent-soft-color;
+                                        subtle-surface-color: root.subtle-surface-color;
+                                        selected => {
+                                            root.one-liner-filter = chapter.chapter_number;
+                                            root.navigate("one-liners");
+                                            root.drawer-open = false;
+                                        }
+                                    }
+                                    // Keep source order; non-matching rows collapse to zero height.
+                                    for section in root.drawer-sections : SectionNavRow {
+                                        shown: section.chapter_index == chapter.index
                                             && (section.level == 1
-                                                || (section.level == 2 && root.drawer-expanded-section == section.parent_index))
-                                            ? (section.level == 1 ? 64px : 62px)
-                                            : 0px;
-                                        background: transparent;
-                                        if section.chapter_index == chapter.index
-                                            && (section.level == 1
-                                                || (section.level == 2 && root.drawer-expanded-section == section.parent_index)) : SectionNavRow {
-                                            label: section.label;
-                                            level: section.level == 1 ? 2 : 3;
-                                            has-children: section.level == 1 && section.child_count > 0;
-                                            expanded: root.drawer-expanded-section == section.block_index;
-                                            active: root.active-view == "study" && root.jump-target == section.block_index;
-                                            dark-mode: root.dark-mode;
-                                            text-color: root.text-color;
-                                            body-color: root.body-color;
-                                            accent-color: root.accent-color;
-                                            accent-soft-color: root.accent-soft-color;
-                                            subtle-surface-color: root.subtle-surface-color;
-                                            selected => {
-                                                root.select-chapter-section(chapter.index, section.block_index);
-                                                root.drawer-open = false;
-                                            }
-                                            toggled => {
-                                                root.drawer-expanded-section = root.drawer-expanded-section == section.block_index ? -1 : section.block_index;
-                                            }
+                                                || (section.level == 2 && root.drawer-expanded-section == section.parent_index));
+                                        label: section.label;
+                                        level: section.level == 1 ? 2 : 3;
+                                        has-children: section.level == 1 && section.child_count > 0;
+                                        expanded: root.drawer-expanded-section == section.block_index;
+                                        active: root.active-view == "study" && root.study-chapter-number == chapter.chapter_number && root.jump-target == section.block_index;
+                                        dark-mode: root.dark-mode;
+                                        text-color: root.text-color;
+                                        body-color: root.body-color;
+                                        accent-color: root.accent-color;
+                                        accent-soft-color: root.accent-soft-color;
+                                        subtle-surface-color: root.subtle-surface-color;
+                                        selected => {
+                                            root.select-chapter-section(chapter.index, section.block_index);
+                                            root.drawer-open = false;
+                                        }
+                                        toggled => {
+                                            root.drawer-expanded-section = root.drawer-expanded-section == section.block_index ? -1 : section.block_index;
                                         }
                                     }
                                 }
@@ -2626,12 +2775,16 @@ export component AppWindow inherits Window {
                                 font-weight: 800;
                             }
                             DrawerNavItem {
-                                label: "One-Liners";
-                                selected: root.active-view == "one-liners";
+                                label: "One-Liners · All Chapters";
+                                selected: root.active-view == "one-liners" && root.one-liner-filter == 0;
                                 text-color: root.body-color;
                                 accent-color: root.accent-color;
                                 selected-background: root.accent-soft-color;
-                                clicked => { root.navigate("one-liners"); root.drawer-open = false; }
+                                clicked => {
+                                    root.one-liner-filter = 0;
+                                    root.navigate("one-liners");
+                                    root.drawer-open = false;
+                                }
                             }
                             DrawerNavItem {
                                 label: "Mindmaps";

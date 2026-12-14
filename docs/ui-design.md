@@ -101,8 +101,9 @@ Human Genetics is a private, offline-first scientific reading app. The interface
 ## Mobile rendering correction — 13 December 2026
 
 - Text-first screen ScrollViews must explicitly constrain `content-width` to their own viewport width and set their primary VerticalBox to `width: 100%`. Do not let wide conditional figure content determine the width of the entire reading page.
-- The chapter drawer must not create an empty nested VerticalBox for every unrelated section row. Use a flat source-ordered list with zero-height non-matching entries (or a pre-filtered model) and no spacing between hidden entries.
-- Chapter/section/subsection rows must allow wrapped labels to occupy at least 62–64 logical pixels. A 44–48 px fixed row is too short for two or three lines on Android.
+- The chapter drawer must use one source-ordered `SectionNavRow` per section-index entry. A `shown` property collapses unrelated rows to zero height; do not add a second wrapper rectangle.
+- Size each chapter/section/subsection row from its wrapped label's measured `preferred-height + 16px`, with a 52px minimum. Do not hard-code 62–64px row heights or force wrapped `Text` to `height: 100%`.
+- Keep the 44px expand/collapse action vertically centred and independently clickable.
 - Keep the Appearance controls in the fixed drawer header area, outside the chapter ScrollView, so dark mode and palette selection remain discoverable regardless of scroll position.
-- Ocean, Violet and Amber are full light/dark palettes, not accent-only variations. Save the selected palette in the existing local preferences table.
+- Ocean, Violet and Amber are full light/dark palettes, not accent-only variations. Save the selected palette in the existing local preferences table. Palette options must stretch evenly within the available width rather than using fixed 80px widths; verify at 320dp and 360dp.
 - Keep text size controls compact on 360 dp screens. Test at 360 dp width and verify that the SAVE and font-size controls remain fully visible.
