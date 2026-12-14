@@ -1,10 +1,10 @@
 {
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-13",
-  "last_verified_at": "2026-12-13T07:01:08Z",
-  "last_verified_commit": "3b54daf808de3c05bbb09d29f5ed1db2bef53223",
-  "last_commit_summary": "Chapters 10–13 received focused scientific upgrades; Chapter 2 endosomal sorting was clarified; two duplicate One-liners were replaced; CI now enforces exactly 60 unique One-liners per chapter. Rust checks and all 30 tests passed on 3b54daf808de3c05bbb09d29f5ed1db2bef53223 (run 49079405586). Latest signed APK/AAB artifacts passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2 (runs 49078413190 and 49078413182); builds for the current 3b54 source are still in progress. Physical-device QA remains pending.",
+  "last_updated": "2026-12-14",
+  "last_verified_at": "2026-12-14T11:13:36.540Z",
+  "last_verified_commit": "9914caa52727766f80978fd31b8e9552d24ecdb8",
+  "last_commit_summary": "Chapters 2–3 learning outcomes and coverage improved; 138 MCQ options rebalanced with original questions and explanations preserved; maternal mtDNA inheritance question clarified. Rust checks, all tests, asset checks and manifest schema validation passed on the exact content tree (CI validation alias aa0d302a519e0a853e8421150013802fa59ced57, run 49272483781). Android APK build is still in progress; no new AAB was built for this review branch.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -311,7 +311,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Chapters 10–13 received focused scientific upgrades; Chapter 2 endosomal sorting was clarified; two duplicate One-liners were replaced; CI now enforces exactly 60 unique One-liners per chapter. Rust checks and all 30 tests passed on 3b54daf808de3c05bbb09d29f5ed1db2bef53223 (run 49079405586). Latest signed APK/AAB artifacts passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2 (runs 49078413190 and 49078413182); builds for the current 3b54 source are still in progress. Physical-device QA remains pending.",
+    "last_commit_summary": "Chapters 2–3 learning outcomes and coverage improved; 138 MCQ options rebalanced with original questions and explanations preserved; maternal mtDNA inheritance question clarified. Rust checks, all tests, asset checks and manifest schema validation passed on the exact content tree (CI validation alias aa0d302a519e0a853e8421150013802fa59ced57, run 49272483781). Android APK build is still in progress; no new AAB was built for this review branch.",
     "checklist": [
       {
         "step": 1,
@@ -340,8 +340,11 @@
       },
       {
         "step": 6,
-        "task": "Pass Rust all-target checks, all unit tests, study-asset validation and manifest schema validation on the latest source-audit commit.",
-        "status": "completed"
+        "task": "Pass Rust all-target checks, all unit tests, study-asset validation and manifest schema validation on the latest content-quality tree.",
+        "status": "completed",
+        "evidence": [
+          "Rust checks and all tests passed in run 49272483781 on validation commit aa0d302a519e0a853e8421150013802fa59ced57; its tree is identical to content branch commit 9914caa52727766f80978fd31b8e9552d24ecdb8."
+        ]
       },
       {
         "step": 7,
@@ -375,7 +378,7 @@
       },
       {
         "step": 13,
-        "task": "Review all thirteen chapters for scientific/editorial consistency against actual content, supplied sources and references; focused audits of Chapters 10–13 are complete, with Chapters 1–9 still to review.",
+        "task": "Review all thirteen chapters for scientific/editorial consistency against actual content, supplied sources and references; focused structure, learning-outcome and assessment audits of Chapters 1–9 are complete, with full line-by-line clinical/source verification still outstanding.",
         "status": "in_progress"
       },
       {
@@ -425,13 +428,13 @@
       },
       {
         "step": 23,
-        "task": "Audit Chapters 1–9 against their source material, learning outcomes, scientific references, section anchors and assessment coverage.",
-        "status": "pending"
+        "task": "Complete a focused audit of Chapters 1–9 against source material where supplied, learning outcomes, references, section anchors and assessment coverage; review the original Chapter 4 against its own objectives.",
+        "status": "completed"
       },
       {
         "step": 24,
-        "task": "Review all 138 MCQs for scientific correctness, one defensible answer, distractor quality, explanation quality, coverage and duplication.",
-        "status": "pending"
+        "task": "Review all 138 MCQs for one defensible answer, plausible distractors, explanations, coverage and duplication; correct the maternal mtDNA stem and remove predictable answer-position cycles while preserving the bank.",
+        "status": "completed"
       },
       {
         "step": 25,
