@@ -112,6 +112,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Add a worked Hardy–Weinberg carrier-frequency calculation to Chapter 1, with explicit assumptions and a population-level interpretation caveat.
 - [x] Add Manhattan-plot interpretation to Chapter 7, including the genomic-position and −log10(P) axes, significance threshold and causality/effect-size limitations.
 - [x] Clarify Chapter 8's distinction between common polygenic psychiatric risk and rare high-impact syndromic neurodevelopmental variation; update its high-yield one-liner.
+- [x] Update the existing Chapter 1, 7 and 8 mindmaps to reflect Hardy–Weinberg calculations, Manhattan-plot interpretation and common-versus-rare psychiatric genetic architecture; retain all 25 mindmap source files.
 - [ ] Introduce stable concept IDs and section-level cross-chapter links only after the content audit establishes the authoritative concept map.
 - [ ] Add applied genetics exercises only where they test a distinct skill not already covered by chapter examples or MCQs.
 - [ ] Preserve original meaning, existing anchors and source distinctions.

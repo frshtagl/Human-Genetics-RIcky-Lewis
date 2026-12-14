@@ -28,6 +28,8 @@ right side
 *** Correct for population structure
 *** Account for multiple testing
 *** Replicate in independent cohorts
+*** Manhattan plot: genomic position vs −log10(P)
+*** Peak height reflects statistical evidence, not effect size
 ** From signal to mechanism
 *** Linkage disequilibrium can tag causal variants
 *** Fine-mapping narrows candidate variants
