@@ -483,7 +483,7 @@
 1|The Information in a Human Genome|Genome sequencing blind spot|Whole-genome sequencing broadens sequence coverage but does not guarantee detection of every repeat expansion, complex rearrangement, mosaic variant or epigenetic change.
 1|The Information in a Human Genome|Short tandem repeat|A short tandem repeat is a short DNA motif repeated consecutively, and variation in repeat number is useful in identity testing and linkage studies.
 1|The Information in a Human Genome|Copy-number dosage|A copy-number variant changes the number of copies of a DNA segment and may alter phenotype through gene dosage or disruption of regulatory context.
-1|The Information in a Human Genome|Gene-family expansion|Gene duplication can create paralogous gene copies that later diverge in sequence, expression or function.
+1|The Information in a Human Genome|Hardy–Weinberg equilibrium — population calculation|Under Hardy–Weinberg assumptions, p+q=1 and p²+2pq+q²=1; for a fully penetrant autosomal recessive condition, q² estimates affected frequency and 2pq estimates carrier frequency.
 1|The Information in a Human Genome|Expression quantitative trait locus|An expression quantitative trait locus is a genetic variant statistically associated with gene-expression level, but association alone does not prove the causal regulatory mechanism.
 1|The Information in a Human Genome|Ancestry inference|Genetic ancestry estimates patterns of shared population history from sampled markers and should not be treated as a direct measure of social identity or race.
 1|The Information in a Human Genome|ClinVar and ClinGen|ClinVar aggregates submitted interpretations of specific variants, whereas ClinGen curates gene-disease validity and other forms of genomic evidence.
@@ -595,7 +595,7 @@
 7|Complex Traits|Monozygotic versus dizygotic twins|Monozygotic twins share nearly all inherited sequence variation, whereas dizygotic twins share on average about half of segregating autosomal alleles.
 7|Complex Traits|Equal-environments assumption|Classical twin estimates rely partly on the assumption that trait-relevant environmental similarity does not systematically differ in a way that biases monozygotic-dizygotic comparisons.
 7|Complex Traits|Adoption-study logic|Adoption studies compare resemblance to biological and adoptive relatives to help separate inherited influences from shared rearing environments.
-7|Complex Traits|GWAS significance|A conventional genome-wide association threshold is approximately P less than 5 × 10⁻⁸ to account for testing many common variants.
+7|Complex Traits|Manhattan plot — visual interpretation|A Manhattan plot places genomic position on the x-axis and −log10(P) on the y-axis; a conventional threshold is often P < 5 × 10⁻⁸, and peak height reflects statistical evidence rather than effect size or causality.
 7|Complex Traits|Linkage-disequilibrium tagging|A GWAS marker can associate with a trait because it is correlated through linkage disequilibrium with a nearby causal variant.
 7|Complex Traits|Population stratification — advanced exam distinction|Population stratification can create spurious genetic associations when ancestry-related allele-frequency differences correlate with the phenotype.
 7|Complex Traits|Fine-mapping|Fine-mapping uses statistical evidence and linkage-disequilibrium patterns to prioritize a smaller set of variants that may explain a GWAS signal.
@@ -617,7 +617,7 @@
 8|Genetics of Behavior|Narcolepsy type 1|Narcolepsy type 1 is commonly associated with loss of orexin-producing hypothalamic neurons and may include cataplexy.
 8|Genetics of Behavior|General intelligence factor|The g factor summarizes shared variance across different cognitive tests but does not capture every dimension of cognition or ability.
 8|Genetics of Behavior|Intellectual-disability diagnosis|Intellectual disability requires deficits in intellectual and adaptive functioning with onset during the developmental period, not an IQ score alone.
-8|Genetics of Behavior|Psychiatric polygenicity|Most common psychiatric disorders have highly polygenic architecture in which many variants each contribute small probabilistic effects.
+8|Genetics of Behavior|Common and rare psychiatric risk|Common psychiatric disorders are usually polygenic, while rare high-impact variants or copy-number changes can explain some syndromic neurodevelopmental conditions; both architectures can coexist.
 8|Genetics of Behavior|Depression and bipolar distinction|Major depressive disorder involves depressive episodes without a history of mania, whereas bipolar disorders include manic or hypomanic episodes.
 8|Genetics of Behavior|Schizophrenia complement association|Common variation in the complement component C4A has been associated with schizophrenia risk and provides a candidate link to synaptic pruning, not a single-gene explanation.
 8|Genetics of Behavior|Synaptic pruning|Synaptic pruning removes or refines neural connections during development and is influenced by activity-dependent and immune-related pathways.
