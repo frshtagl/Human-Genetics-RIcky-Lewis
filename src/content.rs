@@ -797,17 +797,21 @@ mod tests {
                 "Chapter 13 is missing required concept: {term}"
             );
         }
-    }
-
         let chapter_thirteen_questions: Vec<_> = super::all_quiz_questions()
             .into_iter()
             .filter(|question| question.chapter_number == 13)
             .collect();
-        assert_eq!(chapter_thirteen_questions.len(), 8, "Chapter 13 must retain its eight verified MCQs in the 138-question bank");
+        assert_eq!(
+            chapter_thirteen_questions.len(),
+            8,
+            "Chapter 13 must retain its eight verified MCQs in the 138-question bank"
+        );
         assert!(chapter_thirteen_questions.iter().all(|question| {
             question.options.iter().all(|option| !option.trim().is_empty())
                 && !question.explanation.trim().is_empty()
         }));
+    }
+
     #[test]
     fn chapter_twelve_covers_repeat_expansions_variant_interpretation_and_repair() {
         let chapter = super::chapters().into_iter()
