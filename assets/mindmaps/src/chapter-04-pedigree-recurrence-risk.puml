@@ -23,9 +23,10 @@ left side
 *** Phenocopies, locus and allelic heterogeneity
 right side
 ** Calculate risk
-*** AD heterozygote × unaffected: 1/2 per conception
-*** AR carrier × carrier: 1/4 affected
-*** Unaffected sibling of AR case: 2/3 carrier
+*** AD: 1/2 transmission from a heterozygous parent
+*** Variant-related risk by age = inheritance chance × penetrance by that age
+*** AR carrier parents: 1/4 affected with full penetrance
+*** Their unaffected child: 2/3 carrier under the same assumptions
 *** XLR carrier mother: 1/2 of sons affected
 ** Conditional probability
 *** Define the prior probability
