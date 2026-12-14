@@ -591,7 +591,11 @@ export component AppWindow inherits Window {
     in-out property<string> quiz-score-label: "0 correct · 0 answered";
     callback quiz-question-answered(bool);
     callback quiz-reset-requested();
+    callback filter-one-liners(int);
+    callback filter-quiz(int);
+    changed one-liner-filter => { root.filter-one-liners(root.one-liner-filter); }
     changed quiz-chapter-filter => {
+        root.filter-quiz(root.quiz-chapter-filter);
         root.quiz-reset-token += 1;
         root.quiz-reset-requested();
     }
@@ -1814,7 +1818,6 @@ export component AppWindow inherits Window {
                     current-index <=> root.one-liner-filter;
                 }
                 for group in root.one-liner-groups : Rectangle {
-                    visible: root.one-liner-filter == 0 || root.one-liner-filter == group.chapter_number;
                     background: root.surface-color;
                     border-radius: 14px;
                     border-width: 1px;
@@ -2001,7 +2004,6 @@ export component AppWindow inherits Window {
                     }
                 }
                 for item in root.quiz-questions : QuizQuestionCard {
-                    visible: root.quiz-chapter-filter == 0 || root.quiz-chapter-filter == item.chapter_number;
                     chapter-label: item.chapter;
                     question-label: item.question_label;
                     stem: item.stem;

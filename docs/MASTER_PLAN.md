@@ -114,7 +114,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Map all 138 MCQs to one primary chapter learning outcome and assessed topic; assign provisional Basic/Intermediate/Advanced difficulty labels in `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv`.
 - [x] Expand Chapter 10 MCQ coverage from four to seven objectives using existing question slots.
 - [x] Broaden Chapter 12 to eight objectives in eight questions, including mosaicism and exon skipping.
-- [ ] Check the chapter filter and first visible one-liner on a narrow screen with the full revision bank.
+- [x] Reproduce the blank One-liners and Quiz chapter filters at 360 px and supply the selected chapter rows before layout.
 - [ ] Complete second-pass distractor calibration and compare question weighting against the intended examination blueprint.
 - [ ] Introduce stable concept IDs and section-level cross-chapter links after the complete content audit.
 - [x] Check Chapters 10–13 for adequate mechanism depth without padding word count.

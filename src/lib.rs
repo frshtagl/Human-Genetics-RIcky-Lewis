@@ -4,7 +4,7 @@ pub mod storage;
 
 use book::{BookManifest, BookPage};
 use content::{StudyChapter, all_quiz_questions, chapters, format_study_body, one_liners, search_documents};
-use slint::{ComponentHandle, Image, ModelRc, VecModel};
+use slint::{ComponentHandle, Image, Model, ModelRc, VecModel};
 use std::cell::RefCell;
 use std::collections::BTreeMap;
 use std::path::PathBuf;
@@ -39,6 +39,17 @@ struct AppState {
 
 fn model<T: Clone + 'static>(items: Vec<T>) -> ModelRc<T> {
     ModelRc::from(Rc::new(VecModel::from(items)))
+}
+
+fn rows_for_chapter<T: Clone + 'static>(
+    rows: &ModelRc<T>,
+    chapter: i32,
+    chapter_number: impl Fn(&T) -> i32,
+) -> ModelRc<T> {
+    if chapter == 0 {
+        return rows.clone();
+    }
+    model(rows.iter().filter(|row| chapter_number(row) == chapter).collect())
 }
 
 fn chapter_rows(chapters: &[StudyChapter]) -> ModelRc<ChapterRow> {
@@ -598,14 +609,28 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     ui.set_reading_font_size(saved_font_size);
     let chapter_list = state.borrow().chapters.clone();
     ui.set_chapters(chapter_rows(&chapter_list));
-    ui.set_one_liner_groups(one_liner_groups());
+    let revision_groups = one_liner_groups();
+    ui.set_one_liner_groups(revision_groups.clone());
+    let weak = ui.as_weak();
+    ui.on_filter_one_liners(move |chapter| {
+        if let Some(ui) = weak.upgrade() {
+            ui.set_one_liner_groups(rows_for_chapter(&revision_groups, chapter, |g| g.chapter_number));
+        }
+    });
     ui.set_one_liner_summary(
         format!(
             "{} exam-focused revision points across all thirteen chapters. Filter by chapter for focused recall.",
             one_liners().len()
         ).into()
     );
-    ui.set_quiz_questions(quiz_question_rows());
+    let quiz_rows = quiz_question_rows();
+    ui.set_quiz_questions(quiz_rows.clone());
+    let weak = ui.as_weak();
+    ui.on_filter_quiz(move |chapter| {
+        if let Some(ui) = weak.upgrade() {
+            ui.set_quiz_questions(rows_for_chapter(&quiz_rows, chapter, |q| q.chapter_number));
+        }
+    });
     ui.set_quiz_score_label("0 correct · 0 answered".into());
 
     let quiz_score = Rc::new(RefCell::new((0usize, 0usize)));
@@ -867,6 +892,29 @@ mod chapter_navigation_tests {
                 assert_eq!(row.child_count, actual_children);
             }
         }
+    }
+
+    #[test]
+    fn chapter_filters_supply_only_visible_rows_in_source_order() {
+        let groups = one_liner_groups();
+        let questions = quiz_question_rows();
+        for chapter in 1..=13 {
+            let revision = rows_for_chapter(&groups, chapter, |g| g.chapter_number);
+            assert_eq!(revision.row_count(), 1);
+            let group = revision.row_data(0).unwrap();
+            assert_eq!(group.chapter_number, chapter);
+            assert_eq!(group.lines.row_count(), 60);
+
+            let quiz = rows_for_chapter(&questions, chapter, |q| q.chapter_number);
+            let expected = [25, 0, 0, 20, 20, 9, 10, 10, 12, 8, 8, 8, 8];
+            assert_eq!(quiz.row_count(), expected[chapter as usize - 1]);
+            for (index, row) in quiz.iter().enumerate() {
+                assert_eq!(row.chapter_number, chapter);
+                assert_eq!(row.question_label.as_str(), format!("QUESTION {}", index + 1));
+            }
+        }
+        assert_eq!(rows_for_chapter(&groups, 0, |g| g.chapter_number).row_count(), 13);
+        assert_eq!(rows_for_chapter(&questions, 0, |q| q.chapter_number).row_count(), 138);
     }
 
     #[test]
