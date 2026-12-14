@@ -327,17 +327,17 @@ MCQ SELF-TEST
 1. Which statement best describes SRY? A. It encodes AMH. B. It converts testosterone into DHT. C. It encodes a transcription factor that helps initiate testis development. D. It is located in the pseudoautosomal region of the X chromosome.
 Answer: C. SRY encodes a transcription factor that helps initiate the testis-development network, including SOX9. It is not a hormone or steroid-converting enzyme.
 
-2. Which hormone causes regression of the Müllerian ducts in typical testis development? A. DHT B. Oestrogen C. Prolactin D. AMH
-Answer: D. AMH from Sertoli cells promotes Müllerian-duct regression. Testosterone supports Wolffian-duct development; DHT has an important role in external genital development.
+2. Which hormone causes regression of the Müllerian ducts in typical testis development? A. DHT B. AMH C. Oestrogen D. Prolactin
+Answer: B. AMH from Sertoli cells promotes Müllerian-duct regression. Testosterone supports Wolffian-duct development; DHT has an important role in external genital development.
 
-3. A father has an X-linked pathogenic allele. Which offspring inherit his X chromosome? A. All daughters B. All sons C. Half of sons D. Half of daughters
-Answer: A. A father passes his X chromosome to all daughters and his Y chromosome to all sons.
+3. A father has an X-linked pathogenic allele. Which offspring inherit his X chromosome? A. All sons B. Half of sons C. All daughters D. Half of daughters
+Answer: C. A father passes his X chromosome to all daughters and his Y chromosome to all sons.
 
-4. A heterozygous mother carries an X-linked recessive allele and the father is unaffected. What is the risk that a son is affected? A. 0% B. 50% C. 25% D. 100%
-Answer: B. Each son receives his only X chromosome from his mother; a heterozygous mother transmits the altered allele to half of her sons on average.
+4. A heterozygous mother carries an X-linked recessive allele and the father is unaffected. What is the risk that a son is affected? A. 50% B. 0% C. 25% D. 100%
+Answer: A. Each son receives his only X chromosome from his mother; a heterozygous mother transmits the altered allele to half of her sons on average.
 
-5. Which statement about a sex-limited trait is correct? A. Its gene must be on the Y chromosome. B. It is always recessive in females. C. It is expressed only in one sex, although the allele may be transmitted by either sex. D. It cannot be autosomal.
-Answer: C. The gene can be autosomal or sex-linked; expression is restricted to a sex-specific structure or function.
+5. Which statement about a sex-limited trait is correct? A. Its gene must be on the Y chromosome. B. It is expressed only in one sex, although the allele may be transmitted by either sex. C. It is always recessive in females. D. It cannot be autosomal.
+Answer: B. The gene can be autosomal or sex-linked; expression is restricted to a sex-specific structure or function.
 
 6. What is the main function of X inactivation? A. To remove one X chromosome from every cell. B. To change DNA sequence in the inactive X. C. To prevent meiosis. D. To balance expression of many X-linked genes in cells with more than one X.
 Answer: D. X inactivation reduces the dosage difference for many X-linked genes. It does not remove the chromosome or change its DNA sequence.
