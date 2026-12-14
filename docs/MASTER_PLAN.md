@@ -189,3 +189,6 @@ Do not increase question counts without a learning-outcome or application-covera
 ### CI correction — 15 December 2026
 
 The first Chapter 1 upgrade commit failed the shared asset validator because the existing `MCQ_LEARNING_OUTCOME_MAP.csv` validator requires its exact four-column schema. Preserve that file's schema and keep cognitive-level tags in the separate `MCQ_COGNITIVE_LEVEL_MAP.csv`. The failed validation occurred before Rust compilation or Android packaging; rerun the complete workflow after the schema correction.
+
+
+The Chapter 1 C2/C3 mapping uses all sixteen outcomes present in the actual chapter objective block. A stale hard-coded count of twelve in `scripts/validate-study-assets.py` was corrected to sixteen; retain the chapter content and mapping as the source of truth.

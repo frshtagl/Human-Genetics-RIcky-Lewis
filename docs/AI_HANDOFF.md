@@ -166,3 +166,8 @@ Continue the master plan step by step. Make small tested changes, update the han
 - The first validation run failed before Rust compilation because `scripts/validate-study-assets.py` requires the exact four-column header `question_id,chapter_learning_outcome,difficulty,assessed_topic` in `MCQ_LEARNING_OUTCOME_MAP.csv`.
 - Do not change that validated schema. Restore its four-column structure and store C2/C3 metadata in the separate `MCQ_COGNITIVE_LEVEL_MAP.csv` file. Rerun all checks after this correction.
 - This was an audit-metadata schema failure, not an Android packaging or Rust source error. No release build from the failed run should be treated as valid.
+
+
+## 5.5 Chapter 1 validator outcome-count correction
+
+The second CI run confirmed the MCQ map schema was restored, then found a stale hard-coded validator limit: `LEARNING_OUTCOME_COUNTS[1]` was 12 while `content/chapter-01.txt` contains 16 learning outcomes. The Chapter 1 mappings to LO13 are valid; the validator is corrected to 16. Do not weaken the assessment map or remove valid outcome coverage to work around the stale count.

@@ -48,7 +48,7 @@ MCQ_MAP = ROOT / "docs" / "mcq-audit" / "MCQ_LEARNING_OUTCOME_MAP.csv"
 EXPECTED_MCQ_COUNTS = {1: 25, 4: 20, 5: 20, 6: 9, 7: 10, 8: 10, 9: 12,
                        10: 8, 11: 8, 12: 8, 13: 8}
 # Number of learning outcomes in the corresponding chapter objective block.
-LEARNING_OUTCOME_COUNTS = {1: 12, 4: 9, 5: 11, 6: 7, 7: 9, 8: 8, 9: 7,
+LEARNING_OUTCOME_COUNTS = {1: 16, 4: 9, 5: 11, 6: 7, 7: 9, 8: 8, 9: 7,
                            10: 10, 11: 6, 12: 15, 13: 13}
 expected_ids = {
     f"C{chapter:02d}-Q{question:02d}"

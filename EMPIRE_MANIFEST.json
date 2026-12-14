@@ -4,7 +4,7 @@
   "last_updated": "2026-12-15",
   "last_verified_at": "2026-12-14T12:01:56.012Z",
   "last_verified_commit": "db9056f8a55e3f28b0f9baf4847d79f01ca82402",
-  "last_commit_summary": "Chapter 1 MCQs are upgraded to C2/C3 application-focused items; the validated learning-outcome map schema is preserved and cognitive-level tags are tracked in a separate audit CSV.",
+  "last_commit_summary": "Chapter 1 C2/C3 MCQ upgrade and audit metadata are complete; the study-assets validator now correctly recognises all 16 Chapter 1 learning outcomes.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -316,7 +316,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Chapter 1 MCQ upgrade completed: 25 stable question IDs retained, 9 C2 and 16 C3 stems, all 16 learning outcomes mapped, and explanations expanded. Cognitive-level metadata is stored separately to preserve the existing CI-validated map schema.",
+    "last_commit_summary": "Chapter 1's 25 MCQs are rewritten (9 C2, 16 C3), mapped across 16 outcomes, with separate cognitive-level metadata. The study-assets validator's stale Chapter 1 outcome limit was corrected from 12 to 16.",
     "checklist": [
       {
         "step": 1,
