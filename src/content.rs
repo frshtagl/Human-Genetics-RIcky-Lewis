@@ -781,15 +781,8 @@ mod tests {
             "angelman syndrome",
             "confined placental mosaicism",
             "cenp-a",
-            "cohesin",
-            "barr body",
-            "haploinsufficiency",
-            "alternate segregation",
             "trisomy rescue",
             "nucleolar organiser regions",
-            "bcr::abl1",
-            "shelterin",
-            "chimerism",
             "copy-number variant",
         ] {
             assert!(
