@@ -18,6 +18,7 @@ LEARNING OUTCOMES
 12. Describe a conditional mutation.
 13. List types of DNA damage repaired by cells.
 14. Describe major DNA repair mechanisms.
+15. Interpret a variant of uncertain significance (VUS) and explain why it should not be treated as a confirmed molecular diagnosis.
 
 12.1 THE NATURE OF GENE VARIANTS
 A mutation is a permanent change in genetic material. It may involve one DNA base, a short insertion or deletion, a repeated sequence, a larger copy-number change or a chromosome rearrangement. This chapter emphasises gene-level variants; large chromosome abnormalities are developed further in Chapter 13. A mutant is an organism, cell or allele carrying a mutation, and the term can also describe the resulting phenotype.
