@@ -531,8 +531,8 @@ Answer: B. The variant must pass from grandfather to daughter (1/2) and from dau
 14. A negative exome result: A. Excludes all genetic disease B. Excludes every structural variant C. Means no variant was identified within the test's technical and interpretive scope D. Proves the condition is environmental
 Answer: C. Every test has limits in coverage, variant detection and interpretation.
 
-15. A father with an X-linked variant transmits his variant-bearing X chromosome to: A. All sons B. Half of sons C. Half of daughters D. All daughters
-Answer: D. Daughters receive the father's X chromosome in the usual XX/XY model.
+15. A heterozygous mother carries an X-linked recessive variant and the father is unaffected. Among daughters, what proportion are expected to inherit the variant and be carriers? A. 0% B. 25% C. 100% D. 50%
+Answer: D. Each daughter receives one X chromosome from her mother; a heterozygous mother transmits the variant to half of her daughters on average.
 
 16. Which is the best definition of a phenocopy? A. Variable expressivity of the same pathogenic variant B. Incomplete penetrance of an inherited pathogenic variant C. An environmental or different cause that produces a similar phenotype D. A de novo variant in the gene usually associated with the disorder
 Answer: C. Similar clinical appearances can arise from different causes.
