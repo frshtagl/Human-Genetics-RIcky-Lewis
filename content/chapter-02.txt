@@ -7,15 +7,17 @@ Cells are living, self-regulating systems in which genome, organelles, membranes
 
 LEARNING OBJECTIVES
 By the end of this chapter, you should be able to:
-• Explain how a shared genome can produce highly specialized cell types.
-• Relate organelle structure to protein synthesis, energy production, transport and cellular quality control.
-• Distinguish diffusion, facilitated diffusion and active transport, and explain how receptors convert signals into cell responses.
-• Follow chromosome and DNA-content changes through the cell cycle without confusing chromosome number with chromatid number.
-• Explain how stem cells self-renew, become lineage-restricted and respond to their niches.
-• Compare embryonic, adult and induced pluripotent stem cells, including their research uses and limitations.
-• Explain how chromosome number and DNA content change through the cell cycle, and recognize that detailed chromosome abnormalities and cytogenetic test interpretation are covered in Chapter 13.
-
-
+• Explain why the cellular basis of disease matters, and distinguish somatic cells from germ cells and diploid cells from haploid cells.
+• Explain how cells with broadly the same genome become specialized through different gene-expression programs.
+• Identify the four major classes of biological molecules in cells and explain their principal roles.
+• Relate organelle structure and interactions to protein synthesis, secretion, energy production and cellular waste handling.
+• Describe the plasma membrane and compare simple diffusion, facilitated diffusion and active transport; explain how receptors initiate cell signalling.
+• Identify the major cytoskeletal components and relate them to cell shape, intracellular transport, movement and division.
+• Describe the cell cycle and mitosis, tracking chromosome number, chromatid number and DNA content accurately.
+• Explain cell-cycle checkpoints and the control of cell division, and describe the main events of apoptosis.
+• Distinguish stem cells from progenitor cells; compare embryonic, adult and induced pluripotent stem cells, including their sources, potency, niches and limitations.
+• Describe the major components and functions of the human microbiota and microbiome, and explain how age, diet, environment, illness and medication can alter microbial communities.
+• Explain how chromatin packaging, centromeres, cohesion, telomeres and chromosome architecture support genome maintenance and accurate chromosome segregation; recognize that clinical chromosome abnormalities and cytogenetic test interpretation are developed in Chapter 13.
 
 2.1 CELLS, TISSUES AND GENETIC INFORMATION
 2.1.1 The cell as the basic unit of life
@@ -537,6 +539,10 @@ SELECTED REFERENCES
 7. Chauhan PR, Tanaka J. Genetics, Chromosome Abnormalities. StatPearls. Updated April 2026. https://www.ncbi.nlm.nih.gov/books/NBK557691/
 8. MedlinePlus Genetics. Can changes in the structure of chromosomes affect health and development? https://medlineplus.gov/genetics/understanding/mutationsanddisorders/structuralchanges/
 9. Society for Maternal-Fetal Medicine. Consult Series #41: The use of chromosomal microarray for prenatal diagnosis. Reaffirmed 2024. https://publications.smfm.org/publications/584-society-for-maternal-fetal-medicine-consult-series-41/
+10. NCBI Bookshelf. Cell Biology. https://www.ncbi.nlm.nih.gov/books/NBK518839/
+11. NCBI Bookshelf. Cell Membranes. https://www.ncbi.nlm.nih.gov/books/NBK9928/
+12. National Institute of Environmental Health Sciences. Microbiome. Last reviewed 29 January 2026. https://www.niehs.nih.gov/health/topics/science/microbiome
+13. National Human Genome Research Institute. Talking Glossary of Genetic Terms. https://www.genome.gov/genetics-glossary
 
 FURTHER READING
 For cell structure and membrane biology, see NCBI Bookshelf, Cell Biology and Cell Membranes. For stem-cell definitions, laboratory evaluation and translation, see NIH Stem Cell Basics and the ISSCR Guidelines (Version 1.2, August 2025). For chromosome architecture and cytogenetic methods, see Molecular Biology of the Cell, StatPearls Genetics: Chromosome Abnormalities, MedlinePlus Genetics and SMFM Consult Series #41. Full source list and editorial notes: docs/research-sources.md.
