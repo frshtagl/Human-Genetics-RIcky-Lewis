@@ -172,7 +172,7 @@ The owner has requested a full-bank quality upgrade across all thirteen chapters
 - Retained all 25 stable question IDs and the existing parser-compatible format.
 - Rewrote all 25 stems to assess C2/C3 reasoning: 9 C2 and 16 C3; 9 Intermediate and 16 Advanced.
 - Mapped all sixteen Chapter 1 learning outcomes.
-- Expanded answer explanations and balanced correct-answer positions A/B/C/D = 6/7/6/6.
+- Expanded answer explanations and balanced correct-answer positions A/B/C/D = 7/6/6/6.
 - Updated `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv` and `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`.
 
 ### Remaining sequence

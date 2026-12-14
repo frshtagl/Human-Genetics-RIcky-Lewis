@@ -995,8 +995,8 @@ Answer: A. Genomic consent should address the scope of research, storage, sharin
 24. Two siblings carry the same disease-associated variant but show different severity and age of onset. Which explanation best reflects the relationship between genotype and phenotype? A. Their DNA sequences must be identical at every position, so the clinical difference is impossible. B. The variant cannot be relevant because a causal variant always produces identical severity. C. The difference proves that one sibling's laboratory result is false. D. Phenotype can vary with modifier genes, gene regulation, developmental and age-related factors, environmental exposures and other biological influences.
 Answer: D. Genotype contributes to phenotype, but expression can be modified by genetic background, regulation, development, age, environment and chance. A, B and C incorrectly assume that a shared variant must produce identical outcomes or that variable expression invalidates the molecular result.
 
-25. A polygenic risk score explains 20% of the variation in a defined outcome in its development cohort. A clinician considers applying it to an individual from a population poorly represented in that cohort. Which conclusion is most appropriate? A. The individual has a 20% probability of developing the condition. B. The score may estimate relative genetic susceptibility, but its calibration and predictive performance must be validated in the target population and interpreted with clinical and environmental factors; it is not a diagnosis. C. The score identifies one causal variant that explains the entire condition. D. The same performance is guaranteed in every ancestry group because the human genome is shared.
-Answer: B. A polygenic risk score combines many variant associations to estimate relative susceptibility, not a deterministic outcome or a 20% individual probability. Predictive performance can change with ancestry composition, phenotype definition, environment and calibration. C mistakes a polygenic model for a single causal variant, and D assumes portability that must be demonstrated rather than presumed.
+25. A polygenic risk score explains 20% of the variation in a defined outcome in its development cohort. A clinician considers applying it to an individual from a population poorly represented in that cohort. Which conclusion is most appropriate? A. The score may estimate relative genetic susceptibility, but its calibration and predictive performance must be validated in the target population and interpreted with clinical and environmental factors; it is not a diagnosis. B. The individual has a 20% probability of developing the condition. C. The score identifies one causal variant that explains the entire condition. D. The same performance is guaranteed in every ancestry group because the human genome is shared.
+Answer: A. A polygenic risk score combines many variant associations to estimate relative susceptibility, not a deterministic outcome or a 20% individual probability. Predictive performance can change with ancestry composition, phenotype definition, environment and calibration. C mistakes a polygenic model for a single causal variant, and D assumes portability that must be demonstrated rather than presumed.
 
 ANSWER KEY QUICK LIST
 1. B
@@ -1023,7 +1023,7 @@ ANSWER KEY QUICK LIST
 22. C
 23. A
 24. D
-25. B
+25. A
 
 
 GLOSSARY

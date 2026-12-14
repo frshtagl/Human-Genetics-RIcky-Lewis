@@ -124,7 +124,7 @@ This is a first-pass scientific/key audit, not the end of assessment design. The
 | C1 — Pure recall | 0 |
 | Intermediate | 9 |
 | Advanced | 16 |
-| Correct answer positions A / B / C / D | 6 / 7 / 6 / 6 |
+| Correct answer positions A / B / C / D | 7 / 6 / 6 / 6 |
 | Learning outcomes represented | 16 of 16 |
 
 ### Item-writing changes
