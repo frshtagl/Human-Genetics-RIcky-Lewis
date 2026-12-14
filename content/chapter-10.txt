@@ -174,19 +174,19 @@ Answer: A. RNA polymerase II transcribes protein-coding genes into pre-mRNA and 
 3. Which enzyme attaches the correct amino acid to its corresponding tRNA? A. DNA ligase B. Aminoacyl-tRNA synthetase C. RNA polymerase D. Peptidyl transferase
 Answer: B. Aminoacyl-tRNA synthetases use ATP to charge tRNAs and many include editing functions to improve accuracy.
 
-4. Which ribosomal site normally receives an incoming aminoacyl-tRNA? A. P site B. E site C. A site D. Promoter
+4. Which ribosomal site normally receives an incoming aminoacyl-tRNA? A. P site B. E site C. A site D. Shine–Dalgarno sequence
 Answer: C. The A site receives the incoming charged tRNA; the P site holds the growing peptide and the E site releases the uncharged tRNA.
 
-5. Why is the ribosome described as a ribozyme? A. It contains only DNA B. It makes amino acids C. It edits genomic DNA D. rRNA catalyses peptide-bond formation
+5. Why is the ribosome described as a ribozyme? A. rRNA has only a structural role and no catalytic activity B. Ribosomal proteins alone catalyse peptide-bond formation C. mRNA forms the catalytic centre of the large ribosomal subunit D. rRNA catalyses peptide-bond formation
 Answer: D. The large-subunit rRNA provides the catalytic activity for peptide-bond formation.
 
-6. What happens when a stop codon enters the ribosomal decoding site? A. A stop tRNA adds an amino acid B. DNA replication begins C. The ribosome changes the reading frame D. A release factor promotes polypeptide release
+6. What happens when a stop codon enters the ribosomal decoding site? A. A stop-codon-specific tRNA inserts a final amino acid B. The ribosome translocates and continues elongation C. A new initiator tRNA binds and restarts translation D. A release factor promotes polypeptide release
 Answer: D. Stop codons are recognised by release factors, which promote release of the completed polypeptide.
 
 7. Which molecule directs many newly synthesised secreted proteins to the rough ER? A. Sec61 translocon B. KDEL receptor C. Signal recognition particle D. COPII coat
 Answer: C. SRP recognises an emerging signal peptide and directs the ribosome–nascent chain complex to the ER membrane.
 
-8. Which pathway commonly degrades many short-lived cytosolic or nuclear proteins tagged with polyubiquitin chains? A. Proteasome B. Lysosome C. Autophagosome D. Spliceosome
+8. Which pathway commonly degrades many short-lived cytosolic or nuclear proteins tagged with polyubiquitin chains? A. Proteasome B. Lysosome C. Autophagosome D. Calpain-dependent proteolysis
 Answer: A. The proteasome degrades many polyubiquitinated cytosolic and nuclear proteins into peptides; lysosomal and autophagic pathways handle other selected or bulk cellular cargo.
 
 GLOSSARY
