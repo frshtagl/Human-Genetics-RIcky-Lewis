@@ -327,25 +327,25 @@ MCQ SELF-TEST
 1. Which statement best describes SRY? A. It encodes AMH. B. It converts testosterone into DHT. C. It encodes a transcription factor that helps initiate testis development. D. It is located in the pseudoautosomal region of the X chromosome.
 Answer: C. SRY encodes a transcription factor that helps initiate the testis-development network, including SOX9. It is not a hormone or steroid-converting enzyme.
 
-2. Which hormone causes regression of the Müllerian ducts in typical testis development? A. DHT B. Oestrogen C. Prolactin D. AMH
-Answer: D. AMH from Sertoli cells promotes Müllerian-duct regression. Testosterone supports Wolffian-duct development; DHT has an important role in external genital development.
+2. Which hormone causes regression of the Müllerian ducts in typical testis development? A. DHT B. AMH C. Oestrogen D. Prolactin
+Answer: B. AMH from Sertoli cells promotes Müllerian-duct regression. Testosterone supports Wolffian-duct development; DHT has an important role in external genital development.
 
-3. A father has an X-linked pathogenic allele. Which offspring inherit his X chromosome? A. All daughters B. All sons C. Half of sons D. Half of daughters
-Answer: A. A father passes his X chromosome to all daughters and his Y chromosome to all sons.
+3. In the usual 46,XX/46,XY inheritance model, which parent transmits the Y chromosome to an XY child? A. Mother B. Either parent C. Father D. Both parents
+Answer: C. In the usual 46,XX/46,XY model, the father contributes the Y chromosome to an XY child; the mother contributes an X chromosome.
 
-4. A heterozygous mother carries an X-linked recessive allele and the father is unaffected. What is the risk that a son is affected? A. 0% B. 50% C. 25% D. 100%
-Answer: B. Each son receives his only X chromosome from his mother; a heterozygous mother transmits the altered allele to half of her sons on average.
+4. A heterozygous mother carries an X-linked recessive allele and the father is unaffected. What is the risk that a son is affected? A. 50% B. 0% C. 25% D. 100%
+Answer: A. Each son receives his only X chromosome from his mother; a heterozygous mother transmits the altered allele to half of her sons on average.
 
-5. Which statement about a sex-limited trait is correct? A. Its gene must be on the Y chromosome. B. It is always recessive in females. C. It is expressed only in one sex, although the allele may be transmitted by either sex. D. It cannot be autosomal.
-Answer: C. The gene can be autosomal or sex-linked; expression is restricted to a sex-specific structure or function.
+5. Which statement about a sex-limited trait is correct? A. Its gene must be on the Y chromosome. B. It is expressed only in one sex, although the allele may be transmitted by either sex. C. It is always recessive in females. D. It cannot be autosomal.
+Answer: B. The gene can be autosomal or sex-linked; expression is restricted to a sex-specific structure or function.
 
 6. What is the main function of X inactivation? A. To remove one X chromosome from every cell. B. To change DNA sequence in the inactive X. C. To prevent meiosis. D. To balance expression of many X-linked genes in cells with more than one X.
 Answer: D. X inactivation reduces the dosage difference for many X-linked genes. It does not remove the chromosome or change its DNA sequence.
 
-7. The XIST gene is important because it: A. encodes a hormone receptor. B. activates SRY. C. repairs Y-chromosome deletions. D. produces RNA that helps coat and silence the X chromosome from which it is transcribed.
+7. The XIST gene is important because it: A. Encodes a protein that activates transcription from both X chromosomes B. Recruits SRY to the X chromosome C. Encodes an enzyme that reactivates the inactive X chromosome D. produces RNA that helps coat and silence the X chromosome from which it is transcribed.
 Answer: D. XIST is a long non-coding RNA that helps establish silencing across the X chromosome.
 
-8. Prader-Willi syndrome classically results from loss of: A. the normally active paternal contribution in the imprinted chromosome 15 region. B. the maternal mitochondrial genome. C. both X chromosomes. D. the Y-chromosome AZF region.
+8. Prader-Willi syndrome classically results from loss of: A. the normally active paternal contribution in the imprinted chromosome 15 region. B. Loss of maternal UBE3A expression in neurons C. Deletion of the short arm of chromosome 5 D. A maternally inherited mitochondrial DNA deletion
 Answer: A. The syndrome reflects loss of expression of genes that are normally active from the paternal chromosome 15 contribution.
 
 9. Which statement best distinguishes genomic imprinting from anticipation? A. Imprinting is caused only by DNA deletion. B. Imprinting changes expression according to parental origin; anticipation often reflects repeat expansion across generations. C. Anticipation is parent-specific methylation. D. They are identical terms.

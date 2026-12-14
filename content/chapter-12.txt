@@ -18,17 +18,18 @@ LEARNING OUTCOMES
 12. Describe a conditional mutation.
 13. List types of DNA damage repaired by cells.
 14. Describe major DNA repair mechanisms.
+15. Interpret a variant of uncertain significance (VUS) and explain why it should not be treated as a confirmed molecular diagnosis.
 
 12.1 THE NATURE OF GENE VARIANTS
 A mutation is a permanent change in genetic material. It may involve one DNA base, a short insertion or deletion, a repeated sequence, a larger copy-number change or a chromosome rearrangement. This chapter emphasises gene-level variants; large chromosome abnormalities are developed further in Chapter 13. A mutant is an organism, cell or allele carrying a mutation, and the term can also describe the resulting phenotype.
 
 The term variant is broader and does not imply harm. A DNA variant may be benign, uncertain, disease-associated or protective. A polymorphism is traditionally a variant present at a frequency above about 1% in a population. This is a historical frequency convention, not a biological rule that a common variant must be harmless. Rare variants can be benign, and common variants can influence disease risk.
 
-A variant can reduce or abolish gene function (loss of function), increase or alter activity (gain of function), or interfere with the product made by a normal allele (dominant-negative effect). Many loss-of-function variants are recessive, but haploinsufficiency and dominant-negative mechanisms can make some loss-of-function variants dominant. Inheritance therefore depends on the gene and molecular mechanism, not merely on the label “mutation.”
+A variant can reduce or abolish gene function (loss of function), increase or alter activity (gain of function), or interfere with the product made by a normal allele (dominant-negative effect). Loss of one functional copy can cause a dominant phenotype if the remaining copy supplies too little product (haploinsufficiency). In a dominant-negative mechanism, the altered product interferes with the normal product. Inheritance therefore depends on the gene and molecular mechanism, not merely on the label “mutation.”
 
 Germline variants occur in the lineage that produces eggs or sperm and can be transmitted to offspring. A variant present in the fertilised egg may be present in many or all cells of the individual. Somatic variants arise after fertilisation in a non-reproductive cell lineage and are passed to descendant cells in that tissue; they are not usually transmitted to offspring. Somatic mosaicism means that an individual has genetically distinct cell populations.
 
-Gonadal mosaicism occurs when only a subset of reproductive cells carries a variant. A parent can therefore have more than one affected child even when a blood test does not detect the variant. Variant allele fraction (VAF) is the proportion of sequencing reads at a position that support a variant. A VAF below the usual heterozygous expectation may suggest mosaicism, but copy-number changes, sample mixture and technical bias can also affect it. VAF must be interpreted in the context of the sample and assay.
+Gonadal mosaicism occurs when only a subset of reproductive cells carries a variant. A parent can therefore have more than one affected child even when a blood test does not detect the variant. Variant allele fraction (VAF) is the proportion of sequencing reads at a position that support a variant. A VAF below the usual heterozygous expectation may suggest mosaicism, but copy-number changes, sample mixture and technical bias can also affect it. For example, if 30 of 200 reads carry the variant, the VAF is 15%. In a diploid sample with one altered copy per variant-positive cell and unbiased reads, that corresponds to approximately 30% variant-positive cells. A skin sample alone cannot establish whether the variant is present in eggs or sperm.
 
 12.2 A CLOSER LOOK AT TWO MUTATIONS
 A variant's effect becomes easier to understand when the molecular change is connected to the altered protein and then to the phenotype.
@@ -72,7 +73,7 @@ A transition replaces a purine with another purine (A or G) or a pyrimidine with
 A synonymous variant does not change the amino-acid sequence, but it is not automatically functionally silent. It can alter splicing, mRNA stability, translation efficiency or RNA structure. A missense variant may have little effect or may disrupt a critical residue, active site or protein interaction. A nonsense variant may produce a shortened protein or trigger nonsense-mediated decay (NMD), which removes many transcripts containing premature termination codons. NMD reduces production of some potentially harmful truncated proteins, but its efficiency depends on transcript structure and cellular context.
 
 12.5.2 Splice-site mutations
-Splice-site variants affect sequences required for pre-mRNA splicing. They may disrupt the canonical donor or acceptor sites, branch-point sequences or regulatory elements that help select exons. Consequences include exon skipping, intron retention or use of a cryptic splice site. The altered transcript may encode a changed protein, shift the reading frame or be degraded by NMD.
+Splice-site variants affect sequences required for pre-mRNA splicing. They may disrupt the canonical donor or acceptor sites, branch-point sequences or regulatory elements that help select exons. Consequences include exon skipping, intron retention or use of a cryptic splice site. Count the coding bases missing from the mature RNA. Skipping an internal segment of 60 coding bases preserves the downstream reading frame; losing 61 shifts it. An in-frame loss can still remove a functional domain. A frameshift can introduce a premature stop; whether the RNA undergoes NMD depends on the transcript.
 
 A variant deep within an intron can affect splicing even when it is not included in the mature mRNA. Whole-exome sequencing focuses mainly on exons and nearby splice regions, so it may miss some deep-intronic or regulatory variants. A negative exome result therefore does not exclude every genetic cause.
 
@@ -176,29 +177,29 @@ ACTIVE RECALL
 
 MCQ SELF-TEST
 
-1. Which statement best distinguishes DNA damage from mutation? A. Damage is a lesion that may be repaired; mutation is a permanent sequence change B. Damage is always inherited C. Mutation is always harmful D. Damage only affects proteins
-Answer: A. A lesion can be repaired before it becomes a fixed sequence change.
+1. A skin cell acquires a permanent DNA sequence change and passes it to its daughter cells. Which term identifies the change itself? A. Mutant cell B. Mutation C. Mutant clone D. Mutant phenotype
+Answer: B. Mutation names the sequence change. Mutant describes a cell, clone or other entity carrying the change, or its resulting phenotype.
 
-2. Which molecular event causes the classic sickle-cell HbS change? A. Loss of all alpha-globin genes B. Beta-globin p.Glu6Val substitution C. Expansion of a CAG repeat D. Deletion of the entire HBB gene
-Answer: B. The substitution of valine for glutamic acid promotes polymerisation of deoxygenated HbS.
+2. Which molecular event causes the classic sickle-cell HbS change? A. Loss of all alpha-globin genes B. Expansion of a CAG repeat C. Beta-globin p.Glu6Val substitution D. Deletion of the entire HBB gene
+Answer: C. The substitution of valine for glutamic acid promotes polymerisation of deoxygenated HbS.
 
-3. A four-base insertion occurs in a coding exon. What is the most likely immediate consequence? A. In-frame deletion B. Synonymous substitution C. Frameshift D. DNA methylation
-Answer: C. Four is not divisible by three, so the insertion shifts the downstream reading frame.
+3. In the coding DNA strand, GAA (glutamate) becomes GCA (alanine). How is this substitution classified at the DNA and protein levels? A. Transition and missense B. Transversion and synonymous C. Transition and synonymous D. Transversion and missense
+Answer: D. Replacing A with C exchanges a purine for a pyrimidine, making this a transversion. Glutamate changes to alanine, making the protein consequence missense.
 
-4. Which repeat expansion is associated with promoter hypermethylation and reduced FMR1 expression in fragile X syndrome? A. CAG in HTT B. CTG in DMPK C. CGG in FMR1 D. GAA in FXN
-Answer: C. A full FMR1 CGG expansion is commonly associated with promoter hypermethylation and transcriptional silencing.
+4. Which repeat expansion is associated with promoter hypermethylation and reduced FMR1 expression in fragile X syndrome? A. CAG in HTT B. CGG in FMR1 C. CTG in DMPK D. GAA in FXN
+Answer: B. A full FMR1 CGG expansion is commonly associated with promoter hypermethylation and transcriptional silencing.
 
-5. Which pathway primarily removes bulky UV-induced DNA photoproducts in human cells? A. BER B. Translation C. NHEJ D. NER
-Answer: D. Nucleotide excision repair removes a short DNA segment containing the helix-distorting lesion.
+5. Which pathway primarily removes bulky UV-induced DNA photoproducts in human cells? A. BER B. Mismatch repair C. NER D. Non-homologous end joining
+Answer: C. Nucleotide excision repair removes a short DNA segment containing the helix-distorting lesion.
 
-6. A family has a pathogenic variant in a mismatch-repair gene and microsatellite instability in a tumour. Which syndrome is most directly associated with this pattern? A. Lynch syndrome B. Xeroderma pigmentosum C. Fragile X syndrome D. Sickle-cell disease
-Answer: A. Lynch syndrome is associated with inherited mismatch-repair defects and microsatellite instability.
+6. In a skin sample, 40 of 200 reads carry a variant. Assume diploid cells, one altered copy per variant-positive cell and unbiased sampling. Which interpretation is justified? A. About 20% of sampled cells carry it; germ-cell involvement is unknown B. About 40% of sampled cells carry it; 40% of gametes carry it C. About 20% of sampled cells carry it; 20% of gametes carry it D. About 40% of sampled cells carry it; germ-cell involvement is unknown
+Answer: D. The variant accounts for 20% of reads. With two copies per cell and one altered copy in each positive cell, the estimated positive fraction is 2 × 20% = 40% in this sample. Germ-cell involvement requires separate evidence.
 
-7. Which statement best distinguishes homologous recombination from non-homologous end joining? A. HR repairs only RNA B. HR uses a homologous template; NHEJ directly rejoins DNA ends C. NHEJ always uses a sister chromatid D. Both pathways remove UV dimers
-Answer: B. HR can copy information from an intact homologous template, whereas NHEJ joins the broken ends directly.
+7. Two mature RNA transcripts skip internal coding exons. Transcript X loses 93 coding bases and transcript Y loses 95. Which prediction follows for the downstream reading frame? A. X preserves the frame; Y shifts it B. X shifts the frame; Y preserves it C. Both preserve the frame because each loses a whole exon D. Both shift the frame because each loses coding sequence
+Answer: A. 93 is divisible by three, so the downstream codons stay in frame. 95 leaves a remainder of two and shifts the frame. Frame status alone does not establish protein function.
 
-8. A clinical laboratory reports a variant of uncertain significance (VUS). What is the most appropriate interpretation? A. It confirms the suspected disease B. It is automatically benign C. It should not be used alone for clinical decision-making D. It proves the gene is unrelated to disease
-Answer: C. A VUS reflects insufficient evidence for a pathogenic or benign classification and must be interpreted with the clinical context.
+8. A clinical laboratory reports a variant of uncertain significance (VUS). What is the most appropriate interpretation? A. It should not be used alone for clinical decision-making B. It confirms the suspected disease C. It is automatically benign D. It proves the gene is unrelated to disease
+Answer: A. A VUS reflects insufficient evidence for a pathogenic or benign classification and must be interpreted with the clinical context.
 
 GLOSSARY
 Allelic disease — Different disorders caused by different variants in the same gene.

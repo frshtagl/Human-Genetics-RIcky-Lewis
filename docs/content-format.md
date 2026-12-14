@@ -37,7 +37,7 @@ The image path and dimensions are optional. The original page image is used when
 
 ## Search and navigation
 
-The app builds a local SQLite FTS5 index from the page records. A search result retains its source ID and page ID so it can open the exact original page. The built-in study companion has its own FTS5 index and does not depend on the page package. All nine built-in chapters are maintained as original text files under content/ and compiled into the application. Chapter 4 is independently authored single-gene inheritance material.
+The app builds a local SQLite FTS5 index from the page records. A search result retains its source ID and page ID so it can open the exact original page. The built-in study companion has its own FTS5 index and does not depend on the page package. All thirteen built-in chapters are maintained as original text files under content/ and compiled into the application. Chapter 4 is independently authored single-gene inheritance material.
 
 ## Figures
 
@@ -86,8 +86,8 @@ chapter_number|chapter_title|topic|one-sentence high-yield statement
 ```
 
 Rules:
-- Include all nine chapter numbers and use the exact chapter title from `src/content.rs`.
-- Maintain at least 40 distinct topics per chapter; the CI validator checks the minimum and rejects duplicate topic labels within a chapter.
+- Include all thirteen chapter numbers and use the exact chapter title from `src/content.rs`.
+- Maintain exactly 60 unique one-liners per chapter (780 total). The CI validator checks the exact count and rejects duplicate topic labels and duplicate statements within a chapter.
 - Keep one fact per record; use the topic field as a short retrieval cue.
 - State the mechanism, inheritance rule, quantitative relationship or limitation precisely.
 - Preserve important caveats; do not turn probabilities or associations into certainties.
