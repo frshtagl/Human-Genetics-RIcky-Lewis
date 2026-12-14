@@ -281,35 +281,35 @@ ACTIVE RECALL
 
 MCQ SELF-TEST
 
-1. A synapse is: A. a junction through which one neuron communicates with another cell B. a type of chromosome C. a hormone-producing gland D. a DNA replication fork
-Answer: A. A synapse is the specialised junction through which a neuron communicates with another cell.
+1. A synapse is: A. a type of chromosome B. a hormone-producing gland C. a junction through which one neuron communicates with another cell D. a DNA replication fork
+Answer: C. A synapse is the specialised junction through which a neuron communicates with another cell.
 
-2. Which structure acts as a central circadian pacemaker? A. Cerebellum B. Suprachiasmatic nucleus C. Hippocampus only D. Spinal cord
-Answer: B. The suprachiasmatic nucleus in the hypothalamus coordinates central circadian timing using environmental light information.
+2. Which structure acts as a central circadian pacemaker? A. Suprachiasmatic nucleus B. Cerebellum C. Hippocampus only D. Spinal cord
+Answer: A. The suprachiasmatic nucleus in the hypothalamus coordinates central circadian timing using environmental light information.
 
-3. PER2 is associated with: A. X inactivation B. mitochondrial inheritance C. familial advanced sleep phase in some families D. DNA ligation
-Answer: C. Certain PER2 variants alter circadian timing and can cause familial advanced sleep phase.
+3. PER2 is associated with: A. X inactivation B. familial advanced sleep phase in some families C. mitochondrial inheritance D. DNA ligation
+Answer: B. Certain PER2 variants alter circadian timing and can cause familial advanced sleep phase.
 
-4. Cataplexy is: A. permanent paralysis B. a type of hallucination C. a form of intellectual disability D. brief loss of muscle tone, often triggered by emotion
-Answer: D. Cataplexy is a brief loss of muscle tone, often triggered by strong emotion, and is characteristic of narcolepsy type 1.
+4. Cataplexy is: A. brief loss of muscle tone, often triggered by emotion B. permanent paralysis C. a type of hallucination D. a form of intellectual disability
+Answer: A. Cataplexy is a brief loss of muscle tone, often triggered by strong emotion, and is characteristic of narcolepsy type 1.
 
-5. Tolerance means: A. needing a larger amount to achieve a similar effect after repeated exposure B. withdrawal after stopping a drug C. compulsive use despite harm D. a genetic test result
-Answer: A. Tolerance is a reduced response after repeated exposure; dependence and addiction are different concepts.
+5. Tolerance means: A. withdrawal after stopping a drug B. needing a larger amount to achieve a similar effect after repeated exposure C. compulsive use despite harm D. a genetic test result
+Answer: B. Tolerance is a reduced response after repeated exposure; dependence and addiction are different concepts.
 
-6. Which statement about heritability of intelligence is correct? A. It is a population-level estimate that depends on population and environment. B. It proves intelligence cannot change. C. It is the percentage of IQ caused by one gene. D. It measures only school performance.
-Answer: A. Heritability estimates the genetic contribution to variation in a specified population and environment; it does not establish immutability.
+6. Which statement about heritability of intelligence is correct? A. It proves intelligence cannot change. B. It is the percentage of IQ caused by one gene. C. It measures only school performance. D. It is a population-level estimate that depends on population and environment.
+Answer: D. Heritability estimates the genetic contribution to variation in a specified population and environment; it does not establish immutability.
 
-7. Which statement best describes bipolar disorder? A. It consists only of short mood changes during a day. B. It can include episodes of depression and mania or hypomania. C. It is identical to schizophrenia. D. It is always caused by one dominant gene.
-Answer: B. Bipolar disorder includes episodes of depression and mania or hypomania.
+7. Which statement best describes bipolar disorder? A. It consists only of short mood changes during a day. B. It is identical to schizophrenia. C. It is always caused by one dominant gene. D. It can include episodes of depression and mania or hypomania.
+Answer: D. Bipolar disorder includes episodes of depression and mania or hypomania.
 
-8. Which protein is implicated in a model of excessive synaptic pruning in schizophrenia? A. Haemoglobin B. Collagen I C. C4A D. Insulin
-Answer: C. C4A is a complement component implicated in a leading synaptic-pruning model.
+8. Which protein is implicated in a model of excessive synaptic pruning in schizophrenia? A. C4A B. Haemoglobin C. Collagen I D. Insulin
+Answer: A. C4A is a complement component implicated in a leading synaptic-pruning model.
 
-9. Trio sequencing compares: A. three unrelated affected adults B. three chromosomes from one cell C. only mitochondrial DNA D. an affected child and both biological parents
-Answer: D. Trio analysis sequences the affected child and both biological parents, helping identify de novo and inherited variants.
+9. Trio sequencing compares: A. three unrelated affected adults B. three chromosomes from one cell C. an affected child and both biological parents D. only mitochondrial DNA
+Answer: C. Trio analysis sequences the affected child and both biological parents, helping identify de novo and inherited variants.
 
-10. Neurexins and neuroligins are involved in: A. synaptic adhesion and organisation B. nucleotide synthesis C. haemoglobin production D. steroid conversion
-Answer: A. Neurexins and neuroligins are synaptic adhesion proteins that help organise communication between neurons.
+10. Neurexins and neuroligins are involved in: A. nucleotide synthesis B. synaptic adhesion and organisation C. haemoglobin production D. steroid conversion
+Answer: B. Neurexins and neuroligins are synaptic adhesion proteins that help organise communication between neurons.
 
 GLOSSARY
 
