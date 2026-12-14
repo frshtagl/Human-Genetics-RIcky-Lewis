@@ -835,8 +835,14 @@ mod tests {
         let questions = super::all_quiz_questions();
         let mut distribution = [0usize; 4];
         let mut stems = std::collections::BTreeSet::new();
+        let mut answers_by_chapter: std::collections::BTreeMap<u32, Vec<usize>> =
+            std::collections::BTreeMap::new();
         for question in &questions {
             distribution[question.correct_option] += 1;
+            answers_by_chapter
+                .entry(question.chapter_number)
+                .or_default()
+                .push(question.correct_option);
             assert!(
                 stems.insert(question.stem.to_lowercase()),
                 "Duplicate MCQ stem: {}",
@@ -844,6 +850,23 @@ mod tests {
             );
         }
         assert_eq!(distribution, [35, 35, 34, 34]);
+
+        // Prevent a visible A-B-C-D answer cycle from making the bank guessable.
+        for (chapter, answers) in answers_by_chapter {
+            assert!(
+                !answers.windows(3).any(|window| {
+                    window[0] == window[1] && window[1] == window[2]
+                }),
+                "Chapter {chapter} contains three consecutive identical answer positions"
+            );
+            let mut four_question_patterns = std::collections::BTreeSet::new();
+            for pattern in answers.windows(4) {
+                assert!(
+                    four_question_patterns.insert(pattern.to_vec()),
+                    "Chapter {chapter} repeats a four-question answer-position pattern"
+                );
+            }
+        }
     }
 
     #[test]
