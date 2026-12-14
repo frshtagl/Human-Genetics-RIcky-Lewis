@@ -80,12 +80,20 @@ The visual-refinement commit makes the masthead title flexible, slightly raises 
 - Physical Android QA is still required: test chapter filters, correct and incorrect selections, feedback, explanations, score/reset, All MCQs scrolling, navigation and small-screen layout.
 - The Quiz remains untimed. Do not add a timer or randomized mode until the user asks for it.
 
+## 5.2 Content-quality audit branch (14 December 2026)
+
+- Review branch: `codex/content-quality-upgrade`, created from the approved `genetics-depth-foundation` baseline to isolate course-content changes from reader UI work.
+- The approved development branch contains 138 MCQs across Chapters 1 and 4–13. A separate reader-UI branch reported 160 parsed questions; do not copy that count into the approved branch or its release metadata.
+- This upgrade restores explicit Chapter 2 and Chapter 3 learning outcomes, adds Chapter 3 adult-onset disease coverage with current sources, corrects an ambiguous maternal mtDNA question, and reorders existing MCQ options to remove predictable answer-letter cycles.
+- All 138 stems, option texts, correct-answer texts and explanations are preserved; the global correct-position distribution remains 35/35/34/34. Rust validation is required before this work is treated as verified.
+- Do not merge the review branch into `genetics-depth-foundation` or change PR #1 without the owner's approval.
+
 ## 6. Immediate next steps
 
 1. Continue on genetics-depth-foundation. Recheck the live branch head and PR #1 before each write.
-2. The focused scientific audit of Chapters 10–13 is complete. Audit Chapters 1–9 against their actual source material, learning outcomes, references and anchors; do not add Chapter 14.
+2. The focused scientific audit of Chapters 10–13 is complete. Chapters 1–9 have now received a focused structure, learning-outcome, reference and assessment audit; complete the remaining line-by-line clinical/source verification across all thirteen chapters. Do not add Chapter 14.
 3. Keep exactly 60 unique One-liners per chapter. The two duplicate statements have been replaced, and CI now rejects duplicate statements and incorrect chapter counts.
-4. Review all 138 MCQs for one defensible correct answer, plausible distractors, explanation quality, topic coverage and duplication. Preserve the original question count until the audit identifies a justified change.
+4. The 138-question bank has been reviewed; the ambiguous maternal mtDNA stem was corrected and answer positions were rebalanced without changing the bank count. Preserve 138 questions and retain the answer-pattern regression test.
 5. Design stable concept IDs and section-level cross-chapter links only after the full content audit establishes the authoritative concept map.
 6. Improve Quiz navigation to one question at a time with study and exam modes, while preserving chapter filtering, feedback, explanations, scoring and the separate Chapters 2–3 short-answer exercises.
 7. Add optional offline spaced repetition using local SQLite review history only after the Quiz attempt model is stable.
