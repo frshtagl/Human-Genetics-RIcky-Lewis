@@ -941,10 +941,10 @@ Answer: C. Exome sequencing concentrates on exons and often nearby splice region
 6. Which statement about genes is most accurate? A. A gene can produce a protein or a functional RNA. B. Every gene encodes a protein. C. Every gene is one short uninterrupted DNA segment. D. A gene is identical to a phenotype.
 Answer: A. Some genes encode functional non-coding RNAs.
 
-7. An exon is best defined as: A. A DNA region always translated into protein B. A chromosome end C. A sequence retained in mature RNA after splicing D. A DNA repair enzyme
+7. An exon is best defined as: A. A region removed from pre-mRNA during splicing B. A promoter sequence that helps initiate transcription C. A sequence retained in mature RNA after splicing D. A sequence that is never transcribed
 Answer: C. Exons are retained in mature RNA, but some exon sequence may be untranslated.
 
-8. Alternative splicing can: A. Convert all RNA into DNA B. Remove all regulatory sequences from a chromosome C. Change the chromosome number D. Create different transcripts from one gene
+8. Alternative splicing can: A. Use an alternative promoter to initiate transcription B. Change the DNA sequence of the gene C. Alter RNA after transcription through RNA editing D. Create different transcripts from one gene
 Answer: D. Different exon combinations can produce distinct transcript isoforms.
 
 9. In human cells, the mitochondrial genome is generally: A. A large linear chromosome in the nucleus B. Identical to chromosome 1 C. Absent from all cells D. A small circular DNA molecule in mitochondria
@@ -965,7 +965,7 @@ Answer: C. RNA polymerase synthesizes RNA during transcription.
 14. Which process assembles an amino-acid chain using mRNA codons? A. Replication B. Translation C. Transcription D. DNA repair
 Answer: B. Ribosomes translate mRNA into a polypeptide.
 
-15. Which of the following is a functional RNA? A. tRNA B. Glycogen C. Cholesterol D. Collagen
+15. Which RNA directly delivers amino acids to the ribosome during translation? A. tRNA B. mRNA C. rRNA D. snRNA
 Answer: A. Transfer RNA delivers amino acids during translation.
 
 16. A one-base deletion in a protein-coding region will often: A. Produce a synonymous substitution without changing the reading frame B. Shift the reading frame downstream of the deletion C. Remove one amino acid while preserving the reading frame D. Alter promoter methylation without changing the DNA sequence
@@ -986,16 +986,16 @@ Answer: D. Estimates depend on the reference populations and analytical methods.
 21. A gene pool is: A. All genes in one cell B. All proteins in one tissue C. All chromosomes in one karyotype D. All alleles in a defined population
 Answer: D. The gene pool describes the alleles present in a population.
 
-22. Which approach sequences DNA from a mixed environmental sample? A. Karyotyping B. Sanger sequencing of one gene C. Metagenomics D. Western blotting
+22. Which approach sequences DNA from a mixed environmental sample? A. Karyotyping B. Sanger sequencing of one gene C. Metagenomics D. Whole-exome sequencing of one individual
 Answer: C. Metagenomics analyzes genetic material from mixed communities.
 
 23. A VUS means: A. Current evidence is insufficient for confident classification. B. The variant is proven pathogenic. C. The variant is proven benign. D. The patient definitely has the disease.
 Answer: A. A VUS is an uncertain classification, not a confirmed molecular diagnosis.
 
-24. Which is a core element of informed consent in genomic research? A. Hiding future data use B. Explaining storage, sharing, possible findings and risks C. Guaranteeing that no unexpected result can occur D. Promising that data can never be re-identified
+24. Which is a core element of informed consent in genomic research? A. Obtaining a signature without explaining future data use B. Explaining storage, sharing, possible findings and risks C. Explaining only the immediate procedure while omitting storage and secondary use D. Assuming consent for clinical care automatically covers research use
 Answer: B. Participants should understand the possible uses, benefits and limitations of genomic data.
 
-25. Which statement about cell differentiation is correct? A. Every cell type has a completely different set of genes. B. Differentiation removes all DNA from the cell. C. Cell types often differ because they express different subsets of genes. D. Only neurons contain a genome.
+25. Which statement about cell differentiation is correct? A. Each differentiated cell type has a completely different set of genes B. Differentiation occurs because most genes are permanently deleted C. Cell types often differ because they express different subsets of genes. D. All cell types express the same genes at the same levels
 Answer: C. Selective gene expression and regulatory states help establish cell identity.
 
 ANSWER KEY QUICK LIST
