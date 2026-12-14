@@ -977,8 +977,8 @@ Answer: C. A variant may be benign, pathogenic or uncertain and may or may not a
 18. A variant detected in a tumour but not in sampled blood may be: A. A tumour-acquired somatic variant B. A constitutional germline variant present in most tissues C. A common polymorphism shared across the body D. A variant confined to the maternal mitochondrial lineage
 Answer: A. A tumour-acquired somatic variant may be absent from sampled blood, although assay sensitivity and tissue sampling limitations must be considered.
 
-19. Which statement about heritability is correct? A. It is a population-level estimate under defined conditions. B. It is the percentage of one person's trait caused by genes. C. It never changes between populations. D. It proves that the environment is unimportant.
-Answer: A. Heritability describes variation within a specified population and environment.
+19. In a population at Hardy–Weinberg equilibrium, the frequency of an autosomal recessive disease genotype is q² = 0.0001. What is the approximate carrier frequency (2pq)? A. 1.98% B. 0.01% C. 9.9% D. 50%
+Answer: A. q = 0.01 and p = 0.99, so 2pq = 2 × 0.99 × 0.01 = 0.0198, or 1.98%. This estimate assumes the model's conditions and a single fully penetrant recessive allele.
 
 20. Which statement about genetic ancestry is most accurate? A. It is identical to nationality. B. It is identical to ethnicity. C. It determines an individual's abilities. D. It is a probabilistic inference relative to reference data and models.
 Answer: D. Estimates depend on the reference populations and analytical methods.
