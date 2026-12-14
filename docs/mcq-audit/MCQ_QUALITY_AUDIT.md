@@ -26,7 +26,7 @@
 - No incorrect correct-answer key was identified in this first pass.
 - Three repeated assessment targets were redesigned so the bank tests distinct learning points rather than repeating the same recall fact.
 - Twelve additional question sets received more plausible, topic-relevant distractors.
-- Three further items were refocused to assess previously under-tested learning outcomes: epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging.
+- Four further items were refocused to assess previously under-tested learning outcomes: Hardy–Weinberg carrier-frequency calculation, epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging.
 - Correct-answer letters were preserved during these revisions. The global distribution remains **A=35, B=35, C=34, D=34**.
 - The bank remains at 138 questions; no questions were added or removed.
 
@@ -49,6 +49,7 @@
 | C10-Q07 | Used ER-targeting and trafficking machinery as distractors for SRP. |
 | C10-Q08 | Distinguished proteasomal degradation from lysosomal and autophagic pathways. |
 | C12-Q03 | Replaced a repeated frameshift item with a missense-variant interpretation item. |
+| C01-Q19 | Replaced a repeated heritability definition with an applied Hardy–Weinberg carrier-frequency calculation. |
 | C05-Q10 | Replaced a repeated basic mitochondrial-inheritance item with an epistasis question. |
 | C07-Q04 | Replaced a low-priority incidence definition with Manhattan-plot interpretation. |
 | C09-Q03 | Replaced a repeated purine recall item with nucleosome/chromatin packaging. |

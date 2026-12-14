@@ -109,7 +109,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Reorganise the research-source index into chapter order, add the missing Chapter 6 source section, and align content-format documentation with thirteen chapters and 780 One-liners.
 - [x] Validate the 138-question bank's parser structure and answer-position distribution through automated regression checks; correct the ambiguous maternal mtDNA stem and rebalance answer positions.
 - [x] Complete a first-pass scientific/key review of all 138 MCQs; record coverage and revisions in `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`.
-- [x] Refocus three under-tested questions to cover epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging without increasing the 138-question bank.
+- [x] Refocus four under-tested questions to cover Hardy–Weinberg carrier-frequency calculation, epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging without increasing the 138-question bank.
 - [ ] Complete question-to-learning-outcome mapping, difficulty labels and second-pass distractor calibration for all 138 MCQs.
 - [ ] Introduce stable concept IDs and section-level cross-chapter links after the complete content audit.
 - [x] Check Chapters 10–13 for adequate mechanism depth without padding word count.
