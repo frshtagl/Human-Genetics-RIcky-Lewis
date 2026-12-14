@@ -907,17 +907,17 @@ Answer: A. A DNA nucleotide contains deoxyribose, phosphate and a nitrogenous ba
 2. Which base pairs with guanine in standard Watson–Crick DNA pairing? A. Adenine B. Cytosine C. Thymine D. Uracil
 Answer: B. Guanine pairs with cytosine.
 
-3. Which statement about DNA strands is correct? A. Both strands run in the same direction. B. They contain identical base sequences. C. They are antiparallel and complementary. D. They are joined by peptide bonds.
-Answer: C. The strands run in opposite directions and pair through complementary bases.
+3. Which statement about DNA strands is correct? A. Both strands run in the same direction. B. They are antiparallel and complementary. C. They contain identical base sequences. D. They are joined by peptide bonds.
+Answer: B. The strands run in opposite directions and pair through complementary bases.
 
 4. Which of the following is a purine? A. Cytosine B. Thymine C. Uracil D. Adenine
 Answer: D. Adenine and guanine are purines.
 
-5. The exome primarily refers to: A. The collection of exons, especially protein-coding exons B. All mitochondrial DNA C. All introns D. All repetitive DNA
-Answer: A. Exome sequencing concentrates on exons and often nearby splice regions.
+5. The exome primarily refers to: A. All mitochondrial DNA B. All introns C. The collection of exons, especially protein-coding exons D. All repetitive DNA
+Answer: C. Exome sequencing concentrates on exons and often nearby splice regions.
 
-6. Which statement about genes is most accurate? A. Every gene encodes a protein. B. A gene can produce a protein or a functional RNA. C. Every gene is one short uninterrupted DNA segment. D. A gene is identical to a phenotype.
-Answer: B. Some genes encode functional non-coding RNAs.
+6. Which statement about genes is most accurate? A. A gene can produce a protein or a functional RNA. B. Every gene encodes a protein. C. Every gene is one short uninterrupted DNA segment. D. A gene is identical to a phenotype.
+Answer: A. Some genes encode functional non-coding RNAs.
 
 7. An exon is best defined as: A. A DNA region always translated into protein B. A chromosome end C. A sequence retained in mature RNA after splicing D. A DNA repair enzyme
 Answer: C. Exons are retained in mature RNA, but some exon sequence may be untranslated.
@@ -925,83 +925,83 @@ Answer: C. Exons are retained in mature RNA, but some exon sequence may be untra
 8. Alternative splicing can: A. Convert all RNA into DNA B. Remove all regulatory sequences from a chromosome C. Change the chromosome number D. Create different transcripts from one gene
 Answer: D. Different exon combinations can produce distinct transcript isoforms.
 
-9. In human cells, the mitochondrial genome is generally: A. A small circular DNA molecule in mitochondria B. A large linear chromosome in the nucleus C. Identical to chromosome 1 D. Absent from all cells
-Answer: A. Mitochondria contain multiple copies of a small circular genome.
+9. In human cells, the mitochondrial genome is generally: A. A large linear chromosome in the nucleus B. Identical to chromosome 1 C. Absent from all cells D. A small circular DNA molecule in mitochondria
+Answer: D. Mitochondria contain multiple copies of a small circular genome.
 
 10. The standard human diploid nuclear chromosome number in most nucleated somatic cells is: A. 23 B. 46 C. 44 D. 92
 Answer: B. Most nucleated diploid somatic cells have 46 nuclear chromosomes; there are important cell-type and biological exceptions.
 
-11. Which statement about a reference genome is correct? A. It is the genome of one ideal human. B. It contains every variant present in all populations. C. It is a standardized sequence framework for comparison. D. It never changes.
-Answer: C. A reference sequence provides coordinates but does not represent all human variation.
+11. Which statement about a reference genome is correct? A. It is the genome of one ideal human. B. It contains every variant present in all populations. C. It never changes. D. It is a standardized sequence framework for comparison.
+Answer: D. A reference sequence provides coordinates but does not represent all human variation.
 
-12. A pangenome reference is designed to: A. Remove all structural variants B. Replace all clinical testing C. Contain only mitochondrial DNA D. Represent a broader range of genomic sequences and haplotypes
-Answer: D. Multiple assemblies or sequence paths can capture diversity not represented by one linear reference.
+12. A pangenome reference is designed to: A. Represent a broader range of genomic sequences and haplotypes B. Remove all structural variants C. Replace all clinical testing D. Contain only mitochondrial DNA
+Answer: A. Multiple assemblies or sequence paths can capture diversity not represented by one linear reference.
 
-13. Which process synthesizes RNA from a DNA template? A. Transcription B. Translation C. Replication D. Splicing
-Answer: A. RNA polymerase synthesizes RNA during transcription.
+13. Which process synthesizes RNA from a DNA template? A. Translation B. Replication C. Transcription D. Splicing
+Answer: C. RNA polymerase synthesizes RNA during transcription.
 
 14. Which process assembles an amino-acid chain using mRNA codons? A. Replication B. Translation C. Transcription D. DNA repair
 Answer: B. Ribosomes translate mRNA into a polypeptide.
 
-15. Which of the following is a functional RNA? A. Glycogen B. Cholesterol C. tRNA D. Collagen
-Answer: C. Transfer RNA delivers amino acids during translation.
+15. Which of the following is a functional RNA? A. tRNA B. Glycogen C. Cholesterol D. Collagen
+Answer: A. Transfer RNA delivers amino acids during translation.
 
-16. A one-base deletion in a protein-coding region will often: A. Always leave the protein unchanged B. Duplicate the entire chromosome C. Convert DNA directly into lipid D. Shift the reading frame
-Answer: D. A one-base deletion usually shifts the codon reading frame downstream of the deletion.
+16. A one-base deletion in a protein-coding region will often: A. Always leave the protein unchanged B. Shift the reading frame C. Duplicate the entire chromosome D. Convert DNA directly into lipid
+Answer: B. A one-base deletion usually shifts the codon reading frame downstream of the deletion.
 
-17. A DNA variant is: A. A sequence difference that requires interpretation B. Always pathogenic C. Always inherited D. Always a protein change
-Answer: A. A variant may be benign, pathogenic or uncertain and may or may not alter a protein.
+17. A DNA variant is: A. Always pathogenic B. Always inherited C. A sequence difference that requires interpretation D. Always a protein change
+Answer: C. A variant may be benign, pathogenic or uncertain and may or may not alter a protein.
 
 18. A variant detected in a tumour but not in sampled blood may be: A. Somatic B. Always inherited C. A mitochondrial haplogroup D. An allele frequency
 Answer: A. Tumour-acquired somatic variants may be absent from blood, although testing limitations matter.
 
-19. Which statement about heritability is correct? A. It is the percentage of one person's trait caused by genes. B. It is a population-level estimate under defined conditions. C. It never changes between populations. D. It proves that the environment is unimportant.
-Answer: B. Heritability describes variation within a specified population and environment.
+19. Which statement about heritability is correct? A. It is a population-level estimate under defined conditions. B. It is the percentage of one person's trait caused by genes. C. It never changes between populations. D. It proves that the environment is unimportant.
+Answer: A. Heritability describes variation within a specified population and environment.
 
-20. Which statement about genetic ancestry is most accurate? A. It is identical to nationality. B. It is identical to ethnicity. C. It is a probabilistic inference relative to reference data and models. D. It determines an individual's abilities.
-Answer: C. Estimates depend on the reference populations and analytical methods.
+20. Which statement about genetic ancestry is most accurate? A. It is identical to nationality. B. It is identical to ethnicity. C. It determines an individual's abilities. D. It is a probabilistic inference relative to reference data and models.
+Answer: D. Estimates depend on the reference populations and analytical methods.
 
 21. A gene pool is: A. All genes in one cell B. All proteins in one tissue C. All chromosomes in one karyotype D. All alleles in a defined population
 Answer: D. The gene pool describes the alleles present in a population.
 
-22. Which approach sequences DNA from a mixed environmental sample? A. Metagenomics B. Karyotyping C. Sanger sequencing of one gene D. Western blotting
-Answer: A. Metagenomics analyzes genetic material from mixed communities.
+22. Which approach sequences DNA from a mixed environmental sample? A. Karyotyping B. Sanger sequencing of one gene C. Metagenomics D. Western blotting
+Answer: C. Metagenomics analyzes genetic material from mixed communities.
 
-23. A VUS means: A. The variant is proven pathogenic. B. Current evidence is insufficient for confident classification. C. The variant is proven benign. D. The patient definitely has the disease.
-Answer: B. A VUS is an uncertain classification, not a confirmed molecular diagnosis.
+23. A VUS means: A. Current evidence is insufficient for confident classification. B. The variant is proven pathogenic. C. The variant is proven benign. D. The patient definitely has the disease.
+Answer: A. A VUS is an uncertain classification, not a confirmed molecular diagnosis.
 
-24. Which is a core element of informed consent in genomic research? A. Hiding future data use B. Guaranteeing that no unexpected result can occur C. Explaining storage, sharing, possible findings and risks D. Promising that data can never be re-identified
-Answer: C. Participants should understand the possible uses, benefits and limitations of genomic data.
+24. Which is a core element of informed consent in genomic research? A. Hiding future data use B. Explaining storage, sharing, possible findings and risks C. Guaranteeing that no unexpected result can occur D. Promising that data can never be re-identified
+Answer: B. Participants should understand the possible uses, benefits and limitations of genomic data.
 
-25. Which statement about cell differentiation is correct? A. Every cell type has a completely different set of genes. B. Differentiation removes all DNA from the cell. C. Only neurons contain a genome. D. Cell types often differ because they express different subsets of genes.
-Answer: D. Selective gene expression and regulatory states help establish cell identity.
+25. Which statement about cell differentiation is correct? A. Every cell type has a completely different set of genes. B. Differentiation removes all DNA from the cell. C. Cell types often differ because they express different subsets of genes. D. Only neurons contain a genome.
+Answer: C. Selective gene expression and regulatory states help establish cell identity.
 
 ANSWER KEY QUICK LIST
 1. A
 2. B
-3. C
+3. B
 4. D
-5. A
-6. B
+5. C
+6. A
 7. C
 8. D
-9. A
+9. D
 10. B
-11. C
-12. D
-13. A
+11. D
+12. A
+13. C
 14. B
-15. C
-16. D
-17. A
+15. A
+16. B
+17. C
 18. A
-19. B
-20. C
+19. A
+20. D
 21. D
-22. A
-23. B
-24. C
-25. D
+22. C
+23. A
+24. B
+25. C
 
 GLOSSARY
 Allele — one version of a DNA sequence at a locus.
