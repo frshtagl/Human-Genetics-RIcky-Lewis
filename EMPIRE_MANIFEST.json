@@ -4,7 +4,7 @@
   "last_updated": "2026-12-14",
   "last_verified_at": "2026-12-14T12:01:56.012Z",
   "last_verified_commit": "db9056f8a55e3f28b0f9baf4847d79f01ca82402",
-  "last_commit_summary": "All 138 MCQs now have a primary learning-outcome/topic mapping and provisional difficulty label in docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv. The study-assets validator checks complete question IDs, chapter outcome ranges and difficulty labels; Chapter 12 gained an explicit VUS-interpretation learning outcome. CI verification of this follow-up is pending. The first-pass scientific review is complete; distractor calibration, exam blueprint weighting and device QA remain pending.",
+  "last_commit_summary": "All 138 MCQs are mapped to chapter learning outcomes and provisional difficulty labels; the CI validator checks complete IDs, outcome ranges and difficulty values. A targeted second-pass distractor calibration revised 29 question sets across nine chapters without changing correct-answer positions or the 138-question bank. Bank-wide distractor calibration, examination-blueprint weighting, CI verification of the final tree and physical-device QA remain pending.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -312,7 +312,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "All 138 MCQs now have a primary learning-outcome/topic mapping and provisional difficulty label in docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv. The study-assets validator checks complete question IDs, chapter outcome ranges and difficulty labels; Chapter 12 gained an explicit VUS-interpretation learning outcome. CI verification of this follow-up is pending. The first-pass scientific review is complete; distractor calibration, exam blueprint weighting and device QA remain pending.",
+    "last_commit_summary": "All 138 MCQs are mapped to chapter learning outcomes and provisional difficulty labels; the CI validator checks complete IDs, outcome ranges and difficulty values. A targeted second-pass distractor calibration revised 29 question sets across nine chapters without changing correct-answer positions or the 138-question bank. Bank-wide distractor calibration, examination-blueprint weighting, CI verification of the final tree and physical-device QA remain pending.",
     "checklist": [
       {
         "step": 1,
@@ -431,7 +431,7 @@
       },
       {
         "step": 24,
-        "task": "Complete second-pass MCQ quality review: map all 138 questions to a primary learning outcome/topic and provisional difficulty (completed and recorded in docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv; CI validator added); complete remaining distractor calibration and examination-blueprint weighting.",
+        "task": "Complete second-pass MCQ quality review: all 138 questions are mapped to a primary learning outcome/topic and provisional difficulty (recorded in docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv; CI validator added); 29 targeted distractor sets revised. Complete bank-wide distractor calibration and examination-blueprint weighting.",
         "status": "in_progress"
       },
       {
