@@ -4,7 +4,7 @@
   "last_updated": "2026-12-14",
   "last_verified_at": "2026-12-14T12:01:56.012Z",
   "last_verified_commit": "db9056f8a55e3f28b0f9baf4847d79f01ca82402",
-  "last_commit_summary": "Phase 1 course-content review commit db9056f8a55e3f28b0f9baf4847d79f01ca82402 passed Rust all-target checks and tests (run 49279614814), all 25 mindmap and 780 One-liner validations, AAB release-contract validation, manifest schema validation, PDF importer syntax and local book configuration. Android arm64 APK build and artifact upload passed (run 49279614741; artifact 16746994001; 12,845,476 bytes). PR #5 remains open and unmerged. No new signed AAB was produced on this review branch. The full item-by-item scientific/distractor audit of the 138 MCQs and physical-device QA remain pending.",
+  "last_commit_summary": "MCQ learning-outcome map and provisional difficulty labels recorded for all 138 questions in docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv; quality audit, master plan and handoff updated. Second-pass distractor calibration, examination-blueprint weighting, CI verification and physical-device QA remain pending. Phase 1 scientific corrections and documentation alignment are already present on PR #5.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -312,7 +312,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Phase 1 course-content review commit db9056f8a55e3f28b0f9baf4847d79f01ca82402 passed Rust all-target checks and tests (run 49279614814), all 25 mindmap and 780 One-liner validations, AAB release-contract validation, manifest schema validation, PDF importer syntax and local book configuration. Android arm64 APK build and artifact upload passed (run 49279614741; artifact 16746994001; 12,845,476 bytes). PR #5 remains open and unmerged. No new signed AAB was produced on this review branch. The full item-by-item scientific/distractor audit of the 138 MCQs and physical-device QA remain pending.",
+    "last_commit_summary": "MCQ learning-outcome map and provisional difficulty labels recorded for all 138 questions in docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv; quality audit, master plan and handoff updated. Second-pass distractor calibration, examination-blueprint weighting, CI verification and physical-device QA remain pending. Phase 1 scientific corrections and documentation alignment are already present on PR #5.",
     "checklist": [
       {
         "step": 1,
@@ -431,7 +431,7 @@
       },
       {
         "step": 24,
-        "task": "Complete the second-pass MCQ quality review: map all 138 questions to learning outcomes, assign difficulty labels, and assess remaining distractor quality and duplication. The first-pass scientific/key review, three repeated-target revisions, twelve distractor improvements and four learning-outcome coverage refinements are recorded in docs/mcq-audit/MCQ_QUALITY_AUDIT.md.",
+        "task": "Complete the second-pass MCQ quality review: map all 138 questions to one primary learning outcome and assessed topic and assign provisional difficulty labels (completed in docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv); complete remaining distractor calibration and examination-blueprint weighting.",
         "status": "in_progress"
       },
       {
