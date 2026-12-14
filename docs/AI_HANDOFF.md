@@ -62,7 +62,7 @@ The source audit found:
 - a fixed masthead title width and fixed controls that could crowd the 360 px minimum phone width;
 - many supporting labels at 8–10 px;
 - 25 map viewers, two inheritance diagrams and three figures placed before the chapter body;
-- six bottom-navigation destinations, while the older UI design document described five;
+- the newer UI replaces persistent bottom navigation with an expandable global drawer containing seven destinations; the older design guide described the superseded bottom-navigation layout;
 - a full-screen map viewer already supports zoom and scroll-based panning.
 
 The visual-refinement commit makes the masthead title flexible, slightly raises the small UI type scale, makes the Visual Learning section collapsed by default, and reduces inline map-preview height. All maps and figures must remain present and openable. Physical-device verification is still required.
@@ -112,7 +112,7 @@ The visual-refinement commit makes the masthead title flexible, slightly raises 
 5. Design stable concept IDs and section-level cross-chapter links only after the full content audit establishes the authoritative concept map.
 6. One-question-at-a-time Quiz navigation, chapter filtering and previous/next controls are implemented in the newer UI. Keep them as the default; physical-device interaction QA remains pending.
 7. Add optional offline spaced repetition using local SQLite review history only after the Quiz attempt model is stable.
-8. Physical-device QA remains pending. Verify the six navigation destinations, chapter anchors, palettes, text sizes, Quiz interactions and mindmap touch pan/zoom. Static source inspection is not device QA.
+8. Physical-device QA remains pending. Verify all seven drawer destinations, chapter anchors, palettes, text sizes, Quiz interactions and mindmap touch pan/zoom. Static source inspection is not device QA.
 9. Do not merge, close, retarget or force-update PR #1 as part of this UI/content integration. The owner has authorised the integration into the development line, but promotion to `main` still requires a separate review of the existing main-only commits and PR #1 conflicts.
 10. Update this handoff, MASTER_PLAN and manifest when verified state changes. Keep every next step independently resumable.
 

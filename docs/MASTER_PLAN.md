@@ -27,7 +27,7 @@ Latest Rust-verified development commit: 3b54daf808de3c05bbb09d29f5ed1db2bef5322
 - Light/dark mode and teal, violet and amber accent palettes.
 - Full-screen mindmap image viewer with zoom and scroll-based panning.
 - Interactive Quiz with all 138 existing MCQs from Chapters 1 and 4–13, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2–3 retain separate short-answer exercises.
-- Default application UI baseline: the newer expandable global study drawer, six navigation destinations, chapter/section jumps, dark/light mode, teal/violet/amber palettes, and one-question-at-a-time Quiz with chapter filtering and previous/next controls. Do not restore the older navigation layout.
+- Default application UI baseline: the newer expandable global study drawer, seven navigation destinations, chapter/section jumps, dark/light mode, teal/violet/amber palettes, and one-question-at-a-time Quiz with chapter filtering and previous/next controls. Do not restore the older navigation layout.
 - Android compile/target SDK: API 36 (build-tools 36.0.0).
 
 
@@ -59,7 +59,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 2. The masthead used a fixed-width title plus fixed controls and a Back button, creating a potential overflow risk at the 360 px minimum viewport.
 3. Twenty-five map viewers, two inheritance diagrams and three figures were placed inline before the chapter body. This can force users to scroll through a long visual stack before reaching the text.
 4. The map viewer already supports an Open Image flow, full-screen display, zoom and scroll-based panning. Preserve it.
-5. The bottom navigation has six destinations, while the older design guide described five.
+5. The newer UI uses an expandable drawer with seven destinations (Home, One-Liners, Mindmaps, Quiz, Search, Saved and Original Reader); persistent bottom navigation is removed to preserve reading space.
 6. The chapter files contain 138 distinct MCQs across Chapters 1 and 4–13. The Rust parser extracts all 138 with structured options and explanations, and the Quiz UI now supports selectable answers, per-question feedback, chapter filtering, session scoring and reset. Chapters 2 and 3 retain short-answer self-tests.
 7. README, manifest, master plan, AI handoff and curriculum now describe the live thirteen-chapter, 780-One-liner and 138-question interactive Quiz state; keep them synchronized with future changes.
 8. Structural review flags to investigate (not automatic proof of missing content): Chapters 2 and 3 do not use the same ACTIVE RECALL / MCQ SELF-TEST markers as most other chapters, and Chapter 5 does not use the same SELECTED REFERENCES marker. Review the actual chapter text before changing it.
@@ -84,7 +84,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Collapse the Visual Learning resources by default; keep every map and figure available on demand.
 - [x] Reduce inline map-preview height while retaining the full-screen zoom/pan viewer.
 - [x] Fit every map to the live canvas using its intrinsic aspect ratio. Verify zoom and reset on phone-width previews and the wider canvas. Restore the shared reader icon from its vector source.
-- [ ] Verify header, bottom navigation, status/navigation-bar spacing and touch targets on a physical Android device.
+- [ ] Verify the masthead, drawer overlay, status/navigation-bar spacing and touch targets on a physical Android device.
 - [ ] Inspect light/dark mode and teal/violet/amber palettes on-device.
 - [ ] Verify long titles, tables, TOC rows and all visual assets at 360 px and standard phone widths.
 

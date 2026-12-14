@@ -17,6 +17,7 @@ The project has three independent content layers:
 - Chapter library for Chapters 1–13, including an original Chapter 4 on single-gene inheritance.
 - Expanded text-first study notes for Chapters 1–13, available offline.
 - A dedicated, chapter-filtered One-liners tab with 780 high-yield revision points, 60 per chapter.
+- An expandable global drawer with seven destinations: Home, One-Liners, Mindmaps, Quiz, Search, Saved and Original Reader; all thirteen chapters also expose expandable section/subsection links.
 - A unified teal-and-gold DNA-helix icon across the app masthead, desktop window and Android launcher.
 - Chapter 1 includes 12 worked applications, 25 explained MCQs, a glossary and current references on genome assemblies, pangenomes, sequencing, privacy and microbiome research.
 - Chapters 4–9 include original mechanisms, clinical/research applications, comparison tables, worked reasoning, active recall, glossaries and explained MCQs; Chapters 6–9 are aligned to the newly supplied source chapters.
@@ -25,7 +26,7 @@ The project has three independent content layers:
 - Local bookmarks for study chapters and original pages.
 - Original page reader with previous/next navigation when a local package is present.
 - Text-only package generation when you do not want page images.
-- Android-first Rust + Slint native UI with a navy/teal scientific reading theme, persistent light/dark mode and reading-size preferences, a contextual back button, touch-sized bottom navigation, a typography-led study reader and restrained chapter/search/bookmark surfaces; no HTML runtime is used by the application.
+- Android-first Rust + Slint native UI with an expandable global study drawer, chapter/section navigation, persistent light/dark mode, teal/violet/amber palettes, a typography-led study reader and restrained search/bookmark surfaces; no HTML runtime is used by the application.
 
 ## Content and copyright
 
