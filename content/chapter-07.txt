@@ -302,7 +302,7 @@ ACTIVE RECALL
 
 MCQ SELF-TEST
 
-1. A trait influenced by several genes and environmental exposures is best described as: A. complex or multifactorial B. strictly Y-linked C. necessarily mitochondrial D. always autosomal recessive
+1. A trait influenced by several genes and environmental exposures is best described as: A. complex or multifactorial B. A single-gene Mendelian trait C. An environment-only trait with no genetic contribution D. A mitochondrial trait transmitted exclusively through mothers
 Answer: A. A complex trait includes both genetic and environmental influences. It need not follow a simple Mendelian ratio.
 
 2. A quantitative trait locus (QTL) is: A. a single causal gene proven to determine a quantitative trait B. a protein that directly measures phenotypic variance C. a genomic region associated with variation in a quantitative trait D. a clinical cutoff used to convert a continuous trait into a diagnosis
