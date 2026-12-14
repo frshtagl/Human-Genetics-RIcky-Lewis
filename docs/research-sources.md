@@ -302,3 +302,17 @@ Editorial caveat: cfDNA is screening, not diagnosis; the pregnancy-associated fr
 - GeneReviews, Lynch Syndrome. https://www.ncbi.nlm.nih.gov/books/NBK1211/ — inherited mismatch-repair defects and cancer predisposition.
 
 Editorial caveat: BER, NER, MMR, HR, NHEJ, Fanconi-pathway repair and translesion synthesis are distinct but coordinated processes. A variant in a repair gene is not by itself a diagnosis; gene-disease validity, variant classification, inheritance and phenotype remain necessary.
+
+
+## Chapter 1 — Population-genetics supplement
+
+- OpenStax, [Biology 2e, Section 19.1: Population Evolution](https://openstax.org/books/biology-2e/pages/19-1-population-evolution) — Hardy–Weinberg equilibrium, genotype-frequency equations and illustrative carrier-frequency calculations.
+
+## Chapter 7 — Complex traits and GWAS interpretation
+
+- EMBL-EBI GWAS Catalog Training, [What are genome-wide association studies (GWAS)?](https://www.ebi.ac.uk/training/online/courses/gwas-catalogue-exploring-snp-trait-associations/what-is-gwas-catalog/what-are-genome-wide-association-studies-gwas/) — Manhattan plot axes, p-values, linkage disequilibrium and why association does not identify a causal variant.
+
+## Chapter 8 — Genetics of behavior and psychiatric risk
+
+- NIMH, [Guidance for Applicants Following the Report of the National Advisory Mental Health Council Workgroup on Genomics](https://www.nimh.nih.gov/research/research-funded-by-nimh/policies/guidance-for-applicants-following-the-report-of-the-national-advisory-mental-health-council-workgroup-on-genomics) — common polygenic psychiatric risk, rare high-impact variants and the distinction between genetic syndromes and psychiatric diagnoses.
+- NIMH, [Decoding the Mind: Basic Science Revolutionizes Treatment of Mental Illnesses](https://www.nimh.nih.gov/about/director/messages/2024/decoding-the-mind-basic-science-revolutionizes-treatment-of-mental-illnesses) — common and rare genetic contributions to mental disorders, with emphasis on probabilistic rather than deterministic risk.
