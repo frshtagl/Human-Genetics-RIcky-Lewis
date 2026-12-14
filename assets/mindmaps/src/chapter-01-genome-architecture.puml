@@ -22,6 +22,11 @@ left side
 *** Euchromatin: more accessible
 *** Heterochromatin: more compact
 right side
+** Population genetics
+*** Gene pool and allele frequencies
+*** Hardy–Weinberg: p+q=1; p²+2pq+q²=1
+*** 2pq estimates carriers under stated recessive assumptions
+*** Model is a baseline; population structure and non-random mating can alter expectations
 ** Variant classes
 *** SNVs and small insertions/deletions
 *** CNVs: gains or losses of segments

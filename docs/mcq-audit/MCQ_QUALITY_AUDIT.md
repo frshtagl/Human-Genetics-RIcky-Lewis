@@ -1,0 +1,112 @@
+# MCQ Quality Audit
+
+**Audit date:** 14 December 2026  
+**Scope:** All 138 parsed MCQs in Chapters 1 and 4–13. Chapters 2 and 3 retain their separate short-answer exercises.
+
+## Coverage
+
+| Chapter | Question ID range | Questions reviewed | Result |
+|---|---|---:|---|
+| 1 — The Information in a Human Genome | C01-Q01–C01-Q25 | 25 | First-pass scientific review passed |
+| 4 — Single-gene Inheritance | C04-Q01–C04-Q20 | 20 | First-pass scientific review passed |
+| 5 — Beyond Mendel's Laws | C05-Q01–C05-Q20 | 20 | First-pass scientific review passed |
+| 6 — Sex Development and Imprinting | C06-Q01–C06-Q09 | 9 | First-pass scientific review passed |
+| 7 — Complex Traits | C07-Q01–C07-Q10 | 10 | First-pass scientific review passed |
+| 8 — Genetics of Behavior | C08-Q01–C08-Q10 | 10 | First-pass scientific review passed |
+| 9 — DNA, Replication and Sequencing | C09-Q01–C09-Q12 | 12 | First-pass scientific review passed |
+| 10 — Gene Action: DNA to Protein | C10-Q01–C10-Q08 | 8 | First-pass scientific review passed |
+| 11 — Gene Expression and Epigenetics | C11-Q01–C11-Q08 | 8 | First-pass scientific review passed |
+| 12 — Gene Mutation | C12-Q01–C12-Q08 | 8 | First-pass scientific review passed |
+| 13 — Chromosomes | C13-Q01–C13-Q08 | 8 | First-pass scientific review passed |
+| **Total** | **138 unique IDs** | **138** | **138/138 reviewed** |
+
+## First-pass findings
+
+- All 138 stems, four-option sets, correct-answer positions and explanations were inspected for scientific correctness and a defensible best answer.
+- No incorrect correct-answer key was identified in this first pass.
+- Three repeated assessment targets were redesigned so the bank tests distinct learning points rather than repeating the same recall fact.
+- Twelve additional question sets received more plausible, topic-relevant distractors.
+- Four further items were refocused to assess previously under-tested learning outcomes: Hardy–Weinberg carrier-frequency calculation, epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging.
+- Correct-answer letters were preserved during these revisions. The global distribution remains **A=35, B=35, C=34, D=34**.
+- The bank remains at 138 questions; no questions were added or removed.
+
+## Target and distractor revisions
+
+| Question ID | Improvement |
+|---|---|
+| C01-Q16 | Replaced implausible frameshift distractors with realistic mutation consequences. |
+| C01-Q18 | Replaced irrelevant options with somatic, germline and constitutional-variation alternatives. |
+| C04-Q20 | Replaced a repeated VUS definition question with variable expressivity; distinguishes it from incomplete penetrance. |
+| C05-Q09 | Used A, B, Rh and H antigen alternatives for Bombay phenotype. |
+| C06-Q03 | Replaced a repeated father-to-daughter X-transmission item with paternal Y-chromosome transmission. |
+| C07-Q02 | Strengthened QTL distractors and clarified that a QTL is not necessarily a proven single causal gene. |
+| C07-Q09 | Rewrote the case-control design question using plausible epidemiological study designs. |
+| C08-Q01 | Replaced unrelated distractors with neuron and nervous-system structures. |
+| C08-Q04 | Distinguished cataplexy from sleep paralysis, sleep attacks and hallucinations. |
+| C08-Q08 | Used related complement components as distractors for C4A. |
+| C09-Q01 | Used plausible landmark genetics discoveries as distractors for Griffith's experiment. |
+| C09-Q10 | Replaced irrelevant Sanger-sequencing distractors with related molecular methods. |
+| C10-Q07 | Used ER-targeting and trafficking machinery as distractors for SRP. |
+| C10-Q08 | Distinguished proteasomal degradation from lysosomal and autophagic pathways. |
+| C12-Q03 | Replaced a repeated frameshift item with a missense-variant interpretation item. |
+| C01-Q19 | Replaced a repeated heritability definition with an applied Hardy–Weinberg carrier-frequency calculation. |
+| C05-Q10 | Replaced a repeated basic mitochondrial-inheritance item with an epistasis question. |
+| C07-Q04 | Replaced a low-priority incidence definition with Manhattan-plot interpretation. |
+| C09-Q03 | Replaced a repeated purine recall item with nucleosome/chromatin packaging. |
+
+## Second-pass learning-outcome map and provisional difficulty labels
+
+**Mapping coverage:** 138/138 questions across the 11 MCQ chapters. Each question is linked to one primary chapter learning outcome and one assessed topic. Difficulty is a teaching-design estimate (Basic / Intermediate / Advanced), not an empirical psychometric statistic. It should be revisited after student response data are available.
+
+The machine-readable mapping is maintained in `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv`. Objective numbers refer to the numbered or bulleted learning outcomes in each chapter's current learning-objective block. Chapter 4 now includes an outcome on negative-test limitations (LO09), Chapter 7 includes an outcome on case-control/cohort designs (LO09), and Chapter 12 includes an outcome on cautious VUS interpretation (LO15). The related questions map to those specific outcomes rather than being forced into unrelated objectives. For Chapters 1 and 4–9, these are the numbered or bulleted objectives; for Chapters 10–13, they follow the supplied textbook learning-outcome sequence.
+
+### Provisional difficulty distribution
+
+| Difficulty | Questions | Interpretation |
+|---|---:|---|
+| Basic | 46 | Core definition, recognition or single-step recall |
+| Intermediate | 81 | Application, comparison or interpretation |
+| Advanced | 11 | Multi-step reasoning, probability or nuanced mechanism |
+
+### Mapping rules
+
+- Each question receives one primary learning outcome, even when it reinforces additional outcomes.
+- The topic label describes the principal skill or knowledge tested, not every concept in the distractors.
+- “Basic” does not mean unimportant; it identifies a foundational retrieval task.
+- Difficulty labels are provisional until reviewed against an examination blueprint and learner performance.
+- Chapters 2 and 3 are excluded from the MCQ map because their short-answer exercises are a distinct assessment format.
+
+## Targeted second-pass distractor calibration
+
+A targeted second-pass calibration has now revised **29 question sets** across Chapters 1, 4, 6, 7, 8, 10, 11, 12 and 13. The purpose was to replace obviously unrelated or implausible alternatives with distractors drawn from neighbouring concepts, common misconceptions or closely related methods. The correct option letter, question count and answer-key entry were preserved.
+
+| Chapter | Questions revised | Main calibration focus |
+|---|---|---|
+| 1 | Q07, Q08, Q15, Q22, Q24, Q25 | Exon/splicing distinctions, RNA function, genomic methods, consent and differentiation |
+| 4 | Q07, Q08, Q11, Q16, Q17, Q18 | Dominant mechanisms, mosaicism, mitochondrial transmission, phenocopy, pedigree evidence and imprinting |
+| 6 | Q07, Q08 | XIST function and parent-of-origin disorders |
+| 7 | Q01 | Complex versus single-gene, environment-only and mitochondrial traits |
+| 8 | Q03, Q05, Q07, Q09, Q10 | Circadian phenotypes, tolerance, bipolar disorder, trio design and synaptic proteins |
+| 10 | Q04, Q05, Q06, Q08 | Ribosomal sites, ribozyme activity, termination and protein degradation |
+| 11 | Q02, Q06, Q07 | DNA methylation, RNA processing and microprotein/miRNA distinction |
+| 12 | Q05 | Distinguishing major DNA-repair pathways |
+| 13 | Q02 | Cytogenetic versus dosage and sequencing methods |
+
+This is a targeted improvement pass, **not a claim that all distractors are now psychometrically calibrated**. The remaining bank-wide review should assess ambiguity, option plausibility, cueing, difficulty balance and examination blueprint coverage.
+
+Chapter 4 Q13 now assesses LO08 directly. Learners combine two transmissions with age-specific penetrance. The distractors represent inheritance alone, a calculation with one transmission, and penetrance conditional on inheritance. C04-Q15 was also redesigned to test maternal X-linked transmission and carrier-daughter risk, reducing overlap with C04-Q05's father-to-son exclusion concept.
+
+Chapter 10 now uses eight items to assess seven distinct objectives (LO01, LO03, LO05, LO06, LO07, LO08 and LO10). Q02 asks which transcription step a promoter defect affects. Q04 distinguishes subunit assembly from folding, Q05 compares RNA functions, and Q06 asks which conclusion follows from the poly-U observation. Ribosomal sites and translation termination remain in the chapter and one-liners.
+
+Chapter 12 now assesses eight distinct outcomes in eight items. Q06 estimates mosaic cell fraction and asks what the tissue sample establishes about inheritance. Q07 compares coding exon losses. Q01 and Q03 now match the specific terms and substitution classes in their objectives. Q05 retains repair-pathway assessment, and all pathways remain in the comparison table.
+
+## Remaining quality work
+
+This is a first-pass scientific/key audit, not the end of assessment design. The following work remains:
+
+1. Complete the remaining question-by-question review of ambiguity, option plausibility, cueing and distractor quality; 29 targeted question sets have already been revised in the second pass.
+2. Compare question weighting against the intended examination blueprint.
+3. Validate provisional difficulty labels against learner performance when response data become available.
+4. Recheck clinical recommendations or classifications whenever the relevant source guidance changes.
+
+**Status:** First-pass scientific review complete; learning-outcome mapping and provisional difficulty labels are recorded for all 138 questions; 29 targeted distractor sets have received a second-pass revision. Full bank-wide distractor calibration, examination-blueprint weighting and psychometric validation remain in progress.

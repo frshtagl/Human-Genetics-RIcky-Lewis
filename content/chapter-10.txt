@@ -21,7 +21,7 @@ Proteins perform structural, transport, signalling, immune, contractile and cata
 10.1.1 Amino acids and peptide bonds
 Amino acids are the building blocks of proteins. Each common amino acid has a central alpha carbon attached to an amino group, a carboxyl group, a hydrogen atom and a distinctive R group. The R group determines chemical properties such as charge, polarity, size and hydrophobicity. Twenty standard amino acids are commonly used to build human proteins. Nine are essential in the human diet because the body cannot synthesise enough of them to meet physiological needs.
 
-Amino acids join through peptide bonds. The carboxyl group of one amino acid reacts with the amino group of another, releasing water and forming a covalent bond. Repeated peptide-bond formation creates a polypeptide. By convention, the sequence is written from the amino (N) terminus to the carboxyl (C) terminus. Ribosomes add each new amino acid to the C-terminal end of the growing chain.
+Amino acids join through peptide bonds. A peptide bond links the carboxyl carbon of one residue to the amino nitrogen of the next. In a ribosome, the growing chain transfers from the P-site tRNA to the amino group on the A-site aminoacyl-tRNA. Repeated peptide-bond formation creates a polypeptide. By convention, the sequence is written from the amino (N) terminus to the carboxyl (C) terminus. Ribosomes add each new amino acid to the C-terminal end of the growing chain.
 
 Dietary proteins are digested into amino acids and small peptides that are absorbed and reused. Intact dietary proteins do not simply become the same proteins in the consumer's tissues; cells assemble their own proteins according to gene-expression instructions.
 
@@ -30,7 +30,7 @@ Protein structure is commonly described at four levels:
 • Primary structure: the linear amino-acid sequence.
 • Secondary structure: local arrangements such as alpha helices and beta sheets, stabilised mainly by backbone hydrogen bonds.
 • Tertiary structure: the overall three-dimensional conformation of one polypeptide, stabilised by hydrophobic interactions, hydrogen bonds, ionic interactions, van der Waals forces and sometimes disulfide bonds.
-• Quaternary structure: association of two or more polypeptide subunits. Not all proteins have quaternary structure.
+• Quaternary structure: the arrangement of two or more polypeptide subunits. When a tetramer separates into four still-folded chains, it loses its quaternary structure while each chain retains its tertiary fold.
 
 The chemical properties of R groups influence how a chain folds. Hydrophobic side chains often become buried away from water, while polar or charged groups can interact with water or other molecules. A change in amino-acid sequence can alter folding, stability, binding or catalytic activity. Denaturation disrupts higher-order structure and function; it does not necessarily break the peptide bonds of the primary sequence.
 
@@ -68,7 +68,7 @@ The processed mRNA is packaged with proteins and exported through a nuclear pore
 10.3 TRANSLATION OF A PROTEIN
 Translation converts the nucleotide sequence of mRNA into an amino-acid sequence. The genetic code is read in triplets called codons. There are 64 possible codons: 61 specify amino acids and three signal termination. The code is triplet, non-overlapping and degenerate: several codons can specify the same amino acid, but each standard codon has one meaning in a given genetic code. The code is nearly universal, with known exceptions including mitochondrial codes.
 
-AUG is the usual start codon in human cytosolic translation and encodes methionine. UAA, UAG and UGA are stop codons. A codon is on mRNA; the complementary three-base anticodon is on tRNA. The genetic code was deciphered using cell-free protein-synthesis systems, synthetic RNA molecules and experiments linking RNA sequences to the amino acids incorporated into proteins.
+AUG is the usual start codon in human cytosolic translation and encodes methionine. UAA, UAG and UGA are stop codons. A codon is on mRNA; the complementary three-base anticodon is on tRNA. In the classic poly-U experiment, an RNA made entirely of uracil directed synthesis of a chain of phenylalanines. In a triplet code the only possible codon on that RNA is UUU, so the result assigned UUU to phenylalanine. It left the meanings of other codons open.
 
 10.3.1 STEPS OF PROTEIN SYNTHESIS
 1. Initiation: the small ribosomal subunit, initiation factors and initiator methionine-tRNA assemble on mRNA. The large subunit then joins to form a functional ribosome.
@@ -168,26 +168,26 @@ MCQ SELF-TEST
 1. Which component distinguishes one common amino acid from another? A. Central carbon B. R group C. Amino group D. Peptide bond
 Answer: B. The R group varies among amino acids and determines many of their chemical properties.
 
-2. Which nuclear RNA polymerase produces most eukaryotic pre-mRNA? A. RNA polymerase I B. RNA polymerase II C. RNA polymerase III D. DNA polymerase
-Answer: B. RNA polymerase II transcribes protein-coding genes into pre-mRNA and also produces some noncoding RNAs.
+2. A promoter variant prevents RNA polymerase II from assembling with general transcription factors. Which step is directly impaired? A. Transcription initiation B. Transcription elongation C. Pre-mRNA splicing D. Transcription termination
+Answer: A. The promoter recruits the machinery that starts RNA synthesis. Elongation requires a transcript that has already begun.
 
-3. Which enzyme attaches the correct amino acid to its corresponding tRNA? A. DNA ligase B. RNA polymerase C. Aminoacyl-tRNA synthetase D. Peptidyl transferase
-Answer: C. Aminoacyl-tRNA synthetases use ATP to charge tRNAs and many include editing functions to improve accuracy.
+3. Which enzyme attaches the correct amino acid to its corresponding tRNA? A. DNA ligase B. Aminoacyl-tRNA synthetase C. RNA polymerase D. Peptidyl transferase
+Answer: B. Aminoacyl-tRNA synthetases use ATP to charge tRNAs and many include editing functions to improve accuracy.
 
-4. Which ribosomal site normally receives an incoming aminoacyl-tRNA? A. P site B. E site C. Promoter D. A site
-Answer: D. The A site receives the incoming charged tRNA; the P site holds the growing peptide and the E site releases the uncharged tRNA.
+4. An enzyme is active only as a tetramer. Its four subunits retain their individual folds after separating, but activity is lost. Which structural level was disrupted by their separation? A. Primary B. Secondary C. Quaternary D. Tertiary
+Answer: C. Quaternary structure describes how separate chains assemble. Each individual chain still has its tertiary fold.
 
-5. Why is the ribosome described as a ribozyme? A. rRNA catalyses peptide-bond formation B. It contains only DNA C. It makes amino acids D. It edits genomic DNA
-Answer: A. The large-subunit rRNA provides the catalytic activity for peptide-bond formation.
+5. Which RNA and function are correctly paired at the ribosome? A. mRNA — carries an amino acid to the A site B. tRNA — supplies the sequence of codons C. rRNA — pairs an anticodon with each mRNA codon D. rRNA — catalyses peptide-bond formation
+Answer: D. Large-subunit rRNA forms the catalytic centre. The mRNA supplies codons, and a charged tRNA pairs its anticodon with a codon while carrying an amino acid.
 
-6. What happens when a stop codon enters the ribosomal decoding site? A. A stop tRNA adds an amino acid B. A release factor promotes polypeptide release C. DNA replication begins D. The ribosome changes the reading frame
-Answer: B. Stop codons are recognised by release factors, which promote release of the completed polypeptide.
+6. In the classic poly-U experiment, the only RNA template contained repeating U bases and the product contained only phenylalanine. Which conclusion does this observation support? A. Phenylalanine has only one codon B. UUU serves as the usual start codon C. UUU is the anticodon on the tRNA that delivered phenylalanine D. UUU specifies phenylalanine
+Answer: D. Every triplet on this template is UUU, so its product identifies the amino acid specified by UUU. The experiment does not test any other triplet.
 
-7. Which molecule directs many newly synthesised secreted proteins to the rough ER? A. DNA polymerase B. Histone H3 C. Signal recognition particle D. Telomerase
+7. Which molecule directs many newly synthesised secreted proteins to the rough ER? A. Sec61 translocon B. KDEL receptor C. Signal recognition particle D. COPII coat
 Answer: C. SRP recognises an emerging signal peptide and directs the ribosome–nascent chain complex to the ER membrane.
 
-8. Which pathway commonly degrades selected ubiquitinated proteins? A. Spliceosome B. Ribosome C. Nucleosome D. Proteasome
-Answer: D. The proteasome recognises many ubiquitin-tagged proteins and degrades them into peptides.
+8. Which pathway commonly degrades many short-lived cytosolic or nuclear proteins tagged with polyubiquitin chains? A. Proteasome B. Lysosome C. Autophagosome D. Calpain-dependent proteolysis
+Answer: A. The proteasome degrades many polyubiquitinated cytosolic and nuclear proteins into peptides; lysosomal and autophagic pathways handle other selected or bulk cellular cargo.
 
 GLOSSARY
 Amino acid — Organic molecule used as a protein building block.
@@ -212,6 +212,7 @@ SELECTED REFERENCES
 • Alberts B, Johnson A, Lewis J, et al. [Molecular Biology of the Cell, Chapter 6: How Cells Read the Genome: From DNA to Protein](https://www.ncbi.nlm.nih.gov/books/NBK21050/).
 • NCBI Bookshelf, [From DNA to RNA](https://www.ncbi.nlm.nih.gov/sites/books/NBK26887/).
 • NCBI Bookshelf, [From RNA to Protein](https://www.ncbi.nlm.nih.gov/books/NBK26829/).
+• NHGRI, [Genetic Code Cracked](https://www.genome.gov/25520300/online-education-kit-1966-genetic-code-cracked).
 • NHGRI, [Talking Glossary of Genomic and Genetic Terms](https://www.genome.gov/genetics-glossary).
 
 EDITORIAL NOTE

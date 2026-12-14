@@ -7,7 +7,8 @@ skinparam shadowing false
 * GENE ACTION: DNA TO PROTEIN
 ** Amino acids and protein structure
 *** R groups and peptide bonds
-*** Primary, secondary, tertiary and quaternary structure
+*** Sequence → local helices and sheets → folded chain
+*** Quaternary: folded subunits assemble
 ** Transcription
 *** Template versus coding strand
 *** RNA polymerases I, II and III
@@ -18,9 +19,9 @@ skinparam shadowing false
 *** Spliceosome removes introns and joins exons
 *** Nuclear export of mature mRNA
 ** Translation
-*** Genetic code, codons and anticodons
-*** Wobble and tRNA charging
-*** Aminoacyl-tRNA synthetase proofreading
+*** Poly-U RNA → polyphenylalanine: UUU encodes Phe
+*** Codon–anticodon pairing and wobble
+*** tRNA charging and synthetase proofreading
 *** Eukaryotic initiation and Kozak context
 *** Ribosome A, P and E sites
 *** rRNA catalyses peptide-bond formation

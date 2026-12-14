@@ -8,7 +8,8 @@ skinparam shadowing false
 ** Nature and interpretation of variants
 *** Mutation, mutant, variant and polymorphism
 *** Germline, somatic and gonadal mosaicism
-*** Variant allele fraction
+*** VAF counts reads in the sampled tissue
+**** Germ-cell involvement needs separate evidence
 *** Five-tier clinical classification and VUS
 ** Examples and molecular effects
 *** Beta-globin: HbS versus beta-thalassaemia
@@ -20,7 +21,9 @@ skinparam shadowing false
 ** Mutation types
 *** Transitions, transversions and codon effects
 *** Nonsense-mediated decay
-*** Splice-site changes and indels
+*** Exon skipping: count missing coding bases
+**** Multiple of three: downstream frame preserved
+**** Other lengths: downstream frame shifts
 *** Copy-number variants and unequal crossing-over
 *** Repeat expansions: HTT, FMR1 and DMPK
 *** Pseudogenes and transposons

@@ -14,6 +14,7 @@ By the end of this chapter, you should be able to:
 • Describe the genetic and neural contributions to mood disorders, schizophrenia and autism.
 • Explain how gene discovery uses family studies, GWAS and exome or genome sequencing.
 • Interpret gene–environment findings without confusing association with causation.
+• Distinguish common polygenic psychiatric risk from rare high-impact variants and syndromic neurodevelopmental conditions.
 
 PART I — GENES, NEURONS AND BEHAVIOUR
 
@@ -208,6 +209,15 @@ Genetic contributions to autism are substantial at the population level. Some ca
 
 A clinical evaluation relies on developmental history and behaviour. Genetic testing may help identify an associated syndrome or explain a subset of cases, but a negative result does not rule out autism.
 
+Common psychiatric conditions and many neurodevelopmental conditions can involve overlapping biological pathways, but their genetic architectures and clinical diagnoses must not be conflated.
+
+| Genetic pattern | Typical architecture | Examples | Interpretation |
+| --- | --- | --- | --- |
+| Common polygenic psychiatric risk | Many common variants, usually with small individual effects, combine with rare variants, development and environment. | Schizophrenia, bipolar disorder and major depressive disorder. | No single variant explains most cases; a risk association is not a diagnosis. |
+| Rare high-impact or syndromic variation | A pathogenic variant in one gene or a recurrent copy-number variant can cause a defined syndrome, often with variable expressivity. | Fragile X syndrome (FMR1 full expansion) and 22q11.2 deletion syndrome. | A syndrome may include features overlapping with autism or psychosis, but it is not synonymous with those diagnoses. |
+
+Common and rare genetic contributions can coexist in one person. A rare variant may have a substantial effect, while the wider polygenic background and environment influence the clinical presentation. A candidate variant still requires evidence for the gene–disease relationship, inheritance pattern, phenotype fit, segregation and variant classification.
+
 8.7.3 Three sequencing strategies for gene discovery
 
 | Strategy | How it works | What it can reveal |
@@ -239,6 +249,7 @@ HIGH-YIELD FACTS
 • Schizophrenia is not multiple personality disorder.
 • C4A-related complement activity is a leading model linking immune pathways with synaptic pruning in schizophrenia.
 • Autism is a heterogeneous neurodevelopmental spectrum; no single gene or blood test diagnoses all cases.
+• Common psychiatric disorders are usually polygenic, whereas rare high-impact variants can explain some defined syndromic conditions; the two patterns can coexist.
 • Trio analysis is useful for identifying de novo variants; recessive analysis looks for two pathogenic alleles in affected siblings.
 
 COMMON EXAM TRAPS
@@ -253,6 +264,7 @@ COMMON EXAM TRAPS
 • Do not describe schizophrenia as split or multiple personality.
 • Do not claim that C4A pruning explains every case of schizophrenia.
 • Do not treat autism as a single-gene disorder or imply that every autistic person has the same abilities or needs.
+• Do not equate Fragile X syndrome or 22q11.2 deletion syndrome with autism or schizophrenia simply because some clinical features overlap.
 
 CASE-BASED REASONING
 
@@ -281,35 +293,35 @@ ACTIVE RECALL
 
 MCQ SELF-TEST
 
-1. A synapse is: A. a junction through which one neuron communicates with another cell B. a type of chromosome C. a hormone-producing gland D. a DNA replication fork
-Answer: A. A synapse is the specialised junction through which a neuron communicates with another cell.
+1. A synapse is: A. a gap between adjacent myelin segments along an axon B. a region where a neuron receives metabolic support from glial cells C. a specialised junction through which one neuron communicates with another cell D. a segment of DNA that encodes a neurotransmitter receptor
+Answer: C. A synapse is the specialised junction through which a neuron communicates with another cell.
 
-2. Which structure acts as a central circadian pacemaker? A. Cerebellum B. Suprachiasmatic nucleus C. Hippocampus only D. Spinal cord
-Answer: B. The suprachiasmatic nucleus in the hypothalamus coordinates central circadian timing using environmental light information.
+2. Which structure acts as a central circadian pacemaker? A. Suprachiasmatic nucleus B. Cerebellum C. Hippocampus only D. Spinal cord
+Answer: A. The suprachiasmatic nucleus in the hypothalamus coordinates central circadian timing using environmental light information.
 
-3. PER2 is associated with: A. X inactivation B. mitochondrial inheritance C. familial advanced sleep phase in some families D. DNA ligation
-Answer: C. Certain PER2 variants alter circadian timing and can cause familial advanced sleep phase.
+3. Certain PER2 variants have been reported in families with: A. Familial delayed sleep phase B. familial advanced sleep phase in some families C. Narcolepsy type 1 D. Restless legs syndrome
+Answer: B. Certain PER2 variants alter circadian timing and can cause familial advanced sleep phase.
 
-4. Cataplexy is: A. permanent paralysis B. a type of hallucination C. a form of intellectual disability D. brief loss of muscle tone, often triggered by emotion
-Answer: D. Cataplexy is a brief loss of muscle tone, often triggered by strong emotion, and is characteristic of narcolepsy type 1.
+4. Cataplexy is: A. a brief loss of muscle tone, often triggered by emotion B. temporary inability to move when falling asleep or waking C. recurrent irresistible episodes of sleep D. a hallucination occurring only during full wakefulness
+Answer: A. Cataplexy is a brief loss of muscle tone, often triggered by strong emotion, and is characteristic of narcolepsy type 1.
 
-5. Tolerance means: A. needing a larger amount to achieve a similar effect after repeated exposure B. withdrawal after stopping a drug C. compulsive use despite harm D. a genetic test result
-Answer: A. Tolerance is a reduced response after repeated exposure; dependence and addiction are different concepts.
+5. Tolerance means: A. Withdrawal symptoms after dose reduction or cessation B. needing a larger amount to achieve a similar effect after repeated exposure C. Compulsive use despite significant harm D. An increased response to the same dose after repeated exposure
+Answer: B. Tolerance is a reduced response after repeated exposure; dependence and addiction are different concepts.
 
-6. Which statement about heritability of intelligence is correct? A. It is a population-level estimate that depends on population and environment. B. It proves intelligence cannot change. C. It is the percentage of IQ caused by one gene. D. It measures only school performance.
-Answer: A. Heritability estimates the genetic contribution to variation in a specified population and environment; it does not establish immutability.
+6. Which statement about heritability of intelligence is correct? A. It proves intelligence cannot change. B. It is the percentage of IQ caused by one gene. C. It measures only school performance. D. It is a population-level estimate that depends on population and environment.
+Answer: D. Heritability estimates the genetic contribution to variation in a specified population and environment; it does not establish immutability.
 
-7. Which statement best describes bipolar disorder? A. It consists only of short mood changes during a day. B. It can include episodes of depression and mania or hypomania. C. It is identical to schizophrenia. D. It is always caused by one dominant gene.
-Answer: B. Bipolar disorder includes episodes of depression and mania or hypomania.
+7. Which statement best describes bipolar disorder? A. Rapid mood changes within hours are sufficient to define the disorder B. It is defined by persistent psychosis without mood episodes C. Most cases are caused by one highly penetrant dominant variant D. It can include episodes of depression and mania or hypomania.
+Answer: D. Bipolar disorder includes episodes of depression and mania or hypomania.
 
-8. Which protein is implicated in a model of excessive synaptic pruning in schizophrenia? A. Haemoglobin B. Collagen I C. C4A D. Insulin
-Answer: C. C4A is a complement component implicated in a leading synaptic-pruning model.
+8. Which complement protein is specifically implicated in a model of excessive synaptic pruning in schizophrenia? A. C4A B. C1q C. C3 D. C5b-9
+Answer: A. C4A is a complement component implicated in a leading synaptic-pruning model; this is a proposed risk mechanism, not a complete explanation of schizophrenia.
 
-9. Trio sequencing compares: A. three unrelated affected adults B. three chromosomes from one cell C. only mitochondrial DNA D. an affected child and both biological parents
-Answer: D. Trio analysis sequences the affected child and both biological parents, helping identify de novo and inherited variants.
+9. Trio sequencing compares: A. Two affected siblings and one unaffected sibling B. One affected individual and one biological parent C. an affected child and both biological parents D. An affected individual and an unrelated matched control
+Answer: C. Trio analysis sequences the affected child and both biological parents, helping identify de novo and inherited variants.
 
-10. Neurexins and neuroligins are involved in: A. synaptic adhesion and organisation B. nucleotide synthesis C. haemoglobin production D. steroid conversion
-Answer: A. Neurexins and neuroligins are synaptic adhesion proteins that help organise communication between neurons.
+10. Neurexins and neuroligins are involved in: A. A. Vesicular packaging and release of neurotransmitters B. synaptic adhesion and organisation C. Chromosome segregation during meiosis D. Collagen assembly in connective tissue
+Answer: B. Neurexins and neuroligins are synaptic adhesion proteins that help organise communication between neurons.
 
 GLOSSARY
 
@@ -318,6 +330,8 @@ Cataplexy — Brief loss of muscle tone, often triggered by emotion, associated 
 Circadian rhythm — An approximately 24-hour biological cycle.
 Concordance — The proportion of relevant twin pairs in which both express a trait.
 De novo variant — A genetic variant present in an individual but not detected in either biological parent.
+High-impact variant — A genetic variant with a relatively large effect on gene function or disease risk; its interpretation still depends on evidence and phenotype.
+Syndromic neurodevelopmental condition — A developmental condition in which a defined genetic or chromosomal syndrome is associated with a broader pattern of clinical features.
 Dependence — Physiological adaptation to repeated substance exposure, sometimes producing withdrawal when use stops.
 General intelligence (g) — A statistical construct summarising shared variance among different cognitive tasks.
 Microglia — Immune-related cells in the central nervous system that participate in surveillance and synaptic remodelling.
@@ -335,6 +349,8 @@ SELECTED REFERENCES
 • Lewis, R. Human Genetics: Concepts and Applications, 13th edition. McGraw Hill, 2021. Chapter 8, Genetics of Behavior, pp. 148–164. User-provided source chapter; these notes are original explanations aligned to its learning outcomes and section order.
 • National Institute of Mental Health. Looking at My Genes: What Can They Tell Me About My Mental Health? https://www.nimh.nih.gov/health/publications/looking-at-my-genes
 • National Institute of Mental Health. Genetic Basis of Mental Disorders Program. https://www.nimh.nih.gov/about/organization/dnbbs/genomics-research-branch/genetic-basis-of-mental-disorders-program
+• National Institute of Mental Health. Guidance for Applicants Following the Report of the National Advisory Mental Health Council Workgroup on Genomics. https://www.nimh.nih.gov/research/research-funded-by-nimh/policies/guidance-for-applicants-following-the-report-of-the-national-advisory-mental-health-council-workgroup-on-genomics
+• National Institute of Mental Health. Decoding the Mind: Basic Science Revolutionizes Treatment of Mental Illnesses. 2024. https://www.nimh.nih.gov/about/director/messages/2024/decoding-the-mind-basic-science-revolutionizes-treatment-of-mental-illnesses
 • Centers for Disease Control and Prevention. About Autism Spectrum Disorder. Updated April 13, 2026. https://www.cdc.gov/autism/about/
 • Centers for Disease Control and Prevention. Screening for Autism Spectrum Disorder. https://www.cdc.gov/autism/diagnosis/
 • MedlinePlus Genetics. Narcolepsy. U.S. National Library of Medicine. https://medlineplus.gov/genetics/condition/narcolepsy/

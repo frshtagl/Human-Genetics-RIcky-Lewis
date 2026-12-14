@@ -4,15 +4,17 @@ component ActionButton inherits Rectangle {
     in property<string> label;
     in property<bool> primary: false;
     in property<bool> dark-mode: false;
+    in property<color> accent-color: #006b75;
+    in property<color> accent-text-color: #ffffff;
     callback clicked();
     height: 40px;
-    background: root.primary ? (root.dark-mode ? #0b9ba7 : #087e8b) : (root.dark-mode ? #26394a : #edf4f7);
+    background: root.primary ? root.accent-color : (root.dark-mode ? #26394a : #edf4f7);
     border-radius: 11px;
     border-width: root.primary ? 0px : 1px;
     border-color: root.dark-mode ? #3b5264 : #d6e3e9;
     Text {
         text: root.label;
-        color: root.primary ? #ffffff : (root.dark-mode ? #dce7ef : #164657);
+        color: root.primary ? root.accent-text-color : (root.dark-mode ? #dce7ef : #164657);
         font-size: 12px;
         font-weight: 700;
         horizontal-alignment: center;
@@ -34,7 +36,7 @@ component StudySectionHeading inherits VerticalBox {
     in property<int> jump-target: -1;
     in property<int> jump-request: 0;
     in property<color> text-color: #142638;
-    in property<color> accent-color: #087e8b;
+    in property<color> accent-color: #006b75;
 
     width: 100%;
     spacing: 0px;
@@ -68,41 +70,52 @@ component SectionNavRow inherits Rectangle {
     in property<int> level: 1;
     in property<bool> has-children: false;
     in property<bool> expanded: false;
+    in property<bool> active: false;
+    in property<bool> shown: true;
     in property<bool> dark-mode: false;
     in property<color> text-color: #142638;
     in property<color> body-color: #26384a;
+    in property<color> accent-color: #006b75;
+    in property<color> accent-soft-color: #e3f3f5;
     in property<color> subtle-surface-color: #eaf0f5;
     callback selected();
     callback toggled();
 
     width: 100%;
-    height: root.level == 1 ? 46px : 42px;
-    background: root.level == 1 ? root.subtle-surface-color : transparent;
+    // Measure wrapped labels; keep a 52px minimum touch target and 8px vertical padding.
+    out property<length> measured-height: row-label.preferred-height + 16px > 52px
+        ? row-label.preferred-height + 16px
+        : 52px;
+    height: root.shown ? root.measured-height : 0px;
+    visible: root.shown;
+    background: root.active ? root.accent-soft-color : (root.level == 1 ? root.subtle-surface-color : transparent);
     border-radius: 8px;
 
     HorizontalBox {
         width: 100%;
         height: 100%;
+        padding: 0px;
         spacing: 4px;
 
         Rectangle {
-            width: root.level == 2 ? 18px : 0px;
+            width: root.level == 2 ? 18px : root.level == 3 ? 30px : 0px;
             background: transparent;
         }
         Rectangle {
             horizontal-stretch: 1;
             background: transparent;
-            HorizontalBox {
-                padding: 6px;
-                Text {
+            VerticalBox {
+                width: 100%;
+                height: 100%;
+                padding: 8px;
+                row-label := Text {
                     text: root.label;
-                    color: root.level == 1 ? root.text-color : root.body-color;
-                    font-size: root.level == 1 ? 11px : 10px;
-                    font-weight: root.level == 1 ? 750 : 600;
+                    color: root.active ? root.accent-color : (root.level == 1 ? root.text-color : root.body-color);
+                    font-size: root.level == 1 ? 14px : 13px;
+                    font-weight: root.active ? 750 : (root.level == 1 ? 700 : 550);
+                    line-height-factor: 1.15;
                     wrap: word-wrap;
-                    vertical-alignment: center;
                     width: 100%;
-                    height: 100%;
                 }
             }
             TouchArea {
@@ -114,30 +127,79 @@ component SectionNavRow inherits Rectangle {
         if root.has-children : ActionButton {
             label: root.expanded ? "−" : "+";
             dark-mode: root.dark-mode;
-            width: 34px;
-            height: 32px;
+            width: 44px;
+            height: 44px;
+            cross-axis-self-alignment: center;
             clicked => { root.toggled(); }
         }
     }
 }
 
-component NavItem inherits Rectangle {
+component DrawerNavItem inherits Rectangle {
     in property<string> label;
     in property<bool> selected: false;
-    in property<bool> dark-mode: false;
+    in property<color> text-color: #26384a;
+    in property<color> accent-color: #006b75;
+    in property<color> selected-background: #e3f3f5;
     callback clicked();
+
     height: 46px;
-    background: root.selected ? (root.dark-mode ? #1b3b45 : #e3f3f5) : transparent;
-    border-radius: 11px;
+    background: root.selected ? root.selected-background : transparent;
+    border-radius: 9px;
+
     Text {
+        x: 12px;
+        width: parent.width - 24px;
+        height: parent.height;
         text: root.label;
-        color: root.selected ? (root.dark-mode ? #50c5cf : #087e8b) : (root.dark-mode ? #a4b5c4 : #718096);
-        font-size: 12px;
+        color: root.selected ? root.accent-color : root.text-color;
+        font-size: 13px;
         font-weight: root.selected ? 750 : 600;
-        horizontal-alignment: center;
         vertical-alignment: center;
+        wrap: word-wrap;
+    }
+    TouchArea {
         width: 100%;
         height: 100%;
+        clicked => { root.clicked(); }
+    }
+}
+
+component PaletteOption inherits Rectangle {
+    in property<string> label;
+    in property<bool> selected: false;
+    in property<color> swatch-color: #006b75;
+    in property<color> surface-color: #ffffff;
+    in property<color> normal-border-color: #d6e3e9;
+    in property<color> text-color: #26384a;
+    in property<color> accent-soft-color: #e3f3f5;
+    callback clicked();
+
+    height: 40px;
+    background: root.selected ? root.accent-soft-color : root.surface-color;
+    border-width: root.selected ? 2px : 1px;
+    border-color: root.selected ? root.swatch-color : root.normal-border-color;
+    border-radius: 8px;
+
+    HorizontalBox {
+        width: 100%;
+        height: 100%;
+        padding: 5px;
+        spacing: 4px;
+        alignment: center;
+        Rectangle {
+            width: 10px;
+            height: 10px;
+            border-radius: 5px;
+            background: root.swatch-color;
+        }
+        Text {
+            text: root.label;
+            color: root.text-color;
+            font-size: 10px;
+            font-weight: root.selected ? 800 : 650;
+            vertical-alignment: center;
+        }
     }
     TouchArea {
         width: 100%;
@@ -150,7 +212,7 @@ component QuizOption inherits Rectangle {
     in property<string> label;
     in property<bool> selected: false;
     in property<bool> dark-mode: false;
-    in property<color> accent-color: #087e8b;
+    in property<color> accent-color: #006b75;
     in property<color> accent-soft-color: #e3f3f5;
     in property<color> outline-color: #e0e8ef;
     in property<color> text-color: #142638;
@@ -199,8 +261,9 @@ component QuizQuestionCard inherits Rectangle {
     in property<color> text-color: #142638;
     in property<color> body-color: #26384a;
     in property<color> muted-color: #647589;
-    in property<color> accent-color: #087e8b;
+    in property<color> accent-color: #006b75;
     in property<color> accent-soft-color: #e3f3f5;
+    in property<color> accent-text-color: #ffffff;
     in-out property<int> selected-option: -1;
     in-out property<bool> submitted: false;
     callback answered(bool);
@@ -287,6 +350,8 @@ component QuizQuestionCard inherits Rectangle {
             label: "CHECK ANSWER";
             primary: true;
             dark-mode: root.dark-mode;
+            accent-color: root.accent-color;
+            accent-text-color: root.accent-text-color;
             width: 142px;
             clicked => {
                 root.submitted = true;
@@ -341,7 +406,7 @@ component FontSizeControl inherits HorizontalBox {
     callback changed(int);
     spacing: 6px;
     Text {
-        text: "TEXT SIZE";
+        text: "SIZE";
         color: root.dark-mode ? #a4b5c4 : #647589;
         font-size: 10px;
         font-weight: 800;
@@ -350,14 +415,14 @@ component FontSizeControl inherits HorizontalBox {
     ActionButton {
         label: "A−";
         dark-mode: root.dark-mode;
-        width: 40px;
+        width: 36px;
         height: 40px;
         clicked => { root.changed(root.font-size > 12 ? root.font-size - 1 : 12); }
     }
     ActionButton {
         label: "A+";
         dark-mode: root.dark-mode;
-        width: 40px;
+        width: 36px;
         height: 40px;
         clicked => { root.changed(root.font-size < 24 ? root.font-size + 1 : 24); }
     }
@@ -375,7 +440,7 @@ component MindmapViewer inherits Rectangle {
     in property<color> text-color: #142638;
     in property<color> body-color: #26384a;
     in property<color> muted-color: #647589;
-    in property<color> accent-color: #087e8b;
+    in property<color> accent-color: #006b75;
     in property<bool> dark-mode: false;
     in-out property<int> zoom: 50;
     callback open-requested(image, string, string, int, int, string);
@@ -473,8 +538,10 @@ component MindmapViewer inherits Rectangle {
 
 export struct ChapterRow {
     number: string,
+    chapter_number: int,
     title: string,
     subtitle: string,
+    one_liner_label: string,
     index: int,
 }
 
@@ -506,6 +573,7 @@ export struct OneLinerGroup {
 }
 
 export struct QuizRow {
+    index: int,
     chapter: string,
     chapter_number: int,
     question_label: string,
@@ -534,6 +602,15 @@ export struct StudySectionRow {
     child_count: int,
 }
 
+export struct DrawerSectionRow {
+    chapter_index: int,
+    block_index: int,
+    parent_index: int,
+    level: int,
+    label: string,
+    child_count: int,
+}
+
 export component AppWindow inherits Window {
     title: "Human Genetics";
     icon: @image-url("../assets/human-genetics-icon.png");
@@ -546,17 +623,49 @@ export component AppWindow inherits Window {
     in-out property<bool> dark-mode: false;
     in-out property<int> color-scheme: 0;
     in-out property<int> reading-font-size: 16;
-    out property<color> canvas-color: root.dark-mode ? #101a24 : #f3f6fa;
-    out property<color> surface-color: root.dark-mode ? #1b2a38 : #ffffff;
-    out property<color> subtle-surface-color: root.dark-mode ? #233544 : #eaf0f5;
-    out property<color> border-color: root.dark-mode ? #34495a : #e0e8ef;
-    out property<color> text-color: root.dark-mode ? #edf3f8 : #142638;
-    out property<color> body-color: root.dark-mode ? #d2dee8 : #26384a;
-    out property<color> muted-color: root.dark-mode ? #a4b5c4 : #647589;
-    out property<color> accent-color: root.color-scheme == 1 ? (root.dark-mode ? #b8a2ff : #7051c5) : root.color-scheme == 2 ? (root.dark-mode ? #ffbd75 : #b65c17) : (root.dark-mode ? #50c5cf : #087e8b);
-    out property<color> accent-soft-color: root.color-scheme == 1 ? (root.dark-mode ? #30294a : #eee9ff) : root.color-scheme == 2 ? (root.dark-mode ? #493321 : #fff0df) : (root.dark-mode ? #1b3b45 : #e3f3f5);
-    out property<color> hero-color: root.dark-mode ? #0d1a27 : #142d40;
-    out property<color> hero-muted-color: root.dark-mode ? #b5c5d2 : #c2d1dc;
+
+    // Three complete palettes, each with independent light and dark variants.
+    // 0 = Ocean, 1 = Violet, 2 = Amber.
+    out property<color> canvas-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #171322 : root.color-scheme == 2 ? #1e1711 : #101a24)
+        : (root.color-scheme == 1 ? #f5f3fa : root.color-scheme == 2 ? #faf5ef : #f3f6fa);
+    out property<color> surface-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #241d33 : root.color-scheme == 2 ? #2d241b : #1b2a38)
+        : (root.color-scheme == 1 ? #ffffff : root.color-scheme == 2 ? #fffefc : #ffffff);
+    out property<color> subtle-surface-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #302741 : root.color-scheme == 2 ? #3b2e22 : #233544)
+        : (root.color-scheme == 1 ? #eeeaf6 : root.color-scheme == 2 ? #f5eadf : #eaf0f5);
+    out property<color> border-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #463b5b : root.color-scheme == 2 ? #55402e : #34495a)
+        : (root.color-scheme == 1 ? #e2dcec : root.color-scheme == 2 ? #e9dccb : #e0e8ef);
+    out property<color> text-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #f2edf9 : root.color-scheme == 2 ? #f7efe4 : #edf3f8)
+        : (root.color-scheme == 1 ? #211b31 : root.color-scheme == 2 ? #302418 : #142638);
+    out property<color> body-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #ddd3ef : root.color-scheme == 2 ? #e5d5c2 : #d2dee8)
+        : (root.color-scheme == 1 ? #3d3550 : root.color-scheme == 2 ? #4a3929 : #26384a);
+    out property<color> muted-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #b2a5c9 : root.color-scheme == 2 ? #bca58b : #a4b5c4)
+        : (root.color-scheme == 1 ? #766d88 : root.color-scheme == 2 ? #81705d : #647589);
+    out property<color> accent-text-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #171322 : root.color-scheme == 2 ? #1e1711 : #101a24)
+        : #ffffff;
+    out property<color> accent-color: root.color-scheme == 1
+        ? (root.dark-mode ? #b8a2ff : #7051c5)
+        : root.color-scheme == 2
+            ? (root.dark-mode ? #ffbd75 : #984d10)
+            : (root.dark-mode ? #50c5cf : #006b75);
+    out property<color> accent-soft-color: root.color-scheme == 1
+        ? (root.dark-mode ? #30294a : #eee9ff)
+        : root.color-scheme == 2
+            ? (root.dark-mode ? #493321 : #FBEBDD)
+            : (root.dark-mode ? #1b3b45 : #e3f3f5);
+    out property<color> hero-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #171125 : root.color-scheme == 2 ? #1c140d : #0d1a27)
+        : (root.color-scheme == 1 ? #211a35 : root.color-scheme == 2 ? #2f2418 : #142d40);
+    out property<color> hero-muted-color: root.dark-mode
+        ? (root.color-scheme == 1 ? #c8bce0 : root.color-scheme == 2 ? #e3cdb3 : #b5c5d2)
+        : (root.color-scheme == 1 ? #d4c9eb : root.color-scheme == 2 ? #e7d4be : #c2d1dc);
 
     in-out property<string> active-view: "home";
     in-out property<string> app-status: "Offline study library ready";
@@ -565,11 +674,11 @@ export component AppWindow inherits Window {
     in-out property<string> study-subtitle: "";
     in-out property<int> study-chapter-number: 0;
     in-out property<[StudyBlock]> study-blocks: [];
-    in-out property<[StudySectionRow]> study-sections: [];
-    in-out property<string> study-section-summary: "";
-    in-out property<bool> toc-expanded: false;
+    in-out property<[DrawerSectionRow]> drawer-sections: [];
+    in-out property<bool> drawer-open: false;
+    in-out property<int> drawer-expanded-chapter: -1;
+    in-out property<int> drawer-expanded-section: -1;
     in-out property<bool> mindmaps-expanded: false;
-    in-out property<int> toc-expanded-parent: -1;
     in-out property<int> jump-target: -1;
     in-out property<int> jump-request: 0;
     in-out property<[OneLinerGroup]> one-liner-groups: [];
@@ -578,12 +687,19 @@ export component AppWindow inherits Window {
     in-out property<[QuizRow]> quiz-questions: [];
     in-out property<int> quiz-chapter-filter: 0;
     in-out property<int> quiz-reset-token: 0;
+    in-out property<int> quiz-current-question-index: -1;
+    in-out property<int> quiz-current-position: 0;
+    in-out property<int> quiz-question-count: 0;
+    in-out property<string> quiz-progress-label: "";
     in-out property<string> quiz-score-label: "0 correct · 0 answered";
     callback quiz-question-answered(bool);
     callback quiz-reset-requested();
+    callback quiz-filter-changed(int);
+    callback quiz-step-requested(int);
     changed quiz-chapter-filter => {
         root.quiz-reset-token += 1;
         root.quiz-reset-requested();
+        root.quiz-filter-changed(root.quiz-chapter-filter);
     }
     in-out property<[SearchRow]> search-results: [];
     in-out property<string> search-query: "";
@@ -604,8 +720,10 @@ export component AppWindow inherits Window {
     callback navigate(string);
     callback navigate-back();
     callback dark-mode-changed(bool);
+    callback color-scheme-changed(int);
     callback font-size-changed(int);
     callback select-chapter(int);
+    callback select-chapter-section(int, int);
     callback search-request(string);
     callback open-search-result(int);
     callback bookmark-current();
@@ -644,13 +762,24 @@ export component AppWindow inherits Window {
             height: 56px;
             background: root.dark-mode ? #0c1722 : #142638;
             HorizontalBox {
-                padding: 8px;
+                padding: 6px;
                 spacing: 6px;
                 if root.active-view != "home" : ActionButton {
+                    dark-mode: root.dark-mode;
                     label: "BACK";
-                    width: 48px;
-                    height: 40px;
-                    clicked => { root.navigate-back(); }
+                    width: 52px;
+                    height: 44px;
+                    clicked => {
+                        if root.drawer-open { root.drawer-open = false; }
+                        else { root.navigate-back(); }
+                    }
+                }
+                ActionButton {
+                    dark-mode: root.dark-mode;
+                    label: "MENU";
+                    width: 52px;
+                    height: 44px;
+                    clicked => { root.drawer-open = !root.drawer-open; }
                 }
                 Image {
                     source: @image-url("../assets/human-genetics-icon.png");
@@ -675,30 +804,36 @@ export component AppWindow inherits Window {
                         font-weight: 700;
                     }
                 }
-                Rectangle { horizontal-stretch: 1; }
-                ActionButton {
-                    dark-mode: root.dark-mode;
-                    label: root.dark-mode ? "LIGHT" : "DARK";
-                    width: 48px;
-                    height: 40px;
-                    clicked => {
-                        root.dark-mode = !root.dark-mode;
-                        root.dark-mode-changed(root.dark-mode);
-                    }
-                }
-                ActionButton {
-                    dark-mode: root.dark-mode;
-                    label: root.color-scheme == 0 ? "TEAL" : root.color-scheme == 1 ? "VIOLET" : "AMBER";
-                    width: 52px;
-                    height: 40px;
-                    clicked => { root.color-scheme = root.color-scheme == 2 ? 0 : root.color-scheme + 1; }
+            }
+        }
+
+        Rectangle {
+            height: root.app-status == "" ? 0px : 34px;
+            visible: root.app-status != "";
+            background: root.subtle-surface-color;
+            HorizontalBox {
+                width: 100%;
+                height: 100%;
+                padding: 6px;
+                Text {
+                    text: root.app-status;
+                    color: root.muted-color;
+                    font-size: 10px;
+                    font-weight: 650;
+                    wrap: word-wrap;
+                    vertical-alignment: center;
+                    width: 100%;
                 }
             }
         }
 
         if root.active-view == "home" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
                 padding: 18px;
                 spacing: 15px;
                 Rectangle {
@@ -713,7 +848,7 @@ export component AppWindow inherits Window {
                             spacing: 4px;
                             Text {
                                 text: "START HERE";
-                                color: #67d3d5;
+                                color: root.hero-muted-color;
                                 font-size: 10px;
                                 font-weight: 800;
                             }
@@ -737,6 +872,8 @@ export component AppWindow inherits Window {
                             dark-mode: root.dark-mode;
                             label: "OPEN";
                             primary: true;
+                            accent-color: root.accent-color;
+                            accent-text-color: root.accent-text-color;
                             width: 64px;
                             height: 40px;
                             clicked => { root.select-chapter(0); }
@@ -825,6 +962,8 @@ export component AppWindow inherits Window {
                                 dark-mode: root.dark-mode;
                                 label: "OPEN READER";
                                 primary: true;
+                                accent-color: root.accent-color;
+                                accent-text-color: root.accent-text-color;
                                 width: 116px;
                                 clicked => { root.navigate("reader"); }
                             }
@@ -842,8 +981,12 @@ export component AppWindow inherits Window {
         }
 
         if root.active-view == "study" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
                 padding: 16px;
                 spacing: 8px;
                 Text {
@@ -862,126 +1005,22 @@ export component AppWindow inherits Window {
                     width: 100%;
                 }
                 HorizontalBox {
+                    width: 100%;
                     spacing: 8px;
                     ActionButton {
                         dark-mode: root.dark-mode;
                         label: "SAVE";
-                        width: 88px;
+                        width: 72px;
                         height: 40px;
                         clicked => { root.bookmark-current(); }
                     }
-                    Rectangle { horizontal-stretch: 1; }
+                    Rectangle { horizontal-stretch: 1; min-width: 0px; }
                     FontSizeControl {
                         font-size: root.reading-font-size;
                         dark-mode: root.dark-mode;
                         changed(value) => {
                             root.reading-font-size = value;
                             root.font-size-changed(value);
-                        }
-                    }
-                }
-                if root.study-chapter-number > 0 : Rectangle {
-                    background: root.surface-color;
-                    border-radius: 12px;
-                    border-width: 1px;
-                    border-color: root.border-color;
-                    VerticalBox {
-                        padding: 10px;
-                        spacing: 7px;
-                        HorizontalBox {
-                            spacing: 8px;
-                            VerticalBox {
-                                spacing: 2px;
-                                Text {
-                                    text: "CHAPTER CONTENTS";
-                                    color: root.accent-color;
-                                    font-size: 11px;
-                                    font-weight: 800;
-                                }
-                                Text {
-                                    text: root.study-section-summary;
-                                    color: root.muted-color;
-                                    font-size: 10px;
-                                    width: 100%;
-                                    wrap: word-wrap;
-                                }
-                            }
-                            Rectangle { horizontal-stretch: 1; }
-                            ActionButton {
-                                label: root.toc-expanded ? "CLOSE" : "BROWSE";
-                                dark-mode: root.dark-mode;
-                                width: 74px;
-                                height: 36px;
-                                clicked => {
-                                    root.toc-expanded = !root.toc-expanded;
-                                    if !root.toc-expanded {
-                                        root.toc-expanded-parent = -1;
-                                    }
-                                }
-                            }
-                        }
-                        Text {
-                            text: "Tap a heading to jump. Use + to reveal its subsections.";
-                            color: root.muted-color;
-                            font-size: 10px;
-                            wrap: word-wrap;
-                            width: 100%;
-                        }
-                        if root.toc-expanded : ScrollView {
-                            width: 100%;
-                            height: 320px;
-                            vertical-scrollbar-policy: as-needed;
-                            VerticalBox {
-                                width: 100%;
-                                spacing: 4px;
-                                for section in root.study-sections : VerticalBox {
-                                    width: 100%;
-                                    if section.level == 1 : VerticalBox {
-                                        width: 100%;
-                                        spacing: 3px;
-                                        SectionNavRow {
-                                            label: section.label;
-                                            level: 1;
-                                            has-children: section.child_count > 0;
-                                            expanded: root.toc-expanded-parent == section.block_index;
-                                            dark-mode: root.dark-mode;
-                                            text-color: root.text-color;
-                                            body-color: root.body-color;
-                                            subtle-surface-color: root.subtle-surface-color;
-                                            selected => {
-                                                root.jump-target = section.block_index;
-                                                root.jump-request += 1;
-                                                root.toc-expanded = false;
-                                                root.toc-expanded-parent = -1;
-                                            }
-                                            toggled => {
-                                                root.toc-expanded-parent = root.toc-expanded-parent == section.block_index
-                                                    ? -1 : section.block_index;
-                                            }
-                                        }
-                                        if root.toc-expanded-parent == section.block_index : VerticalBox {
-                                            spacing: 2px;
-                                            for child in root.study-sections : VerticalBox {
-                                                if child.parent_index == section.block_index : SectionNavRow {
-                                                    label: child.label;
-                                                    level: 2;
-                                                    has-children: false;
-                                                    dark-mode: root.dark-mode;
-                                                    text-color: root.text-color;
-                                                    body-color: root.body-color;
-                                                    subtle-surface-color: root.subtle-surface-color;
-                                                    selected => {
-                                                        root.jump-target = child.block_index;
-                                                        root.jump-request += 1;
-                                                        root.toc-expanded = false;
-                                                        root.toc-expanded-parent = -1;
-                                                    }
-                                                }
-                                            }
-                                        }
-                                    }
-                                }
-                            }
                         }
                     }
                 }
@@ -1807,9 +1846,46 @@ export component AppWindow inherits Window {
             }
         }
 
-        if root.active-view == "one-liners" : ScrollView {
+        if root.active-view == "mindmaps" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
+                padding: 16px;
+                spacing: 8px;
+                Text {
+                    text: "Mindmaps";
+                    color: root.text-color;
+                    font-size: 23px;
+                    font-weight: 800;
+                }
+                Text {
+                    text: "Choose a chapter to open its offline visual guide.";
+                    color: root.body-color;
+                    wrap: word-wrap;
+                    width: 100%;
+                }
+                for chapter in root.chapters : SectionNavRow {
+                    label: chapter.number + "  " + chapter.title;
+                    text-color: root.text-color;
+                    subtle-surface-color: root.subtle-surface-color;
+                    selected => {
+                        root.select-chapter(chapter.index);
+                        root.mindmaps-expanded = true;
+                    }
+                }
+            }
+        }
+
+        if root.active-view == "one-liners" : ScrollView {
+            width: 100%;
+            vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
+            VerticalBox {
+                width: 100%;
                 padding: 18px;
                 spacing: 12px;
                 Text {
@@ -1932,8 +2008,12 @@ export component AppWindow inherits Window {
         }
 
         if root.active-view == "quiz" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
                 padding: 18px;
                 spacing: 12px;
                 Text {
@@ -2007,6 +2087,7 @@ export component AppWindow inherits Window {
                             clicked => {
                                 root.quiz-reset-token += 1;
                                 root.quiz-reset-requested();
+                                root.quiz-filter-changed(root.quiz-chapter-filter);
                             }
                         }
                     }
@@ -2035,7 +2116,7 @@ export component AppWindow inherits Window {
                     }
                 }
                 for item in root.quiz-questions : QuizQuestionCard {
-                    visible: root.quiz-chapter-filter == 0 || root.quiz-chapter-filter == item.chapter_number;
+                    visible: root.quiz-current-question-index == item.index;
                     chapter-label: item.chapter;
                     question-label: item.question_label;
                     stem: item.stem;
@@ -2054,14 +2135,49 @@ export component AppWindow inherits Window {
                     muted-color: root.muted-color;
                     accent-color: root.accent-color;
                     accent-soft-color: root.accent-soft-color;
+                    accent-text-color: root.accent-text-color;
                     answered(correct) => { root.quiz-question-answered(correct); }
+                }
+                if root.quiz-question-count > 0 : HorizontalBox {
+                    width: 100%;
+                    spacing: 8px;
+                    if root.quiz-current-position > 0 : ActionButton {
+                        label: "PREVIOUS";
+                        width: 92px;
+                        height: 44px;
+                        dark-mode: root.dark-mode;
+                        clicked => { root.quiz-step-requested(-1); }
+                    }
+                    Rectangle { horizontal-stretch: 1; }
+                    Text {
+                        text: root.quiz-progress-label;
+                        color: root.muted-color;
+                        font-size: 11px;
+                        font-weight: 750;
+                        vertical-alignment: center;
+                    }
+                    Rectangle { horizontal-stretch: 1; }
+                    if root.quiz-current-position + 1 < root.quiz-question-count : ActionButton {
+                        label: "NEXT";
+                        width: 76px;
+                        height: 44px;
+                        dark-mode: root.dark-mode;
+                        primary: true;
+                        accent-color: root.accent-color;
+                        accent-text-color: root.accent-text-color;
+                        clicked => { root.quiz-step-requested(1); }
+                    }
                 }
             }
         }
 
         if root.active-view == "search" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
                 padding: 18px;
                 spacing: 12px;
                 Text {
@@ -2103,8 +2219,12 @@ export component AppWindow inherits Window {
                     }
                 }
                 ScrollView {
+                    width: 100%;
                     vertical-stretch: 1;
+                    content-width: self.width;
+                    horizontal-scrollbar-policy: always-off;
                     VerticalBox {
+                        width: 100%;
                         spacing: 9px;
                         if root.search-results.length == 0 : Rectangle {
                             background: root.surface-color;
@@ -2178,8 +2298,12 @@ export component AppWindow inherits Window {
         }
 
         if root.active-view == "bookmarks" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
                 padding: 18px;
                 spacing: 12px;
                 Text {
@@ -2272,8 +2396,12 @@ export component AppWindow inherits Window {
         }
 
         if root.active-view == "reader" : ScrollView {
+            width: 100%;
             vertical-stretch: 1;
+            content-width: self.width;
+            horizontal-scrollbar-policy: always-off;
             VerticalBox {
+                width: 100%;
                 padding: 18px;
                 spacing: 12px;
                 Text {
@@ -2313,6 +2441,8 @@ export component AppWindow inherits Window {
                         dark-mode: root.dark-mode;
                         label: "NEXT";
                         primary: true;
+                        accent-color: root.accent-color;
+                        accent-text-color: root.accent-text-color;
                         width: 70px;
                         height: 40px;
                         clicked => { root.next-page(); }
@@ -2370,62 +2500,351 @@ export component AppWindow inherits Window {
             }
         }
 
-        Rectangle {
-            height: 56px;
-            background: root.surface-color;
-            border-width: 1px;
-            border-color: root.border-color;
-            HorizontalBox {
-                padding: 5px;
-                spacing: 5px;
-                NavItem {
-                    dark-mode: root.dark-mode;
-                    horizontal-stretch: 1;
-                    label: "Home";
-                    selected: root.active-view == "home" || root.active-view == "study";
-                    clicked => { root.navigate("home"); }
-                }
-                NavItem {
-                    dark-mode: root.dark-mode;
-                    horizontal-stretch: 1;
-                    label: "1-Liners";
-                    selected: root.active-view == "one-liners";
-                    clicked => { root.navigate("one-liners"); }
-                }
-                NavItem {
-                    dark-mode: root.dark-mode;
-                    horizontal-stretch: 1;
-                    label: "Quiz";
-                    selected: root.active-view == "quiz";
-                    clicked => { root.quiz-chapter-filter = 0; root.quiz-reset-token += 1; root.quiz-reset-requested(); root.navigate("quiz"); }
-                }
-                NavItem {
-                    dark-mode: root.dark-mode;
-                    horizontal-stretch: 1;
-                    label: "Search";
-                    selected: root.active-view == "search";
-                    clicked => { root.navigate("search"); }
-                }
-                NavItem {
-                    dark-mode: root.dark-mode;
-                    horizontal-stretch: 1;
-                    label: "Saved";
-                    selected: root.active-view == "bookmarks";
-                    clicked => { root.navigate("bookmarks"); }
-                }
-                NavItem {
-                    dark-mode: root.dark-mode;
-                    horizontal-stretch: 1;
-                    label: "Reader";
-                    selected: root.active-view == "reader";
-                    clicked => { root.navigate("reader"); }
-                }
-            }
-        }
+
         Rectangle {
             height: 24px;
             background: root.canvas-color;
         }
+        }
+
+        if root.drawer-open : Rectangle {
+            x: 0px;
+            y: 24px;
+            width: 100%;
+            height: root.height - 48px;
+            background: transparent;
+
+            Rectangle {
+                width: 100%;
+                height: 100%;
+                background: #000000;
+                opacity: 0.46;
+                TouchArea {
+                    width: 100%;
+                    height: 100%;
+                    clicked => { root.drawer-open = false; }
+                }
+            }
+
+            Rectangle {
+                width: root.width < 419px ? root.width * 0.86 : 360px;
+                height: 100%;
+                background: root.surface-color;
+                border-width: 1px;
+                border-color: root.border-color;
+
+                TouchArea {
+                    width: 100%;
+                    height: 100%;
+                    clicked => { }
+                }
+
+                VerticalBox {
+                    width: 100%;
+                    height: 100%;
+                    padding: 12px;
+                    spacing: 8px;
+
+                    Rectangle {
+                        height: 64px;
+                        background: root.hero-color;
+                        border-radius: 12px;
+                        HorizontalBox {
+                            padding: 10px;
+                            spacing: 8px;
+                            VerticalBox {
+                                horizontal-stretch: 1;
+                                spacing: 2px;
+                                Text {
+                                    text: "STUDY LIBRARY";
+                                    color: #ffffff;
+                                    font-size: 13px;
+                                    font-weight: 800;
+                                }
+                                Text {
+                                    text: "13 chapters · offline";
+                                    color: root.hero-muted-color;
+                                    font-size: 11px;
+                                }
+                            }
+                            ActionButton {
+                                dark-mode: root.dark-mode;
+                                label: "CLOSE";
+                                width: 68px;
+                                height: 44px;
+                                clicked => { root.drawer-open = false; }
+                            }
+                        }
+                    }
+
+                    Text {
+                        text: "Tap a title to open · + to expand";
+                        color: root.muted-color;
+                        font-size: 11px;
+                        width: 100%;
+                    }
+
+                    Rectangle {
+                        width: 100%;
+                        background: root.subtle-surface-color;
+                        border-radius: 10px;
+                        border-width: 1px;
+                        border-color: root.border-color;
+                        VerticalBox {
+                            width: 100%;
+                            padding: 8px;
+                            spacing: 6px;
+                            HorizontalBox {
+                                spacing: 6px;
+                                Text {
+                                    text: "APPEARANCE";
+                                    color: root.accent-color;
+                                    font-size: 10px;
+                                    font-weight: 800;
+                                    vertical-alignment: center;
+                                }
+                                Rectangle { horizontal-stretch: 1; }
+                                ActionButton {
+                                    dark-mode: root.dark-mode;
+                                    label: root.dark-mode ? "LIGHT MODE" : "DARK MODE";
+                                    width: 104px;
+                                    height: 40px;
+                                    clicked => {
+                                        root.dark-mode = !root.dark-mode;
+                                        root.dark-mode-changed(root.dark-mode);
+                                    }
+                                }
+                            }
+                            HorizontalBox {
+                                width: 100%;
+                                padding: 0px;
+                                spacing: 6px;
+                                PaletteOption {
+                                    horizontal-stretch: 1;
+                                    label: "OCEAN";
+                                    selected: root.color-scheme == 0;
+                                    swatch-color: root.dark-mode ? #50c5cf : #006b75;
+                                    surface-color: root.surface-color;
+                                    normal-border-color: root.border-color;
+                                    text-color: root.text-color;
+                                    accent-soft-color: root.accent-soft-color;
+                                    clicked => {
+                                        root.color-scheme = 0;
+                                        root.color-scheme-changed(0);
+                                    }
+                                }
+                                PaletteOption {
+                                    horizontal-stretch: 1;
+                                    label: "VIOLET";
+                                    selected: root.color-scheme == 1;
+                                    swatch-color: root.dark-mode ? #b8a2ff : #7051c5;
+                                    surface-color: root.surface-color;
+                                    normal-border-color: root.border-color;
+                                    text-color: root.text-color;
+                                    accent-soft-color: root.accent-soft-color;
+                                    clicked => {
+                                        root.color-scheme = 1;
+                                        root.color-scheme-changed(1);
+                                    }
+                                }
+                                PaletteOption {
+                                    horizontal-stretch: 1;
+                                    label: "AMBER";
+                                    selected: root.color-scheme == 2;
+                                    swatch-color: root.dark-mode ? #ffbd75 : #984d10;
+                                    surface-color: root.surface-color;
+                                    normal-border-color: root.border-color;
+                                    text-color: root.text-color;
+                                    accent-soft-color: root.accent-soft-color;
+                                    clicked => {
+                                        root.color-scheme = 2;
+                                        root.color-scheme-changed(2);
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    ScrollView {
+                        width: 100%;
+                        vertical-stretch: 1;
+                        content-width: self.width;
+                        horizontal-scrollbar-policy: always-off;
+                        vertical-scrollbar-policy: as-needed;
+                        VerticalBox {
+                            width: 100%;
+                            spacing: 6px;
+
+                            Text {
+                                text: "LIBRARY";
+                                color: root.accent-color;
+                                font-size: 10px;
+                                font-weight: 800;
+                            }
+                            DrawerNavItem {
+                                label: "Home";
+                                selected: root.active-view == "home";
+                                text-color: root.body-color;
+                                accent-color: root.accent-color;
+                                selected-background: root.accent-soft-color;
+                                clicked => { root.navigate("home"); root.drawer-open = false; }
+                            }
+
+                            Text {
+                                text: "CHAPTERS";
+                                color: root.accent-color;
+                                font-size: 10px;
+                                font-weight: 800;
+                            }
+                            for chapter in root.chapters : VerticalBox {
+                                width: 100%;
+                                spacing: 2px;
+                                SectionNavRow {
+                                    label: "CH " + chapter.number + "  " + chapter.title;
+                                    level: 1;
+                                    has-children: true;
+                                    expanded: root.drawer-expanded-chapter == chapter.index;
+                                    active: root.active-view == "study" && chapter.chapter_number == root.study-chapter-number;
+                                    dark-mode: root.dark-mode;
+                                    text-color: root.text-color;
+                                    body-color: root.body-color;
+                                    accent-color: root.accent-color;
+                                    accent-soft-color: root.accent-soft-color;
+                                    subtle-surface-color: root.subtle-surface-color;
+                                    selected => {
+                                        root.select-chapter(chapter.index);
+                                        root.drawer-open = false;
+                                    }
+                                    toggled => {
+                                        root.drawer-expanded-chapter = root.drawer-expanded-chapter == chapter.index ? -1 : chapter.index;
+                                        root.drawer-expanded-section = -1;
+                                    }
+                                }
+                                if root.drawer-expanded-chapter == chapter.index : VerticalBox {
+                                    width: 100%;
+                                    spacing: 0px;
+                                    // Keep one-liners attached to their own chapter in the drawer.
+                                    SectionNavRow {
+                                        label: chapter.one_liner_label;
+                                        level: 2;
+                                        active: root.active-view == "one-liners"
+                                            && root.one-liner-filter == chapter.chapter_number;
+                                        dark-mode: root.dark-mode;
+                                        text-color: root.text-color;
+                                        body-color: root.body-color;
+                                        accent-color: root.accent-color;
+                                        accent-soft-color: root.accent-soft-color;
+                                        subtle-surface-color: root.subtle-surface-color;
+                                        selected => {
+                                            root.one-liner-filter = chapter.chapter_number;
+                                            root.navigate("one-liners");
+                                            root.drawer-open = false;
+                                        }
+                                    }
+                                    // Keep source order; non-matching rows collapse to zero height.
+                                    for section in root.drawer-sections : SectionNavRow {
+                                        shown: section.chapter_index == chapter.index
+                                            && (section.level == 1
+                                                || (section.level == 2 && root.drawer-expanded-section == section.parent_index));
+                                        label: section.label;
+                                        level: section.level == 1 ? 2 : 3;
+                                        has-children: section.level == 1 && section.child_count > 0;
+                                        expanded: root.drawer-expanded-section == section.block_index;
+                                        active: root.active-view == "study" && root.study-chapter-number == chapter.chapter_number && root.jump-target == section.block_index;
+                                        dark-mode: root.dark-mode;
+                                        text-color: root.text-color;
+                                        body-color: root.body-color;
+                                        accent-color: root.accent-color;
+                                        accent-soft-color: root.accent-soft-color;
+                                        subtle-surface-color: root.subtle-surface-color;
+                                        selected => {
+                                            root.select-chapter-section(chapter.index, section.block_index);
+                                            root.drawer-open = false;
+                                        }
+                                        toggled => {
+                                            root.drawer-expanded-section = root.drawer-expanded-section == section.block_index ? -1 : section.block_index;
+                                        }
+                                    }
+                                }
+                            }
+
+                            Text {
+                                text: "REVISION";
+                                color: root.accent-color;
+                                font-size: 10px;
+                                font-weight: 800;
+                            }
+                            DrawerNavItem {
+                                label: "One-Liners · All Chapters";
+                                selected: root.active-view == "one-liners" && root.one-liner-filter == 0;
+                                text-color: root.body-color;
+                                accent-color: root.accent-color;
+                                selected-background: root.accent-soft-color;
+                                clicked => {
+                                    root.one-liner-filter = 0;
+                                    root.navigate("one-liners");
+                                    root.drawer-open = false;
+                                }
+                            }
+                            DrawerNavItem {
+                                label: "Mindmaps";
+                                selected: root.active-view == "mindmaps";
+                                text-color: root.body-color;
+                                accent-color: root.accent-color;
+                                selected-background: root.accent-soft-color;
+                                clicked => { root.navigate("mindmaps"); root.drawer-open = false; }
+                            }
+                            DrawerNavItem {
+                                label: "Quiz";
+                                selected: root.active-view == "quiz";
+                                text-color: root.body-color;
+                                accent-color: root.accent-color;
+                                selected-background: root.accent-soft-color;
+                                clicked => {
+                                    root.quiz-chapter-filter = 0;
+                                    root.quiz-reset-token += 1;
+                                    root.quiz-reset-requested();
+                                    root.navigate("quiz");
+                                    root.drawer-open = false;
+                                }
+                            }
+
+                            Text {
+                                text: "TOOLS";
+                                color: root.accent-color;
+                                font-size: 10px;
+                                font-weight: 800;
+                            }
+                            DrawerNavItem {
+                                label: "Search";
+                                selected: root.active-view == "search";
+                                text-color: root.body-color;
+                                accent-color: root.accent-color;
+                                selected-background: root.accent-soft-color;
+                                clicked => { root.navigate("search"); root.drawer-open = false; }
+                            }
+                            DrawerNavItem {
+                                label: "Saved";
+                                selected: root.active-view == "bookmarks";
+                                text-color: root.body-color;
+                                accent-color: root.accent-color;
+                                selected-background: root.accent-soft-color;
+                                clicked => { root.navigate("bookmarks"); root.drawer-open = false; }
+                            }
+                            DrawerNavItem {
+                                label: "Original Reader";
+                                selected: root.active-view == "reader";
+                                text-color: root.body-color;
+                                accent-color: root.accent-color;
+                                selected-background: root.accent-soft-color;
+                                clicked => { root.navigate("reader"); root.drawer-open = false; }
+                            }
+
+
+                        }
+                    }
+                }
+            }
         }
 
         if root.mindmap-fullscreen-open : Rectangle {

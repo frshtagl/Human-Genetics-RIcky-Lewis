@@ -780,12 +780,29 @@ mod tests {
             "prader-willi syndrome",
             "angelman syndrome",
             "confined placental mosaicism",
+            "cenp-a",
+            "trisomy rescue",
+            "nucleolar organiser regions",
+            "copy-number variant",
         ] {
             assert!(
                 body.contains(&term.to_lowercase()),
                 "Chapter 13 is missing required concept: {term}"
             );
         }
+        let chapter_thirteen_questions: Vec<_> = super::all_quiz_questions()
+            .into_iter()
+            .filter(|question| question.chapter_number == 13)
+            .collect();
+        assert_eq!(
+            chapter_thirteen_questions.len(),
+            8,
+            "Chapter 13 must retain its eight verified MCQs in the 138-question bank"
+        );
+        assert!(chapter_thirteen_questions.iter().all(|question| {
+            question.options.iter().all(|option| !option.trim().is_empty())
+                && !question.explanation.trim().is_empty()
+        }));
     }
 
     #[test]
@@ -835,8 +852,14 @@ mod tests {
         let questions = super::all_quiz_questions();
         let mut distribution = [0usize; 4];
         let mut stems = std::collections::BTreeSet::new();
+        let mut answers_by_chapter: std::collections::BTreeMap<u32, Vec<usize>> =
+            std::collections::BTreeMap::new();
         for question in &questions {
             distribution[question.correct_option] += 1;
+            answers_by_chapter
+                .entry(question.chapter_number)
+                .or_default()
+                .push(question.correct_option);
             assert!(
                 stems.insert(question.stem.to_lowercase()),
                 "Duplicate MCQ stem: {}",
@@ -844,6 +867,23 @@ mod tests {
             );
         }
         assert_eq!(distribution, [35, 35, 34, 34]);
+
+        // Prevent a visible A-B-C-D answer cycle from making the bank guessable.
+        for (chapter, answers) in answers_by_chapter {
+            assert!(
+                !answers.windows(3).any(|window| {
+                    window[0] == window[1] && window[1] == window[2]
+                }),
+                "Chapter {chapter} contains three consecutive identical answer positions"
+            );
+            let mut four_question_patterns = std::collections::BTreeSet::new();
+            for pattern in answers.windows(4) {
+                assert!(
+                    four_question_patterns.insert(pattern.to_vec()),
+                    "Chapter {chapter} repeats a four-question answer-position pattern"
+                );
+            }
+        }
     }
 
     #[test]

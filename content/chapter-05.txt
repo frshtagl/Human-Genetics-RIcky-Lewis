@@ -762,17 +762,17 @@ ACTIVE RECALL — SHORT-ANSWER QUESTIONS
 
 MCQ SELF-TEST
 
-1. In an Aa × Aa cross, genotype AA is lethal. What proportion of surviving offspring is expected to be Aa? A. 1/4 B. 1/3 C. 1/2 D. 2/3
-Answer: D. The 1 AA class is removed; 2 of the 3 surviving genotype units are Aa.
+1. In an Aa × Aa cross, genotype AA is lethal. What proportion of surviving offspring is expected to be Aa? A. 1/4 B. 1/3 C. 2/3 D. 1/2
+Answer: C. The 1 AA class is removed; 2 of the 3 surviving genotype units are Aa.
 
 2. Which statement about multiple alleles is correct? A. A population may contain more than two alleles at a locus. B. One diploid person normally carries three alleles at one autosomal locus. C. Multiple alleles always produce codominance. D. Multiple alleles prevent Mendelian segregation.
 Answer: A. The population can contain many alleles, while one diploid person generally carries two.
 
-3. The AB blood group is an example of: A. Complete dominance B. Codominance C. Incomplete dominance D. Recessive epistasis
-Answer: B. Both A and B antigens are expressed.
+3. The AB blood group is an example of: A. Complete dominance B. Incomplete dominance C. Codominance D. Recessive epistasis
+Answer: C. Both A and B antigens are expressed.
 
-4. A heterozygote has an intermediate phenotype. This is: A. Complete dominance B. Epistasis C. Incomplete dominance D. Pleiotropy
-Answer: C. The heterozygote lies between the two homozygous phenotypes.
+4. A heterozygote has an intermediate phenotype. This is: A. Complete dominance B. Incomplete dominance C. Epistasis D. Pleiotropy
+Answer: B. The heterozygote lies between the two homozygous phenotypes.
 
 5. A genotype-positive person has no detectable disease features. This is most directly an example of: A. Variable expressivity B. Pleiotropy C. Locus heterogeneity D. Incomplete penetrance
 Answer: D. Penetrance concerns whether the phenotype is expressed at all.
@@ -783,35 +783,35 @@ Answer: A. One gene influences multiple traits or systems.
 7. Variants in several different genes cause a similar retinal disease. This is: A. Allelic dominance B. Locus heterogeneity C. Complete penetrance D. Homoplasmy
 Answer: B. Different loci can produce a similar phenotype.
 
-8. Two recessive conditions caused by defects in different genes can produce an unaffected child through: A. Linkage B. Crossing over C. Complementation D. Heteroplasmy
-Answer: C. Each parent may provide a functional allele at the gene defective in the other parent.
+8. Two recessive conditions caused by defects in different genes can produce an unaffected child through: A. Linkage B. Complementation C. Crossing over D. Heteroplasmy
+Answer: B. Each parent may provide a functional allele at the gene defective in the other parent.
 
-9. The Bombay phenotype is caused by a defect that prevents production of: A. Hemoglobin B. Rh antigen C. LDL receptor D. H antigen
-Answer: D. H antigen is required as the precursor for A and B antigens on red cells.
+9. The Bombay phenotype is caused by a defect that prevents production of: A. A antigen B. B antigen C. Rh antigen D. H antigen
+Answer: D. H antigen is the precursor required for A and B antigen expression on red cells; without it, A or B antigens cannot be displayed there.
 
-10. mtDNA is usually inherited from: A. Father only B. Both parents equally C. Neither parent D. Mother
-Answer: D. The oocyte supplies almost all mitochondria to the embryo.
+10. In a two-gene pathway, a homozygous recessive genotype at one locus masks the phenotype normally determined by a second locus. This is an example of: A. Codominance B. Pleiotropy C. Epistasis D. Incomplete penetrance
+Answer: C. Epistasis occurs when variation at one locus modifies or masks the phenotypic effect of a different locus.
 
-11. A mitochondrial disorder caused by a pathogenic variant in a nuclear gene may show: A. Autosomal or X-linked inheritance, depending on the gene B. Only maternal inheritance C. No inheritance D. Only paternal inheritance
-Answer: A. Nuclear genes follow their own chromosome-based inheritance pattern.
+11. A mitochondrial disorder caused by a pathogenic variant in a nuclear gene may show: A. Only maternal inheritance B. No inheritance C. Autosomal or X-linked inheritance, depending on the gene D. Only paternal inheritance
+Answer: C. Nuclear genes follow their own chromosome-based inheritance pattern.
 
-12. Heteroplasmy refers to: A. Two different nuclear chromosome numbers B. A mixture of mtDNA variants within a cell or tissue C. Two alleles at different nuclear loci D. A chromosome crossover
-Answer: B. Mutant and wild-type mtDNA molecules can coexist.
+12. Heteroplasmy refers to: A. A mixture of mtDNA variants within a cell or tissue B. Two different nuclear chromosome numbers C. Two alleles at different nuclear loci D. A chromosome crossover
+Answer: A. Mutant and wild-type mtDNA molecules can coexist.
 
-13. The threshold effect means: A. Every mutant mtDNA molecule causes disease immediately. B. All tissues have identical vulnerability. C. Disease appears when mutant load impairs tissue function beyond a critical level. D. mtDNA is inherited from both parents.
-Answer: C. Clinical expression depends on mutant proportion and tissue susceptibility.
+13. The threshold effect means: A. Every mutant mtDNA molecule causes disease immediately. B. All tissues have identical vulnerability. C. mtDNA is inherited from both parents. D. Disease appears when mutant load impairs tissue function beyond a critical level.
+Answer: D. Clinical expression depends on mutant proportion and tissue susceptibility.
 
-14. Crossing over occurs between: A. Sister chromatids of one chromosome only B. Two unrelated chromosomes C. Mitochondrial and nuclear DNA D. Non-sister chromatids of homologous chromosomes
-Answer: D. Homologous chromosomes exchange corresponding DNA segments during meiosis I.
+14. Crossing over occurs between: A. Sister chromatids of one chromosome only B. Non-sister chromatids of homologous chromosomes C. Two unrelated chromosomes D. Mitochondrial and nuclear DNA
+Answer: B. Homologous chromosomes exchange corresponding DNA segments during meiosis I.
 
-15. In the phase AB/ab, which gametes are recombinant? A. Ab and aB B. AB and ab C. AB and Ab D. ab and aB
-Answer: A. The original parental combinations are AB and ab.
+15. In the phase AB/ab, which gametes are recombinant? A. AB and ab B. AB and Ab C. Ab and aB D. ab and aB
+Answer: C. The original parental combinations are AB and ab.
 
-16. If 12 of 100 testcross offspring are recombinant, RF is: A. 6% B. 12% C. 24% D. 50%
-Answer: B. 12/100 × 100 = 12%.
+16. If 12 of 100 testcross offspring are recombinant, RF is: A. 12% B. 6% C. 24% D. 50%
+Answer: A. 12/100 × 100 = 12%.
 
-17. One centimorgan corresponds approximately to: A. 1 base pair B. 50% recombination C. 1% recombination over a short interval D. One chromosome
-Answer: C. A cM is a genetic map unit based on recombination frequency.
+17. One centimorgan corresponds approximately to: A. 1 base pair B. 1% recombination over a short interval C. 50% recombination D. One chromosome
+Answer: B. A cM is a genetic map unit based on recombination frequency.
 
 18. A two-locus recombination frequency near 50% means: A. The loci must be on different chromosomes. B. The loci are very tightly linked. C. Crossing over never occurs. D. The loci assort approximately independently; they may be on different chromosomes or far apart on the same chromosome.
 Answer: D. Pairwise RF cannot distinguish these two possibilities.
@@ -819,8 +819,8 @@ Answer: D. Pairwise RF cannot distinguish these two possibilities.
 19. A LOD score of +3 traditionally indicates: A. 1,000:1 likelihood in favour of linkage under the tested model B. Three centimorgans C. Three genes are linked D. 3% recombination
 Answer: A. LOD is a logarithm of a likelihood ratio.
 
-20. A GWAS marker is associated with a disease because it is correlated with a nearby causal variant. This relationship is explained by: A. Codominance B. Linkage disequilibrium C. Pleiotropy only D. Homoplasmy
-Answer: B. LD can cause a marker to tag a nearby causal variant.
+20. A GWAS marker is associated with a disease because it is correlated with a nearby causal variant. This relationship is explained by: A. Codominance B. Pleiotropy only C. Homoplasmy D. Linkage disequilibrium
+Answer: D. LD can cause a marker to tag a nearby causal variant.
 
 GLOSSARY
 Allelic heterogeneity — different pathogenic variants in one gene cause the same or related phenotype.

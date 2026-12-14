@@ -189,26 +189,26 @@ ACTIVE RECALL
 
 MCQ SELF-TEST
 
-1. What does 47,XX,+21 indicate? A. 45 chromosomes and one X B. 46 chromosomes with a balanced translocation C. 47 chromosomes with an extra X D. 47 chromosomes, XX complement and an extra chromosome 21
-Answer: D. The first number is the total chromosome count, XX is the sex-chromosome complement, and +21 identifies the extra chromosome.
+1. What does 47,XX,+21 indicate? A. 45 chromosomes and one X B. 47 chromosomes, XX complement and an extra chromosome 21 C. 46 chromosomes with a balanced translocation D. 47 chromosomes with an extra X
+Answer: B. The first number is the total chromosome count, XX is the sex-chromosome complement, and +21 identifies the extra chromosome.
 
-2. Which method is generally best suited to detect a balanced reciprocal translocation? A. Karyotyping B. Chromosomal microarray alone C. Serum protein electrophoresis D. cfDNA screening
-Answer: A. Karyotyping can display large balanced exchanges; a dosage-only microarray generally cannot detect a balanced translocation.
+2. Which method is generally best suited to detect a balanced reciprocal translocation? A. A. Chromosomal microarray alone B. Whole-exome sequencing alone C. SNP genotyping array alone D. Karyotyping
+Answer: D. Karyotyping can display large balanced exchanges; a dosage-only microarray generally cannot detect a balanced translocation.
 
-3. A positive cfDNA screen for trisomy 21 should be interpreted as: A. A definitive fetal diagnosis B. A screening result that needs diagnostic confirmation C. Proof of a maternal chromosome disorder D. A normal karyotype
-Answer: B. cfDNA is a screening test; diagnostic confirmation is needed before decisions that depend on the fetal chromosome result.
+3. A positive cfDNA screen for trisomy 21 should be interpreted as: A. A definitive fetal diagnosis B. Proof of a maternal chromosome disorder C. A screening result that needs diagnostic confirmation D. A normal karyotype
+Answer: C. cfDNA is a screening test; diagnostic confirmation is needed before decisions that depend on the fetal chromosome result.
 
-4. Nondisjunction in meiosis I involves failure of: A. Sister chromatids to separate B. DNA to replicate C. Homologous chromosomes to separate D. Chromosome ends to fuse
-Answer: C. Homologous chromosomes normally separate in meiosis I; sister chromatids separate in meiosis II.
+4. Nondisjunction in meiosis I involves failure of: A. Sister chromatids to separate B. Homologous chromosomes to separate C. DNA to replicate D. Chromosome ends to fuse
+Answer: B. Homologous chromosomes normally separate in meiosis I; sister chromatids separate in meiosis II.
 
-5. Why can a balanced Robertsonian translocation carrier have 45 chromosomes? A. One chromosome is always missing B. The person is triploid C. One X chromosome is duplicated D. Two acrocentric long arms have fused into one chromosome
-Answer: D. The long arms of two acrocentric chromosomes form one fused chromosome, reducing the total count without necessarily causing major dosage loss.
+5. Why can a balanced Robertsonian translocation carrier have 45 chromosomes? A. Two acrocentric long arms have fused into one chromosome B. One chromosome is always missing C. The person is triploid D. One X chromosome is duplicated
+Answer: A. The long arms of two acrocentric chromosomes form one fused chromosome, reducing the total count without necessarily causing major dosage loss.
 
-6. A crossover within a pericentric inversion can produce: A. Recombinant chromatids with duplications and deletions B. Only normal chromatids C. A complete extra chromosome set D. A single-base substitution
-Answer: A. Because the inversion includes the centromere, recombinant chromatids can carry duplicated and deleted segments.
+6. A crossover within a pericentric inversion can produce: A. Only normal chromatids B. A complete extra chromosome set C. A single-base substitution D. Recombinant chromatids with duplications and deletions
+Answer: D. Because the inversion includes the centromere, recombinant chromatids can carry duplicated and deleted segments.
 
-7. Which statement about isodisomy is correct? A. It always causes trisomy B. It can make a recessive pathogenic variant homozygous C. It means one chromosome is absent D. It is identical to heterodisomy
-Answer: B. Two copies of the same parental homologue can expose a recessive variant that was present in one parental copy.
+7. Which statement about isodisomy is correct? A. It can make a recessive pathogenic variant homozygous B. It always causes trisomy C. It means one chromosome is absent D. It is identical to heterodisomy
+Answer: A. Two copies of the same parental homologue can expose a recessive variant that was present in one parental copy.
 
 8. Maternal uniparental disomy of chromosome 15 is a recognised mechanism for: A. Angelman syndrome B. Turner syndrome C. Prader-Willi syndrome D. Down syndrome
 Answer: C. Maternal UPD15 removes the normal paternal contribution of imprinted genes in the Prader-Willi region.

@@ -46,7 +46,7 @@ PR #1 remains open and not mergeable. The live branch comparison reports main 9 
 - Native application: Rust 2024 + Slint 1.19.
 - Database: SQLite / FTS5.
 - Android application ID: com.frst.humangeneticsreader.
-- Android target: arm64-v8a; minimum API 26; target API 35.
+- Android target: arm64-v8a; minimum API 26; target API 36 (compile SDK 36; build-tools 36.0.0).
 - Built-in chapters: 1–13.
 - One-liners: 780 total, exactly 60 unique statements per chapter; CI rejects duplicate statements and incorrect counts.
 - PlantUML mindmaps: 25 source files covering all thirteen chapters.
@@ -62,7 +62,7 @@ The source audit found:
 - a fixed masthead title width and fixed controls that could crowd the 360 px minimum phone width;
 - many supporting labels at 8–10 px;
 - 25 map viewers, two inheritance diagrams and three figures placed before the chapter body;
-- six bottom-navigation destinations, while the older UI design document described five;
+- the newer UI replaces persistent bottom navigation with an expandable global drawer containing seven destinations; the older design guide described the superseded bottom-navigation layout;
 - a full-screen map viewer already supports zoom and scroll-based panning.
 
 The visual-refinement commit makes the masthead title flexible, slightly raises the small UI type scale, makes the Visual Learning section collapsed by default, and reduces inline map-preview height. All maps and figures must remain present and openable. Physical-device verification is still required.
@@ -80,17 +80,40 @@ The visual-refinement commit makes the masthead title flexible, slightly raises 
 - Physical Android QA is still required: test chapter filters, correct and incorrect selections, feedback, explanations, score/reset, All MCQs scrolling, navigation and small-screen layout.
 - The Quiz remains untimed. Do not add a timer or randomized mode until the user asks for it.
 
+## 5.2 Content-quality audit branch (14 December 2026)
+
+- Review branch: `codex/content-quality-upgrade`, created from the approved `genetics-depth-foundation` baseline to isolate course-content changes from reader UI work.
+- The approved development branch contains 138 MCQs across Chapters 1 and 4–13. A separate reader-UI branch reported 160 parsed questions; do not copy that count into the approved branch or its release metadata.
+- This upgrade restores explicit Chapter 2 and Chapter 3 learning outcomes; adds a Chapter 1 Hardy–Weinberg calculation, Chapter 3 adult-onset disease coverage, Chapter 7 Manhattan-plot interpretation and Chapter 8 common-versus-rare psychiatric genetics; updates the corresponding three existing mindmaps and high-yield one-liners; corrects an ambiguous maternal mtDNA question; and reorders existing MCQ options to remove predictable answer-letter cycles.
+- Phase 1 follow-up: corrected Chapter 2's four-class biomolecule heading and explicitly distinguished lipid classification from polymer structure; clarified the PCSK9 gain-of-function versus loss-of-function mechanisms and the inherited, early-life nature of familial hypercholesterolaemia in Chapter 3; added short-answer practice, high-yield points, references and aligned One-liners; reorganised the research source index into Chapters 1–13; corrected stale nine-chapter documentation; and separated automated MCQ structural checks from the still-pending full item-level content audit.
+- MCQ first-pass review: all 138 questions in Chapters 1 and 4–13 were checked for scientific correctness, best answer and explanation. No incorrect keys were identified. Three repeated assessment targets and twelve distractor sets were revised in commit `4b365c4192fb19b8e80967b06ded11f3653b6478`; all answer letters were preserved. See `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`. Question-to-learning-outcome mapping, difficulty labels and second-pass distractor calibration remain in progress.
+- A further content pass refocused C05-Q10, C07-Q04 and C09-Q03 to cover epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging. C01-Q19 was also changed from a repeated heritability definition to an applied Hardy–Weinberg carrier-frequency calculation. All four changes preserve the answer letters and 138-question count; the MCQ audit log lists all 19 revised items.
+- All 138 stems, option texts, correct-answer texts and explanations are preserved; the global correct-position distribution remains 35/35/34/34. Phase 1 content commit `db9056f8a55e3f28b0f9baf4847d79f01ca82402` was validated on an identical-commit validation branch. Rust all-target checks and tests passed in run 49279614814; all 25 mindmaps, all 780 One-liners (60 per chapter), AAB release-contract, manifest schema, PDF importer and local book configuration checks passed. Android arm64 APK build and artifact upload passed in run 49279614741; artifact ID 16746994001 (12,845,476 bytes; expiry 13 January 2027). No new signed AAB was produced on this review branch. The 138-question bank's full item-by-item scientific/distractor audit and physical-device QA remain pending.
+- Review PR: [#5 — Improve Human Genetics course content and MCQ integrity](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/pull/5), open and ready for review against `genetics-depth-foundation`.
+- Do not merge PR #5 into `genetics-depth-foundation` or change PR #1 without the owner's approval.
+
+## 5.3 New default UI and course-content integration (15 December 2026)
+
+- Integration candidate branch: `codex/default-ui-course-integration`, based on the newer reader UI commit `f362f1bf32223bcbe00c3c52a9419a428d968866`.
+- Course-content source: `codex/content-quality-upgrade` at `941a97444b98ca3d4090940fd7e72f0d27c0c9cf`.
+- The integration keeps the newer UI's expandable global study drawer, chapter/section navigation, dark/light mode, teal/violet/amber palettes, one-question-at-a-time Quiz, previous/next controls, and current filtering logic as the default application experience.
+- The 13-chapter content, 780 One-liners (60 per chapter), 138 MCQs, MCQ learning-outcome map, quality audit, 25 mindmap sources, refreshed diagrams, and research-source index are taken from the content-quality branch.
+- The old content branch's `ui/app-window.slint` and `src/lib.rs` are intentionally not copied: their filtering callbacks belong to the older layout. The newer UI already implements One-liner chapter visibility and Quiz chapter filtering with single-question navigation. Its `src/lib.rs` remains paired with that UI.
+- The content parser and MCQ integrity tests are aligned to the 138-question bank (including eight Chapter 13 MCQs); the newer UI's older 160-question expectation is not retained.
+- Android API 36, build-tools 36.0.0, and the newer branch's APK/AAB workflow triggers are retained. Integration-branch CI must pass before promotion to the approved development branch.
+- Physical Android visual/touch QA remains pending. The integration branch is a release candidate, not yet the repository's `main` default branch.
+
 ## 6. Immediate next steps
 
-1. Continue on genetics-depth-foundation. Recheck the live branch head and PR #1 before each write.
-2. The focused scientific audit of Chapters 10–13 is complete. Audit Chapters 1–9 against their actual source material, learning outcomes, references and anchors; do not add Chapter 14.
+1. Verify all workflows on `codex/default-ui-course-integration`. Once Rust, content validation, API 36 APK and signed AAB checks pass, promote this integrated candidate to `genetics-depth-foundation` through a pull request. Keep the newer drawer-based UI as the default application interface.
+2. The focused scientific audit of Chapters 10–13 is complete. Chapters 1–9 have now received a focused structure, learning-outcome, reference and assessment audit; complete the remaining line-by-line clinical/source verification across all thirteen chapters. Do not add Chapter 14.
 3. Keep exactly 60 unique One-liners per chapter. The two duplicate statements have been replaced, and CI now rejects duplicate statements and incorrect chapter counts.
-4. Review all 138 MCQs for one defensible correct answer, plausible distractors, explanation quality, topic coverage and duplication. Preserve the original question count until the audit identifies a justified change.
+4. The first-pass scientific/key review of all 138 MCQs is recorded in `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`; no incorrect answer keys were identified. Three repeated assessment targets and twelve distractor sets were improved without changing the 138-question count or answer-position distribution. Question-to-learning-outcome mapping and provisional Basic/Intermediate/Advanced labels are now recorded for all 138 questions in `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv`; 29 targeted distractor sets have received a second-pass revision; full-bank distractor calibration and examination-blueprint weighting remain pending. Chapter 4 Q13 now tests LO08 using two transmissions and age-specific penetrance. The Q05/Q15 overlap has been resolved: Q05 tests father-to-son X-linked exclusion and Q15 tests maternal carrier-daughter risk. The Chapter 4 Quiz and map overlay were rendered at 360 px using Slint 1.19. Map Fit and zoom-out were compared pixel-for-pixel against a fitted reference. Next verify physical Android touch panning and rotation. Preserve the bank and answer-pattern regression test. Chapter 10 now assesses seven distinct outcomes in eight MCQs. Its map and one-liner bank include the poly-U inference. Chapter 12 now has eight distinct assessed outcomes, including tissue mosaicism and exon skipping. Filtering now supplies only matching chapter rows to the One-liners and Quiz layouts. Verify switching between chapters, All and the short-answer chapters on Android.
 5. Design stable concept IDs and section-level cross-chapter links only after the full content audit establishes the authoritative concept map.
-6. Improve Quiz navigation to one question at a time with study and exam modes, while preserving chapter filtering, feedback, explanations, scoring and the separate Chapters 2–3 short-answer exercises.
+6. One-question-at-a-time Quiz navigation, chapter filtering and previous/next controls are implemented in the newer UI. Keep them as the default; physical-device interaction QA remains pending.
 7. Add optional offline spaced repetition using local SQLite review history only after the Quiz attempt model is stable.
-8. Physical-device QA remains pending. Verify the six navigation destinations, chapter anchors, palettes, text sizes, Quiz interactions and mindmap touch pan/zoom. Static source inspection is not device QA.
-9. Do not merge, close, retarget or force-update PR #1. The branches are divergent (main 9 commits ahead; development 124 commits ahead); review the main-only commits and obtain owner approval before integration.
+8. Physical-device QA remains pending. Verify all seven drawer destinations, chapter anchors, palettes, text sizes, Quiz interactions and mindmap touch pan/zoom. Static source inspection is not device QA.
+9. Do not merge, close, retarget or force-update PR #1 as part of this UI/content integration. The owner has authorised the integration into the development line, but promotion to `main` still requires a separate review of the existing main-only commits and PR #1 conflicts.
 10. Update this handoff, MASTER_PLAN and manifest when verified state changes. Keep every next step independently resumable.
 
 ## 7. Safe verification commands

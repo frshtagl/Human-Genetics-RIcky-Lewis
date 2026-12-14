@@ -1,10 +1,10 @@
 {
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-13",
-  "last_verified_at": "2026-12-13T07:01:08Z",
-  "last_verified_commit": "3b54daf808de3c05bbb09d29f5ed1db2bef53223",
-  "last_commit_summary": "Chapters 10–13 received focused scientific upgrades; Chapter 2 endosomal sorting was clarified; two duplicate One-liners were replaced; CI now enforces exactly 60 unique One-liners per chapter. Rust checks and all 30 tests passed on 3b54daf808de3c05bbb09d29f5ed1db2bef53223 (run 49079405586). Latest signed APK/AAB artifacts passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2 (runs 49078413190 and 49078413182); builds for the current 3b54 source are still in progress. Physical-device QA remains pending.",
+  "last_updated": "2026-12-15",
+  "last_verified_at": "2026-12-14T12:01:56.012Z",
+  "last_verified_commit": "db9056f8a55e3f28b0f9baf4847d79f01ca82402",
+  "last_commit_summary": "Integrated the 13-chapter course-quality updates into the newer reader UI baseline. The expandable study drawer, appearance palettes, chapter filtering and one-question-at-a-time Quiz are retained as the default application experience; integration CI is pending.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -55,10 +55,10 @@
       "abi": "arm64-v8a",
       "application_id": "com.frst.humangeneticsreader",
       "minimum_sdk": 26,
-      "target_sdk": 35,
+      "target_sdk": 36,
       "java": "17",
-      "platform": "android-35",
-      "build_tools": "35.0.0",
+      "platform": "android-36",
+      "build_tools": "36.0.0",
       "ndk": "30.0.16248370",
       "apk_builder": "cargo-apk2 1.5.0"
     },
@@ -145,6 +145,7 @@
       "push_branches": [
         "main",
         "agent/**",
+        "codex/**",
         "genetics-depth-foundation"
       ],
       "pull_request_base": "main",
@@ -189,6 +190,7 @@
       "path": ".github/workflows/android-aab.yml",
       "push_branches": [
         "main",
+        "codex/**",
         "genetics-depth-foundation"
       ],
       "pull_request_base": "main (same-repository pull requests run with configured secrets; fork pull requests are excluded from signing-secret workflows)",
@@ -272,7 +274,9 @@
     "The owner explicitly approved chapter-wide PlantUML mindmaps, an image-style open/zoom/pan viewer and expanded chapter-wise One-liners. These are in scope; do not add chapters beyond Chapter 13 or unrelated study systems without approval.",
     "When expanding Quiz, parse the existing MCQ formats in Chapters 1 and 4–13, verify every option and answer key, and retain explanations. Do not misclassify the short-answer self-tests in Chapters 2 and 3 or invent answers.",
     "Do not switch the visible Quiz UI to the full 138-question model as a reveal-all list; add chapter filtering and per-question selection/feedback/score first.",
-    "Keep the Quiz in per-question selection mode with chapter filtering and feedback; do not regress to reveal-all answers. Keep Chapters 2–3 short-answer exercises distinct. The current Quiz is untimed."
+    "Keep the Quiz in per-question selection mode with chapter filtering and feedback; do not regress to reveal-all answers. Keep Chapters 2–3 short-answer exercises distinct. The current Quiz is untimed.",
+    "The first-pass scientific/key review of all 138 MCQs is recorded in docs/mcq-audit/MCQ_QUALITY_AUDIT.md. Do not describe learning-outcome mapping, difficulty labelling or second-pass distractor calibration as complete until those are recorded.",
+    "Keep the newer drawer-based reader UI as the default application interface. Preserve its matching ui/app-window.slint and src/lib.rs navigation/filter logic; do not replace them with the older content-branch layout."
   ],
   "verified_milestones": [
     {
@@ -311,7 +315,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Chapters 10–13 received focused scientific upgrades; Chapter 2 endosomal sorting was clarified; two duplicate One-liners were replaced; CI now enforces exactly 60 unique One-liners per chapter. Rust checks and all 30 tests passed on 3b54daf808de3c05bbb09d29f5ed1db2bef53223 (run 49079405586). Latest signed APK/AAB artifacts passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2 (runs 49078413190 and 49078413182); builds for the current 3b54 source are still in progress. Physical-device QA remains pending.",
+    "last_commit_summary": "Integrated the updated course-content branch with the newer drawer-based reader UI; retained the 138-question bank, 780 One-liners and all mindmap assets. API 36 build and integration verification are pending.",
     "checklist": [
       {
         "step": 1,
@@ -340,13 +344,13 @@
       },
       {
         "step": 6,
-        "task": "Pass Rust all-target checks, all unit tests, study-asset validation and manifest schema validation on the latest source-audit commit.",
+        "task": "Pass Rust all-target checks, all unit tests, mindmap rendering, one-liner validation, Android AAB release-contract validation and manifest schema validation on the final content-quality tree.",
         "status": "completed"
       },
       {
         "step": 7,
-        "task": "Pass signed ARM64 APK and AAB builds and verify signatures and artifacts on the latest source-audit commit.",
-        "status": "pending"
+        "task": "Android arm64 APK build and artifact upload passed on the content-quality validation tree; a signed AAB build remains to be completed on the approved release branch.",
+        "status": "in_progress"
       },
       {
         "step": 8,
@@ -375,7 +379,7 @@
       },
       {
         "step": 13,
-        "task": "Review all thirteen chapters for scientific/editorial consistency against actual content, supplied sources and references; focused audits of Chapters 10–13 are complete, with Chapters 1–9 still to review.",
+        "task": "Review all thirteen chapters for scientific/editorial consistency against actual content, supplied sources and references; focused structure, learning-outcome and assessment audits of Chapters 1–9 are complete, with full line-by-line clinical/source verification still outstanding.",
         "status": "in_progress"
       },
       {
@@ -425,13 +429,13 @@
       },
       {
         "step": 23,
-        "task": "Audit Chapters 1–9 against their source material, learning outcomes, scientific references, section anchors and assessment coverage.",
-        "status": "pending"
+        "task": "Complete a focused audit of Chapters 1–9 against source material where supplied, learning outcomes, references, section anchors and assessment coverage; review the original Chapter 4 against its own objectives.",
+        "status": "completed"
       },
       {
         "step": 24,
-        "task": "Review all 138 MCQs for scientific correctness, one defensible answer, distractor quality, explanation quality, coverage and duplication.",
-        "status": "pending"
+        "task": "Complete second-pass MCQ quality review: all 138 questions are mapped to a primary learning outcome/topic and provisional difficulty (recorded in docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv; CI validator added); 29 targeted distractor sets revised. Complete bank-wide distractor calibration and examination-blueprint weighting.",
+        "status": "in_progress"
       },
       {
         "step": 25,
@@ -440,8 +444,8 @@
       },
       {
         "step": 26,
-        "task": "Improve Quiz into a one-question-at-a-time study/exam interface while preserving the full bank and Chapters 2–3 short-answer exercises.",
-        "status": "pending"
+        "task": "Implement one-question-at-a-time Quiz navigation with chapter filtering, previous/next controls and session scoring while preserving all 138 MCQs and the separate Chapters 2–3 short-answer exercises.",
+        "status": "completed"
       },
       {
         "step": 27,

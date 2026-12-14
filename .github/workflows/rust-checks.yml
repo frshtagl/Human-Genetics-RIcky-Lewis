@@ -2,7 +2,7 @@ name: Rust checks
 
 on:
   push:
-    branches: [main, "agent/**", "genetics-depth-foundation"]
+    branches: [main, "agent/**", "genetics-depth-foundation", "codex/**"]
   pull_request:
     branches: [main]
   workflow_dispatch:

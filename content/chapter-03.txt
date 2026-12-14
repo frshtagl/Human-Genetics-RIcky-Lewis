@@ -5,6 +5,20 @@ HIGH-YIELD STUDY NOTES | ORIGINAL EXPLANATIONS
 CHAPTER SNAPSHOT
 Sexual reproduction requires a reduction in chromosome number before fertilization. Meiosis produces haploid gametes and creates genetic variation. Fertilization restores the diploid chromosome complement and begins development. Gene activity, cell signaling and environmental conditions then guide the formation of tissues and organs. Genetic and environmental influences continue to affect health throughout life.
 
+LEARNING OBJECTIVES
+By the end of this chapter, you should be able to:
+• Identify the major male and female reproductive structures and explain their roles in gamete production, transport and fertilization.
+• Explain why meiosis is necessary for sexual reproduction and how chromosome reduction maintains the diploid number across generations.
+• Summarize meiosis I and meiosis II, including homologous pairing, crossing over, independent assortment and chromosome segregation.
+• Compare spermatogenesis and oogenesis, including their timing, divisions and cellular products.
+• Outline fertilization and early prenatal development from the zygote through cleavage, morula, blastocyst and implantation.
+• Distinguish the embryonic and fetal periods, and differentiate gestational age from post-fertilization age.
+• Define a critical developmental period and explain why the timing of an exposure influences its effects.
+• Identify examples of teratogens and explain how dose, duration, developmental stage and maternal or fetal factors influence risk.
+• Distinguish prenatal screening from diagnostic procedures, including cfDNA screening, chorionic villus sampling and amniocentesis; explain how placental mosaicism can produce discordant results.
+• Explain how inherited susceptibility, age and environmental factors interact in common adult-onset conditions.
+• Describe how rapid-aging syndromes such as Hutchinson-Gilford progeria arise from molecular defects in nuclear-lamina biology.
+
 3.1 THE REPRODUCTIVE SYSTEM AND GAMETES
 3.1.1 Gonads and sperm production
 The gonads are the reproductive organs that produce gametes and sex hormones. In males, the testes contain seminiferous tubules where sperm develop. Sperm pass through the epididymis, where they mature, and then through the duct system. Secretions from the seminal vesicles, prostate and bulbourethral glands contribute to semen.
@@ -181,7 +195,22 @@ Advanced maternal age is associated with increased risk of oocyte aneuploidy. Re
 
 Paternal age is a different mechanism: repeated divisions in sperm-producing germ-cell lineages contribute to an age-associated increase in de novo single-nucleotide variants. Maternal-age-related aneuploidy and paternal-age-related sequence variants should not be conflated. Both are population-level patterns, not deterministic predictions for an individual pregnancy.
 
+3.8.6 Common adult-onset conditions: inherited susceptibility and environment
+Several conditions become more common with age, but “adult-onset” does not mean that they occur only in adults or are caused by aging alone. Risk reflects inherited variants, age-related biological changes, exposures, health conditions and lifestyle.
+
+| Condition | Genetic contribution | Other influences and interpretation |
+| --- | --- | --- |
+| Coronary artery disease | Many common variants contribute to susceptibility. Rare pathogenic variants in LDLR or APOB, and specific gain-of-function pathogenic variants in PCSK9, can cause familial hypercholesterolaemia. Familial hypercholesterolaemia is inherited and elevates LDL-C from birth; its atherosclerotic complications may appear prematurely. | Age, blood pressure, cholesterol, diabetes, smoking, diet and physical activity influence risk. Family history raises risk but does not make disease inevitable. |
+| Type 2 diabetes | Many variants influence insulin secretion and insulin resistance; family history contributes to risk. | Age, adiposity, physical activity, diet, prediabetes and a history of gestational diabetes matter. Type 2 diabetes can also occur in children and young adults. |
+| Cancer | Most cancer-associated changes are acquired somatically over time. A minority of cases involve inherited predisposition variants, for example in BRCA1, BRCA2, APC or mismatch-repair genes. | Replication errors, tobacco smoke, ultraviolet radiation, infections and other exposures can contribute. Cancer itself is not inherited; an inherited predisposition can increase risk. |
+| Late-onset Alzheimer disease | APOE ε4 and many other variants modify risk. Rare pathogenic variants in APP, PSEN1 or PSEN2 cause some familial early-onset forms. | Age is a major risk factor; vascular health and other lifestyle or environmental factors also matter. APOE ε4 is a risk allele, not a deterministic test. |
+
+PCSK9 provides a useful example of why the functional direction of a variant matters. Gain-of-function variants increase PCSK9-mediated degradation of hepatic LDL receptors, reducing receptor availability and raising LDL-C. Loss-of-function variants reduce this degradation, leave more LDL receptors at the hepatocyte surface and lower LDL-C; they are associated with reduced coronary artery disease risk. Therefore, the phrase “a PCSK9 variant” is insufficient to predict the lipid phenotype without knowing its functional effect.
+
+The key genetics lesson is that a family history or risk allele changes probability; it does not guarantee that a person will develop a condition. These examples are revisited in Chapter 7 (complex traits), Chapter 12 (somatic and germline variants) and later clinical-genetics topics.
+
 HIGH-YIELD FACTS TO MEMORIZE
+• Specific PCSK9 gain-of-function variants can cause familial hypercholesterolaemia by increasing LDL-receptor degradation; loss-of-function variants lower LDL-C by preserving more hepatic LDL receptors.
 • Meiosis reduces the chromosome number; fertilization restores the diploid number.
 • Meiosis I separates homologous chromosomes; meiosis II separates sister chromatids.
 • Crossing over occurs in prophase I between nonsister chromatids of homologous chromosomes.
@@ -203,6 +232,7 @@ HIGH-YIELD FACTS TO MEMORIZE
 • CVS samples placenta; amniocentesis samples amniotic fluid containing fetal cells.
 • Confined placental mosaicism can explain discordance between placental results and fetal chromosome status.
 • Advanced maternal age is associated with higher oocyte aneuploidy risk; cohesin and spindle deterioration are important mechanisms.
+• Common adult-onset conditions usually reflect interactions among genetic susceptibility, age and environment; inherited risk is not certainty.
 
 COMMON EXAM CONFUSIONS
 Homologous chromosomes versus sister chromatids: homologs are the maternal and paternal versions of the same chromosome type; sister chromatids are duplicated copies of one chromosome.
@@ -212,6 +242,7 @@ Spermatogenesis versus oogenesis: both produce haploid gametes, but their timing
 Embryo versus fetus: the embryonic period is when basic structures form; the fetal period emphasizes growth and maturation.
 Screening versus diagnosis: screening estimates the chance of a condition; diagnostic testing examines fetal or placental material to determine whether a specific condition is present.
 Genetic versus environmental birth defects: inherited variants can be transmitted through the germline; an exposure-related defect is not automatically inherited.
+Inherited predisposition versus inherited disease: a risk allele can increase probability without guaranteeing disease; most tumour-acquired variants are somatic rather than inherited.
 
 SELF-TEST — ANSWER BEFORE READING THE EXPLANATION
 1. What separates during anaphase I?
@@ -258,8 +289,18 @@ Why it matters: CVS and cfDNA primarily reflect placental tissue, so discordant 
 Answer: Long-arrested oocytes can develop deterioration in cohesin, chiasma stability, spindle organisation and chromosome-segregation control.
 Why it matters: The risk is biological and probabilistic, not a prediction for an individual pregnancy.
 
+12. Why does a family history of type 2 diabetes or coronary artery disease not mean that every relative will develop it?
+Answer: Family history can reflect inherited susceptibility and shared environment, but age, exposures, other health conditions and chance also influence risk.
+Why it matters: Many common adult-onset conditions are multifactorial rather than deterministic Mendelian disorders.
+
+13. How do gain-of-function and loss-of-function variants in PCSK9 affect LDL cholesterol differently?
+Answer: Gain-of-function variants increase LDL-receptor degradation and can raise LDL-C, causing familial hypercholesterolaemia. Loss-of-function variants reduce receptor degradation, increase hepatic LDL-receptor availability and lower LDL-C.
+Why it matters: The functional direction of a variant can determine whether it increases or decreases disease risk.
+
 
 GLOSSARY
+
+Multifactorial disease — A condition influenced by combinations of genetic, environmental, developmental and lifestyle factors.
 
 Aneuploidy — Gain or loss of one or more individual chromosomes rather than a complete chromosome set.
 Blastocyst — Preimplantation embryo with an inner cell mass, trophoblast and fluid-filled cavity.
@@ -284,5 +325,10 @@ SELECTED REFERENCES
 • Huang W, Li X, Yang H, Huang H. The impact of maternal age on aneuploidy in oocytes. Ageing Research Reviews. 2024;97:102292. https://doi.org/10.1016/j.arr.2024.102292
 • Fu LL, et al. Causes and consequences of chromosomal cohesin loss. Mechanisms of Ageing and Development. 2026;229:112129. https://doi.org/10.1016/j.mad.2025.112129
 • GeneReviews. Hutchinson-Gilford Progeria Syndrome. Last update 13 March 2025. https://www.ncbi.nlm.nih.gov/books/NBK1121/
+• National Institute of Diabetes and Digestive and Kidney Diseases. Risk Factors for Type 2 Diabetes. https://www.niddk.nih.gov/Health-Information/Diabetes/Overview/Risk-Factors-Type-2-Diabetes
+• Centers for Disease Control and Prevention. Heart Disease Risk Factors. Updated 2 December 2024. https://www.cdc.gov/heart-disease/risk-factors/
+• National Institute on Aging. Alzheimer's Disease Genetics Fact Sheet. https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet
+• National Cancer Institute. The Genetics of Cancer. https://www.cancer.gov/about-cancer/causes-prevention/genetics
+• GeneReviews. Familial Hypercholesterolemia. Last revision 30 January 2025. https://www.ncbi.nlm.nih.gov/books/NBK174884/ — gene-specific causes, PCSK9 gain-of-function variants, and the contrasting LDL-lowering effect of PCSK9 loss-of-function variants.
 
 Full source list and editorial notes: docs/research-sources.md.

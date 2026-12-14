@@ -284,26 +284,26 @@
 1|The Information in a Human Genome|Structural variants — Genome-scale changes|Structural variants include larger deletions, duplications, inversions, insertions and translocations; repeat expansions are often treated as a distinct repeat-length variant class.
 1|The Information in a Human Genome|Gene–disease validity — Causal interpretation|A rare variant is not automatically causal; the gene must have a credible disease association and the patient's phenotype and inheritance pattern must fit.
 1|The Information in a Human Genome|Variant reclassification — Evidence updates|Variant classifications can change when population, segregation, functional or clinical evidence improves.
-2|Cells|Niche signalling — Spindle assembly checkpoint|The spindle-assembly checkpoint delays anaphase until chromosomes achieve appropriate kinetochore attachment.
-2|Cells|Niche signalling — G1/S checkpoint|The G1/S checkpoint integrates growth and DNA-damage signals before DNA replication.
-2|Cells|Niche signalling — Cyclin-CDK transitions|Cyclin-dependent kinase activity changes across the cell cycle to coordinate DNA replication, mitosis and checkpoints.
+2|Cells|Lipids versus polymers — Biomolecule classification|Lipids are one of the four major biological molecule classes, but they are generally not covalent polymers of repeating monomer units like polypeptides, polynucleotides and polysaccharides.
+2|Cells|G1/S checkpoint — Cell-cycle control|The G1/S checkpoint integrates growth and DNA-damage signals before DNA replication.
+2|Cells|Cyclin–CDK transitions — Cell-cycle control|Cyclin-dependent kinase activity changes across the cell cycle to coordinate DNA replication, mitosis and checkpoints.
 2|Cells|Nuclear lamina — Nuclear support and chromatin|The nuclear lamina is a lamin-protein meshwork beneath the inner nuclear membrane that supports nuclear shape, organizes chromatin and influences gene expression.
 2|Cells|Motile cilia — Microtubule-based movement|Most motile cilia have a 9+2 microtubule axoneme; dynein-driven movement propels cells or moves fluid across epithelial surfaces.
 2|Cells|Primary cilia — Sensory signalling|Primary cilia are usually non-motile 9+0 structures that detect extracellular signals and help coordinate cellular and developmental responses.
 2|Cells|Ion channels — Selective membrane pores|Ion channels form selective pores that allow ions to move down electrochemical gradients; channel-gene variants can cause channelopathies.
 2|Cells|Mitophagy — Mitochondrial quality control|Mitophagy is selective autophagic removal of damaged or dysfunctional mitochondria and helps maintain mitochondrial quality.
 2|Cells|JAK/STAT signalling — Cytokine response|JAK/STAT pathways transmit signals from many cytokine receptors to regulate survival, proliferation and lineage decisions in stem and progenitor cells.
-2|Cells|Niche signalling — Residual pluripotent cells|Residual undifferentiated pluripotent cells in a cell product can create tumour risk, so identity and purity testing matter.
-3|Meiosis, Development and Aging|Germ-layer derivatives — Synaptonemal complex|The synaptonemal complex aligns homologous chromosomes during prophase I and supports orderly recombination.
-3|Meiosis, Development and Aging|Germ-layer derivatives — Chiasmata|Chiasmata are crossover-associated connections that help maintain homolog pairing until meiosis I segregation.
-3|Meiosis, Development and Aging|Germ-layer derivatives — Meiosis I nondisjunction|In the simple model, meiosis I nondisjunction produces four abnormal gametes because homologs fail to separate.
-3|Meiosis, Development and Aging|Germ-layer derivatives — Meiosis II nondisjunction|In the simple model, meiosis II nondisjunction produces two normal and two abnormal gametes because sister chromatids fail to separate in one cell.
-3|Meiosis, Development and Aging|Germ-layer derivatives — Postzygotic mosaicism|A mitotic chromosome error after fertilisation can produce genetically distinct cell lines within one individual.
-3|Meiosis, Development and Aging|Germ-layer derivatives — cfDNA biological source|The pregnancy-associated cfDNA fraction in maternal blood is derived mainly from placental trophoblast cells.
-3|Meiosis, Development and Aging|Germ-layer derivatives — cfDNA screening status|cfDNA is screening for selected aneuploidies, not a diagnostic fetal-cell test.
-3|Meiosis, Development and Aging|Germ-layer derivatives — Positive cfDNA follow-up|A positive cfDNA result should prompt genetic counselling and discussion of confirmatory diagnostic testing.
-3|Meiosis, Development and Aging|Germ-layer derivatives — Confined placental mosaicism|Confined placental mosaicism can make placental screening or CVS results differ from fetal chromosome status.
-3|Meiosis, Development and Aging|Germ-layer derivatives — Oocyte cohesin aging|Age-related loss of cohesin and altered spindle function can weaken chromosome segregation in long-arrested oocytes.
+2|Cells|Residual pluripotent cells — Cell therapy safety|Residual undifferentiated pluripotent cells in a cell product can create tumour risk, so identity and purity testing matter.
+3|Meiosis, Development and Aging|Synaptonemal complex — Homolog pairing|The synaptonemal complex aligns homologous chromosomes during prophase I and supports orderly recombination.
+3|Meiosis, Development and Aging|Chiasmata — Crossover-associated pairing|Chiasmata are crossover-associated connections that help maintain homolog pairing until meiosis I segregation.
+3|Meiosis, Development and Aging|PCSK9 — Familial hypercholesterolaemia|Specific PCSK9 gain-of-function variants increase LDL-receptor degradation and can cause familial hypercholesterolaemia; loss-of-function variants lower LDL-C by preserving more hepatic LDL receptors.
+3|Meiosis, Development and Aging|Meiosis II nondisjunction — Sister-chromatid segregation|In the simple model, meiosis II nondisjunction produces two normal and two abnormal gametes because sister chromatids fail to separate in one cell.
+3|Meiosis, Development and Aging|Postzygotic mosaicism — Tissue distribution|A mitotic chromosome error after fertilisation can produce genetically distinct cell lines within one individual.
+3|Meiosis, Development and Aging|cfDNA biological source — Placental DNA|The pregnancy-associated cfDNA fraction in maternal blood is derived mainly from placental trophoblast cells.
+3|Meiosis, Development and Aging|cfDNA screening — Screening versus diagnosis|cfDNA is screening for selected aneuploidies, not a diagnostic fetal-cell test.
+3|Meiosis, Development and Aging|Positive cfDNA result — Diagnostic follow-up|A positive cfDNA result should prompt genetic counselling and discussion of confirmatory diagnostic testing.
+3|Meiosis, Development and Aging|Confined placental mosaicism — Prenatal testing|Confined placental mosaicism can make placental screening or CVS results differ from fetal chromosome status.
+3|Meiosis, Development and Aging|Oocyte cohesin aging — Meiotic segregation|Age-related loss of cohesin and altered spindle function can weaken chromosome segregation in long-arrested oocytes.
 4|Single-Gene Inheritance|Reduced penetrance — Product rule|For independent events that must both occur, multiply probabilities; linked loci require a recombination-aware model.
 4|Single-Gene Inheritance|Reduced penetrance — Sum rule|For mutually exclusive alternative outcomes, add their probabilities.
 4|Single-Gene Inheritance|Reduced penetrance — Bayesian update|Bayesian reasoning updates a prior probability using the likelihood of new family, laboratory or phenotype evidence.
@@ -383,7 +383,7 @@
 10|Gene Action: From DNA to Protein|Codon|A codon is a three-nucleotide mRNA unit.
 10|Gene Action: From DNA to Protein|Start codon|AUG is the usual translation start codon and encodes methionine.
 10|Gene Action: From DNA to Protein|Stop codons|UAA, UAG and UGA are the three standard stop codons.
-10|Gene Action: From DNA to Protein|Translation termination|A release factor recognises a stop codon and promotes polypeptide release.
+10|Gene Action: From DNA to Protein|Deciphering UUU|Poly-U RNA yielded a chain of phenylalanines, identifying UUU as a phenylalanine codon.
 10|Gene Action: From DNA to Protein|Primary structure|Primary protein structure is the linear amino-acid sequence.
 10|Gene Action: From DNA to Protein|Secondary structure|Alpha helices and beta sheets are common secondary structures.
 10|Gene Action: From DNA to Protein|Tertiary structure|Tertiary structure is the overall three-dimensional conformation of one polypeptide.
@@ -430,7 +430,7 @@
 12|Gene Mutation|UV mutagenesis|Ultraviolet radiation can produce pyrimidine dimers.
 12|Gene Mutation|Transition|A transition substitutes purine for purine or pyrimidine for pyrimidine.
 12|Gene Mutation|Transversion|A transversion substitutes a purine for a pyrimidine or vice versa.
-12|Gene Mutation|Splice-site variant|A splice-site variant can cause exon skipping or intron retention.
+12|Gene Mutation|Exon skipping and frame|After an internal exon is skipped, count the missing coding bases: multiples of three preserve the downstream frame.
 12|Gene Mutation|Frameshift|A non-triplet coding indel can change the downstream reading frame.
 12|Gene Mutation|Pseudogene|A pseudogene resembles a functional gene but has lost some normal protein-coding capacity.
 12|Gene Mutation|Transposon|A transposon is a mobile DNA element that can disrupt coding or regulatory DNA.
@@ -483,7 +483,7 @@
 1|The Information in a Human Genome|Genome sequencing blind spot|Whole-genome sequencing broadens sequence coverage but does not guarantee detection of every repeat expansion, complex rearrangement, mosaic variant or epigenetic change.
 1|The Information in a Human Genome|Short tandem repeat|A short tandem repeat is a short DNA motif repeated consecutively, and variation in repeat number is useful in identity testing and linkage studies.
 1|The Information in a Human Genome|Copy-number dosage|A copy-number variant changes the number of copies of a DNA segment and may alter phenotype through gene dosage or disruption of regulatory context.
-1|The Information in a Human Genome|Gene-family expansion|Gene duplication can create paralogous gene copies that later diverge in sequence, expression or function.
+1|The Information in a Human Genome|Hardy–Weinberg equilibrium — population calculation|Under Hardy–Weinberg assumptions, p+q=1 and p²+2pq+q²=1; for a fully penetrant autosomal recessive condition, q² estimates affected frequency and 2pq estimates carrier frequency.
 1|The Information in a Human Genome|Expression quantitative trait locus|An expression quantitative trait locus is a genetic variant statistically associated with gene-expression level, but association alone does not prove the causal regulatory mechanism.
 1|The Information in a Human Genome|Ancestry inference|Genetic ancestry estimates patterns of shared population history from sampled markers and should not be treated as a direct measure of social identity or race.
 1|The Information in a Human Genome|ClinVar and ClinGen|ClinVar aggregates submitted interpretations of specific variants, whereas ClinGen curates gene-disease validity and other forms of genomic evidence.
@@ -595,7 +595,7 @@
 7|Complex Traits|Monozygotic versus dizygotic twins|Monozygotic twins share nearly all inherited sequence variation, whereas dizygotic twins share on average about half of segregating autosomal alleles.
 7|Complex Traits|Equal-environments assumption|Classical twin estimates rely partly on the assumption that trait-relevant environmental similarity does not systematically differ in a way that biases monozygotic-dizygotic comparisons.
 7|Complex Traits|Adoption-study logic|Adoption studies compare resemblance to biological and adoptive relatives to help separate inherited influences from shared rearing environments.
-7|Complex Traits|GWAS significance|A conventional genome-wide association threshold is approximately P less than 5 × 10⁻⁸ to account for testing many common variants.
+7|Complex Traits|Manhattan plot — visual interpretation|A Manhattan plot places genomic position on the x-axis and −log10(P) on the y-axis; a conventional threshold is often P < 5 × 10⁻⁸, and peak height reflects statistical evidence rather than effect size or causality.
 7|Complex Traits|Linkage-disequilibrium tagging|A GWAS marker can associate with a trait because it is correlated through linkage disequilibrium with a nearby causal variant.
 7|Complex Traits|Population stratification — advanced exam distinction|Population stratification can create spurious genetic associations when ancestry-related allele-frequency differences correlate with the phenotype.
 7|Complex Traits|Fine-mapping|Fine-mapping uses statistical evidence and linkage-disequilibrium patterns to prioritize a smaller set of variants that may explain a GWAS signal.
@@ -617,7 +617,7 @@
 8|Genetics of Behavior|Narcolepsy type 1|Narcolepsy type 1 is commonly associated with loss of orexin-producing hypothalamic neurons and may include cataplexy.
 8|Genetics of Behavior|General intelligence factor|The g factor summarizes shared variance across different cognitive tests but does not capture every dimension of cognition or ability.
 8|Genetics of Behavior|Intellectual-disability diagnosis|Intellectual disability requires deficits in intellectual and adaptive functioning with onset during the developmental period, not an IQ score alone.
-8|Genetics of Behavior|Psychiatric polygenicity|Most common psychiatric disorders have highly polygenic architecture in which many variants each contribute small probabilistic effects.
+8|Genetics of Behavior|Common and rare psychiatric risk|Common psychiatric disorders are usually polygenic, while rare high-impact variants or copy-number changes can explain some syndromic neurodevelopmental conditions; both architectures can coexist.
 8|Genetics of Behavior|Depression and bipolar distinction|Major depressive disorder involves depressive episodes without a history of mania, whereas bipolar disorders include manic or hypomanic episodes.
 8|Genetics of Behavior|Schizophrenia complement association|Common variation in the complement component C4A has been associated with schizophrenia risk and provides a candidate link to synaptic pruning, not a single-gene explanation.
 8|Genetics of Behavior|Synaptic pruning|Synaptic pruning removes or refines neural connections during development and is influenced by activity-dependent and immune-related pathways.
@@ -744,7 +744,7 @@
 12|Gene Mutation|Damage-tolerance synthesis|Translesion DNA polymerases can bypass some unrepaired lesions, allowing replication to continue at the cost of increased error risk.
 12|Gene Mutation|p53 damage response|The p53 pathway can pause the cell cycle to permit repair or promote apoptosis or senescence when genomic damage is too severe.
 12|Gene Mutation|Repair-deficiency cancer risk|Inherited defects in DNA-repair pathways can increase mutation accumulation and predispose to particular cancers or photosensitivity syndromes.
-12|Gene Mutation|Mosaic variant allele fraction|A variant allele fraction below the expected heterozygous level can reflect mosaicism, copy-number change, sample mixture or technical bias and requires contextual interpretation.
+12|Gene Mutation|Mosaic variant allele fraction|With diploid cells, one altered copy per positive cell and unbiased sampling, the fraction of variant-positive cells is approximately twice the VAF.
 12|Gene Mutation|Pathogenicity categories|The five common clinical variant categories are pathogenic, likely pathogenic, uncertain significance, likely benign and benign.
 12|Gene Mutation|Variant classification versus diagnosis|A variant classification describes the evidence for a variant's pathogenicity, whereas a clinical diagnosis also requires fit with the patient's phenotype and context.
 12|Gene Mutation|Repeat instability mechanism|Repeat instability is influenced by repeat length, motif, sequence interruptions, genomic context and the tissue or parental origin of the allele.

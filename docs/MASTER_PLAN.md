@@ -1,6 +1,6 @@
 # Human Genetics — Master Upgrade Plan
 
-Status snapshot: 13 December 2026. This document describes the verified development baseline and the next controlled upgrade steps. Always refresh live GitHub state before acting.
+Status snapshot: 14 December 2026. This document describes the verified development baseline and the next controlled upgrade steps. Always refresh live GitHub state before acting.
 
 ## 1. Target product
 
@@ -27,6 +27,11 @@ Latest Rust-verified development commit: 3b54daf808de3c05bbb09d29f5ed1db2bef5322
 - Light/dark mode and teal, violet and amber accent palettes.
 - Full-screen mindmap image viewer with zoom and scroll-based panning.
 - Interactive Quiz with all 138 existing MCQs from Chapters 1 and 4–13, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2–3 retain separate short-answer exercises.
+- Default application UI baseline: the newer expandable global study drawer, seven navigation destinations, chapter/section jumps, dark/light mode, teal/violet/amber palettes, and one-question-at-a-time Quiz with chapter filtering and previous/next controls. Do not restore the older navigation layout.
+- Android compile/target SDK: API 36 (build-tools 36.0.0).
+
+
+All 138 MCQs have a first-pass key review, a primary learning outcome and a provisional difficulty label. Chapter 4 Q13 now tests two-generation transmission and age-specific phenotype risk (LO08). The Q05/Q15 overlap has been resolved: Q05 tests why father-to-son X-linked transmission is incompatible, while Q15 tests maternal transmission and carrier-daughter risk. The revised Quiz and map overlay have been rendered at 360 logical pixels. Next verify touch panning, rotation and return navigation on Android.
 - Optional private local textbook package; private PDFs and extracted pages remain outside the public repository.
 
 Latest verified checks and Android artifacts (not all from the same commit):
@@ -37,6 +42,8 @@ Latest verified checks and Android artifacts (not all from the same commit):
 - New APK/AAB runs for the current 3b54 source are in progress; verify them before calling that commit fully release-verified.
 
 The current source baseline has passed Rust checks and tests. The latest signed APK/AAB artifacts are from the prior 0ce6 commit; builds for 3b54 are in progress. Physical-device installation, touch, layout and visual QA remain outstanding.
+
+Integration candidate: `codex/default-ui-course-integration`, based on the newer reader UI and the updated 13-chapter content. The new UI is the default application layout in this candidate; API 36 and signed APK/AAB checks must pass before promotion to the approved development branch.
 
 ## 3. Repository integrity warning
 
@@ -52,7 +59,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 2. The masthead used a fixed-width title plus fixed controls and a Back button, creating a potential overflow risk at the 360 px minimum viewport.
 3. Twenty-five map viewers, two inheritance diagrams and three figures were placed inline before the chapter body. This can force users to scroll through a long visual stack before reaching the text.
 4. The map viewer already supports an Open Image flow, full-screen display, zoom and scroll-based panning. Preserve it.
-5. The bottom navigation has six destinations, while the older design guide described five.
+5. The newer UI uses an expandable drawer with seven destinations (Home, One-Liners, Mindmaps, Quiz, Search, Saved and Original Reader); persistent bottom navigation is removed to preserve reading space.
 6. The chapter files contain 138 distinct MCQs across Chapters 1 and 4–13. The Rust parser extracts all 138 with structured options and explanations, and the Quiz UI now supports selectable answers, per-question feedback, chapter filtering, session scoring and reset. Chapters 2 and 3 retain short-answer self-tests.
 7. README, manifest, master plan, AI handoff and curriculum now describe the live thirteen-chapter, 780-One-liner and 138-question interactive Quiz state; keep them synchronized with future changes.
 8. Structural review flags to investigate (not automatic proof of missing content): Chapters 2 and 3 do not use the same ACTIVE RECALL / MCQ SELF-TEST markers as most other chapters, and Chapter 5 does not use the same SELECTED REFERENCES marker. Review the actual chapter text before changing it.
@@ -76,7 +83,8 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Raise the smallest interface font sizes while retaining the adjustable chapter-reading size.
 - [x] Collapse the Visual Learning resources by default; keep every map and figure available on demand.
 - [x] Reduce inline map-preview height while retaining the full-screen zoom/pan viewer.
-- [ ] Verify header, bottom navigation, status/navigation-bar spacing and touch targets on a physical Android device.
+- [x] Fit every map to the live canvas using its intrinsic aspect ratio. Verify zoom and reset on phone-width previews and the wider canvas. Restore the shared reader icon from its vector source.
+- [ ] Verify the masthead, drawer overlay, status/navigation-bar spacing and touch targets on a physical Android device.
 - [ ] Inspect light/dark mode and teal/violet/amber palettes on-device.
 - [ ] Verify long titles, tables, TOC rows and all visual assets at 360 px and standard phone widths.
 
@@ -87,7 +95,7 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Preserve the distinct short-answer self-tests in Chapters 2 and 3; do not invent options or answers.
 - [ ] Complete physical-device QA for quiz interaction, filter/reset behaviour and performance when All MCQs is selected.
 - [ ] Keep timed/randomized examination mode as an optional future feature; current mode is intentionally untimed.
-- [ ] Add one-question-at-a-time Quiz navigation after reviewing the existing question content.
+- [x] Implement one-question-at-a-time Quiz navigation with chapter filtering, previous/next controls and session progress; keep the 138-question bank and Chapters 2–3 short-answer exercises intact.
 - [ ] Add optional offline spaced repetition after Quiz attempts can be stored safely in SQLite.
 - [x] Retain exactly 780 One-liners, replace two duplicates and enforce exactly 60 unique statements per chapter in CI.
 - [ ] Test chapter filters, search, bookmarks and navigation state for regressions.
@@ -100,12 +108,29 @@ The development Slint interface is approximately 2,141 lines. The following are 
 - [x] Correct Chapter 12's duplicated BER explanation and add repeat expansions, NMD, variant classification and repair mechanisms.
 - [x] Strengthen Chapter 13 karyotype notation, method limitations, cfDNA screening, chromothripsis and UPD.
 - [x] Remove duplicate One-liners and enforce exactly 60 unique statements per chapter in CI.
-- [ ] Audit Chapters 1–9 against source material, learning outcomes and references.
-- [ ] Review Chapters 2, 3 and 5 structural conventions before making edits.
-- [ ] Review all 138 MCQs for scientific correctness, one defensible answer, plausible distractors, explanation quality and duplication.
+- [x] Complete a focused structural, learning-outcome, reference and assessment audit of Chapters 1–9; Chapter 4 is independently authored and was reviewed against its own objective map because no source chapter PDF is included.
+- [x] Review Chapters 2, 3 and 5 structural conventions; expand Chapter 2 learning outcomes and restore source-aligned Chapter 3 outcomes.
+- [x] Correct Chapter 2's four-class biological-molecule explanation, distinguish lipid classification from covalent polymer structure, and add aligned active recall, high-yield and One-liner material.
+- [x] Correct Chapter 3's PCSK9 gain-of-function/loss-of-function distinction and clarify the inherited early-life LDL-C elevation of familial hypercholesterolaemia; add a self-test, high-yield point and references.
+- [x] Reorganise the research-source index into chapter order, add the missing Chapter 6 source section, and align content-format documentation with thirteen chapters and 780 One-liners.
+- [x] Validate the 138-question bank's parser structure and answer-position distribution through automated regression checks; correct the ambiguous maternal mtDNA stem and rebalance answer positions.
+- [x] Complete a first-pass scientific/key review of all 138 MCQs; record coverage and revisions in `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`.
+- [x] Refocus four under-tested questions to cover Hardy–Weinberg carrier-frequency calculation, epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging without increasing the 138-question bank.
+- [x] Map all 138 MCQs to one primary chapter learning outcome and assessed topic; assign provisional Basic/Intermediate/Advanced difficulty labels in `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv`.
+- [x] Expand Chapter 10 MCQ coverage from four to seven objectives using existing question slots.
+- [x] Broaden Chapter 12 to eight objectives in eight questions, including mosaicism and exon skipping.
+- [x] Reproduce the blank One-liners and Quiz chapter filters at 360 px and supply the selected chapter rows before layout.
+- [ ] Complete second-pass distractor calibration and compare question weighting against the intended examination blueprint.
 - [ ] Introduce stable concept IDs and section-level cross-chapter links after the complete content audit.
 - [x] Check Chapters 10–13 for adequate mechanism depth without padding word count.
-- [ ] Verify clinical caveats, calculations, MCQ explanations, terminology, references and cross-chapter links.
+- [ ] Complete the remaining line-by-line clinical/source verification of all thirteen chapters, including caveats, calculations, terminology, references and cross-chapter links.
+- [x] Reorder the existing 138 MCQ answer options to remove deterministic letter cycles while preserving every stem, distractor, correct-answer text, explanation, question count and the global 35/35/34/34 answer-position distribution.
+- [x] Add a Rust regression test that rejects triple-identical answer positions and repeated four-question answer patterns within a chapter.
+- [x] Add the missing adult-onset disease coverage to Chapter 3, with current NIDDK, CDC, NIA and NCI references.
+- [x] Add a worked Hardy–Weinberg carrier-frequency calculation to Chapter 1, with explicit assumptions and a population-level interpretation caveat.
+- [x] Add Manhattan-plot interpretation to Chapter 7, including the genomic-position and −log10(P) axes, significance threshold and causality/effect-size limitations.
+- [x] Clarify Chapter 8's distinction between common polygenic psychiatric risk and rare high-impact syndromic neurodevelopmental variation; update its high-yield one-liner.
+- [x] Update the existing Chapter 1, 7 and 8 mindmaps to reflect Hardy–Weinberg calculations, Manhattan-plot interpretation and common-versus-rare psychiatric genetic architecture; retain all 25 mindmap source files.
 - [ ] Introduce stable concept IDs and section-level cross-chapter links only after the content audit establishes the authoritative concept map.
 - [ ] Add applied genetics exercises only where they test a distinct skill not already covered by chapter examples or MCQs.
 - [ ] Preserve original meaning, existing anchors and source distinctions.
