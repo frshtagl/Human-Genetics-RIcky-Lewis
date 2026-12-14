@@ -11,6 +11,7 @@ By the end of this chapter, you should be able to:
 • Explain how multiple loci produce quantitative variation and why population distributions often approximate a bell-shaped curve.
 • Calculate and interpret empiric recurrence risk, relatedness and simple twin-based heritability estimates.
 • Explain the logic and limitations of adoption, twin and GWAS designs.
+• Interpret a Manhattan plot, including its axes and significance threshold, and explain why a peak does not identify a causal variant.
 • Distinguish association, correlation and causation.
 • Explain how genetic and environmental factors interact in body-weight and cardiovascular phenotypes.
 • Interpret a polygenic risk score without treating it as a deterministic diagnosis.
@@ -168,6 +169,11 @@ Potential GWAS limitations include:
 
 Because a GWAS may test millions of variants, a conventional genome-wide significance threshold is approximately P < 5 × 10⁻⁸, although study design and analysis methods determine the appropriate threshold. A very small p-value is evidence against chance association under the model; it does not tell you that the variant has a large biological effect or that it is causal.
 
+Reading a Manhattan plot
+A Manhattan plot displays genomic position along the x-axis and −log10(P) on the y-axis. Each point represents a tested variant. Peaks identify genomic regions with stronger statistical evidence of association, and a horizontal line commonly marks the study's significance threshold. For example, P = 1 × 10⁻⁸ corresponds to −log10(P) = 8.
+
+A point above the threshold supports an association under the study's statistical model; it does not prove that the plotted variant is causal or that it has a large biological effect. Nearby variants in linkage disequilibrium can form a cluster because they tag the same underlying signal. Fine-mapping, replication and functional studies are needed to narrow the causal explanation.
+
 7.3.9 Polygenic risk scores
 
 A polygenic risk score (PRS) combines information from many variants associated with a trait. Each variant contributes a weighted amount to the score. A PRS usually estimates relative genetic risk compared with a reference population; it does not by itself provide an individual's absolute lifetime probability, age of onset or diagnosis.
@@ -221,6 +227,7 @@ HIGH-YIELD FACTS
 • Incidence counts new cases over time; prevalence counts existing cases in a defined population or period.
 • Heritability is a population-specific proportion of phenotypic variance, not a percentage of an individual's trait.
 • MZ and DZ twin concordance differences can support genetic influence, but study assumptions matter.
+• A Manhattan plot uses genomic position on the x-axis and −log10(P) on the y-axis; a peak indicates association, not causality or effect size.
 • GWAS identifies statistical associations; the associated marker is not necessarily causal.
 • PRS estimates relative genetic risk and requires ancestry-appropriate validation.
 • Leptin generally signals energy stores and satiety; ghrelin generally signals hunger.
@@ -233,6 +240,7 @@ COMMON EXAM TRAPS
 • Do not say that a trait is 70% genetic in one individual because its heritability is 0.70.
 • Do not confuse incidence with prevalence.
 • Do not treat a GWAS association as proof that the marker causes disease.
+• Do not infer that the tallest Manhattan-plot peak has the largest biological effect; it has the strongest statistical evidence under the study's model.
 • Do not interpret a PRS as an absolute lifetime risk without a validated model and baseline risk.
 • Do not assume that MZ twins have identical environments or that adoption studies perfectly separate nature and nurture.
 • Do not attribute rapid population changes in weight or height to rapid changes in gene frequencies.
@@ -332,6 +340,7 @@ Concordance — The proportion of relevant twin pairs in which both members expr
 Copy-number variant (CNV) — A deletion or duplication that changes the copy number of a DNA segment.
 Empiric risk — Recurrence risk estimated from observed population or family data.
 Genome-wide association study (GWAS) — A study that compares genomic variants across many people to identify statistical associations with a trait.
+Manhattan plot — A GWAS graph showing genomic position on the x-axis and −log10(P) on the y-axis; peaks show association signals, not proof of causation.
 Heritability — The proportion of phenotypic variance attributable to genetic differences in a specified population and environment.
 Incidence — The number or rate of new cases over a defined time.
 Linkage disequilibrium — Non-random association of alleles at nearby loci in a population.
@@ -345,6 +354,7 @@ SELECTED REFERENCES
 • Lewis, R. Human Genetics: Concepts and Applications, 13th edition. McGraw Hill, 2021. Chapter 7, Complex Traits, pp. 130–147. User-provided source chapter; these notes are original explanations aligned to its learning outcomes and section order.
 • National Human Genome Research Institute. Genome-Wide Association Studies (GWAS). https://www.genome.gov/genetics-glossary/Genome-Wide-Association-Studies-GWAS
 • National Human Genome Research Institute. Polygenic Risk Scores. https://www.genome.gov/Health/Genomics-and-Medicine/Polygenic-risk-scores
+• EMBL-EBI GWAS Catalog Training. What are genome-wide association studies (GWAS)? https://www.ebi.ac.uk/training/online/courses/gwas-catalogue-exploring-snp-trait-associations/what-is-gwas-catalog/what-are-genome-wide-association-studies-gwas/
 • National Institute of Mental Health. Genetic Basis of Mental Disorders Program. https://www.nimh.nih.gov/about/organization/dnbbs/genomics-research-branch/genetic-basis-of-mental-disorders-program
 • NCBI Bookshelf. Human Genetics: Heredity, Genes, and DNA. https://www.ncbi.nlm.nih.gov/books/NBK9944/
 
