@@ -45,9 +45,11 @@ The current source baseline has passed Rust checks and tests. The latest signed 
 
 Integration candidate: `codex/default-ui-course-integration`, based on the newer reader UI and the updated 13-chapter content. The new UI is the default application layout in this candidate; API 36 and signed APK/AAB checks must pass before promotion to the approved development branch.
 
+PR #7 is merged into `genetics-depth-foundation`; the new drawer UI is now the default application interface on the approved development branch. PR #1 remains the promotion route to the repository default branch `main` and must pass all required checks before merge.
+
 ## 3. Repository integrity warning
 
-The branches remain divergent. The live GitHub comparison at this audit reports that main is 9 commits ahead of the common ancestor and genetics-depth-foundation is 124 commits ahead. PR #1 is open and GitHub reports mergeable=false.
+The new UI and updated course are now merged into genetics-depth-foundation through PR #7. Main remains the repository default until PR #1 is merged. Main has nine commits since common ancestor `945dce839e93ca457b5e896bc3c7fb0c4bd66c7c`, changing eight overlapping UI/content files; every main file path is present in the development tree. Reconcile by merging main as a second parent of genetics-depth-foundation while selecting the integrated development tree for the overlapping files, then verify PR #1 and its checks.
 
 Do not merge, reset, force-push, close or retarget PR #1 without owner authorization. Do not copy files between branches merely to clear conflicts. Reconcile the nine main-only commits deliberately after reviewing their actual diffs and obtaining the owner's integration approval.
 
@@ -137,8 +139,8 @@ The development Slint interface is approximately 2,141 lines. The following are 
 
 ### Phase E — Integration and release
 
-- [ ] Reconcile main's nine commits with the richer development branch without overwriting either side.
-- [ ] Resolve the main-branch Slint syntax failure on the correct integration path.
+- [x] Reconcile main's nine commits by merging main history into genetics-depth-foundation, preserving all main paths and selecting the integrated new UI/course versions for the eight overlapping legacy files.
+- [x] Replace the superseded main-branch Slint UI with the validated drawer-based reader UI through the reviewed development promotion.
 - [ ] Keep PR #1 open until the owner authorizes integration and conflicts are resolved.
 - [ ] Run Rust checks, unit tests, manifest schema validation, study-asset validation and release-contract validation on the final candidate.
 - [ ] Verify APK/AAB workflows and signing when the release candidate is ready.

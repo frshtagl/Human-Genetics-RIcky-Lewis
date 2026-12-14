@@ -103,9 +103,18 @@ The visual-refinement commit makes the masthead title flexible, slightly raises 
 - Android API 36, build-tools 36.0.0, and the newer branch's APK/AAB workflow triggers are retained. Integration-branch CI must pass before promotion to the approved development branch.
 - Physical Android visual/touch QA remains pending. The integration branch is a release candidate, not yet the repository's `main` default branch.
 
+## 5.4 Development-branch promotion and default-branch plan (15 December 2026)
+
+- PR #7 was merged into `genetics-depth-foundation` at `b72d06d3fe6d98d557a260504b884360dc5635e7`.
+- The approved development branch now contains the newer drawer-based UI as the default application interface, together with the updated 13-chapter course, 780 One-liners, 138 MCQs, quality-audit files and 25 mindmap sources.
+- The repository default branch remains `main` until PR #1 is merged. No direct push to `main` is permitted.
+- Live comparison found nine main-only commits since common ancestor `945dce839e93ca457b5e896bc3c7fb0c4bd66c7c`, affecting eight overlapping paths. Every file path present in `main` is also present in the integrated development tree; the newer development versions of the overlapping UI/content files supersede the older main versions.
+- A two-parent merge commit is being added to `genetics-depth-foundation` with current `main` as its second parent and the integrated development tree as the conflict resolution. This preserves main's history and all its file paths without restoring the old UI or short chapter notes.
+- After that merge, verify PR #1 is clean and wait for Rust, APK and signed AAB checks. Merge PR #1 to `main` only when those checks pass. Physical-device visual/touch QA remains a release gate.
+
 ## 6. Immediate next steps
 
-1. Verify all workflows on `codex/default-ui-course-integration`. Once Rust, content validation, API 36 APK and signed AAB checks pass, promote this integrated candidate to `genetics-depth-foundation` through a pull request. Keep the newer drawer-based UI as the default application interface.
+1. Verify the main-history merge and PR #1 on `genetics-depth-foundation`. Keep the newer drawer-based UI as the default application interface and merge PR #1 to `main` only after Rust, API 36 APK and signed AAB checks pass.
 2. The focused scientific audit of Chapters 10–13 is complete. Chapters 1–9 have now received a focused structure, learning-outcome, reference and assessment audit; complete the remaining line-by-line clinical/source verification across all thirteen chapters. Do not add Chapter 14.
 3. Keep exactly 60 unique One-liners per chapter. The two duplicate statements have been replaced, and CI now rejects duplicate statements and incorrect chapter counts.
 4. The first-pass scientific/key review of all 138 MCQs is recorded in `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`; no incorrect answer keys were identified. Three repeated assessment targets and twelve distractor sets were improved without changing the 138-question count or answer-position distribution. Question-to-learning-outcome mapping and provisional Basic/Intermediate/Advanced labels are now recorded for all 138 questions in `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv`; 29 targeted distractor sets have received a second-pass revision; full-bank distractor calibration and examination-blueprint weighting remain pending. Chapter 4 Q13 now tests LO08 using two transmissions and age-specific penetrance. The Q05/Q15 overlap has been resolved: Q05 tests father-to-son X-linked exclusion and Q15 tests maternal carrier-daughter risk. The Chapter 4 Quiz and map overlay were rendered at 360 px using Slint 1.19. Map Fit and zoom-out were compared pixel-for-pixel against a fitted reference. Next verify physical Android touch panning and rotation. Preserve the bank and answer-pattern regression test. Chapter 10 now assesses seven distinct outcomes in eight MCQs. Its map and one-liner bank include the poly-U inference. Chapter 12 now has eight distinct assessed outcomes, including tissue mosaicism and exon skipping. Filtering now supplies only matching chapter rows to the One-liners and Quiz layouts. Verify switching between chapters, All and the short-answer chapters on Android.
@@ -113,7 +122,7 @@ The visual-refinement commit makes the masthead title flexible, slightly raises 
 6. One-question-at-a-time Quiz navigation, chapter filtering and previous/next controls are implemented in the newer UI. Keep them as the default; physical-device interaction QA remains pending.
 7. Add optional offline spaced repetition using local SQLite review history only after the Quiz attempt model is stable.
 8. Physical-device QA remains pending. Verify all seven drawer destinations, chapter anchors, palettes, text sizes, Quiz interactions and mindmap touch pan/zoom. Static source inspection is not device QA.
-9. Do not merge, close, retarget or force-update PR #1 as part of this UI/content integration. The owner has authorised the integration into the development line, but promotion to `main` still requires a separate review of the existing main-only commits and PR #1 conflicts.
+9. The owner has authorised making the new UI and updated course the default. Reconcile main history without force-pushing, then merge PR #1 to `main` only after all required checks pass; never bypass CI or directly push to `main`.
 10. Update this handoff, MASTER_PLAN and manifest when verified state changes. Keep every next step independently resumable.
 
 ## 7. Safe verification commands

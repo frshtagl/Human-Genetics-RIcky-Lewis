@@ -4,7 +4,7 @@
   "last_updated": "2026-12-15",
   "last_verified_at": "2026-12-14T12:01:56.012Z",
   "last_verified_commit": "db9056f8a55e3f28b0f9baf4847d79f01ca82402",
-  "last_commit_summary": "Integrated the 13-chapter course-quality updates into the newer reader UI baseline. The expandable study drawer, appearance palettes, chapter filtering and one-question-at-a-time Quiz are retained as the default application experience; integration CI is pending.",
+  "last_commit_summary": "PR #7 has integrated the newer drawer-based reader UI and the updated 13-chapter course into genetics-depth-foundation. Main-history reconciliation is being completed through a non-destructive merge commit; final API 36 release builds and PR #1 checks remain.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -114,7 +114,7 @@
       "Verify live PR head, base, state, and mergeability before each work session.",
       "Require relevant CI checks to pass before recommending merge."
     ],
-    "handoff": "At the 2026-12-13 live audit, main and genetics-depth-foundation had diverged from common ancestor 945dce839e93ca457b5e896bc3c7fb0c4bd66c7c: main is 9 commits ahead and development is 124 commits ahead. PR #1 remains open and not mergeable. The development head 3b54daf808de3c05bbb09d29f5ed1db2bef53223 passed Rust checks and all 30 tests (run 49079405586). Latest signed APK/AAB artifacts passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2 (runs 49078413190 and 49078413182); current builds for 3b54 are in progress. Physical-device QA remains pending. Reconcile branches deliberately; never merge, force-rewrite, close or retarget PR #1 without owner authorization."
+    "handoff": "2026-12-15 live state: PR #7 merged the integrated new UI and course-content candidate into genetics-depth-foundation at b72d06d3fe6d98d557a260504b884360dc5635e7. The app's default UI on the development branch is now the newer expandable drawer, seven destinations, appearance palettes and one-question Quiz. The 13 chapters, 780 unique One-liners, 138 MCQs and 25 mindmap sources are integrated. Main remains the repository default branch until PR #1 is merged. Main has nine commits since the common ancestor, changing eight overlapping files; every main-tree path is present in the development tree. Reconcile main history by creating a merge commit on genetics-depth-foundation with main as second parent and the newer development tree as the conflict resolution. Then verify PR #1 mergeability and all required checks before merging PR #1 to main. Never force-push or bypass checks."
   },
   "ci_pipeline": {
     "provider": "GitHub Actions",
@@ -276,7 +276,8 @@
     "Do not switch the visible Quiz UI to the full 138-question model as a reveal-all list; add chapter filtering and per-question selection/feedback/score first.",
     "Keep the Quiz in per-question selection mode with chapter filtering and feedback; do not regress to reveal-all answers. Keep Chapters 2–3 short-answer exercises distinct. The current Quiz is untimed.",
     "The first-pass scientific/key review of all 138 MCQs is recorded in docs/mcq-audit/MCQ_QUALITY_AUDIT.md. Do not describe learning-outcome mapping, difficulty labelling or second-pass distractor calibration as complete until those are recorded.",
-    "Keep the newer drawer-based reader UI as the default application interface. Preserve its matching ui/app-window.slint and src/lib.rs navigation/filter logic; do not replace them with the older content-branch layout."
+    "Keep the newer drawer-based reader UI as the default application interface. Preserve its matching ui/app-window.slint and src/lib.rs navigation/filter logic; do not replace them with the older content-branch layout.",
+    "Keep main unchanged except through the reviewed PR #1 promotion. To reconcile its nine main-only commits, merge main into genetics-depth-foundation with the integrated development tree selected for the eight overlapping legacy UI/content files; preserve all main paths and commit history."
   ],
   "verified_milestones": [
     {
@@ -315,7 +316,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Integrated the updated course-content branch with the newer drawer-based reader UI; retained the 138-question bank, 780 One-liners and all mindmap assets. API 36 build and integration verification are pending.",
+    "last_commit_summary": "The newer drawer-based UI and updated course content have been merged into genetics-depth-foundation. The development branch now uses the new UI by default; main-history reconciliation, API 36 APK/AAB verification and physical-device QA remain release gates.",
     "checklist": [
       {
         "step": 1,
