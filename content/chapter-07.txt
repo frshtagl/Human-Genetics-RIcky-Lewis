@@ -15,6 +15,7 @@ By the end of this chapter, you should be able to:
 • Distinguish association, correlation and causation.
 • Explain how genetic and environmental factors interact in body-weight and cardiovascular phenotypes.
 • Interpret a polygenic risk score without treating it as a deterministic diagnosis.
+• Distinguish case-control from cohort study designs and recognize how selection, confounding and ascertainment can affect interpretation.
 
 PART I — THE GENETIC AND ENVIRONMENTAL ARCHITECTURE OF TRAITS
 
