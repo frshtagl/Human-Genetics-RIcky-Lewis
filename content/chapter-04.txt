@@ -154,7 +154,7 @@ These clues are suggestive, not absolute. A family may appear to skip a generati
 Common examples include Huntington disease, Marfan syndrome and many forms of achondroplasia. Their molecular mechanisms differ; do not assume every autosomal dominant disorder has the same mechanism or age of onset.
 
 Recurrence risk:
-If one parent is heterozygous for a fully penetrant autosomal dominant pathogenic variant and the other parent does not carry it, each child has a 50% chance of inheriting it. If penetrance is incomplete, the chance of developing the phenotype is the transmission probability multiplied by the relevant penetrance estimate only when the penetrance estimate applies to the person's age and context.
+A parent heterozygous for an autosomal dominant variant has a 1/2 chance of transmitting it to each child. To estimate the chance of disease due to that variant by a given age, multiply the chance of inheritance by the penetrance among people with the variant by that age.
 
 Homozygous or biallelic states may have a substantially different phenotype and must not be inferred from the heterozygous risk calculation.
 
@@ -470,8 +470,8 @@ An affected father and his son both have the same confirmed pathogenic variant i
 Solution: No. A father does not transmit his X chromosome to a son. Confirmed father-to-son transmission of the same variant supports an autosomal or Y-linked location depending on the gene and evidence; if the gene is confirmed autosomal, it supports autosomal inheritance.
 
 PROBLEM 10 — REDUCED PENETRANCE
-A heterozygous parent carries an autosomal dominant variant with age-dependent penetrance. Does a 50% transmission probability mean every child has a 50% probability of being clinically affected at birth?
-Solution: No. The child has a 50% chance of inheriting the variant. Clinical risk depends on penetrance by age, variant-specific evidence and modifying factors.
+One parent is heterozygous for an autosomal dominant variant. The other parent lacks it. In this exercise, 60% of people who inherit the variant develop symptoms by age 40. Before testing the child, what is the chance of symptoms due to this variant by 40? What if the child later tests positive for it?
+Solution: Before testing, 1/2 × 0.60 = 30%. Once inheritance is confirmed, use the penetrance among people with the variant: 60% by age 40. Both estimates assume the stated penetrance applies to this child.
 
 PART IX — ACTIVE RECALL AND SELF-TEST
 
@@ -525,8 +525,8 @@ Answer: B. Mitochondrial DNA is usually maternally inherited. Heteroplasmy and t
 12. Which mechanism is associated with an altered protein having increased or new activity? A. Gain of function B. Loss of function C. Haploinsufficiency only D. Nondisjunction
 Answer: A. Gain-of-function variants increase, alter or misregulate activity.
 
-13. A family history that appears to skip a generation may be explained by: A. Reduced penetrance B. All of the above C. Small family size D. Late onset
-Answer: B. Each can obscure an otherwise dominant pattern.
+13. A grandfather is heterozygous for an autosomal dominant variant. His daughter is untested, and her phenotype is unknown. Neither her mother nor her child's father carries the variant. If penetrance is 80% by age 50, what is the chance that her child develops symptoms due to this variant by 50? A. 25% B. 20% C. 40% D. 80%
+Answer: B. The variant must pass from grandfather to daughter (1/2) and from daughter to child (1/2). The child has a 25% chance of inheriting it. Multiplying by 0.80 gives a 20% chance of symptoms by 50.
 
 14. A negative exome result: A. Excludes all genetic disease B. Excludes every structural variant C. Means no variant was identified within the test's technical and interpretive scope D. Proves the condition is environmental
 Answer: C. Every test has limits in coverage, variant detection and interpretation.

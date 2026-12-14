@@ -28,7 +28,7 @@ Latest Rust-verified development commit: 3b54daf808de3c05bbb09d29f5ed1db2bef5322
 - Full-screen mindmap image viewer with zoom and scroll-based panning.
 - Interactive Quiz with all 138 existing MCQs from Chapters 1 and 4–13, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2–3 retain separate short-answer exercises.
 
-Assessment-quality status: the first-pass scientific/key review of all 138 MCQs is documented in `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`; no incorrect correct-answer keys were identified. Three repeated targets, twelve distractor sets and three under-tested learning-outcome items were improved. Question-to-objective mapping, difficulty labels and second-pass distractor calibration remain in progress.
+All 138 MCQs have a first-pass key review, a primary learning outcome and a provisional difficulty label. Chapter 4 Q13 now tests two-generation transmission and age-specific phenotype risk (LO08). The next content pass should review the overlap between Q05 and Q15 on paternal X transmission, then check the revised Quiz layout at phone width.
 - Optional private local textbook package; private PDFs and extracted pages remain outside the public repository.
 
 Latest verified checks and Android artifacts (not all from the same commit):

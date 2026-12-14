@@ -76,6 +76,8 @@ The machine-readable mapping is maintained in `docs/mcq-audit/MCQ_LEARNING_OUTCO
 - Difficulty labels are provisional until reviewed against an examination blueprint and learner performance.
 - Chapters 2 and 3 are excluded from the MCQ map because their short-answer exercises are a distinct assessment format.
 
+Chapter 4 Q13 now assesses LO08 directly. Learners combine two transmissions with age-specific penetrance. The distractors represent inheritance alone, a calculation with one transmission, and penetrance conditional on inheritance.
+
 ## Remaining quality work
 
 This is a first-pass scientific/key audit, not the end of assessment design. The following work remains:

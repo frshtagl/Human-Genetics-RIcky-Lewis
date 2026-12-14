@@ -157,7 +157,7 @@ component QuizOption inherits Rectangle {
     callback clicked();
 
     width: 100%;
-    height: 58px;
+    min-height: 48px;
     background: root.selected ? root.accent-soft-color : (root.dark-mode ? #1b2a38 : #f7fafc);
     border-radius: 10px;
     border-width: 1px;
@@ -309,7 +309,7 @@ component QuizQuestionCard inherits Rectangle {
                     font-size: 11px;
                     font-weight: 800;
                 }
-                Text {
+                if root.selected-option != root.correct-option : Text {
                     text: "Correct answer: " + (root.correct-option == 0
                         ? "A. " + root.option-a
                         : root.correct-option == 1
@@ -1283,10 +1283,10 @@ export component AppWindow inherits Window {
 }
                 if root.study-chapter-number == 4 : MindmapViewer {
                     map-title: "CHAPTER 4 · PEDIGREE AND RISK";
-                    map-summary: "Pattern recognition → recurrence calculations → conditional probability → evidence.";
+                    map-summary: "Trace transmission through a pedigree, then apply penetrance by age.";
                     map-image: @image-url("../assets/mindmaps/rendered/chapter-04-pedigree-recurrence-risk.svg");
-                    map-width: 1800;
-                    map-height: 1400;
+                    map-width: 1383;
+                    map-height: 818;
                     map-alt: "Pedigree pattern recognition, recurrence risk, Bayes reasoning and molecular confirmation.";
                     surface-color: root.surface-color;
                     frame-border-color: root.border-color;
@@ -1949,7 +1949,7 @@ export component AppWindow inherits Window {
                     font-weight: 800;
                 }
                 Text {
-                    text: "138 existing questions across Chapters 1 and 4–13. Chapters 2 and 3 keep their short-answer self-tests in the Reader.";
+                    text: "138 questions · Chapters 1 and 4–13";
                     color: root.muted-color;
                     font-size: 13px;
                     wrap: word-wrap;
@@ -1976,7 +1976,7 @@ export component AppWindow inherits Window {
                     ];
                     current-index <=> root.quiz-chapter-filter;
                 }
-                Rectangle {
+                if root.quiz-chapter-filter != 2 && root.quiz-chapter-filter != 3 : Rectangle {
                     background: root.surface-color;
                     border-radius: 12px;
                     border-width: 1px;
@@ -2026,11 +2026,16 @@ export component AppWindow inherits Window {
                             font-weight: 800;
                         }
                         Text {
-                            text: "This chapter uses short-answer self-tests rather than MCQs. Open the chapter in Reader to practise these questions.";
+                            text: "Practise the short-answer self-test in Chapter " + root.quiz-chapter-filter + ".";
                             color: root.body-color;
                             font-size: 13px;
                             wrap: word-wrap;
                             width: 100%;
+                        }
+                        ActionButton {
+                            label: "Open chapter";
+                            dark-mode: root.dark-mode;
+                            clicked => { root.select-chapter(root.quiz-chapter-filter - 1); }
                         }
                     }
                 }

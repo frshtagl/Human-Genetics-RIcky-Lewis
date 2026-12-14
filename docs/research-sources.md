@@ -130,6 +130,7 @@ Editorial caveat: cfDNA is screening, not diagnosis; the pregnancy-associated fr
 ### References
 
 - MedlinePlus Genetics, [Inheritance Patterns](https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/) — autosomal dominant/recessive, X-linked, Y-linked, codominant and mitochondrial inheritance.
+- MedlinePlus Genetics, [Reduced penetrance and variable expressivity](https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/) and [familial inheritance risk](https://medlineplus.gov/genetics/understanding/inheritance/riskassessment/). The Chapter 4 practice percentages are hypothetical.
 - OpenStax Biology 2e, [Laws of Inheritance](https://openstax.org/books/biology/pages/12-3-laws-of-inheritance) — segregation, independent assortment, probability and extensions of Mendelian inheritance.
 - NHGRI, [Talking Glossary of Genetic Terms](https://www.genome.gov/genetics-glossary) — allele, genotype, phenotype, haplotype, linkage and related terminology.
 - GeneReviews, [Huntington Disease](https://www.ncbi.nlm.nih.gov/books/NBK1305/) — HTT CAG repeat ranges, anticipation, parent-of-origin instability and predictive testing.
