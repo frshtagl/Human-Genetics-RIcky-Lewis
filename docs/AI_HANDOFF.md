@@ -46,7 +46,7 @@ PR #1 remains open and not mergeable. The live branch comparison reports main 9 
 - Native application: Rust 2024 + Slint 1.19.
 - Database: SQLite / FTS5.
 - Android application ID: com.frst.humangeneticsreader.
-- Android target: arm64-v8a; minimum API 26; target API 35.
+- Android target: arm64-v8a; minimum API 26; target API 36 (compile SDK 36; build-tools 36.0.0).
 - Built-in chapters: 1–13.
 - One-liners: 780 total, exactly 60 unique statements per chapter; CI rejects duplicate statements and incorrect counts.
 - PlantUML mindmaps: 25 source files covering all thirteen chapters.
