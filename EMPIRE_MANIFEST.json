@@ -4,7 +4,7 @@
   "last_updated": "2026-12-15",
   "last_verified_at": "2026-12-14T12:01:56.012Z",
   "last_verified_commit": "db9056f8a55e3f28b0f9baf4847d79f01ca82402",
-  "last_commit_summary": "PR #7 has integrated the newer drawer-based reader UI and the updated 13-chapter course into genetics-depth-foundation. Main-history reconciliation is being completed through a non-destructive merge commit; final API 36 release builds and PR #1 checks remain.",
+  "last_commit_summary": "Chapter 1's 25-question MCQ set has been upgraded to C2/C3 application-focused items with stronger distractors, expanded rationales and complete learning-outcome mapping; remaining chapters will follow sequentially.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -316,7 +316,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "The newer drawer-based UI and updated course content have been merged into genetics-depth-foundation. The development branch now uses the new UI by default; main-history reconciliation, API 36 APK/AAB verification and physical-device QA remain release gates.",
+    "last_commit_summary": "Chapter 1 MCQ upgrade completed: 25 stable question IDs retained, 9 C2 and 16 C3 stems, all 16 Chapter 1 learning outcomes mapped, and answer rationales expanded. Chapter-by-chapter upgrade across all 13 chapters is now active.",
     "checklist": [
       {
         "step": 1,
@@ -435,7 +435,7 @@
       },
       {
         "step": 24,
-        "task": "Complete second-pass MCQ quality review: all 138 questions are mapped to a primary learning outcome/topic and provisional difficulty (recorded in docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv; CI validator added); 29 targeted distractor sets revised. Complete bank-wide distractor calibration and examination-blueprint weighting.",
+        "task": "Upgrade the MCQ bank chapter by chapter across all thirteen chapters: make C2/C3 stems dominant, strengthen plausible misconception-based distractors, explain why alternatives are wrong, and map each item to a learning outcome, cognitive level and difficulty; add MCQ sections to Chapters 2–3 while preserving their short-answer exercises.",
         "status": "in_progress"
       },
       {
@@ -452,6 +452,11 @@
         "step": 27,
         "task": "Add optional offline spaced repetition using local SQLite review history and confidence-based scheduling.",
         "status": "pending"
+      },
+      {
+        "step": 28,
+        "task": "Complete the chapter-by-chapter C2/C3 MCQ upgrade beginning with Chapter 1; retain stable IDs and existing useful questions, then add dedicated MCQ banks to Chapters 2 and 3 without removing their short-answer practice.",
+        "status": "in_progress"
       }
     ],
     "definition_of_done": [
@@ -466,7 +471,8 @@
       "All thirteen chapters expose a generated table of contents with verified main-section/subsection relationships and direct scroll-to-heading navigation.",
       "All thirteen chapters appear in the One-liners tab with exactly 60 distinct, non-duplicative, exam-focused points per chapter.",
       "The chapter reader presents its main text without forcing users through a stack of visual resources; all maps and figures remain available in an expandable section.",
-      "The masthead and six navigation destinations fit narrow Android viewports without clipping, and physical-device QA verifies touch behaviour."
+      "The masthead and six navigation destinations fit narrow Android viewports without clipping, and physical-device QA verifies touch behaviour.",
+      "The MCQ bank is upgraded chapter by chapter across all thirteen chapters, with C2/C3 stems, plausible misconception-based distractors, explained answer rationales, and learning-outcome/cognitive-level/difficulty mapping; Chapters 2 and 3 retain their short-answer exercises alongside new MCQs."
     ],
     "scope_limits": [
       "Chapters 10–13 were explicitly supplied and approved by the project owner on 2026-12-13; they are in the active scope.",
@@ -474,7 +480,8 @@
       "Preserve existing chapter IDs, numbering, section anchors, navigation callbacks, Android application ID and signing identity.",
       "Keep study content text-first and uncluttered; do not add fake image placeholders or decorative dashboard elements.",
       "Do not add unrelated study systems, simulations or AI features during this milestone.",
-      "Use the existing 138 MCQs as the first source for Quiz expansion; do not generate duplicate or unsupported answer keys. Keep Chapters 2 and 3 short-answer self-tests distinct."
+      "Use the existing 138 MCQs as the first source for Quiz expansion; do not generate duplicate or unsupported answer keys. Keep Chapters 2 and 3 short-answer self-tests distinct.",
+      "The owner has requested a chapter-by-chapter C2/C3 MCQ upgrade across all thirteen chapters. Preserve existing short-answer exercises in Chapters 2 and 3 while adding dedicated MCQ sections when those chapters are reached; do not delete or replace the short-answer work."
     ]
   },
   "future_roadmap": [

@@ -1,6 +1,6 @@
 # Human Genetics — Master Upgrade Plan
 
-Status snapshot: 14 December 2026. This document describes the verified development baseline and the next controlled upgrade steps. Always refresh live GitHub state before acting.
+Status snapshot: 15 December 2026. This document describes the verified development baseline and the next controlled upgrade steps. Always refresh live GitHub state before acting.
 
 ## 1. Target product
 
@@ -161,3 +161,26 @@ The development Slint interface is approximately 2,141 lines. The following are 
 ## 7. Definition of done
 
 The app is ready when all thirteen chapters and their navigation remain intact; the 780 One-liners (exactly 60 unique points per chapter) and visual assets are preserved; the interface is readable and unclipped on real Android devices; visual resources do not obstruct the reading flow; quiz interactions are useful and accurate; offline operation remains intact; scientific content has been reviewed; and required CI and device checks pass.
+
+
+## 6. Chapter-by-chapter MCQ upscaling (started 15 December 2026)
+
+The owner has requested a full-bank quality upgrade across all thirteen chapters, proceeding one chapter at a time. C2 (understanding) and C3 (application) stems should dominate. Distractors must be plausible and misconception-based; explanations must justify the correct answer and explain why tempting alternatives fail. Every item must be mapped to a learning outcome, cognitive level and difficulty.
+
+### Chapter 1 — completed first pass
+
+- Retained all 25 stable question IDs and the existing parser-compatible format.
+- Rewrote all 25 stems to assess C2/C3 reasoning: 9 C2 and 16 C3; 9 Intermediate and 16 Advanced.
+- Mapped all sixteen Chapter 1 learning outcomes.
+- Expanded answer explanations and balanced correct-answer positions A/B/C/D = 6/7/6/6.
+- Updated `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv` and `docs/mcq-audit/MCQ_QUALITY_AUDIT.md`.
+
+### Remaining sequence
+
+1. Chapter 2 — add an MCQ section while retaining its short-answer exercises.
+2. Chapter 3 — add an MCQ section while retaining its short-answer exercises.
+3. Chapters 4–13 — audit and upgrade in order, preserving useful items and stable IDs.
+4. After each chapter, validate parser count, four options, answer key, explanation, cognitive-level mapping, distractor quality and learning-outcome coverage. Run Rust checks before proceeding to the next chapter.
+5. Update parser tests and chapter filters when Chapters 2 and 3 gain MCQs. Keep the Quiz offline and preserve the existing one-question-at-a-time interface.
+
+Do not increase question counts without a learning-outcome or application-coverage reason.

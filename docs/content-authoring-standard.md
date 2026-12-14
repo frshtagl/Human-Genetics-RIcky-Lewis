@@ -96,13 +96,18 @@ A short module may omit sections that genuinely do not apply. Do not add filler 
 
 ## Question-writing standard
 
-- Test understanding, not only isolated recall.
-- Use plausible distractors that expose a specific misconception.
-- Avoid ambiguous wording and unstated assumptions.
-- Explain why the correct answer is correct and why tempting alternatives are wrong.
-- Include calculation questions with transparent working.
-- Mix foundational, applied and advanced questions.
-- Never use an MCQ as a substitute for explaining the concept.
+- Build most assessment items at Bloom C2 (understand) or C3 (apply); pure C1 recall should be exceptional and should not dominate a chapter bank.
+- C2 stems should require explanation, comparison, interpretation or recognition of a mechanism in context rather than merely naming a definition.
+- C3 stems should require learners to apply a rule or mechanism to a short clinical, laboratory, sequence, pedigree, population or research scenario.
+- Use four plausible, mutually distinct options and one unambiguously best answer. Distractors should represent specific, teachable misconceptions; avoid joke options, overlapping choices, hidden assumptions and grammatical clues.
+- Make the stem self-contained. State relevant population, assay, reference, inheritance model, denominator, age or experimental conditions whenever they affect the answer.
+- Avoid trick wording that tests reading speed rather than genetics. A difficult item should be difficult because the reasoning is meaningful.
+- Explain why the correct answer is correct and why the most tempting alternatives fail. For calculations, show the working and state the assumptions.
+- Map each question to a primary learning outcome, a C2/C3 cognitive level and a Basic/Intermediate/Advanced difficulty label in `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv`.
+- Balance correct-answer positions across A–D; do not create predictable answer-letter cycles.
+- Review scientific correctness, option quality, ambiguity, duplication, answer-key agreement and learning-outcome coverage before calling a chapter complete.
+- Preserve existing short-answer practice when adding an MCQ section to a chapter; the two assessment formats serve different purposes.
+- Never use an MCQ as a substitute for explaining the underlying concept.
 
 ## Reference maintenance
 

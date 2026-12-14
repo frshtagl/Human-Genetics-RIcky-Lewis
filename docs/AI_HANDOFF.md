@@ -148,3 +148,16 @@ Work only on the approved development branch genetics-depth-foundation unless I 
 
 Continue the master plan step by step. Make small tested changes, update the handoff and project docs, and report the exact commit and CI evidence. Do not wait for APK/AAB builds unless I ask, but never claim success before the workflow reports it. If GitHub access is unavailable, do not guess repository contents; tell me exactly what access or files you need.
 ~~~~
+
+
+## 5.3 Chapter-by-chapter MCQ upscaling (15 December 2026)
+
+- Owner request: upgrade the MCQ collection across all thirteen chapters, step by step, using high-yield C2 (understanding) and C3 (application) stems, tricky but fair distractors, and explanations that justify the correct option and reject tempting alternatives.
+- Work branch: `genetics-depth-foundation`; do not alter `main` directly. Current pre-upgrade head: `1862f1039c1d5edb93a48bbb6ad8f159942ca51b`.
+- Chapter 1 is the first completed upgrade. Its 25 stable MCQ IDs remain intact; all 25 items were rewritten for contextual reasoning/application (9 C2, 16 C3), with 9 Intermediate and 16 Advanced items. All 16 Chapter 1 learning outcomes are mapped. Correct-answer positions are balanced A/B/C/D = 6/7/6/6.
+- Each Chapter 1 explanation now states the reasoning and addresses tempting distractors. Topics include sequence orientation, GC content, exon/UTR distinctions, genomics, exome limitations, alternative splicing, mitochondrial heteroplasmy, chromosome/chromatid counting, reference bias, pangenomes, differentiation, pharmacogenetics, transcription, frameshifts, somatic variants, VUS, Hardy–Weinberg, allele frequencies, heritability, metagenomics, forensic STRs, ancestry, consent and polygenic scores.
+- The source format remains compatible with `all_quiz_questions()`: each item has four inline A–D choices and an inline `Answer:` explanation. No parser or UI schema change was required for Chapter 1.
+- `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv` now includes a `cognitive_level` column. Chapter 1 is tagged C2/C3; other existing chapters are explicitly marked Pending until their chapter-level audit is completed.
+- Chapters 2 and 3 currently contain short-answer exercises and no MCQ bank. The owner now requests MCQs for all chapters. Preserve the short-answer work and add separate MCQ sections when those chapters are reached; update parser tests that currently expect no MCQs in Chapters 2–3.
+- Next sequence: Chapter 2, then Chapter 3, then Chapters 4–13 in order. For each chapter, first inspect learning outcomes and existing assessment, then rewrite/rebalance items, update mapping and audit log, validate parsed count/answers, and run Rust/CI checks before proceeding to the next chapter.
+- Do not inflate question counts just to increase volume. Retain useful existing questions and stable IDs; add items only where learning-outcome coverage or a meaningful application task is missing.

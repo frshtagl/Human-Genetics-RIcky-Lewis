@@ -1,13 +1,13 @@
 # MCQ Quality Audit
 
-**Audit date:** 14 December 2026  
+**Audit date:** 15 December 2026  
 **Scope:** All 138 parsed MCQs in Chapters 1 and 4–13. Chapters 2 and 3 retain their separate short-answer exercises.
 
 ## Coverage
 
 | Chapter | Question ID range | Questions reviewed | Result |
 |---|---|---:|---|
-| 1 — The Information in a Human Genome | C01-Q01–C01-Q25 | 25 | First-pass scientific review passed |
+| 1 — The Information in a Human Genome | C01-Q01–C01-Q25 | 25 | Rewritten: 9 C2 and 16 C3; all 16 learning outcomes mapped; distractor and rationale review completed |
 | 4 — Single-gene Inheritance | C04-Q01–C04-Q20 | 20 | First-pass scientific review passed |
 | 5 — Beyond Mendel's Laws | C05-Q01–C05-Q20 | 20 | First-pass scientific review passed |
 | 6 — Sex Development and Imprinting | C06-Q01–C06-Q09 | 9 | First-pass scientific review passed |
@@ -110,3 +110,35 @@ This is a first-pass scientific/key audit, not the end of assessment design. The
 4. Recheck clinical recommendations or classifications whenever the relevant source guidance changes.
 
 **Status:** First-pass scientific review complete; learning-outcome mapping and provisional difficulty labels are recorded for all 138 questions; 29 targeted distractor sets have received a second-pass revision. Full bank-wide distractor calibration, examination-blueprint weighting and psychometric validation remain in progress.
+
+
+## Chapter 1 — C2/C3 assessment upgrade (15 December 2026)
+
+**Status:** Complete for Chapter 1; retain the 25-question count and stable IDs.
+
+| Measure | Result |
+|---|---:|
+| Total questions | 25 |
+| C2 — Understanding | 9 |
+| C3 — Application | 16 |
+| C1 — Pure recall | 0 |
+| Intermediate | 9 |
+| Advanced | 16 |
+| Correct answer positions A / B / C / D | 6 / 7 / 6 / 6 |
+| Learning outcomes represented | 16 of 16 |
+
+### Item-writing changes
+
+- Replaced definition-only prompts with sequence interpretation, molecular reasoning, assay-limit cases, cell-cycle calculations, reference-mapping interpretation, clinical variant interpretation, population-genetic calculations and applied ethics.
+- Rebuilt distractors around identifiable misconceptions rather than obviously unrelated alternatives.
+- Expanded each explanation to justify the correct answer and discriminate between the tempting alternatives.
+- Preserved four options, one best answer, stable question numbering and the existing app parser format.
+- Added explicit C2/C3 tags and retained difficulty and learning-outcome mapping in `MCQ_LEARNING_OUTCOME_MAP.csv`.
+
+### Coverage and accuracy checks
+
+The revised set maps across all sixteen Chapter 1 learning outcomes. Quantitative items state their assumptions; reference-genome, exome, mitochondrial, ancestry, heritability and polygenic-score items preserve relevant technical or population caveats. Clinical interpretation questions do not treat a VUS as a diagnosis or a pharmacogenetic result as a stand-alone prescribing instruction.
+
+### Remaining chapter sequence
+
+Chapter 1 is the first completed upgrade. Chapters 4–13 remain mapped but their C2/C3 labels and distractor calibration are pending. The owner has now requested MCQ coverage across all thirteen chapters: when Chapters 2 and 3 are reached, add dedicated MCQ sections while preserving their existing short-answer exercises.
