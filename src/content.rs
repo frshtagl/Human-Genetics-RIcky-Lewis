@@ -923,8 +923,8 @@ mod tests {
             .find(|question| question.chapter_number == 1 && question.question_number == 1)
             .expect("Chapter 1 question 1 is parsed");
         assert_eq!(chapter_one.stem, "A DNA strand is written 5′-ATGCCAT-3′. Which sequence is its complementary strand when the answer is also written 5′ to 3′?");
-        assert_eq!(chapter_one.options[0], "5′-TACGGTA-3′");
-        assert_eq!(chapter_one.correct_option, 1);
+        assert_eq!(chapter_one.options[0], "5′-ATGGCAT-3′");
+        assert_eq!(chapter_one.correct_option, 0);
 
         let chapter_six = questions.iter()
             .find(|question| question.chapter_number == 6 && question.question_number == 1)
