@@ -4,7 +4,7 @@
   "last_updated": "2026-12-14",
   "last_verified_at": "2026-12-14T11:13:36.540Z",
   "last_verified_commit": "9914caa52727766f80978fd31b8e9552d24ecdb8",
-  "last_commit_summary": "Chapters 2–3 learning outcomes and coverage improved; 138 MCQ options rebalanced with original questions and explanations preserved; maternal mtDNA inheritance question clarified. Rust checks, all tests, asset checks and manifest schema validation passed on the exact content tree (CI validation alias aa0d302a519e0a853e8421150013802fa59ced57, run 49272483781). Android APK build is still in progress; no new AAB was built for this review branch.",
+  "last_commit_summary": "Chapters 1–3, 7–8 and the 780 one-liners have been improved; the 138-question MCQ bank remains intact with answer positions rebalanced and the maternal mtDNA stem clarified. Rust checks and all tests passed on the earlier content tree, but final validation is pending after subsequent content additions and correction of a manifest-schema issue.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -311,7 +311,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Chapters 2–3 learning outcomes and coverage improved; 138 MCQ options rebalanced with original questions and explanations preserved; maternal mtDNA inheritance question clarified. Rust checks, all tests, asset checks and manifest schema validation passed on the exact content tree (CI validation alias aa0d302a519e0a853e8421150013802fa59ced57, run 49272483781). Android APK build is still in progress; no new AAB was built for this review branch.",
+    "last_commit_summary": "Chapters 1–3, 7–8 and the 780 one-liners have been improved; the 138-question MCQ bank remains intact with answer positions rebalanced and the maternal mtDNA stem clarified. Rust checks and all tests passed on the earlier content tree, but final validation is pending after subsequent content additions and correction of a manifest-schema issue.",
     "checklist": [
       {
         "step": 1,
@@ -340,11 +340,8 @@
       },
       {
         "step": 6,
-        "task": "Pass Rust all-target checks, all unit tests, study-asset validation and manifest schema validation on the latest content-quality tree.",
-        "status": "completed",
-        "evidence": [
-          "Rust checks and all tests passed in run 49272483781 on validation commit aa0d302a519e0a853e8421150013802fa59ced57; its tree is identical to content branch commit 9914caa52727766f80978fd31b8e9552d24ecdb8."
-        ]
+        "task": "Pass Rust all-target checks, all unit tests, study-asset validation and manifest schema validation on the final content-quality tree.",
+        "status": "in_progress"
       },
       {
         "step": 7,
