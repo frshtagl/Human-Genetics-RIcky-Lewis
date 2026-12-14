@@ -310,8 +310,8 @@ Answer: C. A QTL is a genomic region associated with quantitative variation; it 
 3. What does a heritability estimate describe in a defined population? A. It is the percentage of one person's trait caused by genes. B. It is fixed for all populations. C. A high value proves the environment is irrelevant. D. It estimates the genetic contribution to phenotypic variance in a specified population and environment.
 Answer: D. Heritability is population- and environment-specific variance attribution, not individual determinism.
 
-4. Incidence refers to: A. all existing cases at a point in time B. the percentage of genes shared by cousins C. new cases arising in a defined population over a specified period D. the proportion of MZ twins who are concordant
-Answer: C. Incidence counts new cases over a specified time; prevalence counts existing cases.
+4. A GWAS Manhattan plot has a peak above the genome-wide significance threshold. What does this indicate? A. The plotted variant is proven causal B. The variant has the largest biological effect C. Strong statistical evidence of association in that genomic region, not proof of causality D. The gene is expressed in every tissue
+Answer: C. A peak above the threshold indicates statistical association under the study model; linkage disequilibrium and further fine-mapping or functional studies are needed to identify causal variants.
 
 5. If MZ twin concordance is higher than DZ concordance, this supports: A. no genetic contribution B. a possible inherited contribution, subject to study assumptions C. proof of one causal gene D. complete penetrance
 Answer: B. Higher MZ than DZ concordance supports genetic influence, but shared and non-shared environments and study design must be considered.

@@ -455,8 +455,8 @@ Answer: B. Griffith showed that a heritable transforming principle could convert
 2. In the Avery–MacLeod–McCarty experiment, transformation was abolished by: A. DNase B. protease C. ligase D. helicase
 Answer: A. DNase destroys DNA; loss of transformation after DNase treatment implicated DNA as the transforming principle.
 
-3. Which bases are purines? A. C and T B. A and T C. A and G D. G and C
-Answer: C. Adenine and guanine are two-ring purines. Cytosine and thymine are one-ring pyrimidines.
+3. The basic repeating unit of chromatin is the: A. Replication fork B. Sister chromatid C. Nucleosome D. Centromere
+Answer: C. A nucleosome consists of DNA wrapped around a histone octamer and is the basic repeating unit of chromatin.
 
 4. How many hydrogen bonds join G and C? A. One B. Three C. Two D. Four
 Answer: B. G–C base pairs have three hydrogen bonds; A–T pairs have two.

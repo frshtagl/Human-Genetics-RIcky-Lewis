@@ -789,8 +789,8 @@ Answer: B. Each parent may provide a functional allele at the gene defective in 
 9. The Bombay phenotype is caused by a defect that prevents production of: A. A antigen B. B antigen C. Rh antigen D. H antigen
 Answer: D. H antigen is the precursor required for A and B antigen expression on red cells; without it, A or B antigens cannot be displayed there.
 
-10. mtDNA is usually inherited from: A. Father only B. Both parents equally C. Mother D. Neither parent
-Answer: C. The oocyte supplies almost all mitochondria to the embryo.
+10. In a two-gene pathway, a homozygous recessive genotype at one locus masks the phenotype normally determined by a second locus. This is an example of: A. Codominance B. Pleiotropy C. Epistasis D. Incomplete penetrance
+Answer: C. Epistasis occurs when variation at one locus modifies or masks the phenotypic effect of a different locus.
 
 11. A mitochondrial disorder caused by a pathogenic variant in a nuclear gene may show: A. Only maternal inheritance B. No inheritance C. Autosomal or X-linked inheritance, depending on the gene D. Only paternal inheritance
 Answer: C. Nuclear genes follow their own chromosome-based inheritance pattern.
