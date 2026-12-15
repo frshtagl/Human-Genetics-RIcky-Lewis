@@ -240,4 +240,15 @@ The second CI run confirmed the MCQ map schema was restored, then found a stale 
 
 ## 5.14 Chapter 9 assessment and visuals
 
-The bank contains 195 questions. Chapter 9 retains IDs Q01–Q12 and adds Q13–Q15. The 15 items cover all seven objectives. The Study tab uses the existing visual drawer and fits maps to their visible area. Continue with Chapter 10.
+The bank contained 195 questions after the Chapter 9 assessment upgrade. Chapter 10 has now been upgraded to 15 C2/C3 questions; continue with Chapter 11.
+
+## 5.15 Chapter 10 MCQ upgrade and chapter-selection corrections (15 December 2026)
+
+- Development branch: `genetics-depth-foundation`; build on the latest Chapter 9 checkpoint `2ebcd993d3405a5e330b8603550652db033c21b8`. Do not commit directly to `main`.
+- Chapter 10 now contains 15 MCQs. All eight original assessment targets were retained and rewritten for contextual reasoning; seven new questions extend coverage across all ten learning outcomes. Stable IDs C10-Q01–C10-Q08 remain, with C10-Q09–C10-Q15 added.
+- Chapter 10 metadata: 6 C2 and 9 C3 questions; 8 Intermediate and 7 Advanced; answer positions A/B/C/D = 4/4/4/3. Explanations justify the mechanism and address the tempting alternatives.
+- The total MCQ bank is now 202 across all thirteen chapters. Chapters 1–10 (178 questions) have completed the C2/C3 upgrade; Chapters 11–13 are next. Chapters 2 and 3 retain their original short-answer self-tests.
+- The Quiz screen no longer claims the bank contains 138 questions or labels Chapters 2–3 as short-answer-only. It identifies their MCQs and additional short-answer practice accurately.
+- One-liner selection now updates the Rust model and summary from the shared chapter filter. Drawer links and the ComboBox remain synchronised.
+- Inactive Quiz cards now collapse to zero height inside a zero-spacing layout, preserving each question's submitted answer when navigating. This avoids blank-space gaps caused by Slint's layout behavior for invisible elements.
+- Required checks: `cargo fmt --check`, `cargo test`, manifest schema validation, study-asset validation, Rust checks and Android APK/AAB workflows. Physical-device QA for chapter switching, answer retention, feedback, score/reset and scrolling remains pending.
