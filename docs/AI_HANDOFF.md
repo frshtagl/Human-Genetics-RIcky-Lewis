@@ -156,7 +156,7 @@ Continue the master plan step by step. Make small tested changes, update the han
 - The source format remains compatible with `all_quiz_questions()`: each item has four inline A–D choices and an inline `Answer:` explanation. No parser or UI schema change was required for Chapter 1.
 - `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv` retains its validator-required four-column schema. The new `docs/mcq-audit/MCQ_COGNITIVE_LEVEL_MAP.csv` tags Chapter 1 as C2/C3 and marks other existing chapters Pending until their chapter-level audit is completed.
 - Chapters 2 and 3 currently contain short-answer exercises and no MCQ bank. The owner now requests MCQs for all chapters. Preserve the short-answer work and add separate MCQ sections when those chapters are reached; update parser tests that currently expect no MCQs in Chapters 2–3.
-- Next sequence: Chapter 6, then Chapters 7–13 in order. For each chapter, first inspect learning outcomes and existing assessment, then rewrite/rebalance items, update mapping and audit log, validate parsed count/answers, and run Rust/CI checks before proceeding to the next chapter.
+- Next sequence: Chapter 7, then Chapters 8–13 in order. For each chapter, first inspect learning outcomes and existing assessment, then rewrite/rebalance items, update mapping and audit log, validate parsed count/answers, and run Rust/CI checks before proceeding to the next chapter.
 - Do not inflate question counts just to increase volume. Retain useful existing questions and stable IDs; add items only where learning-outcome coverage or a meaningful application task is missing.
 
 
@@ -181,7 +181,7 @@ The second CI run confirmed the MCQ map schema was restored, then found a stale 
 - The current bank contains 176 MCQs: Chapters 1 (25), 2 (18), 3 (20) and 4–13 (113). Chapters 2 and 3 retain their short-answer exercises.
 - Updated parser tests, Quiz chapter-filter test, asset validator and mapping files. The asset validator now expects 156 IDs and eleven Chapter 2 learning outcomes.
 - Chapter 1 verification on commit `f322932939d9571d848cefeace648d12fcea51c7`: Rust checks passed; Android arm64 APK build passed; signed ARM64 AAB build and signature/content verification passed.
-- Next: Chapter 6, then continue sequentially through Chapter 13.
+- Next: Chapter 7, then continue sequentially through Chapter 13.
 
 
 ## 5.8 Chapter 3 MCQ upgrade (15 December 2026)
@@ -210,3 +210,12 @@ The second CI run confirmed the MCQ map schema was restored, then found a stale 
 - Correct-answer positions A/B/C/D = 5/5/5/5; no three identical consecutive answers and no repeated four-question answer-position pattern.
 - Distractors now target common errors in survivor ratios, allele diversity, penetrance, epistasis, mitochondrial inheritance, recombination, LOD interpretation and linkage disequilibrium.
 - Current bank remains 176 questions. Chapters 1–5 have completed the second-pass C2/C3 upgrade; Chapter 6 is next.
+
+
+## 5.11 Chapter 6 MCQ upgrade (15 December 2026)
+
+- Rewrote the original nine items and added six new MCQs in `content/chapter-06.txt`, for 15 total.
+- Chapter 6 bank: 6 C2, 9 C3; 6 Intermediate and 9 Advanced. All seven chapter learning outcomes are mapped.
+- Correct-answer positions A/B/C/D = 4/4/4/3; no three identical consecutive answers and no repeated four-question answer-position pattern.
+- The upgraded bank distinguishes chromosomal complement, gonadal development and identity; SRY–SOX9; AMH, testosterone and DHT; androgen insensitivity and 5-alpha-reductase deficiency; sex-linked inheritance; sex-limited traits; X inactivation, mosaicism and Barr bodies; XIST; imprinting; Prader-Willi and Angelman syndromes.
+- Current bank contains 182 questions. Chapters 1–6 have completed the second-pass C2/C3 upgrade; Chapter 7 is next.

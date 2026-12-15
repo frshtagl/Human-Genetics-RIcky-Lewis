@@ -29,7 +29,7 @@
 - Three repeated assessment targets were redesigned so the bank tests distinct learning points rather than repeating the same recall fact.
 - Twelve additional question sets received more plausible, topic-relevant distractors.
 - Four further items were refocused to assess previously under-tested learning outcomes: Hardy–Weinberg carrier-frequency calculation, epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging.
-- Correct-answer positions are balanced across the current bank: **A=45, B=45, C=43, D=43**. Chapter 1 and Chapter 2 also avoid repeated four-question answer-position patterns.
+- Correct-answer positions are balanced across the current bank: **A=47, B=46, C=45, D=44**. Chapter 1 and Chapter 2 also avoid repeated four-question answer-position patterns.
 - The original bank remained at 138 during its first-pass audit. Chapters 2 and 3 subsequently added 38 mapped MCQs, bringing the current bank to 176.
 
 ## Target and distractor revisions
@@ -236,3 +236,25 @@ Calculation items state their assumptions and show the conditional steps. Distra
 The questions now assess lethal-genotype survivor ratios, population-level multiple alleles, ABO codominance, incomplete dominance, penetrance, pleiotropy, locus heterogeneity, complementation, the Bombay phenotype, epistasis, nuclear versus mitochondrial inheritance, heteroplasmy and tissue thresholds, crossing over, haplotype phase, recombination-frequency calculations, centimorgans, 50% recombination, LOD scores and linkage disequilibrium.
 
 Distractors target frequent errors: using the pre-selection rather than surviving-offspring denominator, confusing population allele diversity with an individual's genotype, conflating penetrance with expressivity, treating every mitochondrial disorder as maternally inherited, confusing parental and recombinant haplotypes, interpreting 50% recombination as proof of separate chromosomes, and treating a GWAS marker as necessarily causal.
+
+
+## Chapter 6 — C2/C3 MCQ upgrade (15 December 2026)
+
+**Status:** Rewrote the original nine items and added six application-focused items, for 15 MCQs total. The chapter's seven learning objectives are all represented.
+
+| Measure | Result |
+|---|---:|
+| MCQs after upgrade | 15 |
+| New MCQs added | 6 |
+| C2 — Understanding | 6 |
+| C3 — Application | 9 |
+| Intermediate | 6 |
+| Advanced | 9 |
+| Correct answer positions A / B / C / D | 4 / 4 / 4 / 3 |
+| Chapter learning outcomes represented | 7 of 7 |
+
+### Item-writing and coverage
+
+The bank now assesses chromosomal versus anatomical and identity dimensions, SRY–SOX9 signalling, AMH/testosterone/DHT, androgen-receptor insensitivity versus 5-alpha-reductase deficiency, X-linked recessive and dominant transmission, sex-limited traits, random and skewed X inactivation, cellular mosaicism, Barr-body counting, XIST, Y-linked transmission, imprinting versus anticipation, and the parent-of-origin mechanisms in Prader-Willi and Angelman syndromes.
+
+Clinical stems require the learner to locate the interrupted developmental step or calculate an offspring risk. Distractors distinguish hormone production from hormone response, X-linked from Y-linked transmission, random from skewed X inactivation, and imprinting from anticipation.
