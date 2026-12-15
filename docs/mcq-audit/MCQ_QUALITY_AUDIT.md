@@ -29,7 +29,7 @@
 - Three repeated assessment targets were redesigned so the bank tests distinct learning points rather than repeating the same recall fact.
 - Twelve additional question sets received more plausible, topic-relevant distractors.
 - Four further items were refocused to assess previously under-tested learning outcomes: Hardy–Weinberg carrier-frequency calculation, epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging.
-- Correct-answer positions are balanced across the current bank: **A=50, B=50, C=48, D=48**. Chapter 1 and Chapter 2 also avoid repeated four-question answer-position patterns.
+- Correct-answer positions are balanced across the current bank: **A=55, B=55, C=53, D=53**. Chapter 1 and Chapter 2 also avoid repeated four-question answer-position patterns.
 - The original bank remained at 138 during its first-pass audit. Chapters 2 and 3 subsequently added 38 mapped MCQs, bringing the current bank to 176.
 
 ## Target and distractor revisions
@@ -215,3 +215,24 @@ Chapter 3's existing short-answer self-test and answer explanations were retaine
 Questions now require interpretation of segregation, dominant and recessive transmission, conditional carrier probability, X-linked transmission, dosage sensitivity, dominant-negative effects, germline mosaicism, compound heterozygosity, independent pregnancy risks, mitochondrial heteroplasmy, gain-of-function, age-dependent penetrance, exome limitations, phenocopy, pedigree evidence, imprinting and variable expressivity.
 
 Calculation items state their assumptions and show the conditional steps. Distractors target common errors such as treating every pregnancy as dependent on the previous outcome, confusing transmission with penetrance, assuming a negative blood test excludes germline mosaicism, and confusing incomplete penetrance with variable expressivity.
+
+
+## Chapter 5 — C2/C3 MCQ upgrade (15 December 2026)
+
+**Status:** All 20 existing question IDs retained and rewritten to application-focused stems. No new questions were added and none were removed.
+
+| Measure | Result |
+|---|---:|
+| MCQs rewritten | 20 |
+| C2 — Understanding | 8 |
+| C3 — Application | 12 |
+| Intermediate | 8 |
+| Advanced | 12 |
+| Correct answer positions A / B / C / D | 5 / 5 / 5 / 5 |
+| Chapter learning outcomes represented | 11 of 11 |
+
+### Item-writing and coverage
+
+The questions now assess lethal-genotype survivor ratios, population-level multiple alleles, ABO codominance, incomplete dominance, penetrance, pleiotropy, locus heterogeneity, complementation, the Bombay phenotype, epistasis, nuclear versus mitochondrial inheritance, heteroplasmy and tissue thresholds, crossing over, haplotype phase, recombination-frequency calculations, centimorgans, 50% recombination, LOD scores and linkage disequilibrium.
+
+Distractors target frequent errors: using the pre-selection rather than surviving-offspring denominator, confusing population allele diversity with an individual's genotype, conflating penetrance with expressivity, treating every mitochondrial disorder as maternally inherited, confusing parental and recombinant haplotypes, interpreting 50% recombination as proof of separate chromosomes, and treating a GWAS marker as necessarily causal.

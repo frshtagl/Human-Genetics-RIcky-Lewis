@@ -215,7 +215,7 @@ Next chapter: Chapter 3.
 - Updated parser tests, Quiz chapter-filter tests, validator expected IDs, README, manifest, audit and handoff.
 - Current bank: 176 MCQs across all thirteen chapters. Chapters 2 and 3 retain their short-answer exercises.
 
-Next chapter: Chapter 5.
+Next chapter: Chapter 6.
 
 
 ### Chapter 4 — completed second pass
@@ -228,3 +228,15 @@ Next chapter: Chapter 5.
 - Current bank remains 176 MCQs; Chapters 1–4 have completed the C2/C3 upgrade.
 
 Next chapter: Chapter 5.
+
+
+### Chapter 5 — completed second pass
+
+- Rewrote all 20 existing MCQs without changing stable IDs or total bank count.
+- 8 C2 and 12 C3 questions; 8 Intermediate and 12 Advanced.
+- Mapped all eleven Chapter 5 learning outcomes and updated cognitive-level metadata.
+- Correct-answer positions A/B/C/D = 5/5/5/5, with no repeated four-item pattern.
+- Updated parser test, quality audit, manifest and handoff.
+- Current bank remains 176 MCQs; Chapters 1–5 have completed the C2/C3 upgrade.
+
+Next chapter: Chapter 6.
