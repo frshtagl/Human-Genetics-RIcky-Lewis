@@ -120,10 +120,17 @@ fn chapter_rows(chapters: &[StudyChapter]) -> ModelRc<ChapterRow> {
     )
 }
 
-fn one_liner_groups() -> ModelRc<OneLinerGroup> {
+fn one_liner_filter_matches(chapter_number: u32, chapter_filter: i32) -> bool {
+    chapter_filter == 0 || chapter_number as i32 == chapter_filter
+}
+
+fn one_liner_groups(chapter_filter: i32) -> ModelRc<OneLinerGroup> {
     let mut grouped = BTreeMap::<u32, (String, Vec<content::OneLiner>)>::new();
 
     for line in one_liners() {
+        if !one_liner_filter_matches(line.chapter_number, chapter_filter) {
+            continue;
+        }
         grouped
             .entry(line.chapter_number)
             .or_insert_with(|| (line.chapter_title.clone(), Vec::new()))
@@ -156,6 +163,25 @@ fn one_liner_groups() -> ModelRc<OneLinerGroup> {
             })
             .collect(),
     )
+}
+
+fn one_liner_summary(chapter_filter: i32) -> String {
+    if chapter_filter == 0 {
+        return format!(
+            "{} exam-focused revision points across all thirteen chapters. Choose a chapter for focused recall.",
+            one_liners().len()
+        );
+    }
+
+    let chapter_number = chapter_filter as u32;
+    let count = one_liner_counts().get(&chapter_number).copied().unwrap_or(0);
+    match chapters().into_iter().find(|chapter| chapter.number == chapter_number) {
+        Some(chapter) if count > 0 => format!(
+            "{} exam-focused revision points for Chapter {} · {}.",
+            count, chapter.number, chapter.title
+        ),
+        _ => "No one-liners are available for this chapter.".to_string(),
+    }
 }
 
 fn quiz_question_rows(questions: &[content::QuizQuestion]) -> ModelRc<QuizRow> {
@@ -841,13 +867,8 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
     let chapter_list = state.borrow().chapters.clone();
     ui.set_chapters(chapter_rows(&chapter_list));
     ui.set_drawer_sections(model(drawer_section_rows(&chapter_list)));
-    ui.set_one_liner_groups(one_liner_groups());
-    ui.set_one_liner_summary(
-        format!(
-            "{} exam-focused revision points across all thirteen chapters. Filter by chapter for focused recall.",
-            one_liners().len()
-        ).into()
-    );
+    ui.set_one_liner_groups(one_liner_groups(0));
+    ui.set_one_liner_summary(one_liner_summary(0).into());
     let initial_quiz_count = state.borrow().quiz_visible_indices.len();
     ui.set_quiz_questions(quiz_question_model);
     ui.set_quiz_current_question_index(0);
@@ -881,6 +902,14 @@ fn run_app(data_dir: PathBuf, book_dir: PathBuf) -> Result<(), Box<dyn std::erro
         *score_for_reset.borrow_mut() = (0, 0);
         if let Some(ui) = weak.upgrade() {
             ui.set_quiz_score_label("0 correct · 0 answered".into());
+        }
+    });
+
+    let weak = ui.as_weak();
+    ui.on_one_liner_filter_changed(move |chapter_filter| {
+        if let Some(ui) = weak.upgrade() {
+            ui.set_one_liner_groups(one_liner_groups(chapter_filter));
+            ui.set_one_liner_summary(one_liner_summary(chapter_filter).into());
         }
     });
 
@@ -1159,7 +1188,26 @@ mod chapter_navigation_tests {
     }
 
     #[test]
-    fn quiz_filter_keeps_all_questions_in_order_and_excludes_only_pending_short_answer_chapters() {
+    fn one_liner_filter_returns_all_or_only_the_selected_chapter() {
+        let lines = one_liners();
+        assert_eq!(
+            lines.iter().filter(|line| one_liner_filter_matches(line.chapter_number, 0)).count(),
+            780
+        );
+
+        for chapter in 1..=13 {
+            let selected = lines
+                .iter()
+                .filter(|line| one_liner_filter_matches(line.chapter_number, chapter))
+                .collect::<Vec<_>>();
+            assert_eq!(selected.len(), 60, "Chapter {chapter} should show exactly 60 points");
+            assert!(selected.iter().all(|line| line.chapter_number == chapter as u32));
+        }
+        assert!(!one_liner_filter_matches(1, 14));
+    }
+
+    #[test]
+    fn quiz_filter_keeps_all_questions_in_order_and_supports_all_thirteen_chapters() {
         let questions = all_quiz_questions();
         let all = quiz_indices_for_filter(&questions, 0);
         assert_eq!(all, (0..questions.len()).collect::<Vec<_>>());
@@ -1173,6 +1221,18 @@ mod chapter_navigation_tests {
                     .all(|index| questions[*index].chapter_number as i32 == chapter)
             );
         }
+    }
+
+    #[test]
+    fn chapter_ten_quiz_filter_returns_all_fifteen_questions_in_order() {
+        let questions = all_quiz_questions();
+        let filtered = quiz_indices_for_filter(&questions, 10);
+        assert_eq!(filtered.len(), 15);
+        let numbers = filtered
+            .iter()
+            .map(|index| questions[*index].question_number)
+            .collect::<Vec<_>>();
+        assert_eq!(numbers, (1..=15).collect::<Vec<_>>());
     }
 
     #[test]
