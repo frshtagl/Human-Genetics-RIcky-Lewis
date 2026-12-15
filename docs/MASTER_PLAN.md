@@ -279,4 +279,13 @@ Next chapter: Chapter 8.
 
 All seven objectives are represented across 15 questions (6 understanding, 9 application). The bank covers 195 questions across 13 chapters. The replication map now focuses on strand polarity, parental-strand inheritance and fragment completion.
 
-Next: review Chapter 10’s eight questions against its ten objectives, then continue through Chapters 11–13 in order.
+Chapter 10 is now upgraded to 15 C2/C3 questions covering all ten objectives; continue with Chapter 11, then Chapters 12–13.
+
+### Chapter 10 — C2/C3 upgrade and chapter-selection corrections
+
+- Rewrote all eight existing Chapter 10 MCQs without discarding their original learning targets and added seven application-focused questions, bringing Chapter 10 to 15 items.
+- All ten learning outcomes are mapped. The bank contains 6 C2 and 9 C3 items, with 8 Intermediate and 7 Advanced difficulty labels; answer positions A/B/C/D = 4/4/4/3.
+- Updated parser expectations, answer-position distribution, Chapter 10 parser assertions, learning-outcome map, cognitive-level map and asset validator. The total bank is now 202 MCQs.
+- Fixed One-liner chapter selection so the Rust model supplies only the selected chapter's group and the drawer and ComboBox share the same filter state.
+- Fixed Quiz labels for Chapters 2 and 3, which now correctly advertise both MCQs and retained short-answer practice. Inactive question cards collapse to zero height inside a zero-spacing layout while keeping their individual answer state.
+- Rust, manifest, content and Android workflow verification is required before treating this checkpoint as complete. Physical-device QA remains pending.
