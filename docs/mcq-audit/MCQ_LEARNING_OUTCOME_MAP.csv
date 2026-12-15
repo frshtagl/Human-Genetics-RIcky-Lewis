@@ -83,14 +83,21 @@ C09-Q12,LO07,Advanced,"Interpreting absent local coverage"
 C09-Q13,LO04,Advanced,"Tracking parental strands through two rounds"
 C09-Q14,LO05,Intermediate,"Why the lagging strand requires repeated priming"
 C09-Q15,LO07,Advanced,"Calculating mean depth and coverage breadth"
-C10-Q01,LO01,Basic,"Amino-acid side chain"
-C10-Q02,LO05,Intermediate,"Promoter disruption and transcription initiation"
-C10-Q03,LO07,Intermediate,"Aminoacyl-tRNA synthetase"
-C10-Q04,LO08,Intermediate,"Quaternary assembly versus the tertiary fold"
-C10-Q05,LO03,Intermediate,"Roles of mRNA, tRNA and catalytic rRNA"
-C10-Q06,LO06,Intermediate,"Interpreting the poly-U experiment"
-C10-Q07,LO10,Intermediate,"Signal-recognition particle and ER targeting"
-C10-Q08,LO10,Intermediate,"Ubiquitin-proteasome degradation"
+C10-Q01,LO01,Intermediate,R-group chemistry and protein stability
+C10-Q02,LO02,Advanced,Tissue-specific enhancer control of gene expression
+C10-Q03,LO03,Intermediate,snRNA and spliceosome function
+C10-Q04,LO04,Advanced,Enhancer loss and transcription initiation
+C10-Q05,LO05,Intermediate,Template-strand polarity and RNA synthesis
+C10-Q06,LO05,Intermediate,RNA polymerase II target specificity
+C10-Q07,LO06,Intermediate,Inference from the poly-U experiment
+C10-Q08,LO07,Advanced,Aminoacyl-tRNA synthetase editing and translation fidelity
+C10-Q09,LO07,Advanced,Ribosomal peptidyl-transferase activity
+C10-Q10,LO07,Intermediate,Stop-codon recognition and translation termination
+C10-Q11,LO08,Intermediate,Quaternary protein structure
+C10-Q12,LO09,Advanced,Chaperone-assisted folding and aggregation control
+C10-Q13,LO10,Advanced,SRP-dependent ER targeting
+C10-Q14,LO10,Advanced,N-linked glycosylation in ER protein processing
+C10-Q15,LO10,Intermediate,Polyubiquitin recognition and proteasomal degradation
 C11-Q01,LO02,Basic,"Transcriptome definition"
 C11-Q02,LO01,Intermediate,"Promoter DNA methylation"
 C11-Q03,LO03,Intermediate,"Histone marks and active promoters"
