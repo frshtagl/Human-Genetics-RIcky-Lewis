@@ -45,12 +45,19 @@ Mark every source, check, caveat and unresolved claim in this log. For content, 
 - **Chapter 12 §12.7.5:** Clarified that MSI-H in a colorectal tumour is not itself a Lynch diagnosis. Explained why acquired MLH1 methylation can produce the same result in a sporadic tumour, and why an inherited EPCAM deletion is relevant to MSH2. [GeneReviews: Lynch Syndrome, Diagnosis](https://www.ncbi.nlm.nih.gov/books/NBK1211/#hnpcc.Diagnosis) and [tumour interpretation table](https://www.ncbi.nlm.nih.gov/books/NBK1211/table/hnpcc.T.tumor_tissue_test_results_interp/) support these distinctions. No diagnostic thresholds or patient recommendations were added.
 - **Checks:** `git diff --check`; targeted check of section headings, cross-references, and unchanged MCQ sections in Chapters 9 and 12; pinned PlantUML renderer, study-asset validator, and release-contract validator. No native UI changes or hands-on testing.
 
+- **Batch 04 exact-commit CI:** [Rust checks](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49634989597) and [Android APK Builder](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49634989965) failed on `57d5d5f`. In both runs 48 Rust tests passed and two failed. The Chapter 9 shortcut removed the explicit phrase “Lynch syndrome” that both tests require; the Android job stopped before APK compilation.
+
+## Batch 05 — Restore Chapter 9’s explicit Lynch syndrome signpost
+
+- Retained the cross-chapter split: Chapter 9 §9.5.4 now names Lynch syndrome in its reference to Chapter 12 §12.7.5, where the detailed material lives. The existing Rust tests and release workflows were not changed. No new scientific claim beyond the [GeneReviews evidence cited in Batch 04](https://www.ncbi.nlm.nih.gov/books/NBK1211/).
+- **Checks:** `git diff --check`; replayed the Chapter 9 keyword assertions from both failing Rust tests against the failed and corrected source and confirmed the quiz block is unchanged. The pinned PlantUML renderer, study-asset validator and release-contract validator passed. The exact-commit Rust and Android workflows are the end-to-end check; neither substitutes for hands-on UI testing.
+
 ## Next review passes
 
 These are candidates, not findings. Prefer one coherent patch per pass. Record why a reviewed section did not need a change instead of adding content for its own sake.
 
 1. Chapters 4–5: first conditional-risk and linkage pass completed in Batch 02. Wider pedigree and penetrance checks remain optional after higher-priority issues.
 2. Chapters 9–12: initial quiz and DNA-repair overlap passes completed in Batches 03–04. The overview table and detailed mechanisms serve different purposes; no further deduplication there needed in this pass.
-3. Chapters 1–2 or 6–8: review one additional topic and its draft questions for claims, uncertainty, and redundant or obvious distractors.
+3. Before more content edits, check exact-commit Rust/Android CI for Batch 05. Then compare Chapter 7 Q3, Chapter 8 Q6 and Chapter 1 Q19, which overlap on interpreting a population-specific heritability estimate.
 4. Study UI: inspect quiz feedback, keyboard focus, and narrow-screen handling. Make changes only when an issue is reproducible and the native entry point can be exercised. Don't change styling for its own sake.
 5. Final: verify the branch HEAD and exact-SHA workflows, summarize completed and deferred work, and report the compare link and rollback guidance.

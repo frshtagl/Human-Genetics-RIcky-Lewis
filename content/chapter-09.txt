@@ -321,7 +321,7 @@ ATM signalling is prominent after double-strand breaks, whereas ATR signalling i
 
 Translesion synthesis allows specialised DNA polymerases to copy across some damaged templates when a normal replicative polymerase stalls. This is damage tolerance, not lesion removal; bypass can preserve replication but may be more error-prone. DNA polymerase eta, encoded by POLH, can bypass certain UV-induced lesions. In xeroderma pigmentosum variant (XP-V), POLH is defective even though the core NER pathway is intact.
 
-Interstrand crosslinks prevent strand separation and can stall a fork; the Fanconi-anemia network coordinates the response to this obstacle. BRCA1 and BRCA2 participate in homologous recombination. For repair disorders and the distinction between a tumour marker and an inherited condition, see Chapter 12, Section 12.7.5.
+Interstrand crosslinks prevent strand separation and can stall a fork; the Fanconi-anemia network coordinates the response to this obstacle. BRCA1 and BRCA2 participate in homologous recombination. For how inherited mismatch-repair deficiency relates to Lynch syndrome, and why a tumour marker alone cannot establish that diagnosis, see Chapter 12, Section 12.7.5.
 
 HIGH-YIELD FACTS
 
