@@ -27,12 +27,21 @@ Mark every source, check, caveat and unresolved claim in this log. For content, 
 - **Checks:** clean `git diff --check`; exact arithmetic, 40 unchanged answer keys, four options in each edited item, exactly two altered topic mappings, and all 226 mapping IDs unchanged. Ran the pinned PlantUML renderer, `python3 scripts/validate-study-assets.py` and `python3 scripts/validate-release-contract.py`. No UI changes or hands-on app test.
 - **Carry forward:** Inspect the exact-commit CI runs. Chapter 13 Q5 now differs from Chapter 3 Q14, but still overlaps with Chapter 3 Q15 on placental mosaicism; a distinct worked predictive-value question is a candidate for a later pass after source and mapping review.
 
+- **Batch 02 exact-commit CI:** On `dfa9a2b`, [Rust checks](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49609127888) and [Android APK Builder](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49609127946) passed. This was not hands-on app testing.
+
+## Batch 03 — Distinct questions on splicing and mobile DNA
+
+- **Chapter 12 Q9:** Replaced a second exon-length exercise with an RNA-junction interpretation item. The 4–6 junction shows exon 5 was skipped in those molecules, not that all RNA is altered or that the variant is pathogenic. Chapter 11 Q11 and Chapter 12 Q10 retain the frame exercises. [ClinGen SVI splicing recommendations](https://pubmed.ncbi.nlm.nih.gov/37352859/) support distinguishing observed RNA effects from clinical classification.
+- **Chapter 12, pseudogenes teaching note and Q12:** Instead of repeating Chapter 11 Q15 on Alu machinery, the learner now distinguishes an RNA-derived retrocopy from whole-gene DNA duplication using multiple sequence clues. [Esnault et al., Nature Genetics (2000)](https://pubmed.ncbi.nlm.nih.gov/10742098/) experimentally demonstrated LINE-mediated generation of copies displaying intron loss and a poly(A) tract. The clues do not determine whether a particular copy functions.
+- **Assessment trace:** Updated the assessed topics for `C12-Q09` and `C12-Q12`; same learning-outcome IDs, cognitive levels, difficulties and answer letters (B and B). No change to Chapter 11.
+- **Checks:** Clean `git diff --check`; verified that all Chapter 12 answer letters, counts and identifiers are unchanged, both changed items still have four distinct choices, and only their two topic labels changed. The pinned PlantUML renderer, study-asset checks and release-contract checks passed. No UI change or hands-on testing; check this commit's exact CI separately.
+
 ## Next review passes
 
 These are candidates, not findings. Prefer one coherent patch per pass. Record why a reviewed section did not need a change instead of adding content for its own sake.
 
 1. Chapters 4–5: first conditional-risk and linkage pass completed in Batch 02. Wider pedigree and penetrance checks remain optional after higher-priority issues.
-2. Chapters 9–12: first remove concrete quiz overlap. Chapter 11 Q11 and Chapter 12 Q9 both use a skipped 93-base coding exon; Chapter 12 Q9 and Q10 both calculate frame from length. Chapter 11 Q15 and Chapter 12 Q12 both ask how Alu gets machinery. Keep one foundational item per mechanism and make the other assess a different consequence, preserving or explicitly correcting the outcome map. Then review Chapter 9 §9.5 against Chapter 12 §12.7 for overlapping repair teaching.
+2. Chapters 9–12: first quiz-overlap pass completed in Batch 03. Next, compare Chapter 9 §9.5 with Chapter 12 §12.7 and distinguish repair mechanism from clinical/application material without removing useful context.
 3. Chapters 1–2 or 6–8: review one additional topic and its draft questions for claims, uncertainty, and redundant or obvious distractors.
 4. Study UI: inspect quiz feedback, keyboard focus, and narrow-screen handling. Make changes only when an issue is reproducible and the native entry point can be exercised. Don't change styling for its own sake.
 5. Final: verify the branch HEAD and exact-SHA workflows, summarize completed and deferred work, and report the compare link and rollback guidance.
