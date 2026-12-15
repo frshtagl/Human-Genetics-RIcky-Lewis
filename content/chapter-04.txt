@@ -489,65 +489,88 @@ SHORT-ANSWER QUESTIONS
 
 MCQ SELF-TEST
 
-1. The physical basis of Mendel's law of segregation is: A. DNA replication during S phase B. Separation of homologous chromosomes during meiosis I C. Separation of sister chromatids during mitosis only D. Random fertilization alone
-Answer: B. Homologous chromosomes carrying the two alleles separate during meiosis I.
+1. A heterozygous parent transmits one allele at an autosomal locus to each gamete. Which meiotic event physically explains the separation of the two alleles? A. DNA replication during S phase. B. Separation of homologous chromosomes during meiosis I. C. Separation of sister chromatids during mitosis only. D. Random fertilization alone.
+Answer: B. The two alleles occupy homologous chromosomes. Their separation during meiosis I is the physical basis of Mendel's law of segregation. DNA replication copies the alleles but does not separate homologous chromosomes; random fertilization occurs later and is not the segregation mechanism.
 
-2. A heterozygous autosomal dominant individual has children with a non-carrier partner. The transmission probability per pregnancy is: A. 25% B. 75% C. 100% D. 50%
-Answer: D. Each gamete from the heterozygous parent has a 1/2 probability of carrying the variant.
+2. An individual is heterozygous for a fully penetrant autosomal dominant pathogenic variant and has a child with a partner who does not carry it. What is the probability that each child inherits the variant? A. 25%. B. 75%. C. 50%. D. 100%.
+Answer: C. A heterozygous parent produces gametes carrying the variant or the reference allele with equal probability. Each pregnancy therefore has a 50% transmission probability. The outcome of one pregnancy does not change the probability in the next pregnancy.
 
-3. Two heterozygous carriers of a fully penetrant autosomal recessive condition have a child. The probability of an affected genotype is: A. 1/2 B. 1/3 C. 3/4 D. 1/4
-Answer: D. The affected genotype requires inheritance of the pathogenic allele from both parents.
+3. Two parents are confirmed heterozygous carriers for the same fully penetrant autosomal recessive disorder. What is the probability that each pregnancy produces a child with the affected genotype? A. 50%. B. 75%. C. 25%. D. 100%.
+Answer: C. Each carrier parent has a one-in-two chance of transmitting the pathogenic allele. The affected genotype requires both parents to transmit it, so the probability is 1/2 × 1/2 = 1/4. The 3/4 probability refers to an unaffected genotype, not an affected child.
 
-4. The carrier probability for an unaffected sibling of an affected individual in a typical autosomal recessive family with two confirmed carrier parents is: A. 2/3 B. 1/4 C. 1/2 D. 3/4
-Answer: A. Excluding the affected genotype leaves three equally likely genotype combinations, two of which are carriers.
+4. An unaffected sibling of a child with an autosomal recessive condition is assessed. Both parents are confirmed carriers, and penetrance is complete. What is the sibling's probability of being a carrier? A. 2/3. B. 1/4. C. 1/2. D. 3/4.
+Answer: A. The possible offspring genotypes are 1/4 affected, 1/2 carrier and 1/4 non-carrier. Once the sibling is known to be unaffected, the affected category is excluded; two of the three remaining equally likely outcomes are carriers. This conditional 2/3 probability depends on the stated carrier-parent model.
 
-5. Which observation is incompatible with transmission of the same X-linked variant from father to son? A. Affected mother and affected son B. Affected father and affected daughter C. Carrier mother and affected son D. Affected father and affected son through the father's X chromosome
-Answer: D. A father transmits his Y chromosome, not his X chromosome, to a son.
+5. A pedigree shows an affected father and an affected son. The family assumes that the son inherited the father's X-linked pathogenic variant directly. Which interpretation is correct? A. A father transmits his X chromosome to every son. B. The father transmits his X chromosome only when the mother is unaffected. C. X-linked variants pass from father to son when penetrance is complete. D. Direct father-to-son transmission of an X-linked allele is not possible; the son's variant would need another explanation, such as maternal transmission or a de novo event.
+Answer: D. A father normally transmits his Y chromosome, not his X chromosome, to a son. An affected father passes his X chromosome to all daughters, but not directly to sons. The son's variant may have been inherited from the mother or arisen de novo; a negative maternal blood test does not always exclude germline mosaicism.
 
-6. A dominant disease caused by insufficient product from one functional gene copy is: A. Codominance B. Complementation C. Haploinsufficiency D. Independent assortment
-Answer: C. One functional copy does not supply enough product for normal function.
+6. A heterozygous loss-of-function variant in a dosage-sensitive gene causes disease even though one normal gene copy remains. The normal copy does not produce enough functional product to maintain normal physiology. Which mechanism is demonstrated? A. Haploinsufficiency. B. Dominant-negative effect. C. Gain-of-function. D. Genomic imprinting.
+Answer: A. Haploinsufficiency occurs when one functional copy of a gene is insufficient to provide the required amount of product. A dominant-negative variant instead interferes with the normal product, while gain-of-function increases or alters activity. Imprinting refers to parent-of-origin-dependent expression.
 
-7. An altered protein that interferes with the normal protein made by the other allele demonstrates: A. Haploinsufficiency B. Dominant-negative effect C. Gain-of-function effect D. Recessive loss-of-function effect
-Answer: B. The altered product disrupts the function of the normal product.
+7. A mutant protein subunit joins a multimeric complex with normal subunits and renders the entire complex nonfunctional. Which mechanism best explains the dominant phenotype? A. Haploinsufficiency. B. Recessive loss-of-function. C. Dominant-negative effect. D. Germline mosaicism.
+Answer: C. A dominant-negative product interferes with the function of the normal protein, often by entering a multimeric complex and disrupting it. Haploinsufficiency reflects insufficient dosage without necessarily poisoning the normal product. Germline mosaicism concerns the distribution of a variant among reproductive cells.
 
-8. A variant present in some parental germ cells but absent from sampled parental blood is an example of: A. Germline mosaicism B. Somatic mosaicism confined to a non-reproductive tissue C. Constitutional heterozygosity present in essentially all cells D. Parent-of-origin-dependent gene expression
-Answer: A. Gonadal mosaicism can create recurrence risk even when blood testing is negative.
+8. Two children in a family carry the same pathogenic variant, but the parent's blood test does not detect it. Which mechanism can explain recurrence in more than one child? A. A phenocopy in both children. B. Germline mosaicism in the parent. C. Variable expressivity in the parent. D. A somatic variant confined to the parent's skin.
+Answer: B. Germline mosaicism means that a variant is present in a proportion of a parent's germ cells but may be absent from the sampled blood. It can therefore be transmitted to more than one child despite a negative blood result. A skin-limited somatic variant would not ordinarily explain transmission through gametes.
 
-9. Two different pathogenic variants in the same gene, one on each homolog, are: A. Compound heterozygous B. Homozygous C. Hemizygous D. Hemizygous dominant
-Answer: A. The two different alleles are in trans and can produce a recessive disorder.
+9. A child with an autosomal recessive condition has two different pathogenic variants in the same gene, one inherited from each parent and located on opposite homologous chromosomes. How should the genotype be described? A. Compound heterozygous in trans. B. Homozygous. C. Hemizygous. D. Compound heterozygous in cis.
+Answer: A. Compound heterozygosity describes two different variants in the same gene. When they are in trans, each homolog carries one pathogenic variant, which can disrupt both gene copies and cause a recessive condition. Variants in cis are on the same chromosome and do not by themselves establish that both homologs are affected.
 
-10. The probability of two independent carrier-by-carrier pregnancies both producing an affected child is: A. 1/4 B. 1/8 C. 1/16 D. 1/2
-Answer: C. Multiply 1/4 by 1/4.
+10. A couple are both carriers of the same autosomal recessive condition. Assuming independent pregnancies and complete penetrance, what is the probability that two consecutive children are both affected? A. 1/4. B. 1/8. C. 1/2. D. 1/16.
+Answer: D. The affected-child probability is 1/4 in each pregnancy. Because the pregnancies are independent, the probability that both children are affected is 1/4 × 1/4 = 1/16. The first child's outcome does not alter the genetic probability for the second pregnancy.
 
-11. A mother carrying a pathogenic mitochondrial DNA variant may transmit it to: A. Children of both sexes, with the same mutant load in every child B. Children of any sex, with variable mutant load and expression C. Daughters only, because sons cannot inherit mitochondrial DNA D. Only children who show symptoms at birth
-Answer: B. Mitochondrial DNA is usually maternally inherited. Heteroplasmy and the mitochondrial bottleneck can produce different mutant loads and clinical expression among offspring.
+11. A mother carries a heteroplasmic pathogenic mitochondrial DNA variant. Which counselling statement is most accurate? A. Only sons can inherit the variant. B. Children of either sex may inherit maternal mitochondrial DNA, but mutant load and clinical expression can vary. C. The father transmits mitochondrial DNA variants to all daughters. D. Every child must inherit exactly the same proportion of mutant mitochondrial DNA.
+Answer: B. Mitochondrial DNA is usually maternally inherited, so children of either sex may receive the variant. Heteroplasmy and the mitochondrial bottleneck can produce different mutant loads among offspring and tissues, contributing to variable clinical expression. Fathers do not ordinarily transmit mitochondrial DNA.
 
-12. Which mechanism is associated with an altered protein having increased or new activity? A. Gain of function B. Loss of function C. Haploinsufficiency only D. Nondisjunction
-Answer: A. Gain-of-function variants increase, alter or misregulate activity.
+12. A receptor variant causes signalling even when its ligand is absent. Which functional class best describes the variant? A. Loss-of-function. B. Gain-of-function. C. Haploinsufficiency. D. Recessive null allele.
+Answer: B. Constitutive signalling in the absence of the normal ligand is a gain-of-function effect because the protein has increased or inappropriate activity. A loss-of-function variant reduces or abolishes activity; haploinsufficiency describes insufficient dosage from one functional copy.
 
-13. A grandfather is heterozygous for an autosomal dominant variant. His daughter is untested, and her phenotype is unknown. Neither her mother nor her child's father carries the variant. If penetrance is 80% by age 50, what is the chance that her child develops symptoms due to this variant by 50? A. 25% B. 20% C. 40% D. 80%
-Answer: B. The variant must pass from grandfather to daughter (1/2) and from daughter to child (1/2). The child has a 25% chance of inheriting it. Multiplying by 0.80 gives a 20% chance of symptoms by 50.
+13. A grandfather is heterozygous for an autosomal dominant pathogenic variant. His daughter has not been tested, the child's other parent does not carry the variant, and penetrance is 80% by age 50. What is the probability that the child develops symptoms due to this variant by age 50? A. 80%. B. 40%. C. 20%. D. 25%.
+Answer: C. The variant must pass from the grandfather to his daughter (1/2) and from the daughter to the child (1/2), giving a 1/4 inheritance probability. Applying 80% penetrance by age 50 gives 1/4 × 0.80 = 0.20, or 20%. The calculation distinguishes variant transmission from clinical expression.
 
-14. A negative exome result: A. Excludes all genetic disease B. Excludes every structural variant C. Means no variant was identified within the test's technical and interpretive scope D. Proves the condition is environmental
-Answer: C. Every test has limits in coverage, variant detection and interpretation.
+14. A patient with a suspected inherited disorder has a negative exome result. Which conclusion is justified? A. All genetic causes have been excluded. B. Every structural and repeat expansion variant has been excluded. C. The condition must be environmental. D. No reportable variant was identified within the assay's validated coverage, detection and interpretation scope; additional evaluation may still be appropriate.
+Answer: D. A negative exome means that the test did not identify a reportable variant within its technical and interpretive scope. Coverage gaps, some structural variants, repeat expansions, regulatory variants and currently uninterpretable findings may not be resolved by exome sequencing. A negative result does not exclude every genetic cause.
 
-15. A heterozygous mother carries an X-linked recessive variant and the father is unaffected. Among daughters, what proportion are expected to inherit the variant and be carriers? A. 0% B. 25% C. 100% D. 50%
-Answer: D. Each daughter receives one X chromosome from her mother; a heterozygous mother transmits the variant to half of her daughters on average.
+15. A heterozygous mother carries an X-linked recessive pathogenic variant and the father is unaffected. Among their daughters, what proportion is expected to inherit the variant? A. 50%. B. 0%. C. 25%. D. 100%.
+Answer: A. Each daughter receives the father's X chromosome and one of the mother's two X chromosomes. A heterozygous mother transmits the variant-bearing X to half of her daughters on average, so the expected carrier proportion is 50%. The probability is not 100% simply because the mother carries the variant.
 
-16. Which is the best definition of a phenocopy? A. Variable expressivity of the same pathogenic variant B. Incomplete penetrance of an inherited pathogenic variant C. An environmental or different cause that produces a similar phenotype D. A de novo variant in the gene usually associated with the disorder
-Answer: C. Similar clinical appearances can arise from different causes.
+16. A patient develops a phenotype resembling a known inherited syndrome, but testing finds no causal variant in the syndrome-associated gene. An environmental exposure is identified that can produce similar features. What is this situation called? A. Variable expressivity. B. Incomplete penetrance. C. Anticipation. D. Phenocopy.
+Answer: D. A phenocopy is a phenotype that resembles a genetically determined condition but arises from a different cause, such as an environmental exposure. Variable expressivity describes different severity among people with the same genetic condition, while incomplete penetrance means that some people with the variant do not show the phenotype.
 
-17. A pedigree is best considered: A. A graphical record that proves a specific variant is pathogenic by itself B. A substitute for molecular testing and clinical examination C. A complete measure of penetrance from one individual D. A hypothesis-generating family record that must be interpreted with clinical and molecular evidence
-Answer: D. Pedigrees support hypotheses but rarely prove the molecular diagnosis alone.
+17. A pedigree shows a condition in three successive generations. What is the most appropriate use of this observation? A. It proves that a specific DNA variant is pathogenic. B. It establishes 100% penetrance in every age group. C. It replaces clinical assessment and molecular testing. D. It supports an inheritance hypothesis that should be evaluated alongside clinical findings and molecular evidence.
+Answer: D. A pedigree helps identify patterns consistent with dominant, recessive, X-linked or other inheritance, and guides testing and counselling. It cannot by itself establish the molecular cause or prove that a particular variant is pathogenic. Clinical and molecular evidence remain necessary.
 
-18. Genomic imprinting means: A. Random monoallelic expression unrelated to parental origin B. Maternal inheritance of mitochondrial DNA C. Expression of selected genes depends on parent of origin D. X-chromosome inactivation
-Answer: C. Parent-of-origin marks regulate expression at selected loci.
+18. A disease-associated gene is expressed when its allele is inherited from the father but is largely silent when the same allele is inherited from the mother. Which mechanism best explains this pattern? A. Random X-chromosome inactivation. B. Genomic imprinting. C. Mitochondrial inheritance. D. Codominance.
+Answer: B. Genomic imprinting is parent-of-origin-dependent gene expression caused by epigenetic marks that differ between maternally and paternally inherited alleles. It is not the same as random X-chromosome inactivation, mitochondrial inheritance or codominant expression.
 
-19. If an unaffected sibling's carrier probability is 2/3 and the reproductive partner's carrier probability for the same gene is 1/20, the affected-child risk is: A. 1/120 B. 1/20 C. 1/40 D. 1/60
-Answer: A. Multiply 2/3 × 1/20 × 1/4.
+19. An unaffected sibling of a person with an autosomal recessive disorder has a 2/3 carrier probability. The reproductive partner has a 1/20 carrier probability for a pathogenic variant in the same gene. What is the probability of an affected child? A. 1/30. B. 1/60. C. 1/120. D. 1/240.
+Answer: C. The risk is the product of the sibling's carrier probability, the partner's carrier probability and the 1/4 affected-child probability if both are carriers: 2/3 × 1/20 × 1/4 = 1/120. Each factor represents a separate conditional step in the risk calculation.
 
-20. Two relatives carry the same pathogenic variant but show different severity of the associated condition. This is best described as: A. Incomplete penetrance B. Variable expressivity C. Locus heterogeneity D. Anticipation
-Answer: B. Variable expressivity describes differences in severity or clinical features among people who express a condition associated with the same genetic cause.
+20. Two relatives carry the same pathogenic variant and both express the associated condition, but one has mild features and the other has severe disease. Which term best describes this difference? A. Variable expressivity. B. Incomplete penetrance. C. Phenocopy. D. Locus heterogeneity.
+Answer: A. Variable expressivity describes differences in severity or clinical features among individuals who express a condition associated with the same genetic cause. Incomplete penetrance concerns whether the phenotype is present at all, while phenocopy and locus heterogeneity describe different causes or genetic loci.
+
+ANSWER KEY QUICK LIST
+1. B
+2. C
+3. C
+4. A
+5. D
+6. A
+7. C
+8. B
+9. A
+10. D
+11. B
+12. B
+13. C
+14. D
+15. A
+16. D
+17. D
+18. B
+19. C
+20. A
+
 
 GLOSSARY
 Allele — one version of a DNA sequence at a locus.

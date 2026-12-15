@@ -866,7 +866,7 @@ mod tests {
                 question.stem
             );
         }
-        assert_eq!(distribution, [45, 45, 43, 43]);
+        assert_eq!(distribution, [50, 50, 48, 48]);
 
         // Prevent a visible A-B-C-D answer cycle from making the bank guessable.
         for (chapter, answers) in answers_by_chapter {
@@ -941,6 +941,14 @@ mod tests {
         assert_eq!(chapter_three.options[1], "Meiosis I separates homologous chromosomes while sister chromatids remain joined; meiosis II separates sister chromatids.");
         assert_eq!(chapter_three.correct_option, 1);
         assert!(chapter_three.explanation.contains("reductional division"));
+
+        let chapter_four = questions.iter()
+            .find(|question| question.chapter_number == 4 && question.question_number == 1)
+            .expect("Chapter 4 C2/C3 bank is parsed from inline choices");
+        assert_eq!(chapter_four.stem, "A heterozygous parent transmits one allele at an autosomal locus to each gamete. Which meiotic event physically explains the separation of the two alleles?");
+        assert_eq!(chapter_four.options[1], "Separation of homologous chromosomes during meiosis I.");
+        assert_eq!(chapter_four.correct_option, 1);
+        assert!(chapter_four.explanation.contains("law of segregation"));
 
         let chapter_six = questions.iter()
             .find(|question| question.chapter_number == 6 && question.question_number == 1)
