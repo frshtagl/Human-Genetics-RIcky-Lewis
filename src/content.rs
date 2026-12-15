@@ -221,14 +221,14 @@ fn parse_letter_explanation(value: &str) -> Option<(usize, String)> {
     Some((index, explanation))
 }
 
-/// Parse every existing MCQ format across Chapters 1 and 4–13.
+/// Parse every existing MCQ format across Chapters 1–2 and 4–13.
 ///
 /// Supported source layouts:
 /// - separate A–D option lines with an inline Answer line (Chapters 1, 4 and 5);
 /// - separate A–D option lines followed by a numbered answer key (Chapters 6–9);
 /// - inline A–D choices with an inline Answer line (Chapters 10–13).
 ///
-/// Chapters 2 and 3 intentionally retain their short-answer self-tests.
+/// Chapters 2 and 3 retain their short-answer self-tests; Chapter 2 also has a separate MCQ section.
 pub fn all_quiz_questions() -> Vec<QuizQuestion> {
     let mut parsed_questions = Vec::new();
 
@@ -866,7 +866,7 @@ mod tests {
                 question.stem
             );
         }
-        assert_eq!(distribution, [35, 35, 34, 34]);
+        assert_eq!(distribution, [40, 40, 38, 38]);
 
         // Prevent a visible A-B-C-D answer cycle from making the bank guessable.
         for (chapter, answers) in answers_by_chapter {
@@ -889,10 +889,10 @@ mod tests {
     #[test]
     fn all_existing_mcqs_are_parsed_with_four_options_and_verified_answers() {
         let questions = super::all_quiz_questions();
-        assert_eq!(questions.len(), 138, "The existing chapter files should yield 138 distinct MCQs");
+        assert_eq!(questions.len(), 156, "The chapter files should yield 156 distinct MCQs");
 
         let expected_counts = [
-            (1, 25), (4, 20), (5, 20), (6, 9), (7, 10), (8, 10), (9, 12),
+            (1, 25), (2, 18), (4, 20), (5, 20), (6, 9), (7, 10), (8, 10), (9, 12),
             (10, 8), (11, 8), (12, 8), (13, 8),
         ];
         for (chapter, expected) in expected_counts {
@@ -903,8 +903,8 @@ mod tests {
             );
         }
 
-        assert!(!questions.iter().any(|question| question.chapter_number == 2 || question.chapter_number == 3),
-            "Short-answer self-tests must not be misclassified as MCQs");
+        assert!(!questions.iter().any(|question| question.chapter_number == 3),
+            "Chapter 3 short-answer self-test must not be misclassified as MCQs");
 
         for question in &questions {
             assert!(!question.stem.is_empty());
@@ -925,6 +925,14 @@ mod tests {
         assert_eq!(chapter_one.stem, "A DNA strand is written 5′-ATGCCAT-3′. Which sequence is its complementary strand when the answer is also written 5′ to 3′?");
         assert_eq!(chapter_one.options[0], "5′-ATGGCAT-3′");
         assert_eq!(chapter_one.correct_option, 0);
+
+        let chapter_two = questions.iter()
+            .find(|question| question.chapter_number == 2 && question.question_number == 1)
+            .expect("Chapter 2 question 1 is parsed without replacing its short-answer test");
+        assert_eq!(chapter_two.stem, "A primary spermatocyte before meiosis I and a mature sperm cell are sampled from the same individual. Which statement correctly compares their ploidy?");
+        assert_eq!(chapter_two.options[0], "The primary spermatocyte is diploid (46 chromosomes), whereas the mature sperm is haploid (23).");
+        assert_eq!(chapter_two.correct_option, 0);
+        assert!(chapter_two.explanation.contains("meiosis"));
 
         let chapter_six = questions.iter()
             .find(|question| question.chapter_number == 6 && question.question_number == 1)

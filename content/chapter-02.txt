@@ -517,6 +517,83 @@ Answer: Proteins, nucleic acids and polysaccharides are polymers of amino acids,
 Why it matters: The four-class biological-molecule grouping should not be confused with the chemical definition of a polymer.
 
 
+MCQ SELF-TEST
+
+1. A primary spermatocyte before meiosis I and a mature sperm cell are sampled from the same individual. Which statement correctly compares their ploidy? A. The primary spermatocyte is diploid (46 chromosomes), whereas the mature sperm is haploid (23). B. Both are haploid because they belong to the germ line. C. Both are diploid because they come from the same person. D. The primary spermatocyte is haploid and the sperm is diploid.
+Answer: A. A primary spermatocyte remains diploid before the reductional divisions of meiosis, whereas a mature sperm is haploid. Being part of the germ line does not mean that every germ cell is already haploid. B confuses germline identity with ploidy, C ignores meiosis, and D reverses the relationship.
+
+2. A hepatocyte and a neuron from the same person contain essentially the same nuclear DNA but produce different sets of proteins. Which mechanism best explains this difference? A. Each cell type inherits a different complete genome from the zygote. B. Neurons permanently delete every gene needed by the liver. C. Cell-specific transcription factors and chromatin states activate different gene-expression programs. D. Every differentiated cell has a different chromosome number.
+Answer: C. Differentiated cells generally retain the same inherited genome but express different subsets of genes through regulatory networks, transcription factors and chromatin states. A and D incorrectly suggest that ordinary differentiation changes the entire chromosome complement, while B describes gene deletion as the general mechanism.
+
+3. A bacterial cell is observed to translate mRNA even though it has no membrane-bound nucleus. Which statement best explains the observation? A. Ribosomes are found only in eukaryotic cells, so the observation must be contamination. B. Prokaryotic cells lack a membrane-bound nucleus but contain ribosomes that synthesize proteins. C. Bacteria translate proteins inside mitochondria. D. Translation can occur only after DNA has entered a nucleus.
+Answer: B. Ribosomes are present in both prokaryotic and eukaryotic cells. Prokaryotes lack a membrane-bound nucleus; their DNA occupies a nucleoid region, and transcription and translation can be closely coupled. A and D incorrectly make a nucleus essential for translation, while C assigns bacteria an organelle they do not possess.
+
+4. A student calls a triglyceride a true polymer because it contains three fatty acids. Which correction is most accurate? A. All lipids are polymers of glucose. B. A triglyceride is a polypeptide made from three amino acids. C. A triglyceride consists of glycerol esterified to three fatty acids; lipids are a major biomolecule class but are not generally repeating covalent polymers. D. Lipids contain no covalent bonds.
+Answer: C. A triacylglycerol has a glycerol backbone linked by ester bonds to three fatty acids. This does not make it a polymer of repeating identical monomer units in the same sense as proteins, nucleic acids or polysaccharides. A and B confuse lipid chemistry with carbohydrate or protein structure, and D is false because lipids contain covalent bonds.
+
+5. A newly synthesized protein destined for secretion contains an N-terminal signal peptide. Which route most accurately describes its entry into the secretory pathway? A. It is completed on a free ribosome, enters the nucleus and is then transferred to the Golgi. B. Signal recognition particle binds the signal peptide, targets the ribosome to rough ER, and the protein enters the ER before Golgi processing and vesicular secretion. C. It is synthesized inside the Golgi and transferred backward to smooth ER. D. It is translated inside a lysosome and released through the plasma membrane.
+Answer: B. The signal recognition particle recognizes the emerging signal peptide and directs the translating ribosome to the rough ER. The nascent protein enters the ER for folding and early processing, then moves through the Golgi and secretory vesicles. A bypasses the normal entry step, while C and D place protein synthesis in the wrong organelles.
+
+6. Fibroblasts have a defect in the enzyme that adds mannose-6-phosphate tags to many lysosomal hydrolases. Several hydrolases are secreted outside the cell, and undegraded material accumulates in lysosomes. Which process is primarily disrupted? A. Acidification of lysosomes by proton pumps. B. Import of proteins into the nucleus. C. Attachment of ribosomes to smooth ER. D. Golgi-dependent mannose-6-phosphate tagging and receptor-mediated sorting of hydrolases toward lysosomes.
+Answer: D. Mannose-6-phosphate tags added in the Golgi allow sorting receptors to direct many lysosomal hydrolases to endosomes and lysosomes. Without the tag, enzymes may be secreted rather than delivered to lysosomes, causing intracellular storage. A would affect lysosomal pH, but it does not explain the characteristic mis-sorting and secretion of multiple hydrolases.
+
+7. In an epithelial cell, glucose enters down its concentration gradient through GLUT1, while the Na⁺/K⁺ ATPase moves sodium out and potassium in against their gradients using ATP. Which classification is correct? A. GLUT1 mediates facilitated diffusion; the Na⁺/K⁺ ATPase performs primary active transport. B. GLUT1 performs simple diffusion; the pump performs secondary active transport. C. GLUT1 performs primary active transport; the pump mediates facilitated diffusion. D. Both processes are simple diffusion because both involve membrane proteins.
+Answer: A. GLUT1 is a carrier that allows glucose to move down its concentration gradient without directly using ATP, so the process is facilitated diffusion. The Na⁺/K⁺ ATPase directly hydrolyses ATP to move three Na⁺ out and two K⁺ into the cell against their gradients, making it primary active transport. B, C and D misclassify one or both mechanisms.
+
+8. A growth factor binds a receptor tyrosine kinase on the plasma membrane. Which early intracellular event most directly follows ligand binding? A. The receptor becomes a ribosome and begins translating the growth factor. B. Receptors dimerize and phosphorylate tyrosine residues on their cytoplasmic tails, creating docking sites for signalling proteins. C. DNA replication begins before any signalling proteins are activated. D. All receptor molecules are immediately degraded in lysosomes.
+Answer: B. Ligand binding commonly promotes receptor tyrosine kinase dimerization and trans-autophosphorylation. The resulting phosphotyrosines recruit intracellular signalling proteins and initiate downstream pathways. A confuses receptors with ribosomes, C skips the signalling cascade, and D is not the immediate defining activation event.
+
+9. A child has recurrent respiratory infections, chronic sinusitis, infertility and situs inversus. Testing identifies defective dynein arms in motile cilia. Which cellular structure is directly affected? A. Actin microfilaments that form the contractile ring. B. Intermediate filaments that provide tensile strength. C. Centromeric DNA that organizes chromosome attachment. D. The microtubule-based axoneme of cilia and flagella, whose dynein motors generate movement.
+Answer: D. Motile cilia contain an organized microtubule axoneme with dynein motor arms that generate sliding and bending. Defective ciliary motion can impair mucociliary clearance and reproductive function; laterality defects may also occur. Actin supports structures such as microvilli and contractile rings, while intermediate filaments provide mechanical strength.
+
+10. A diploid human cell has 46 duplicated chromosomes at metaphase. At anaphase, separase cleaves cohesin and sister chromatids separate. Before cytokinesis, how many chromosomes are present in the whole cell? A. 46 chromosomes, each with two sister chromatids. B. 92 chromosomes, each consisting of one chromatid. C. 23 chromosomes, each consisting of one chromatid. D. 184 chromosomes, each consisting of two chromatids.
+Answer: B. Before anaphase, the cell has 46 chromosomes and 92 sister chromatids. When cohesin is cleaved and sister chromatids separate, each chromatid is counted as an individual chromosome, so the single cell temporarily contains 92 chromosomes before cytokinesis. Each future daughter cell receives 46. A describes the metaphase state, while C and D give incorrect counts.
+
+11. A cell sustains DNA damage during G1, and p53 becomes stabilized. Which response is most likely? A. p53 induces p21, which inhibits cyclin-CDK activity and delays entry into S phase; irreparable damage may lead to apoptosis. B. p53 activates DNA replication so the cell can bypass the damaged region. C. p53 immediately doubles the chromosome number. D. p53 converts all damaged cells into stem cells.
+Answer: A. Activated p53 can increase p21 expression, inhibiting cyclin-CDK complexes and enforcing cell-cycle arrest so damage can be assessed or repaired. If damage is irreparable, p53-dependent pathways may promote apoptosis. B and C would propagate genomic damage rather than control it, and D is not a normal checkpoint response.
+
+12. A stem-cell line can generate derivatives of ectoderm, mesoderm and endoderm but cannot by itself generate all extraembryonic lineages needed to form an entire organism. What is its developmental potency? A. Totipotent. B. Multipotent. C. Unipotent. D. Pluripotent.
+Answer: D. Pluripotent cells can generate cell types from all three embryonic germ layers but do not independently form a complete organism with all extraembryonic tissues. Totipotent cells have broader potential, multipotent cells are more lineage-restricted, and unipotent cells produce one principal lineage.
+
+13. A hematopoietic stem cell remains quiescent in bone marrow and later proliferates after tissue injury. Which explanation best accounts for this regulated behaviour? A. Stem-cell fate is determined only by DNA sequence, so local signals have no role. B. The marrow niche supplies local cellular, extracellular and biochemical cues that regulate quiescence, self-renewal and lineage output. C. A stem-cell niche is a chromosome region where spindle microtubules attach. D. Quiescence means irreversible terminal differentiation.
+Answer: B. A stem-cell niche includes neighbouring stromal and vascular cells, extracellular matrix and local signalling molecules. These cues help regulate stem-cell retention, quiescence, self-renewal and differentiation. A ignores the microenvironment, C confuses a niche with a kinetochore, and D confuses reversible quiescence with terminal differentiation.
+
+14. Fibroblasts are reprogrammed using OCT4, SOX2, KLF4 and c-MYC and begin expressing pluripotency markers. Before using these induced pluripotent stem cells (iPSCs) for disease modelling, what is the most appropriate next step? A. Assume that marker expression guarantees clinical safety. B. Use the cells without checking whether reprogramming altered their genome. C. Confirm only that the cells divide rapidly. D. Assess genomic integrity, residual reprogramming-vector status, pluripotency and their ability to differentiate into the intended cell type.
+Answer: D. Expression of pluripotency markers is not sufficient to establish that an iPSC line is suitable for research or clinical translation. Quality control should assess genomic stability, reprogramming-related changes, pluripotency and directed differentiation capacity. Rapid growth alone does not establish cell identity or safety, and reprogramming does not remove all risks.
+
+15. After antibiotic exposure, the organisms present in a patient's gut and the genes represented in their community both change. Which distinction is correct? A. Microbiota refers to the microorganisms themselves, whereas microbiome commonly includes their genes and functional context. B. Microbiome refers only to the host's nuclear DNA. C. Microbiota refers only to microbial genes, not organisms. D. Microbiota and microbiome always have exactly the same meaning in every scientific context.
+Answer: A. Microbiota usually describes the microorganisms inhabiting a particular environment, while microbiome is often used for those organisms together with their genetic and functional context. Usage can vary between fields, but the distinction is useful when discussing community composition versus community gene content. B and C confuse host and microbial material, while D ignores variation in terminology.
+
+16. Which statement correctly describes the nucleosome, the basic repeating unit of chromatin? A. Approximately 147 base pairs of DNA wrap around a histone octamer containing two copies each of H2A, H2B, H3 and H4; histone H1 associates with linker DNA. B. RNA wraps around a ribosome to form the nucleosome. C. Histone H1 alone forms the central octamer around which all DNA is wrapped. D. Nucleosomes form only during metaphase and disappear completely during interphase.
+Answer: A. The nucleosome core contains a histone octamer with two copies each of H2A, H2B, H3 and H4, around which roughly 147 base pairs of DNA are wrapped. Histone H1 associates with linker DNA and helps higher-order packaging. B and C assign the wrong molecules or histone composition, and chromatin remains present in interphase.
+
+17. A chromosome has an intact centromeric DNA region, but spindle microtubules cannot attach properly during cell division. Which structure is most likely defective? A. Telomere. B. Nucleosome. C. Kinetochore. D. Lysosome.
+Answer: C. The kinetochore is a multiprotein complex assembled at the centromere and provides the attachment interface for spindle microtubules. The centromere is the underlying chromosome region, while telomeres protect chromosome ends and nucleosomes package DNA. A lysosome is an intracellular digestive organelle.
+
+18. Cells show progressive chromosome-end shortening followed by end-to-end chromosome fusions and genome instability. Which structure has most likely lost its protective function? A. Centromere. B. Kinetochore. C. Telomere. D. Nucleolus.
+Answer: C. Telomeres are repetitive DNA-protein structures that protect chromosome ends from being treated as broken DNA and from inappropriate end-to-end fusion. Progressive telomere erosion can contribute to senescence, cell-cycle arrest or genomic instability. Centromeres organize chromosome segregation, kinetochores attach to spindle microtubules, and the nucleolus is involved in ribosome biogenesis.
+
+ANSWER KEY QUICK LIST
+1. A
+2. C
+3. B
+4. C
+5. B
+6. D
+7. A
+8. B
+9. D
+10. B
+11. A
+12. D
+13. B
+14. D
+15. A
+16. A
+17. C
+18. C
+
+
 GLOSSARY
 
 Aneuploidy — Gain or loss of individual chromosomes rather than complete chromosome sets.

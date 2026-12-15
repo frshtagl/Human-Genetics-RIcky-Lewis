@@ -42,13 +42,13 @@ if invalid_counts:
     raise SystemExit("Every chapter must have exactly 60 one-liners; invalid counts: " +
                      ", ".join(f"{chapter} ({counts[chapter]})" for chapter in invalid_counts))
 
-# Validate the MCQ-to-learning-outcome map. Chapters 2 and 3 intentionally
-# retain short-answer exercises and are therefore not part of this MCQ bank.
+# Validate the MCQ-to-learning-outcome map. Chapters 2 and 3 retain their
+# short-answer exercises; Chapter 2 also has a separate MCQ section.
 MCQ_MAP = ROOT / "docs" / "mcq-audit" / "MCQ_LEARNING_OUTCOME_MAP.csv"
-EXPECTED_MCQ_COUNTS = {1: 25, 4: 20, 5: 20, 6: 9, 7: 10, 8: 10, 9: 12,
+EXPECTED_MCQ_COUNTS = {1: 25, 2: 18, 4: 20, 5: 20, 6: 9, 7: 10, 8: 10, 9: 12,
                        10: 8, 11: 8, 12: 8, 13: 8}
 # Number of learning outcomes in the corresponding chapter objective block.
-LEARNING_OUTCOME_COUNTS = {1: 16, 4: 9, 5: 11, 6: 7, 7: 9, 8: 8, 9: 7,
+LEARNING_OUTCOME_COUNTS = {1: 16, 2: 11, 4: 9, 5: 11, 6: 7, 7: 9, 8: 8, 9: 7,
                            10: 10, 11: 6, 12: 15, 13: 13}
 expected_ids = {
     f"C{chapter:02d}-Q{question:02d}"
@@ -88,9 +88,9 @@ missing_ids = sorted(expected_ids - mapped_ids)
 unexpected_ids = sorted(mapped_ids - expected_ids)
 if missing_ids or unexpected_ids:
     raise SystemExit(f"{MCQ_MAP}: incomplete MCQ mapping; missing={missing_ids}, unexpected={unexpected_ids}")
-if len(mapped_ids) != 138:
-    raise SystemExit(f"{MCQ_MAP}: expected 138 mapped MCQs, found {len(mapped_ids)}")
-print("Validated 138 MCQ learning-outcome mappings and provisional difficulty labels: " +
+if len(mapped_ids) != 156:
+    raise SystemExit(f"{MCQ_MAP}: expected 156 mapped MCQs, found {len(mapped_ids)}")
+print("Validated 156 MCQ learning-outcome mappings and provisional difficulty labels: " +
       ", ".join(f"{level}={difficulty_counts[level]}" for level in ("Basic", "Intermediate", "Advanced")) + ".")
 
 sources = sorted(MINDMAP_SOURCE.glob("chapter-*.puml"))

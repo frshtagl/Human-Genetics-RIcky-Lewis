@@ -1336,6 +1336,16 @@ mod chapter_navigation_tests {
     }
 
     #[test]
+    fn chapter_two_mcqs_are_available_in_the_quiz_filter_while_short_answers_remain() {
+        let questions = all_quiz_questions();
+        let chapter_two = quiz_indices_for_filter(&questions, 2);
+        assert_eq!(chapter_two.len(), 18);
+        assert!(chapter_two.iter().all(|index| questions[*index].chapter_number == 2));
+        assert!(quiz_indices_for_filter(&questions, 3).is_empty());
+        assert_eq!(quiz_indices_for_filter(&questions, 0).len(), 156);
+    }
+
+    #[test]
     fn chapter_two_keeps_its_verified_section_and_stem_cell_hierarchy() {
         let chapter = chapters().into_iter().find(|chapter| chapter.number == 2)
             .expect("Chapter 2 is embedded");
