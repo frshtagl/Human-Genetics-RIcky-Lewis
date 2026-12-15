@@ -391,7 +391,7 @@
       },
       {
         "step": 15,
-        "task": "Wire all 195 structured MCQs into the Quiz UI with chapter filtering, selectable answers, per-question feedback, explanations, reset and session scoring; preserve short-answer practice in Chapters 2 and 3.",
+        "task": "Wire all 202 structured MCQs into the Quiz UI with chapter filtering, selectable answers, per-question feedback, explanations, reset and session scoring; preserve short-answer practice in Chapters 2 and 3.",
         "status": "completed"
       },
       {
@@ -401,7 +401,7 @@
       },
       {
         "step": 17,
-        "task": "Synchronise README, manifest, master plan, AI handoff and curriculum with the verified 138-question interactive Quiz and latest CI evidence.",
+        "task": "Synchronise README, manifest, master plan, AI handoff and curriculum with the verified 202-question interactive Quiz and latest CI evidence.",
         "status": "completed"
       },
       {
@@ -465,7 +465,7 @@
       "Chapters 10–13 follow the supplied textbook learning outcomes and section structure, with explanations, revision material and explained MCQs.",
       "All thirteen chapters appear in the One-liners tab with exactly 60 distinct, non-duplicative, exam-focused points per chapter.",
       "At least one PlantUML mindmap covers each of the thirteen chapters; new maps render to local SVG and open in the existing zoom/pan viewer.",
-      "The Quiz presents all 195 MCQs across all thirteen chapters with chapter filtering, selectable options, per-question feedback, verified answers, explanations, session scoring and reset; Chapters 2 and 3 retain separate short-answer self-tests.",
+      "The Quiz presents all 202 MCQs across all thirteen chapters with chapter filtering, selectable options, per-question feedback, verified answers, explanations, session scoring and reset; Chapters 2 and 3 retain separate short-answer self-tests.",
       "Teal, violet and amber accent palettes work alongside the existing light/dark mode.",
       "Manifest validation, Rust checks and tests, signed ARM64 APK build and signed AAB build pass on the final commit.",
       "Physical-device interaction QA verifies navigation, anchors, font sizing, theme palette, quiz and mindmap pan/zoom.",
@@ -483,8 +483,7 @@
       "Do not add unrelated study systems, simulations or AI features during this milestone.",
       "Use the existing 138 MCQs as the first source for Quiz expansion; do not generate duplicate or unsupported answer keys. Keep Chapters 2 and 3 short-answer self-tests distinct.",
       "The owner has requested a chapter-by-chapter C2/C3 MCQ upgrade across all thirteen chapters. Preserve existing short-answer exercises in Chapters 2 and 3 while adding dedicated MCQ sections when those chapters are reached; do not delete or replace the short-answer work."
-    ],
-    "completion_criteria": []
+    ]
   },
   "future_roadmap": [
     {
