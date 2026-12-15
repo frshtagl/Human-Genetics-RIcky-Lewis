@@ -324,32 +324,68 @@ ACTIVE RECALL
 
 MCQ SELF-TEST
 
-1. Which statement best describes SRY? A. It encodes AMH. B. It converts testosterone into DHT. C. It encodes a transcription factor that helps initiate testis development. D. It is located in the pseudoautosomal region of the X chromosome.
-Answer: C. SRY encodes a transcription factor that helps initiate the testis-development network, including SOX9. It is not a hormone or steroid-converting enzyme.
+1. A patient has a 46,XY karyotype. Which conclusion is scientifically justified? A. It establishes the person's gender identity and sexual orientation. B. It describes sex-chromosome complement but does not alone establish gonadal anatomy, hormone response, gender identity or sexual orientation. C. It proves typical external genital development. D. It confirms normal androgen-receptor function.
+Answer: B. A karyotype describes chromosome constitution. Gonadal development, internal and external anatomy, hormone synthesis and response are additional biological levels; gender identity and sexual orientation cannot be inferred from a chromosome result alone. A, C and D overstate what a karyotype establishes.
 
-2. Which hormone causes regression of the Müllerian ducts in typical testis development? A. DHT B. AMH C. Oestrogen D. Prolactin
-Answer: B. AMH from Sertoli cells promotes Müllerian-duct regression. Testosterone supports Wolffian-duct development; DHT has an important role in external genital development.
+2. An embryo has a 46,XY karyotype, but the SRY gene is nonfunctional. Which early developmental event is most directly impaired? A. Initiation of the testis-development network, including activation of SOX9. B. Regression of the Müllerian ducts by AMH. C. Conversion of testosterone to DHT in target tissues. D. XIST-mediated silencing of one X chromosome.
+Answer: A. In the common 46,XY pathway, SRY encodes a transcription factor that helps initiate the testis-development network, including SOX9. AMH production, testosterone conversion and X inactivation occur through other mechanisms and do not replace the initial testis-determining signal.
 
-3. In the usual 46,XX/46,XY inheritance model, which parent transmits the Y chromosome to an XY child? A. Mother B. Either parent C. Father D. Both parents
-Answer: C. In the usual 46,XX/46,XY model, the father contributes the Y chromosome to an XY child; the mother contributes an X chromosome.
+3. In typical testis development, which pairing of cell type and signal is correct? A. Sertoli cells produce testosterone, while Leydig cells produce AMH. B. Both cell types produce DHT as their main signal. C. Leydig cells produce AMH, while Sertoli cells produce oestrogen. D. Sertoli cells produce AMH, while Leydig cells produce testosterone.
+Answer: D. Sertoli cells produce anti-Müllerian hormone (AMH), which promotes Müllerian-duct regression. Leydig cells produce testosterone, which supports Wolffian-duct development. In relevant tissues, 5-alpha-reductase converts testosterone to DHT, which is important for external genital development.
 
-4. A heterozygous mother carries an X-linked recessive allele and the father is unaffected. What is the risk that a son is affected? A. 50% B. 0% C. 25% D. 100%
-Answer: A. Each son receives his only X chromosome from his mother; a heterozygous mother transmits the altered allele to half of her sons on average.
+4. A 46,XY individual has testes and produces testosterone, but target tissues cannot respond normally to androgens; external genital development is typically female-appearing. Which mechanism best explains this presentation? A. Complete absence of the SRY gene. B. Failure of AMH secretion by Sertoli cells. C. Defective androgen-receptor function causing complete androgen insensitivity. D. Isolated failure of testosterone-to-DHT conversion with a normal androgen receptor.
+Answer: C. In complete androgen insensitivity, testes may produce testosterone and DHT, but the androgen receptor cannot transmit the signal normally. In 5-alpha-reductase type 2 deficiency, conversion of testosterone to DHT is impaired while the receptor may remain functional. These mechanisms should not be conflated.
 
-5. Which statement about a sex-limited trait is correct? A. Its gene must be on the Y chromosome. B. It is expressed only in one sex, although the allele may be transmitted by either sex. C. It is always recessive in females. D. It cannot be autosomal.
-Answer: B. The gene can be autosomal or sex-linked; expression is restricted to a sex-specific structure or function.
+5. A heterozygous mother carries an X-linked recessive pathogenic allele, and the father is unaffected. What is the probability that each son is affected, assuming complete penetrance? A. 0%. B. 25%. C. 100%. D. 50%.
+Answer: D. A son receives his X chromosome from his mother and his Y chromosome from his father. A heterozygous mother transmits the pathogenic X to half of her sons on average, giving a 50% affected risk under the stated assumptions.
 
-6. What is the main function of X inactivation? A. To remove one X chromosome from every cell. B. To change DNA sequence in the inactive X. C. To prevent meiosis. D. To balance expression of many X-linked genes in cells with more than one X.
-Answer: D. X inactivation reduces the dosage difference for many X-linked genes. It does not remove the chromosome or change its DNA sequence.
+6. An affected father carries an X-linked dominant pathogenic variant, while the mother is unaffected and does not carry it. Assuming complete penetrance, which offspring pattern is expected? A. All sons inherit the variant and no daughters inherit it. B. All daughters inherit the variant and no sons inherit it directly from their father. C. Half of sons and half of daughters inherit the variant. D. Only the eldest child inherits the variant.
+Answer: B. A father transmits his X chromosome to every daughter and his Y chromosome to every son. Therefore, all daughters inherit his X-linked variant, whereas sons do not inherit that X chromosome directly from him. The result assumes the mother does not carry the variant and penetrance is complete.
 
-7. The XIST gene is important because it: A. Encodes a protein that activates transcription from both X chromosomes B. Recruits SRY to the X chromosome C. Encodes an enzyme that reactivates the inactive X chromosome D. produces RNA that helps coat and silence the X chromosome from which it is transcribed.
-Answer: D. XIST is a long non-coding RNA that helps establish silencing across the X chromosome.
+7. A trait is expressed only in males, but its allele can be transmitted by either parent and the gene is autosomal. Which term best describes the trait? A. Y-linked. B. X-linked recessive. C. Sex-limited. D. Sex-linked dominant.
+Answer: C. A sex-limited trait is expressed in only one sex because the relevant anatomy, hormones or physiology differs, although the allele may be carried and transmitted by either sex. A Y-linked trait must be on the Y chromosome and is transmitted through the paternal line.
 
-8. Prader-Willi syndrome classically results from loss of: A. the normally active paternal contribution in the imprinted chromosome 15 region. B. Loss of maternal UBE3A expression in neurons C. Deletion of the short arm of chromosome 5 D. A maternally inherited mitochondrial DNA deletion
-Answer: A. The syndrome reflects loss of expression of genes that are normally active from the paternal chromosome 15 contribution.
+8. A heterozygous female has patches of cells expressing different alleles of an X-linked gene. Which mechanism best explains this cellular mosaic pattern? A. Every cell permanently loses one X chromosome. B. The two X chromosomes exchange their entire DNA sequences after birth. C. All cells express both X chromosomes equally for every gene. D. Random X inactivation occurs early in development, and descendant cells retain the same inactive X.
+Answer: D. Early random X inactivation creates cell populations in which either the maternal or paternal X is largely inactive. The inactivation pattern is generally maintained in descendant cells, producing a mosaic of cell lineages. It does not normally remove the chromosome or exchange whole genomes.
 
-9. Which statement best distinguishes genomic imprinting from anticipation? A. Imprinting is caused only by DNA deletion. B. Imprinting changes expression according to parental origin; anticipation often reflects repeat expansion across generations. C. Anticipation is parent-specific methylation. D. They are identical terms.
-Answer: B. Imprinting is parent-of-origin-dependent gene expression. Anticipation is a generational pattern often associated with unstable repeat expansion.
+9. A cell has a 47,XXX karyotype. How many Barr bodies are expected in a typical somatic nucleus, assuming the usual X-inactivation rule? A. Two. B. One. C. Three. D. None.
+Answer: A. The usual rule is that the number of Barr bodies equals the number of X chromosomes minus one. A 47,XXX cell therefore has two inactive X chromosomes and typically two Barr bodies. The rule is a useful approximation; genes that escape X inactivation remain expressed.
+
+10. A woman carries an X-linked pathogenic variant but shows substantial clinical features because the X chromosome carrying the normal allele is preferentially inactivated in the affected tissue. Which mechanism best explains her presentation? A. Complete deletion of the X chromosome carrying the variant. B. Skewed X inactivation. C. Y-linked inheritance. D. Mitochondrial heteroplasmy.
+Answer: B. Skewed X inactivation occurs when one X chromosome is inactivated in a substantially larger proportion of cells than the other. If the X carrying the normal allele is preferentially silenced in a relevant tissue, the pathogenic allele may be expressed in more cells and a heterozygous female may show clinical features.
+
+11. A father has a pathogenic variant in a gene located in the non-pseudoautosomal region of the Y chromosome. Which transmission pattern is expected? A. All sons may inherit the variant, while daughters do not inherit the paternal Y chromosome. B. All daughters inherit the variant, while sons do not. C. Half of daughters and half of sons inherit it. D. Only sons of carrier mothers inherit it.
+Answer: A. A father transmits his Y chromosome to his sons and his X chromosome to his daughters. A Y-linked variant in the non-pseudoautosomal region can therefore pass from father to son, not from father to daughter. The statement assumes the variant is present in the transmitted Y chromosome.
+
+12. The XIST gene is expressed from the X chromosome that becomes inactive. What is the main role of its product? A. It encodes a steroid-converting enzyme. B. It activates SRY and SOX9. C. It produces a long non-coding RNA that helps coat and silence the X chromosome from which it is transcribed. D. It removes the inactive X chromosome from the nucleus.
+Answer: C. XIST produces a long non-coding RNA that helps initiate and spread silencing across the X chromosome from which it is expressed. It does not encode a hormone enzyme, activate the testis-determining pathway or remove the chromosome.
+
+13. A condition shows parent-of-origin-dependent gene expression, whereas another becomes more severe or begins earlier in successive generations because of unstable repeat expansion. Which distinction is correct? A. The first reflects genomic imprinting; the second is anticipation. B. Both are forms of X inactivation. C. The first is always mitochondrial inheritance; the second is codominance. D. Both require a chromosome deletion.
+Answer: A. Genomic imprinting is parent-of-origin-dependent expression associated with epigenetic marks on maternal or paternal alleles. Anticipation is a generational pattern often associated with unstable repeat expansions. They are distinct mechanisms and should not be used interchangeably.
+
+14. A child has Prader-Willi syndrome caused by loss of expression from the normally active paternal chromosome 15 region. Which related parent-of-origin defect is classically associated with Angelman syndrome? A. Loss of paternal SRY expression. B. Loss of maternal mitochondrial DNA. C. Loss of maternal UBE3A expression in neurons. D. Loss of both copies of the androgen receptor.
+Answer: C. Prader-Willi syndrome commonly reflects loss of expression of genes normally active from the paternal 15q11-q13 contribution. Angelman syndrome classically involves loss of maternal UBE3A expression in neurons. The same chromosomal region can therefore produce different syndromes depending on parent of origin and the affected gene-expression pattern.
+
+15. A mother is heterozygous for an X-linked recessive variant (XᴺXᵐ), and the father is affected (XᵐY). What proportion of their daughters is expected to be affected, assuming complete penetrance? A. 0%. B. 50%. C. 25%. D. 100%.
+Answer: B. Every daughter receives the father's Xᵐ chromosome. Half are expected to receive the mother's Xᵐ and be XᵐXᵐ, while the other half receive Xᴺ and are heterozygous carriers. Therefore, 50% of daughters are expected to be affected under the stated assumptions.
+
+ANSWER KEY QUICK LIST
+1. B
+2. A
+3. D
+4. C
+5. D
+6. B
+7. C
+8. D
+9. A
+10. B
+11. A
+12. C
+13. A
+14. C
+15. B
+
 
 GLOSSARY
 

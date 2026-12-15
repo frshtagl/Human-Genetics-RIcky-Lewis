@@ -1342,7 +1342,7 @@ mod chapter_navigation_tests {
         let chapter_three = quiz_indices_for_filter(&questions, 3);
         assert_eq!(chapter_three.len(), 20);
         assert!(chapter_three.iter().all(|index| questions[*index].chapter_number == 3));
-        assert_eq!(quiz_indices_for_filter(&questions, 0).len(), 176);
+        assert_eq!(quiz_indices_for_filter(&questions, 0).len(), 182);
     }
 
     #[test]

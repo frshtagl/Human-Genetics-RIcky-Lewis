@@ -39,15 +39,15 @@ C05-Q17,LO10,Intermediate,"Centimorgan as a genetic map unit"
 C05-Q18,LO10,Advanced,"Interpretation of recombination frequency near 50%"
 C05-Q19,LO10,Advanced,"LOD score as a likelihood ratio for linkage"
 C05-Q20,LO11,Advanced,"Linkage disequilibrium and GWAS marker tagging"
-C06-Q01,LO02,Basic,"SRY and testis differentiation"
-C06-Q02,LO02,Basic,"AMH and Müllerian-duct regression"
-C06-Q03,LO03,Basic,"Y-chromosome transmission"
-C06-Q04,LO07,Intermediate,"X-linked recessive risk in sons"
-C06-Q05,LO04,Intermediate,"Sex-limited traits"
-C06-Q06,LO05,Intermediate,"X-inactivation and dosage compensation"
-C06-Q07,LO05,Intermediate,"XIST and X-chromosome silencing"
-C06-Q08,LO06,Intermediate,"Imprinted expression and Prader–Willi syndrome"
-C06-Q09,LO06,Intermediate,"Imprinting versus anticipation"
+C06-Q01,LO01,Intermediate,"Chromosomal constitution versus gonadal, anatomical and identity dimensions"
+C06-Q02,LO02,Advanced,"SRY loss and initiation of the SOX9 testis-development network"
+C06-Q03,LO02,Intermediate,"Sertoli-cell AMH versus Leydig-cell testosterone"
+C06-Q04,LO02,Advanced,"Androgen-receptor insensitivity versus 5-alpha-reductase deficiency"
+C06-Q05,LO03,Advanced,"X-linked recessive risk in sons of a heterozygous mother"
+C06-Q06,LO03,Advanced,"X-linked dominant transmission from affected father"
+C06-Q07,LO04,Intermediate,"Sex-limited trait versus sex-linked inheritance"
+C06-Q08,LO05,Advanced,"Random X inactivation and cellular mosaicism"
+C06-Q09,LO05,Advanced,"Barr-body number from X-chromosome count"
 C07-Q01,LO01,Basic,"Complex-trait definition"
 C07-Q02,LO02,Intermediate,"Quantitative trait locus"
 C07-Q03,LO03,Intermediate,"Population-specific heritability"
@@ -175,3 +175,9 @@ C03-Q17,LO10,Advanced,Multifactorial adult-onset disease risk
 C03-Q18,LO11,Intermediate,LMNA, progerin and Hutchinson-Gilford progeria
 C03-Q19,LO10,Advanced,PCSK9 gain-of-function versus loss-of-function
 C03-Q20,LO03,Advanced,Independent-assortment chromosome-combination calculation
+C06-Q10,LO05,Advanced,Skewed X inactivation and manifesting carrier phenotype
+C06-Q11,LO03,Intermediate,Y-linked transmission from father to sons
+C06-Q12,LO05,Intermediate,XIST long non-coding RNA and chromosome silencing
+C06-Q13,LO06,Intermediate,Genomic imprinting versus anticipation
+C06-Q14,LO06,Advanced,Parent-of-origin mechanisms in Prader-Willi and Angelman syndromes
+C06-Q15,LO07,Advanced,Risk calculation in an X-linked recessive cross with an affected father
