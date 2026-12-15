@@ -1,7 +1,7 @@
 # MCQ Quality Audit
 
 **Audit date:** 15 December 2026  
-**Scope:** All 156 current parsed MCQs in Chapters 1, 2 and 4–13. Chapter 2 retains its short-answer exercise alongside MCQs; Chapter 3 remains short-answer-only pending its chapter pass.
+**Scope:** All 176 current parsed MCQs across Chapters 1–13. Chapters 2 and 3 retain their original short-answer exercises alongside their new MCQ banks.
 
 ## Coverage
 
@@ -9,6 +9,7 @@
 |---|---|---:|---|
 | 1 — The Information in a Human Genome | C01-Q01–C01-Q25 | 25 | Rewritten: 9 C2 and 16 C3; all 16 learning outcomes mapped; distractor and rationale review completed |
 | 2 — Cells, biological molecules, stem cells and chromosome architecture | C02-Q01–C02-Q18 | 18 | New bank: 8 C2 and 10 C3; all 11 learning outcomes mapped; short-answer self-test retained |
+| 3 — Meiosis, development, prenatal genetics and aging | C03-Q01–C03-Q20 | 20 | New bank: 8 C2 and 12 C3; all 11 learning outcomes mapped; short-answer self-test retained |
 | 4 — Single-gene Inheritance | C04-Q01–C04-Q20 | 20 | First-pass scientific review passed |
 | 5 — Beyond Mendel's Laws | C05-Q01–C05-Q20 | 20 | First-pass scientific review passed |
 | 6 — Sex Development and Imprinting | C06-Q01–C06-Q09 | 9 | First-pass scientific review passed |
@@ -19,7 +20,7 @@
 | 11 — Gene Expression and Epigenetics | C11-Q01–C11-Q08 | 8 | First-pass scientific review passed |
 | 12 — Gene Mutation | C12-Q01–C12-Q08 | 8 | First-pass scientific review passed |
 | 13 — Chromosomes | C13-Q01–C13-Q08 | 8 | First-pass scientific review passed |
-| **Total** | **156 unique IDs** | **156** | **Original 138 baseline reviewed; all 156 mapped; 43 C2/C3-upgraded** |
+| **Total** | **176 unique IDs** | **176** | **Original 138 baseline reviewed; all 176 mapped; 63 C2/C3-upgraded** |
 
 ## First-pass findings
 
@@ -28,8 +29,8 @@
 - Three repeated assessment targets were redesigned so the bank tests distinct learning points rather than repeating the same recall fact.
 - Twelve additional question sets received more plausible, topic-relevant distractors.
 - Four further items were refocused to assess previously under-tested learning outcomes: Hardy–Weinberg carrier-frequency calculation, epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging.
-- Correct-answer positions are balanced across the current bank: **A=40, B=40, C=38, D=38**. Chapter 1 and Chapter 2 also avoid repeated four-question answer-position patterns.
-- The original bank remained at 138 during its first-pass audit. Chapter 2 subsequently added 18 mapped MCQs, bringing the current bank to 156.
+- Correct-answer positions are balanced across the current bank: **A=45, B=45, C=43, D=43**. Chapter 1 and Chapter 2 also avoid repeated four-question answer-position patterns.
+- The original bank remained at 138 during its first-pass audit. Chapters 2 and 3 subsequently added 38 mapped MCQs, bringing the current bank to 176.
 
 ## Target and distractor revisions
 
@@ -168,3 +169,28 @@ Distractors are built around common confusions (ploidy versus germline identity,
 ### Assessment-format preservation
 
 Chapter 2's existing short-answer self-test and answer explanations were retained. The new `MCQ SELF-TEST` is a separate section parsed by the existing Quiz parser. Chapter 3 remains short-answer-only until its own chapter pass.
+
+
+## Chapter 3 — C2/C3 MCQ bank (15 December 2026)
+
+**Status:** Complete first pass; 20 new MCQs added as a separate section. The existing 13-question short-answer self-test remains unchanged.
+
+| Measure | Result |
+|---|---:|
+| MCQs added | 20 |
+| C2 — Understanding | 8 |
+| C3 — Application | 12 |
+| Intermediate | 8 |
+| Advanced | 12 |
+| Correct answer positions A / B / C / D | 5 / 5 / 5 / 5 |
+| Chapter learning outcomes represented | 11 of 11 |
+
+### Item-writing and coverage
+
+The bank assesses reductional versus equational division, crossing over, independent assortment, nondisjunction, gametogenesis, oocyte arrest, fertilization and polyspermy, preimplantation development, trophoblast and inner cell mass, germ-layer derivatives, embryonic/fetal timing, gestational dating, critical developmental periods, teratogen risk, cfDNA screening, CVS/amniocentesis and confined placental mosaicism, maternal-age-related aneuploidy, multifactorial adult-onset risk, LMNA/progerin and PCSK9 functional direction.
+
+The calculation question explicitly limits the (2^{23}) result to independent assortment before crossing over. Prenatal questions distinguish screening from diagnosis and placental sampling from fetal-cell sampling. Risk questions avoid deterministic interpretation of maternal age, family history or risk alleles.
+
+### Assessment-format preservation
+
+Chapter 3's existing short-answer self-test and answer explanations were retained. The new `MCQ SELF-TEST` is a separate section parsed by the existing Quiz parser. All thirteen chapters now have an MCQ bank.
