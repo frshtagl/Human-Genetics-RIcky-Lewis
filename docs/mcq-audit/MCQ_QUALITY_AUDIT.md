@@ -316,3 +316,71 @@ Revised Q01–Q12 and added Q13–Q15. All seven chapter objectives are assessed
 - Each explanation states the decisive mechanism and addresses the tempting near-miss options. Correct-answer positions are balanced A/B/C/D = 4/4/4/3, with no three identical consecutive positions and no repeated four-question pattern.
 - The full bank now contains 202 MCQs. Chapters 1–10 have completed the C2/C3 upgrade (178 questions); Chapters 11–13 remain for the next passes.
 - Chapter 12 Q17 additionally tests homologous recombination versus non-homologous end joining in a cell-cycle context, completing explicit coverage of the double-strand break repair learning outcome.
+
+## Chapter 11 — C2/C3 MCQ upgrade (15 December 2026)
+
+**Status:** Rewrote all eight existing items and added seven new questions, for 15 total. All six learning outcomes are represented.
+
+| Measure | Result |
+|---|---:|
+| MCQs after upgrade | 15 |
+| Existing questions revised | 8 |
+| New questions added | 7 |
+| C2 — Understanding | 6 |
+| C3 — Application | 9 |
+| Intermediate | 9 |
+| Advanced | 6 |
+| Correct answer positions A / B / C / D | 4 / 4 / 4 / 3 |
+| Chapter learning outcomes represented | 6 of 6 |
+
+### Item-writing and coverage
+
+The revised bank covers trophoblast differentiation, developmental globin switching, transcriptome/proteome discordance, mitotic epigenetic memory, DNMT1 maintenance methylation, histone acetylation and residue-specific methylation, canonical miRNA processing, RISC-mediated repression, microprotein evidence, exon-frame interpretation, nonsense-mediated decay, endogenous retroviral remnants, snRNA function, and autonomous LINE versus non-autonomous SINE activity. Distractors target the errors that different cell types require different DNA sequences, all histone methylation is repressive, RNA abundance equals protein abundance, microproteins are noncoding RNAs, and inherited endogenous retroviral sequence proves active infection.
+
+## Chapter 12 — C2/C3 MCQ upgrade (15 December 2026)
+
+**Status:** Rewrote all eight existing items and added nine new questions, for 17 total. All 15 learning outcomes are represented.
+
+| Measure | Result |
+|---|---:|
+| MCQs after upgrade | 17 |
+| Existing questions revised | 8 |
+| New questions added | 9 |
+| C2 — Understanding | 6 |
+| C3 — Application | 11 |
+| Intermediate | 10 |
+| Advanced | 7 |
+| Correct answer positions A / B / C / D | 5 / 4 / 4 / 4 |
+| Chapter learning outcomes represented | 15 of 15 |
+
+### Item-writing and coverage
+
+The bank tests mutation-versus-mutant terminology, polymorphism frequency without assuming benignity, gonadal mosaicism, HbS versus beta-thalassaemia, collagen triple-helix glycine substitutions, DMD reading-frame correlations, spontaneous versus induced damage, transition/transversion and missense classification, splice-exon frame arithmetic, frameshift versus in-frame deletion, pseudogene-mediated recombination, Alu/LINE-1 mobility, enhancer-position effects, conditional G6PD haemolysis, lesion-specific damage and repair (NER, MGMT and MMR), homologous recombination versus non-homologous end joining, and VUS interpretation. Edge cases include negative parental blood testing despite possible gonadal mosaicism, an in-frame deletion that still removes a functional domain, a common variant that is not automatically benign, and a VUS in a patient whose phenotype appears compatible.
+
+## Chapter 13 — C2/C3 MCQ upgrade (15 December 2026)
+
+**Status:** Rewrote all eight existing items and added eight new questions, for 16 total. All 13 learning outcomes are represented.
+
+| Measure | Result |
+|---|---:|
+| MCQs after upgrade | 16 |
+| Existing questions revised | 8 |
+| New questions added | 8 |
+| C2 — Understanding | 6 |
+| C3 — Application | 10 |
+| Intermediate | 8 |
+| Advanced | 8 |
+| Correct answer positions A / B / C / D | 4 / 4 / 4 / 4 |
+| Chapter learning outcomes represented | 13 of 13 |
+
+### Item-writing and coverage
+
+The bank covers chromosome landmarks and centromere types, karyotype notation, selection of karyotyping versus FISH/CMA, cfDNA screening and diagnostic confirmation, meiosis-I nondisjunction, mosaic Turner syndrome, triploidy versus aneuploidy, balanced Robertsonian translocation carriers, inversion recombination products, isochromosome dosage, ring chromosome instability, heterodisomy versus isodisomy, chromosome-15 UPD imprinting, and chromothripsis. Distractors distinguish a screening result from a diagnosis, balanced status from absence of reproductive risk, whole-set gain from single-chromosome gain, and heterodisomy from isodisomy.
+
+## Bank-wide checkpoint — 15 December 2026
+
+- The interactive Quiz now contains **226 MCQs**: Chapters 1–10 contain 178 questions; Chapter 11 contains 15, Chapter 12 contains 17 and Chapter 13 contains 16.
+- All thirteen chapters have completed the second-pass C2/C3 upgrade. Stable Q01–Q08 IDs were retained in Chapters 11–13; new items use Q09 onward.
+- Global correct-answer positions are A/B/C/D = 59/58/57/52. Each newly upgraded chapter avoids three identical consecutive answer positions and repeated four-question answer patterns.
+- Every item has four populated options, a keyed answer, an explanation, a primary learning-outcome mapping, a C2/C3 level and a difficulty label. CI now validates both mapping files.
+- Physical Android Quiz and navigation QA remains pending.
