@@ -1164,7 +1164,7 @@ mod chapter_navigation_tests {
         let all = quiz_indices_for_filter(&questions, 0);
         assert_eq!(all, (0..questions.len()).collect::<Vec<_>>());
 
-        for chapter in [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] {
+        for chapter in [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] {
             let filtered = quiz_indices_for_filter(&questions, chapter);
             assert!(!filtered.is_empty(), "chapter {chapter} should have MCQs");
             assert!(
@@ -1173,7 +1173,6 @@ mod chapter_navigation_tests {
                     .all(|index| questions[*index].chapter_number as i32 == chapter)
             );
         }
-        assert!(quiz_indices_for_filter(&questions, 3).is_empty());
     }
 
     #[test]
@@ -1335,13 +1334,15 @@ mod chapter_navigation_tests {
     }
 
     #[test]
-    fn chapter_two_mcqs_are_available_in_the_quiz_filter_while_short_answers_remain() {
+    fn chapters_two_and_three_mcqs_are_available_in_the_quiz_filter_while_short_answers_remain() {
         let questions = all_quiz_questions();
         let chapter_two = quiz_indices_for_filter(&questions, 2);
         assert_eq!(chapter_two.len(), 18);
         assert!(chapter_two.iter().all(|index| questions[*index].chapter_number == 2));
-        assert!(quiz_indices_for_filter(&questions, 3).is_empty());
-        assert_eq!(quiz_indices_for_filter(&questions, 0).len(), 156);
+        let chapter_three = quiz_indices_for_filter(&questions, 3);
+        assert_eq!(chapter_three.len(), 20);
+        assert!(chapter_three.iter().all(|index| questions[*index].chapter_number == 3));
+        assert_eq!(quiz_indices_for_filter(&questions, 0).len(), 176);
     }
 
     #[test]

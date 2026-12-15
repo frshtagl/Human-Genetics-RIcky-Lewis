@@ -155,3 +155,23 @@ C02-Q15,LO10,Intermediate,Microbiota versus microbiome
 C02-Q16,LO11,Intermediate,Nucleosome structure and histone composition
 C02-Q17,LO11,Advanced,Kinetochore versus centromere
 C02-Q18,LO11,Advanced,Telomere erosion and chromosome-end protection
+C03-Q01,LO02,Intermediate,Meiosis I versus meiosis II chromosome segregation
+C03-Q02,LO03,Intermediate,Crossing over between nonsister chromatids
+C03-Q03,LO03,Advanced,Meiosis I nondisjunction gamete pattern
+C03-Q04,LO04,Advanced,Spermatogenesis versus oogenesis products
+C03-Q05,LO04,Intermediate,Secondary-oocyte metaphase-II arrest
+C03-Q06,LO01,Advanced,Fertilization site and cortical block to polyspermy
+C03-Q07,LO05,Intermediate,Zygote-to-implantation developmental sequence
+C03-Q08,LO05,Advanced,Trophoblast, inner cell mass and hCG
+C03-Q09,LO05,Intermediate,Germ-layer origin of the neural tube
+C03-Q10,LO06,Advanced,Embryonic-to-fetal period transition
+C03-Q11,LO06,Intermediate,Gestational versus post-fertilization age
+C03-Q12,LO07,Intermediate,Critical developmental periods and timing
+C03-Q13,LO08,Advanced,Teratogen risk and dose-timing factors
+C03-Q14,LO09,Advanced,cfDNA screening versus prenatal diagnosis
+C03-Q15,LO09,Advanced,Confined placental mosaicism and prenatal sampling
+C03-Q16,LO03,Advanced,Maternal-age-associated oocyte aneuploidy mechanisms
+C03-Q17,LO10,Advanced,Multifactorial adult-onset disease risk
+C03-Q18,LO11,Intermediate,LMNA, progerin and Hutchinson-Gilford progeria
+C03-Q19,LO10,Advanced,PCSK9 gain-of-function versus loss-of-function
+C03-Q20,LO03,Advanced,Independent-assortment chromosome-combination calculation

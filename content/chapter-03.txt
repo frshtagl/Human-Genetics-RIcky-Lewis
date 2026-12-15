@@ -298,6 +298,91 @@ Answer: Gain-of-function variants increase LDL-receptor degradation and can rais
 Why it matters: The functional direction of a variant can determine whether it increases or decreases disease risk.
 
 
+MCQ SELF-TEST
+
+1. A diploid primary spermatocyte enters meiosis after DNA replication. Which statement correctly distinguishes the two meiotic divisions? A. Both meiosis I and meiosis II separate homologous chromosomes. B. Meiosis I separates homologous chromosomes while sister chromatids remain joined; meiosis II separates sister chromatids. C. DNA replicates again between meiosis I and meiosis II. D. Meiosis I is equational, whereas meiosis II is reductional.
+Answer: B. Meiosis I is the reductional division because homologous chromosomes separate, reducing the chromosome-set number. Sister chromatids remain joined until meiosis II, when they separate. A and D reverse the events, and C is incorrect because DNA replicates once before meiosis I, not between the divisions.
+
+2. During prophase I, a crossover forms between two chromatids. Which pair normally exchanges DNA? A. Sister chromatids of the same replicated chromosome. B. Chromatids from two unrelated nonhomologous chromosomes. C. Nonsister chromatids of a homologous chromosome pair. D. A chromatid and a mitochondrial DNA molecule.
+Answer: C. Meiotic crossing over occurs between nonsister chromatids of homologous chromosomes after homologous pairing. It creates recombinant chromatids with new allele combinations. Sister chromatids are copies of the same chromosome, while nonhomologous chromosomes do not normally pair as a homologous bivalent.
+
+3. Homologous chromosomes fail to separate during meiosis I in an otherwise typical meiosis. Which gamete pattern is expected in the simple model? A. Two normal gametes, one n+1 gamete and one n−1 gamete. B. Four normal haploid gametes. C. Two n+1 gametes and two n−1 gametes, so all four gametes are abnormal. D. One n+1 gamete and three normal gametes.
+Answer: C. If homologs fail to separate in meiosis I, both homologs enter one daughter cell and neither enters the other. After meiosis II, this produces two gametes with an extra chromosome (n+1) and two lacking that chromosome (n−1). The pattern in A is characteristic of a simple meiosis II nondisjunction event, not meiosis I.
+
+4. A primary spermatocyte and a primary oocyte each complete their typical meiotic pathway. Which comparison is correct? A. One primary spermatocyte can produce four functional sperm, whereas one primary oocyte produces one large ovum plus polar bodies. B. Both primary cells produce four equal-sized functional gametes. C. One primary spermatocyte produces one sperm, whereas one primary oocyte produces four ova. D. Oogenesis involves equal cytoplasmic divisions, whereas spermatogenesis retains nearly all cytoplasm in one cell.
+Answer: A. Spermatogenesis generally distributes cytoplasm relatively evenly and produces four functional sperm from one primary spermatocyte. Oogenesis involves unequal divisions that concentrate cytoplasm in one large ovum, while the other products become polar bodies. B, C and D reverse or misstate these outcomes.
+
+5. An ovulated secondary oocyte has not yet been fertilized. At which stage is it normally arrested, and what event allows meiosis II to finish? A. Prophase I; ovulation. B. Anaphase I; implantation. C. Prophase II; sperm capacitation alone. D. Metaphase II; fertilization.
+Answer: D. The secondary oocyte is usually arrested at metaphase II and completes meiosis II only after fertilization. Primary oocytes had previously remained arrested in prophase I for an extended period. Ovulation does not itself complete meiosis II, and implantation occurs later in development.
+
+6. Fertilization normally occurs in the uterine tube. After sperm-oocyte fusion, which response helps prevent additional sperm from entering the oocyte? A. The cortical reaction modifies the egg's surrounding layers and reduces the chance of polyspermy. B. The oocyte begins a second round of DNA replication before sperm entry. C. The zona pellucida becomes more permeable to additional sperm. D. The trophoblast immediately secretes hCG to repel sperm.
+Answer: A. The cortical reaction releases cortical granules that modify the egg's surrounding layers, helping establish a block to polyspermy. Preventing entry of additional sperm is essential to avoid abnormal chromosome complements. B and C predict the opposite or an unrelated event, while trophoblast and hCG arise after early embryonic development has begun.
+
+7. Which sequence correctly orders the major stages from fertilization to implantation? A. Morula → zygote → blastocyst → cleavage → implantation. B. Zygote → blastocyst → cleavage → morula → implantation. C. Zygote → cleavage → morula → blastocyst → implantation. D. Zygote → implantation → morula → blastocyst → cleavage.
+Answer: C. Fertilization forms the zygote, which undergoes cleavage divisions to produce a compact morula. The blastocyst then forms with an inner cell mass and trophoblast before implantation in the uterine lining. The other sequences place implantation or the blastocyst before the stages that produce them.
+
+8. In a blastocyst, which statement correctly distinguishes the trophoblast from the inner cell mass? A. The inner cell mass forms the entire placenta, while the trophoblast forms the embryo proper. B. The trophoblast contributes to the fetal portion of the placenta, while the inner cell mass develops into the embryo; differentiated syncytiotrophoblast secretes hCG. C. Both cell populations become only extraembryonic membranes and neither contributes to the embryo or placenta. D. The trophoblast is the maternal uterine lining and the inner cell mass is the maternal decidua.
+Answer: B. The trophoblast contributes to the fetal component of the placenta, and its differentiated syncytiotrophoblast secretes hCG during early pregnancy. The inner cell mass gives rise to the embryo. A reverses these roles, while C and D misidentify the developmental origins.
+
+9. A developing embryo forms a neural tube that will contribute to the brain and spinal cord. Which primary germ layer gives rise to this structure? A. Ectoderm. B. Mesoderm. C. Endoderm. D. Trophoblast.
+Answer: A. The neural tube develops from ectoderm and forms the central nervous system. Mesoderm contributes to structures such as muscle, bone and blood, while endoderm contributes to much of the digestive and respiratory tract lining. Trophoblast is an extraembryonic blastocyst layer, not one of the three primary embryonic germ layers.
+
+10. A developmental report describes an embryo at the end of the eighth week after fertilization. Which statement best describes the next developmental period? A. The fetal period ended, and the neonatal period begins. B. The embryonic period continues until birth. C. The fetal period began at fertilization. D. The fetal period generally begins in the ninth week after fertilization and emphasizes growth and maturation.
+Answer: D. The embryonic period extends through the end of the eighth week after fertilization. From the ninth week onward, the developing organism is generally termed a fetus, and growth and maturation become prominent. The fetal period does not begin at fertilization and does not end before birth.
+
+11. A pregnancy is dated as 10 weeks by conventional clinical gestational age. Which interpretation is generally correct? A. The embryo was fertilized exactly 10 weeks ago in every pregnancy. B. Gestational age is counted from the first day of the last menstrual period and is usually about two weeks greater than post-fertilization age. C. Post-fertilization age is always two weeks greater than gestational age. D. Gestational age is counted from implantation rather than the last menstrual period.
+Answer: B. Clinical gestational age is conventionally counted from the first day of the last menstrual period. Because fertilization usually occurs about two weeks later, gestational age is commonly around two weeks greater than post-fertilization age, although ovulation timing varies. A, C and D use the wrong starting point or reverse the relationship.
+
+12. Why can exposure to the same environmental agent produce different developmental effects depending on when it occurs during pregnancy? A. The placenta blocks every exposure after implantation. B. Different organs and tissues have critical developmental periods, so an exposure during organ formation may have a different effect from the same exposure later. C. The fetal genome changes into a new species during the embryonic period. D. Teratogens act only after birth.
+Answer: B. Development is stage-specific. During critical periods, cells are proliferating, migrating and differentiating to form particular structures, so an exposure can disrupt processes that are especially active at that time. A and D are false, and C has no biological basis.
+
+13. Two pregnancies involve exposure to the same potential teratogen, but the outcomes differ. Which explanation is most scientifically appropriate? A. Exposure to a teratogen always produces the same defect regardless of dose or timing. B. Only the name of the agent matters; duration and maternal factors are irrelevant. C. Risk depends on factors including dose, duration, developmental stage and maternal or fetal susceptibility; exposure does not guarantee an affected outcome. D. Any exposure after fertilization is necessarily harmless.
+Answer: C. Teratogenic risk depends on the agent and the exposure context, including dose, duration, developmental timing and maternal or fetal factors. An exposure may increase risk without guaranteeing a specific outcome. A and B ignore dose-response and timing, while D is an unjustified absolute statement.
+
+14. A pregnant patient receives a positive cell-free DNA (cfDNA) screen for trisomy 21. What is the most appropriate interpretation? A. The fetus is definitively affected, so no further evaluation is needed. B. The test directly sequences fetal cells obtained from amniotic fluid. C. A positive screen proves that the abnormal chromosome is present in every fetal tissue. D. The result indicates increased screening risk; counselling and discussion of diagnostic testing are needed because pregnancy-associated cfDNA is derived mainly from placental trophoblast and screening is not diagnosis.
+Answer: D. cfDNA screening estimates the chance of selected chromosome conditions and the pregnancy-associated fraction is derived mainly from placental trophoblast. A positive result is not a fetal diagnosis and should be followed by appropriate counselling and discussion of diagnostic testing. A, B and C overstate what the screen measures.
+
+15. Chorionic villus sampling (CVS) shows a mosaic chromosome result, but a later amniocentesis result is normal. Which explanation is most plausible? A. Confined placental mosaicism: CVS samples placental tissue, whereas amniocentesis samples amniotic fluid containing fetal cells. B. CVS samples maternal liver cells, whereas amniocentesis samples the mother's blood. C. The two tests are both screening tests and neither examines chromosomes. D. A normal amniocentesis proves that the CVS result must be a laboratory error.
+Answer: A. CVS samples chorionic villi from the placenta, while amniocentesis samples amniotic fluid containing fetal cells. A chromosome-abnormal cell line may be confined to placental tissue or distributed differently between placenta and fetus, producing discordant results. D is too absolute; results require clinical and laboratory interpretation.
+
+16. A 42-year-old patient asks why oocyte aneuploidy risk increases with maternal age. Which mechanism is most relevant? A. Every oocyte begins meiosis only after fertilization. B. Maternal age changes the number of genes in every somatic cell. C. The ovary stops producing all hormones at puberty. D. Long-arrested oocytes can experience age-related deterioration in cohesin, chiasma stability, spindle organisation and chromosome-segregation control.
+Answer: D. Primary oocytes begin meiosis before birth and may remain arrested for many years. Age-related loss of cohesin and changes in chiasma stability, spindle organisation and segregation control can increase the probability of chromosome mis-segregation. This is a probabilistic risk, not a deterministic prediction for an individual pregnancy.
+
+17. Two siblings have a strong family history of type 2 diabetes, but only one develops the condition in adulthood. Which explanation best fits common adult-onset disease? A. The unaffected sibling cannot carry any susceptibility alleles. B. The affected sibling must have inherited a single fully penetrant mutation. C. Family history has no relevance to disease risk. D. Inherited susceptibility interacts with age, environment, health conditions and lifestyle; a risk background changes probability rather than guaranteeing disease.
+Answer: D. Many common adult-onset conditions are multifactorial. Genetic susceptibility and family history can contribute, but age, environment, health conditions and lifestyle also influence whether disease develops. A, B and C incorrectly treat risk as either absent or fully deterministic.
+
+18. A child has features of Hutchinson-Gilford progeria syndrome and a pathogenic LMNA variant. Which molecular consequence best explains the disorder? A. A mitochondrial DNA deletion prevents ATP synthesis in every tissue. B. Abnormal LMNA splicing produces progerin, an altered lamin A protein that disrupts nuclear-lamina function. C. A PCSK9 loss-of-function variant causes excessive LDL-receptor degradation. D. A chromosome 21 trisomy accelerates every stage of embryonic development.
+Answer: B. Hutchinson-Gilford progeria is usually caused by an LMNA variant that activates an abnormal splice site and produces progerin, an altered lamin A protein. Progerin disrupts nuclear-lamina structure and cell function. The other options describe unrelated genetic mechanisms.
+
+19. A family carries a PCSK9 gain-of-function variant, while another family carries a PCSK9 loss-of-function variant. Which lipid pattern is expected? A. Both variant types reduce LDL-receptor degradation and lower LDL cholesterol. B. Both variant types increase LDL-receptor degradation and raise LDL cholesterol. C. Gain-of-function can increase LDL-receptor degradation and raise LDL-C, whereas loss-of-function can preserve LDL receptors and lower LDL-C. D. Neither variant type can affect LDL cholesterol because PCSK9 is a mitochondrial protein.
+Answer: C. PCSK9 gain-of-function increases LDL-receptor degradation, reducing receptor availability and raising LDL cholesterol; loss-of-function reduces this degradation, leaving more receptors available to clear LDL. A and B incorrectly treat the two functional directions as identical, while D misidentifies PCSK9 biology.
+
+20. Independent assortment alone acts on the 23 homologous chromosome pairs in humans. Before accounting for crossing over, how many different chromosome combinations can a gamete receive? A. 2²³ = 8,388,608. B. 23 × 2 = 46. C. 23² = 529. D. 2⁴⁶ = 70 trillion combinations in one gamete.
+Answer: A. Each of the 23 homologous pairs can orient in two ways at meiosis I, giving 2²³ or 8,388,608 possible chromosome combinations in a gamete from independent assortment alone. This simplified calculation excludes the additional diversity created by crossing over. D is approximately the number of pairwise combinations of two gametes, not the number for one gamete.
+
+ANSWER KEY QUICK LIST
+1. B
+2. C
+3. C
+4. A
+5. D
+6. A
+7. C
+8. B
+9. A
+10. D
+11. B
+12. B
+13. C
+14. D
+15. A
+16. D
+17. D
+18. B
+19. C
+20. A
+
+
 GLOSSARY
 
 Multifactorial disease — A condition influenced by combinations of genetic, environmental, developmental and lifestyle factors.
