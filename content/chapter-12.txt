@@ -225,6 +225,10 @@ Answer: C. NER removes short DNA segments containing bulky helix-distorting lesi
 16. A patient has a phenotype suggestive of a Mendelian disorder and a laboratory reports a variant of uncertain significance (VUS) in a candidate gene. What is the most appropriate interpretation? A. The VUS confirms the molecular diagnosis because the phenotype is compatible. B. The VUS should be treated as pathogenic until another family member tests negative. C. The VUS is not a confirmed pathogenic result and should not be used alone for clinical decisions; segregation, functional and other evidence may support later reclassification. D. The VUS proves that the candidate gene cannot cause the disorder.
 Answer: C. A VUS means the available evidence is insufficient to classify the variant as pathogenic or benign. Clinical diagnosis also depends on phenotype, family history and other explanations; additional evidence and periodic re-evaluation may change the classification.
 
+17. A double-strand DNA break occurs in a proliferating cell during S/G2, when a sister chromatid is available. Which pathway most directly uses that intact homologous DNA as a template for repair? A. Homologous recombination, which can restore sequence using the sister chromatid. B. Non-homologous end joining, which always copies the sister chromatid before joining ends. C. Nucleotide excision repair, which removes a short segment containing a bulky UV lesion. D. Base excision repair, which removes a single chemically altered base.
+Answer: A. Homologous recombination uses an intact homologous template, commonly the sister chromatid, and is generally more accurate when a suitable template is available. Non-homologous end joining directly rejoins broken ends and can introduce small insertions or deletions; NER and BER repair different lesion classes.
+
+
 GLOSSARY
 Allelic disease — Different disorders caused by different variants in the same gene.
 Base excision repair (BER) — Repair pathway that removes small chemically altered DNA bases.
