@@ -306,3 +306,12 @@ The distractors distinguish circadian timing from orexin deficiency, statistical
 ## Chapter 9 — DNA structure and replication
 
 Revised Q01–Q12 and added Q13–Q15. All seven chapter objectives are assessed. Six questions target understanding and nine target application. Answer positions A/B/C/D occur 3/4/4/4 times. Distractors distinguish strand polarity from fork direction, a nick from a gap, and average read depth from coverage at a particular base.
+
+## Chapter 10 — C2/C3 upgrade (15 December 2026)
+
+- Rewrote all eight existing Chapter 10 questions while retaining their stable positions C10-Q01–C10-Q08 and the original assessment targets: amino-acid side chains, transcription initiation, tRNA charging, protein structure, rRNA catalysis, the poly-U experiment, SRP targeting and proteasomal degradation.
+- Added seven new items (C10-Q09–C10-Q15) to strengthen coverage of translation elongation/termination, template polarity, RNA polymerase specificity, chaperone-assisted folding and ER glycosylation.
+- The 15-question bank covers all ten Chapter 10 learning outcomes: 6 C2 understanding items and 9 C3 application items; provisional difficulty is 8 Intermediate and 7 Advanced.
+- Distractors target common confusions between template and coding strands, RNA polymerases, codons and anticodons, tRNA charging and ribosomal decoding, protein structure levels, SRP and later secretory-pathway processing, and proteasomal versus lysosomal degradation.
+- Each explanation states the decisive mechanism and addresses the tempting near-miss options. Correct-answer positions are balanced A/B/C/D = 4/4/4/3, with no three identical consecutive positions and no repeated four-question pattern.
+- The full bank now contains 202 MCQs. Chapters 1–10 have completed the C2/C3 upgrade (178 questions); Chapters 11–13 remain for the next passes.
