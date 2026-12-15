@@ -165,29 +165,50 @@ ACTIVE RECALL
 
 MCQ SELF-TEST
 
-1. Which component distinguishes one common amino acid from another? A. Central carbon B. R group C. Amino group D. Peptide bond
-Answer: B. The R group varies among amino acids and determines many of their chemical properties.
+1. A missense variant replaces a buried leucine with lysine in a globular enzyme. Which chemical change most directly explains a possible loss of protein stability? A. The R group changes from nonpolar and hydrophobic to positively charged. B. The peptide backbone gains a phosphate group. C. The alpha carbon is removed from the amino acid. D. The peptide bond is replaced by a phosphodiester bond.
+Answer: A. The substitution changes the side-chain R group from hydrophobic leucine to positively charged lysine, which can destabilise a buried core. The peptide backbone and alpha carbon remain present; phosphodiester bonds form nucleic-acid backbones.
 
-2. A promoter variant prevents RNA polymerase II from assembling with general transcription factors. Which step is directly impaired? A. Transcription initiation B. Transcription elongation C. Pre-mRNA splicing D. Transcription termination
-Answer: A. The promoter recruits the machinery that starts RNA synthesis. Elongation requires a transcript that has already begun.
+2. Two tissues contain the same coding DNA sequence for a gene, but one has much higher mRNA and protein abundance. The promoter is intact, and an enhancer is accessible only in the high-expression tissue. Which mechanism best explains the difference? A. The tissues use different genetic codes. B. Tissue-specific transcription factors bind the enhancer and increase transcription initiation. C. The high-expression tissue must contain an extra chromosome copy of the gene. D. Ribosomes translate the same mRNA at different rates, producing the observed mRNA difference.
+Answer: B. Tissue-specific activators can bind accessible enhancers and increase transcription, which explains the higher mRNA as well as protein. The genetic code is not tissue-specific, an extra gene copy is not implied, and translation rate cannot by itself explain a difference in mRNA abundance.
 
-3. Which enzyme attaches the correct amino acid to its corresponding tRNA? A. DNA ligase B. Aminoacyl-tRNA synthetase C. RNA polymerase D. Peptidyl transferase
-Answer: B. Aminoacyl-tRNA synthetases use ATP to charge tRNAs and many include editing functions to improve accuracy.
+3. A variant disrupts a small nuclear RNA used by the spliceosome. The affected pre-mRNA retains an intron even though transcription continues. Which RNA class is directly involved in the defective process? A. Small nucleolar RNA (snoRNA) B. Transfer RNA (tRNA) C. Small nuclear RNA (snRNA) D. Ribosomal RNA (rRNA)
+Answer: C. snRNAs are core components of spliceosomal complexes that recognise splice sites and help remove introns. snoRNAs mainly guide rRNA processing and modification, tRNAs deliver amino acids, and rRNAs form ribosomal structural and catalytic components.
 
-4. An enzyme is active only as a tetramer. Its four subunits retain their individual folds after separating, but activity is lost. Which structural level was disrupted by their separation? A. Primary B. Secondary C. Quaternary D. Tertiary
-Answer: C. Quaternary structure describes how separate chains assemble. Each individual chain still has its tertiary fold.
+4. A deletion removes a gene enhancer while leaving the core promoter and general transcription factors intact. The gene's transcript level falls, but the splicing pattern of the remaining transcripts is unchanged. Which direct effect is most likely? A. Reduced intron removal by the spliceosome. B. Reduced recruitment or activation of RNA polymerase II initiation machinery. C. Reduced peptide-bond formation at the ribosome. D. Shortening of the poly-A tail after transcription.
+Answer: B. Enhancer-bound activators help recruit or stimulate the transcription machinery, so enhancer loss can lower transcription initiation. The unchanged splicing pattern argues against a primary spliceosome defect; translation and polyadenylation occur downstream of transcription initiation.
 
-5. Which RNA and function are correctly paired at the ribosome? A. mRNA — carries an amino acid to the A site B. tRNA — supplies the sequence of codons C. rRNA — pairs an anticodon with each mRNA codon D. rRNA — catalyses peptide-bond formation
-Answer: D. Large-subunit rRNA forms the catalytic centre. The mRNA supplies codons, and a charged tRNA pairs its anticodon with a codon while carrying an amino acid.
+5. RNA polymerase uses the DNA template strand 3′-TACGGA-5′. Which RNA sequence is produced? A. 5′-AUGCCU-3′ B. 3′-AUGCCU-5′ C. 5′-UACGGA-3′ D. 5′-ATGCCT-3′
+Answer: A. RNA polymerase reads the template 3′ to 5′ and synthesises complementary RNA 5′ to 3′, giving 5′-AUGCCU-3′. B reverses the product orientation, C copies the template rather than complementing it, and D contains thymine instead of uracil.
 
-6. In the classic poly-U experiment, the only RNA template contained repeating U bases and the product contained only phenylalanine. Which conclusion does this observation support? A. Phenylalanine has only one codon B. UUU serves as the usual start codon C. UUU is the anticodon on the tRNA that delivered phenylalanine D. UUU specifies phenylalanine
-Answer: D. Every triplet on this template is UUU, so its product identifies the amino acid specified by UUU. The experiment does not test any other triplet.
+6. A cell is exposed to a selective inhibitor of nuclear RNA polymerase II. Which newly synthesised RNA is expected to decrease most directly? A. Transfer RNA B. 5S ribosomal RNA C. 28S ribosomal RNA D. Pre-mRNA from a protein-coding gene
+Answer: D. RNA polymerase II transcribes protein-coding genes into pre-mRNA. RNA polymerase III produces tRNA and 5S rRNA, while RNA polymerase I produces the large rRNA precursor that includes 28S rRNA.
 
-7. Which molecule directs many newly synthesised secreted proteins to the rough ER? A. Sec61 translocon B. KDEL receptor C. Signal recognition particle D. COPII coat
-Answer: C. SRP recognises an emerging signal peptide and directs the ribosome–nascent chain complex to the ER membrane.
+7. In the classic poly-U experiment, a synthetic RNA contains only repeating uracil residues and directs synthesis of a polypeptide containing phenylalanine. Which conclusion is directly supported? A. UUU is the usual start codon in human cells. B. Phenylalanine is specified by only one codon. C. UUU specifies phenylalanine. D. All termination codons contain uracil.
+Answer: C. The repeating template can contain only UUU triplets, so the phenylalanine product identifies UUU as a phenylalanine codon. The experiment does not test whether UUU is a start codon, whether phenylalanine has other codons, or the composition of stop codons.
 
-8. Which pathway commonly degrades many short-lived cytosolic or nuclear proteins tagged with polyubiquitin chains? A. Proteasome B. Lysosome C. Autophagosome D. Calpain-dependent proteolysis
-Answer: A. The proteasome degrades many polyubiquitinated cytosolic and nuclear proteins into peptides; lysosomal and autophagic pathways handle other selected or bulk cellular cargo.
+8. A mutant aminoacyl-tRNA synthetase attaches a near-cognate amino acid to a tRNA but fails to remove the error through its editing site. The tRNA anticodon still pairs correctly with the mRNA codon. What is the most likely translation consequence? A. An incorrect amino acid can be incorporated despite correct codon–anticodon pairing. B. RNA polymerase cannot recognise the gene promoter. C. The intron is retained because spliceosomal snRNA is absent. D. A release factor reads a sense codon as a stop codon.
+Answer: A. The ribosome checks codon–anticodon pairing but does not independently verify the identity of the attached amino acid. Defective synthetase editing therefore permits a mischarged tRNA to deliver the wrong amino acid; the other options describe unrelated transcription, splicing or termination defects.
+
+9. During elongation, a peptidyl-tRNA occupies the P site and a correctly charged tRNA enters the A site. Which event forms the next peptide bond and transfers the growing chain to the A-site tRNA? A. Addition of the 5′ cap to mRNA B. Recognition of the signal peptide by SRP C. Peptidyl-transferase activity of large-subunit rRNA D. Hydrolysis of the completed chain by a release factor
+Answer: C. The ribosomal large-subunit rRNA forms the catalytic centre for peptide-bond formation, transferring the growing chain from the P-site tRNA to the amino acid on the A-site tRNA. Capping occurs during RNA processing, SRP directs ER targeting, and release factors act at stop codons.
+
+10. A ribosome reaches UGA in the decoding site. No aminoacyl-tRNA is recruited; instead, a release factor binds and promotes release of the completed polypeptide. Which stage of translation is occurring? A. Initiation B. Elongation C. Translocation D. Termination
+Answer: D. UGA is a stop codon, and release-factor binding triggers termination and polypeptide release. Initiation assembles the ribosome, elongation adds amino acids, and translocation moves the ribosome along mRNA between elongation cycles.
+
+11. A tetrameric enzyme loses activity after its four polypeptide chains separate. Spectroscopy shows that each isolated chain retains its native three-dimensional fold. Which level of protein structure has been directly disrupted? A. Primary structure B. Quaternary structure C. Secondary structure D. Tertiary structure
+Answer: B. Quaternary structure describes the association and arrangement of multiple polypeptide subunits. The individual chains retain tertiary structure, while their amino-acid sequences and local secondary structures are not reported to have changed.
+
+12. A newly synthesised protein exposes hydrophobic patches and begins to aggregate. A molecular chaperone binds transiently, reduces aggregation and helps the chain reach a functional conformation without changing its amino-acid sequence. What is the chaperone doing? A. Adding codons to the mRNA B. Cleaving peptide bonds to shorten the chain C. Assisting protein folding and limiting inappropriate aggregation D. Marking every newly synthesised protein for proteasomal destruction
+Answer: C. Molecular chaperones assist folding and limit aggregation of exposed hydrophobic regions without changing the primary sequence. They do not edit mRNA, cleave every polypeptide or send every new protein for degradation.
+
+13. A secreted enzyme has a functional N-terminal ER signal peptide but remains in the cytosol when a required signal recognition particle (SRP) component is depleted. Which step is most directly impaired? A. Golgi glycosylation of the mature protein B. Proteasomal degradation of cytosolic proteins C. Peptide-bond formation by the ribosome D. Recognition and delivery of the ribosome–nascent-chain complex to the ER membrane
+Answer: D. SRP recognises the emerging ER signal peptide and directs the ribosome–nascent-chain complex to the ER membrane, where translocation can proceed. Golgi processing occurs later, proteasomes degrade selected proteins, and ribosomal peptide-bond formation is not the targeting step.
+
+14. A secretory protein enters the ER, but a defect in oligosaccharyltransferase prevents transfer of an oligosaccharide to selected asparagine residues. Which process is directly impaired? A. Pre-mRNA splicing B. N-linked glycosylation C. Aminoacyl-tRNA charging D. Ribosomal translocation along mRNA
+Answer: B. Oligosaccharyltransferase transfers an oligosaccharide to asparagine residues during N-linked glycosylation in the ER. Splicing, tRNA charging and ribosomal translocation are distinct processes and do not attach this carbohydrate group.
+
+15. A cytosolic regulatory protein accumulates after its polyubiquitin tag can no longer be recognised by the 26S proteasome. Lysosomal function remains intact. Which degradation pathway is directly impaired? A. Ubiquitin–proteasome degradation B. Lysosomal autophagy C. ER-associated translocation D. Transcription termination
+Answer: A. Polyubiquitin chains commonly target selected cytosolic and nuclear proteins to the proteasome. Intact lysosomal function does not restore this route; ER translocation and transcription termination are unrelated to the failed degradation step.
 
 GLOSSARY
 Amino acid — Organic molecule used as a protein building block.
