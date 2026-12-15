@@ -315,7 +315,6 @@ Revised Q01–Q12 and added Q13–Q15. All seven chapter objectives are assessed
 - Distractors target common confusions between template and coding strands, RNA polymerases, codons and anticodons, tRNA charging and ribosomal decoding, protein structure levels, SRP and later secretory-pathway processing, and proteasomal versus lysosomal degradation.
 - Each explanation states the decisive mechanism and addresses the tempting near-miss options. Correct-answer positions are balanced A/B/C/D = 4/4/4/3, with no three identical consecutive positions and no repeated four-question pattern.
 - The full bank now contains 202 MCQs. Chapters 1–10 have completed the C2/C3 upgrade (178 questions); Chapters 11–13 remain for the next passes.
-- Chapter 12 Q17 additionally tests homologous recombination versus non-homologous end joining in a cell-cycle context, completing explicit coverage of the double-strand break repair learning outcome.
 
 ## Chapter 11 — C2/C3 MCQ upgrade (15 December 2026)
 
