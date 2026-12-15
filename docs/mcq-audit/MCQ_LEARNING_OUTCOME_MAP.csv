@@ -58,16 +58,16 @@ C07-Q07,LO08,Intermediate,"Polygenic risk score calibration and interpretation"
 C07-Q08,LO07,Advanced,"Leptin resistance and adipose signalling"
 C07-Q09,LO09,Intermediate,"Case-control design and outcome-based sampling"
 C07-Q10,LO07,Advanced,"Rapid prevalence change and gene-environment effects"
-C08-Q01,LO01,Basic,"Synaptic communication"
-C08-Q02,LO02,Basic,"Central circadian pacemaker"
-C08-Q03,LO02,Intermediate,"PER2 and familial sleep phase"
-C08-Q04,LO02,Basic,"Cataplexy and narcolepsy"
-C08-Q05,LO04,Basic,"Tolerance"
-C08-Q06,LO03,Intermediate,"Heritability of intelligence"
-C08-Q07,LO05,Intermediate,"Bipolar disorder phenotype"
-C08-Q08,LO05,Advanced,"C4A and synaptic pruning hypothesis"
-C08-Q09,LO06,Intermediate,"Trio sequencing"
-C08-Q10,LO01,Basic,"Neurexin-neuroligin synaptic adhesion"
+C08-Q01,LO01,Intermediate,"Synaptic communication and neurotransmitter signalling"
+C08-Q02,LO02,Intermediate,"Suprachiasmatic nucleus and circadian timing"
+C08-Q03,LO02,Intermediate,"PER2 and familial advanced sleep phase"
+C08-Q04,LO02,Advanced,"Cataplexy versus other sleep-related symptoms"
+C08-Q05,LO04,Intermediate,"Tolerance versus dependence and addiction"
+C08-Q06,LO03,Intermediate,"Population-specific heritability of intelligence"
+C08-Q07,LO05,Advanced,"Bipolar disorder and episodic mood pattern"
+C08-Q08,LO05,Advanced,"C4A complement and synaptic-pruning hypothesis"
+C08-Q09,LO06,Advanced,"Trio sequencing and de novo variant detection"
+C08-Q10,LO01,Intermediate,"Neurexin-neuroligin synaptic adhesion"
 C09-Q01,LO01,Basic,"Griffith transformation experiment"
 C09-Q02,LO01,Intermediate,"Avery–MacLeod–McCarty evidence"
 C09-Q03,LO03,Basic,"Nucleosome structure"
@@ -186,3 +186,8 @@ C07-Q12,LO07,Advanced,Gene-environment interaction versus correlation
 C07-Q13,LO03,Advanced,Simplified twin-based heritability calculation
 C07-Q14,LO04,Intermediate,Adoption-study inference and limitations
 C07-Q15,LO09,Advanced,Cohort design, incidence and temporal ordering
+C08-Q11,LO07,Advanced,FKBP5 gene-environment interaction and stress-response epigenetics
+C08-Q12,LO02,Advanced,Orexin-neuron loss and narcolepsy type 1
+C08-Q13,LO04,Advanced,Tolerance, physical dependence and addiction in a clinical scenario
+C08-Q14,LO08,Advanced,Common polygenic versus rare high-impact autism risk
+C08-Q15,LO08,Advanced,Polygenic risk score interpretation and population calibration

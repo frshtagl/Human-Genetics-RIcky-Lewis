@@ -45,7 +45,7 @@ if invalid_counts:
 # Validate the MCQ-to-learning-outcome map. Chapters 2 and 3 retain their
 # short-answer exercises alongside separate MCQ sections.
 MCQ_MAP = ROOT / "docs" / "mcq-audit" / "MCQ_LEARNING_OUTCOME_MAP.csv"
-EXPECTED_MCQ_COUNTS = {1: 25, 2: 18, 3: 20, 4: 20, 5: 20, 6: 15, 7: 15, 8: 10, 9: 12,
+EXPECTED_MCQ_COUNTS = {1: 25, 2: 18, 3: 20, 4: 20, 5: 20, 6: 15, 7: 15, 8: 15, 9: 12,
                        10: 8, 11: 8, 12: 8, 13: 8}
 # Number of learning outcomes in the corresponding chapter objective block.
 LEARNING_OUTCOME_COUNTS = {1: 16, 2: 11, 3: 11, 4: 9, 5: 11, 6: 7, 7: 9, 8: 8, 9: 7,
@@ -88,9 +88,9 @@ missing_ids = sorted(expected_ids - mapped_ids)
 unexpected_ids = sorted(mapped_ids - expected_ids)
 if missing_ids or unexpected_ids:
     raise SystemExit(f"{MCQ_MAP}: incomplete MCQ mapping; missing={missing_ids}, unexpected={unexpected_ids}")
-if len(mapped_ids) != 187:
-    raise SystemExit(f"{MCQ_MAP}: expected 187 mapped MCQs, found {len(mapped_ids)}")
-print("Validated 187 MCQ learning-outcome mappings and provisional difficulty labels: " +
+if len(mapped_ids) != 192:
+    raise SystemExit(f"{MCQ_MAP}: expected 192 mapped MCQs, found {len(mapped_ids)}")
+print("Validated 192 MCQ learning-outcome mappings and provisional difficulty labels: " +
       ", ".join(f"{level}={difficulty_counts[level]}" for level in ("Basic", "Intermediate", "Advanced")) + ".")
 
 sources = sorted(MINDMAP_SOURCE.glob("chapter-*.puml"))

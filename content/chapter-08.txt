@@ -293,35 +293,68 @@ ACTIVE RECALL
 
 MCQ SELF-TEST
 
-1. A synapse is: A. a gap between adjacent myelin segments along an axon B. a region where a neuron receives metabolic support from glial cells C. a specialised junction through which one neuron communicates with another cell D. a segment of DNA that encodes a neurotransmitter receptor
-Answer: C. A synapse is the specialised junction through which a neuron communicates with another cell.
+1. A neuron releases neurotransmitter molecules that cross a synaptic cleft and bind receptors on a postsynaptic cell. Which structure is being described? A. A myelin sheath. B. A synapse. C. A centromere. D. A gap junction between skeletal-muscle fibres.
+Answer: B. A synapse is the specialised junction through which one neuron communicates with another cell. At a chemical synapse, neurotransmitter is released from the presynaptic side, crosses the synaptic cleft and binds postsynaptic receptors.
 
-2. Which structure acts as a central circadian pacemaker? A. Suprachiasmatic nucleus B. Cerebellum C. Hippocampus only D. Spinal cord
-Answer: A. The suprachiasmatic nucleus in the hypothalamus coordinates central circadian timing using environmental light information.
+2. A person's sleep-wake timing shifts after repeated changes in the light-dark cycle. Which brain structure normally acts as the central circadian pacemaker? A. Suprachiasmatic nucleus. B. Cerebellar cortex. C. Hippocampus. D. Spinal cord.
+Answer: A. The suprachiasmatic nucleus (SCN) in the hypothalamus acts as the central circadian pacemaker and receives environmental light information. It coordinates daily rhythms in sleep timing, body temperature and hormone secretion.
 
-3. Certain PER2 variants have been reported in families with: A. Familial delayed sleep phase B. familial advanced sleep phase in some families C. Narcolepsy type 1 D. Restless legs syndrome
-Answer: B. Certain PER2 variants alter circadian timing and can cause familial advanced sleep phase.
+3. A family has several members who become sleepy unusually early in the evening and wake very early in the morning. Which gene is a recognised example associated with familial advanced sleep phase in some families? A. PER2. B. C4A. C. FKBP5. D. SRY.
+Answer: A. PER2 is part of the molecular circadian clock. Certain rare variants can alter clock timing and cause familial advanced sleep phase. This example should not be generalised to all people who naturally prefer early sleep schedules.
 
-4. Cataplexy is: A. a brief loss of muscle tone, often triggered by emotion B. temporary inability to move when falling asleep or waking C. recurrent irresistible episodes of sleep D. a hallucination occurring only during full wakefulness
-Answer: A. Cataplexy is a brief loss of muscle tone, often triggered by strong emotion, and is characteristic of narcolepsy type 1.
+4. A person suddenly loses muscle tone in the knees during laughter but remains conscious. Which feature is most characteristic of this event? A. Sleep paralysis. B. A focal seizure with loss of awareness. C. Cataplexy. D. A normal transition into REM sleep without wakefulness.
+Answer: C. Cataplexy is a brief loss of muscle tone, often triggered by strong emotion, while consciousness is usually preserved. It is characteristic of narcolepsy type 1. Sleep paralysis is a temporary inability to move around sleep onset or awakening and is a different phenomenon.
 
-5. Tolerance means: A. Withdrawal symptoms after dose reduction or cessation B. needing a larger amount to achieve a similar effect after repeated exposure C. Compulsive use despite significant harm D. An increased response to the same dose after repeated exposure
-Answer: B. Tolerance is a reduced response after repeated exposure; dependence and addiction are different concepts.
+5. After repeated exposure to a medicine, a person needs a larger dose to obtain the same effect. Which term describes this reduced response? A. Physical dependence. B. Addiction. C. Withdrawal. D. Tolerance.
+Answer: D. Tolerance is a reduced response to the same dose after repeated exposure, so a larger amount may be needed to produce a similar effect. Physical dependence refers to adaptation that can produce withdrawal after stopping or reducing the substance; addiction involves compulsive use despite harm.
 
-6. Which statement about heritability of intelligence is correct? A. It proves intelligence cannot change. B. It is the percentage of IQ caused by one gene. C. It measures only school performance. D. It is a population-level estimate that depends on population and environment.
-Answer: D. Heritability estimates the genetic contribution to variation in a specified population and environment; it does not establish immutability.
+6. A study reports that intelligence has moderate heritability in one population. Which conclusion is justified? A. Intelligence is fixed and cannot change with education or experience. B. The estimate is the percentage of one person's intelligence caused by a single gene. C. It describes the genetic contribution to variation in that population and environment, not an individual's fixed potential. D. The estimate must be identical in every population.
+Answer: C. Heritability is a population-level estimate of genetic contributions to observed variation under specified environmental conditions. It does not mean that an individual's intelligence is genetically fixed or that environmental influences are unimportant.
 
-7. Which statement best describes bipolar disorder? A. Rapid mood changes within hours are sufficient to define the disorder B. It is defined by persistent psychosis without mood episodes C. Most cases are caused by one highly penetrant dominant variant D. It can include episodes of depression and mania or hypomania.
-Answer: D. Bipolar disorder includes episodes of depression and mania or hypomania.
+7. A patient has recurrent episodes that include periods of depression and distinct periods of mania or hypomania. Which diagnosis is most consistent with this longitudinal pattern? A. A personality trait defined by rapid mood changes within minutes. B. A disorder defined only by persistent psychosis without mood episodes. C. A condition caused in most cases by one fully penetrant dominant variant. D. Bipolar disorder.
+Answer: D. Bipolar disorder is characterised by episodes of depression and mania or hypomania. Brief mood changes alone are not sufficient to establish the diagnosis, and its genetic architecture is complex rather than usually explained by one highly penetrant variant.
 
-8. Which complement protein is specifically implicated in a model of excessive synaptic pruning in schizophrenia? A. C4A B. C1q C. C3 D. C5b-9
-Answer: A. C4A is a complement component implicated in a leading synaptic-pruning model; this is a proposed risk mechanism, not a complete explanation of schizophrenia.
+8. A schizophrenia GWAS identifies complement component C4A as a risk-related signal, and a proposed model involves excessive synaptic pruning. Which interpretation is most appropriate? A. C4A is a complete single-gene explanation for schizophrenia. B. C4A proves that every person with schizophrenia has excessive pruning. C. C4A is implicated in a proposed complement-related synaptic-pruning mechanism, but it is not a complete explanation of the disorder. D. C4A is a neurotransmitter receptor expressed only in the spinal cord.
+Answer: C. C4A has been implicated in a model in which complement-related pathways may contribute to synaptic pruning and schizophrenia risk. This is a proposed biological mechanism within a complex disorder, not a deterministic or complete explanation for every affected person.
 
-9. Trio sequencing compares: A. Two affected siblings and one unaffected sibling B. One affected individual and one biological parent C. an affected child and both biological parents D. An affected individual and an unrelated matched control
-Answer: C. Trio analysis sequences the affected child and both biological parents, helping identify de novo and inherited variants.
+9. A child with a suspected neurodevelopmental disorder undergoes trio sequencing. Which samples are most useful for the standard trio design? A. Two affected siblings and one unrelated control. B. The affected child and one unrelated adult. C. The affected child and both biological parents. D. Both adoptive parents and one biological grandparent.
+Answer: C. Trio sequencing analyses an affected child and both biological parents. It can help identify de novo variants, determine whether variants were inherited and interpret recessive or compound-heterozygous findings.
 
-10. Neurexins and neuroligins are involved in: A. A. Vesicular packaging and release of neurotransmitters B. synaptic adhesion and organisation C. Chromosome segregation during meiosis D. Collagen assembly in connective tissue
-Answer: B. Neurexins and neuroligins are synaptic adhesion proteins that help organise communication between neurons.
+10. A genetic variant changes a protein that helps align and stabilise communication between pre- and postsynaptic partners. Which protein families are most directly associated with this synaptic-adhesion role? A. Neurexins and neuroligins. B. Collagens and elastins. C. Histones and cohesins. D. Actins and myosins.
+Answer: A. Neurexins and neuroligins are synaptic adhesion proteins that help organise communication across synapses. They are not structural components of extracellular connective tissue, chromatin or the contractile apparatus.
+
+11. A study reports that a particular FKBP5 genotype is associated with altered stress-response regulation mainly among people exposed to childhood trauma. Which concept best describes this pattern? A. Complete penetrance. B. Mitochondrial inheritance. C. A single-gene Mendelian disorder. D. Gene–environment interaction, potentially involving epigenetic regulation.
+Answer: D. Gene–environment interaction occurs when the effect of a genotype differs across environmental exposures. FKBP5 participates in glucocorticoid-receptor regulation, and studies have associated some variants and trauma exposure with altered methylation and stress-response regulation. This association is not a diagnosis or a deterministic prediction.
+
+12. A patient has excessive daytime sleepiness and cataplexy, and testing indicates loss of orexin-producing hypothalamic neurons. Which condition is most consistent with this mechanism? A. Familial advanced sleep phase. B. Narcolepsy type 1. C. Obstructive sleep apnoea. D. Restless legs syndrome.
+Answer: B. Narcolepsy type 1 is commonly associated with loss of orexin (hypocretin)-producing neurons, causing instability of wakefulness and symptoms that can include excessive daytime sleepiness and cataplexy. PER2-related familial advanced sleep phase affects circadian timing through a different mechanism.
+
+13. A patient develops a reduced response to a medicine, experiences withdrawal when it is stopped, and continues compulsive use despite serious harm. Which interpretation best distinguishes the three phenomena? A. All three findings are different names for tolerance. B. Reduced response is tolerance, withdrawal reflects physical dependence, and compulsive use despite harm is characteristic of addiction. C. Withdrawal alone proves addiction, while tolerance excludes dependence. D. Compulsive use is a normal circadian response.
+Answer: B. Tolerance is reduced response after repeated exposure; physical dependence is physiological adaptation that can cause withdrawal when use stops; addiction involves compulsive use despite significant harm. These concepts can coexist but are not interchangeable.
+
+14. A child is diagnosed with autism spectrum disorder, and testing identifies both common risk alleles and a rare high-impact variant. Which interpretation best reflects current genetic understanding? A. Autism is always caused by one common variant with complete penetrance. B. A rare variant makes all environmental and developmental influences irrelevant. C. Autism can involve common polygenic susceptibility and, in some individuals, rare high-impact or syndromic variants; the findings do not determine a person's abilities or future. D. Genetic findings alone establish the child's future level of independence.
+Answer: C. Autism spectrum disorder has heterogeneous genetic architecture. Common variants can contribute small effects across the population, while rare high-impact variants or syndromic conditions explain some cases. Genetic findings inform biology and support but do not determine an individual's abilities or future.
+
+15. A polygenic risk score places a person above the average risk for a psychiatric condition. Which statement is most accurate? A. The score confirms the psychiatric diagnosis. B. The person will inevitably develop the condition. C. The score is equally accurate in every ancestry and population without recalibration. D. The score estimates relative genetic susceptibility and must be interpreted with clinical, environmental and population context.
+Answer: D. A polygenic risk score is a probabilistic estimate of relative genetic susceptibility. It is not a diagnosis or a guarantee, and its accuracy can differ across populations because discovery datasets and linkage patterns may not transfer equally.
+
+ANSWER KEY QUICK LIST
+1. B
+2. A
+3. A
+4. C
+5. D
+6. C
+7. D
+8. C
+9. C
+10. A
+11. D
+12. B
+13. B
+14. C
+15. D
+
 
 GLOSSARY
 

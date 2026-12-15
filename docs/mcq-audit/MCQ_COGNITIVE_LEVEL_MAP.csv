@@ -83,16 +83,16 @@ C07-Q07,C2,Reviewed 2026-12-15
 C07-Q08,C3,Reviewed 2026-12-15
 C07-Q09,C2,Reviewed 2026-12-15
 C07-Q10,C3,Reviewed 2026-12-15
-C08-Q01,Pending,Pending
-C08-Q02,Pending,Pending
-C08-Q03,Pending,Pending
-C08-Q04,Pending,Pending
-C08-Q05,Pending,Pending
-C08-Q06,Pending,Pending
-C08-Q07,Pending,Pending
-C08-Q08,Pending,Pending
-C08-Q09,Pending,Pending
-C08-Q10,Pending,Pending
+C08-Q01,C2,Reviewed 2026-12-15
+C08-Q02,C2,Reviewed 2026-12-15
+C08-Q03,C2,Reviewed 2026-12-15
+C08-Q04,C3,Reviewed 2026-12-15
+C08-Q05,C2,Reviewed 2026-12-15
+C08-Q06,C2,Reviewed 2026-12-15
+C08-Q07,C3,Reviewed 2026-12-15
+C08-Q08,C3,Reviewed 2026-12-15
+C08-Q09,C3,Reviewed 2026-12-15
+C08-Q10,C2,Reviewed 2026-12-15
 C09-Q01,Pending,Pending
 C09-Q02,Pending,Pending
 C09-Q03,Pending,Pending
@@ -186,3 +186,8 @@ C07-Q12,C3,Reviewed 2026-12-15
 C07-Q13,C3,Reviewed 2026-12-15
 C07-Q14,C2,Reviewed 2026-12-15
 C07-Q15,C3,Reviewed 2026-12-15
+C08-Q11,C3,Reviewed 2026-12-15
+C08-Q12,C3,Reviewed 2026-12-15
+C08-Q13,C3,Reviewed 2026-12-15
+C08-Q14,C3,Reviewed 2026-12-15
+C08-Q15,C3,Reviewed 2026-12-15
