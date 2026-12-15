@@ -796,8 +796,8 @@ mod tests {
             .collect();
         assert_eq!(
             chapter_thirteen_questions.len(),
-            8,
-            "Chapter 13 must retain its eight verified MCQs in the 138-question bank"
+            16,
+            "Chapter 13 must retain all sixteen reviewed MCQs in the 226-question bank"
         );
         assert!(chapter_thirteen_questions.iter().all(|question| {
             question.options.iter().all(|option| !option.trim().is_empty())
@@ -831,8 +831,8 @@ mod tests {
     #[test]
     fn quiz_bank_extracts_answered_questions_from_new_chapters() {
         let questions = super::quiz_questions();
-        assert_eq!(questions.len(), 39);
-        for (chapter, expected) in [(10, 15), (11, 8), (12, 8), (13, 8)] {
+        assert_eq!(questions.len(), 63);
+        for (chapter, expected) in [(10, 15), (11, 15), (12, 17), (13, 16)] {
             assert_eq!(
                 questions.iter().filter(|question| question.chapter_number == chapter).count(),
                 expected,
@@ -866,7 +866,7 @@ mod tests {
                 question.stem
             );
         }
-        assert_eq!(distribution, [52, 52, 51, 47]);
+        assert_eq!(distribution, [59, 58, 57, 52]);
 
         // Prevent a visible A-B-C-D answer cycle from making the bank guessable.
         for (chapter, answers) in answers_by_chapter {
@@ -889,7 +889,7 @@ mod tests {
     #[test]
     fn all_existing_mcqs_are_parsed_with_four_options_and_verified_answers() {
         let questions = super::all_quiz_questions();
-        let expected_counts = [25, 18, 20, 20, 20, 15, 15, 15, 15, 15, 8, 8, 8];
+        let expected_counts = [25, 18, 20, 20, 20, 15, 15, 15, 15, 15, 15, 17, 16];
         assert_eq!(questions.len(), expected_counts.iter().sum::<usize>());
 
         for (index, expected) in expected_counts.into_iter().enumerate() {
