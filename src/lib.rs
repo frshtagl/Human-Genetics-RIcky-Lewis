@@ -1159,12 +1159,12 @@ mod chapter_navigation_tests {
     }
 
     #[test]
-    fn quiz_filter_keeps_all_questions_in_order_and_excludes_short_answer_chapters() {
+    fn quiz_filter_keeps_all_questions_in_order_and_excludes_only_pending_short_answer_chapters() {
         let questions = all_quiz_questions();
         let all = quiz_indices_for_filter(&questions, 0);
         assert_eq!(all, (0..questions.len()).collect::<Vec<_>>());
 
-        for chapter in [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] {
+        for chapter in [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] {
             let filtered = quiz_indices_for_filter(&questions, chapter);
             assert!(!filtered.is_empty(), "chapter {chapter} should have MCQs");
             assert!(
@@ -1173,7 +1173,6 @@ mod chapter_navigation_tests {
                     .all(|index| questions[*index].chapter_number as i32 == chapter)
             );
         }
-        assert!(quiz_indices_for_filter(&questions, 2).is_empty());
         assert!(quiz_indices_for_filter(&questions, 3).is_empty());
     }
 
