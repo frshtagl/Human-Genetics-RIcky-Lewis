@@ -1236,6 +1236,20 @@ mod chapter_navigation_tests {
     }
 
     #[test]
+    fn chapters_eleven_through_thirteen_quiz_filters_return_every_question_in_order() {
+        let questions = all_quiz_questions();
+        for (chapter, expected_count) in [(11, 15), (12, 17), (13, 16)] {
+            let filtered = quiz_indices_for_filter(&questions, chapter);
+            assert_eq!(filtered.len(), expected_count, "wrong question count for Chapter {chapter}");
+            let numbers = filtered
+                .iter()
+                .map(|index| questions[*index].question_number)
+                .collect::<Vec<_>>();
+            assert_eq!(numbers, (1..=expected_count).collect::<Vec<_>>());
+        }
+    }
+
+    #[test]
     fn quiz_navigation_clamps_at_first_and_last_question() {
         assert_eq!(bounded_quiz_position(0, 4, -1), 0);
         assert_eq!(bounded_quiz_position(0, 4, 1), 1);
