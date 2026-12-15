@@ -66,17 +66,17 @@ Human Genetics is a private, offline-first scientific reading app. The interface
 ## One-liners
 
 - Provide a dedicated 1-Liners destination, separate from the full chapter reader.
-- Group the 780 statements by chapter and provide one compact chapter filter, defaulting to All chapters.
+- Group the 780 statements by chapter and provide one compact chapter filter, defaulting to All chapters. The drawer's per-chapter One-Liners row and the filter control must stay synchronised; only the selected chapter's group should occupy the layout.
 - Keep each point as one mechanism-rich sentence with a short topic cue and sequence number.
 - Use restrained chapter grouping; do not create a separate decorative card for every fact.
 - Preserve all existing statements and the user's chapter filter when navigating away and back.
 
 ## Quiz
 
-- The Quiz tab now uses all 138 existing MCQs from Chapters 1 and 4–13.
+- The Quiz tab uses the current 202-question bank across all thirteen chapters.
 - Each question has four selectable options, a Check Answer action, immediate correct/incorrect feedback, the verified correct option and the original explanation.
-- The chapter filter includes Chapters 1–13. Chapters 2 and 3 display a short-answer practice note and keep their original exercises in the Reader.
-- A session score counts correct and answered questions; changing the chapter filter or pressing Reset clears the session.
+- The chapter filter includes MCQs from every chapter. Chapters 2 and 3 also retain their original short-answer self-tests in the Reader.
+- A session score counts correct and answered questions; changing the chapter filter or pressing Reset clears the session. Display only the active question card, collapse inactive cards without layout gaps, and preserve each question's answer state when navigating.
 - This is an untimed study-practice mode. Randomization and a timed exam mode are future options, not part of the current implementation.
 - Do not invent answer keys, duplicate questions or remove source explanations.
 
