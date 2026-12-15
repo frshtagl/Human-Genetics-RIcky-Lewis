@@ -789,7 +789,7 @@ Answer: D. Complementation occurs when recessive defects in different genes rest
 9. An individual has genotype Iᴬi at the ABO locus but lacks functional H antigen because of biallelic loss of FUT1 function. Routine red-cell typing does not show A antigen. Which explanation is most likely? A. Iᴬ is not expressed because it is always recessive. B. The individual has a mitochondrial mutation affecting ABO. C. The missing H precursor prevents A-antigen expression on red cells, producing the Bombay phenotype. D. The individual must have genotype ii.
 Answer: C. H antigen is the precursor on which A and B antigens are built. In the Bombay phenotype, defective H-antigen production prevents expression of A or B antigens on red cells even when the person carries an Iᴬ or Iᴮ allele. This can make routine typing appear misleadingly O-like.
 
-10. In a pigment pathway, a homozygous recessive genotype at gene H prevents pigment production regardless of the genotype at gene B. Which interaction is demonstrated? A. Codominance. B. Pleiotropy. C. Incomplete penetrance. D. Epistasis.
+10. In a pigment pathway, a homozygous recessive genotype at the H locus prevents pigment production regardless of the genotype at the B locus. Which interaction is demonstrated? A. Codominance. B. Pleiotropy. C. Incomplete penetrance. D. Epistasis.
 Answer: D. Epistasis occurs when variation at one locus modifies or masks the phenotypic effect of another locus. Here the recessive genotype at H blocks the pathway, so the B-locus genotype cannot determine the visible pigment phenotype.
 
 11. A patient has a mitochondrial disorder caused by a pathogenic variant in a nuclear gene encoding a mitochondrial respiratory-chain protein. Which inheritance pattern is possible? A. Autosomal or X-linked inheritance, depending on the nuclear gene. B. Maternal mitochondrial inheritance only. C. Paternal mitochondrial inheritance only. D. No familial transmission because the protein functions in mitochondria.
@@ -798,14 +798,14 @@ Answer: A. Mitochondrial function depends on proteins encoded by both mitochondr
 12. A muscle biopsy contains both wild-type and pathogenic mitochondrial DNA molecules within the same cells. What is this mixture called? A. Codominance. B. Locus heterogeneity. C. Heteroplasmy. D. Linkage disequilibrium.
 Answer: C. Heteroplasmy refers to the coexistence of different mitochondrial DNA genotypes, commonly wild-type and mutant molecules, within a cell or tissue. The proportion can vary among cells and tissues.
 
-13. A patient with a mitochondrial DNA variant has severe symptoms in one tissue but mild or absent symptoms in another. Which concept best explains this difference? A. All tissues have identical mitochondrial mutant loads. B. The mitochondrial genome is inherited from both parents equally. C. The variant must be absent from the unaffected tissue. D. A tissue-specific threshold effect: clinical dysfunction appears when the mutant load exceeds that tissue's functional tolerance.
-Answer: D. Mitochondrial disease expression depends on heteroplasmy, tissue energy requirements and the proportion of mutant mitochondrial DNA. A tissue may remain functional below its threshold but become impaired when the mutant load exceeds it. Different tissues can therefore show different severity.
+13. A patient with a mitochondrial DNA variant has severe symptoms in one tissue but mild or absent symptoms in another. Which concept best explains this difference? A. All tissues have identical mitochondrial mutant loads. B. A tissue-specific threshold effect: clinical dysfunction appears when the mutant load exceeds that tissue's functional tolerance. C. The mitochondrial genome is inherited from both parents equally. D. The variant must be absent from the unaffected tissue.
+Answer: B. Mitochondrial disease expression depends on heteroplasmy, tissue energy requirements and the proportion of mutant mitochondrial DNA. A tissue may remain functional below its threshold but become impaired when the mutant load exceeds it. Different tissues can therefore show different severity.
 
 14. During prophase I of meiosis, homologous chromosomes pair and exchange corresponding DNA segments. Between which chromatids does crossing over normally occur? A. Nonsister chromatids of homologous chromosomes. B. Sister chromatids of the same chromosome only. C. Two unrelated nonhomologous chromosomes. D. Nuclear DNA and mitochondrial DNA.
 Answer: A. Meiotic crossing over normally occurs between nonsister chromatids of homologous chromosomes during prophase I. This creates recombinant chromatids and contributes to genetic variation.
 
-15. A heterozygous individual has chromosome phase AB/ab. A testcross produces gametes from this individual. Which gamete types are recombinant? A. AB and ab. B. AB and Ab. C. Ab and aB. D. ab and aB.
-Answer: C. In AB/ab, AB and ab are the parental haplotypes. The recombinant haplotypes are Ab and aB because they contain new allele combinations generated by crossing over between the loci.
+15. A heterozygous individual has chromosome phase AB/ab. A testcross produces gametes from this individual. Which gamete types are recombinant? A. Ab and aB. B. AB and ab. C. AB and Ab. D. ab and aB.
+Answer: A. In AB/ab, AB and ab are the parental haplotypes. The recombinant haplotypes are Ab and aB because they contain new allele combinations generated by crossing over between the loci.
 
 16. In a testcross, 12 of 100 offspring have recombinant phenotypes. What is the estimated recombination frequency between the two loci? A. 6%. B. 12%. C. 24%. D. 50%.
 Answer: B. Recombination frequency is the number of recombinant offspring divided by the total offspring, multiplied by 100. Here 12/100 × 100 = 12%. It estimates linkage-map distance for short intervals but is not a direct measurement of physical base-pair distance.
@@ -835,9 +835,9 @@ ANSWER KEY QUICK LIST
 10. D
 11. A
 12. C
-13. D
+13. B
 14. A
-15. C
+15. A
 16. B
 17. D
 18. C
