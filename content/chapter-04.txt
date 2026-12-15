@@ -118,6 +118,10 @@ Example: for an unaffected sibling of a person with a fully penetrant autosomal 
 
 Bayesian reasoning — update a prior probability using new evidence. In clinical genetics, family history, test sensitivity, penetrance and segregation results can change the probability that a person carries or expresses a disease-associated variant. Do not treat a prior family-risk estimate as fixed after informative testing.
 
+WORKED EXAMPLE: UPDATE A NEGATIVE CARRIER SCREEN
+In an illustrative cohort of 110 people, suppose 10 are carriers. A screen detects 9 of the 10 carriers and gives a negative result for every non-carrier. Of the 101 negative results, 1 is from a carrier. The residual carrier probability given a negative result is therefore 1/101, not zero.
+The denominator is all negative results, not all people screened. Actual residual risks depend on the individual’s prior risk and the particular assay’s detection rate; for many conditions the inputs are uncertain.
+
 4.8 EACH PREGNANCY IS A NEW EVENT
 For a standard Mendelian cross, each conception has the same probability, assuming the parents' genotypes and the biological process remain unchanged. Previous children do not alter the probability for the next child.
 
@@ -543,8 +547,8 @@ Answer: D. A pedigree helps identify patterns consistent with dominant, recessiv
 18. A disease-associated gene is expressed when its allele is inherited from the father but is largely silent when the same allele is inherited from the mother. Which mechanism best explains this pattern? A. Random X-chromosome inactivation. B. Genomic imprinting. C. Mitochondrial inheritance. D. Codominance.
 Answer: B. Genomic imprinting is parent-of-origin-dependent gene expression caused by epigenetic marks that differ between maternally and paternally inherited alleles. It is not the same as random X-chromosome inactivation, mitochondrial inheritance or codominant expression.
 
-19. An unaffected sibling of a person with an autosomal recessive disorder has a 2/3 carrier probability. The reproductive partner has a 1/20 carrier probability for a pathogenic variant in the same gene. What is the probability of an affected child? A. 1/30. B. 1/60. C. 1/120. D. 1/240.
-Answer: C. The risk is the product of the sibling's carrier probability, the partner's carrier probability and the 1/4 affected-child probability if both are carriers: 2/3 × 1/20 × 1/4 = 1/120. Each factor represents a separate conditional step in the risk calculation.
+19. An unaffected sibling has a 2/3 probability of being a carrier of a fully penetrant autosomal recessive condition. Their unrelated partner’s residual carrier probability for the same condition is 1/101 after a negative screen. Assuming the carrier probabilities are independent, what is the chance of an affected child in one pregnancy? A. 0. B. 1/101. C. 1/606. D. 1/404.
+Answer: C. Both parents must carry a relevant variant, and both must transmit it: (2/3) × (1/101) × (1/4) = 1/606. A negative screen does not set the partner’s probability to zero; 1/404 would incorrectly treat the sibling as a confirmed carrier.
 
 20. Two relatives carry the same pathogenic variant and both express the associated condition, but one has mild features and the other has severe disease. Which term best describes this difference? A. Variable expressivity. B. Incomplete penetrance. C. Phenocopy. D. Locus heterogeneity.
 Answer: A. Variable expressivity describes differences in severity or clinical features among individuals who express a condition associated with the same genetic cause. Incomplete penetrance concerns whether the phenotype is present at all, while phenocopy and locus heterogeneity describe different causes or genetic loci.
@@ -605,6 +609,7 @@ SELECTED REFERENCES AND FURTHER READING
 • GeneReviews. Huntington Disease: https://www.ncbi.nlm.nih.gov/books/NBK1305/
 • GeneReviews. Disease-specific clinical summaries: https://www.ncbi.nlm.nih.gov/books/NBK1116/
 • National Cancer Institute. Cancer Genetics Overview: https://www.cancer.gov/publications/pdq/information-summaries/genetics/overview-hp-pdq
+• Gregg AR et al. [ACMG carrier-screening practice resource](https://pmc.ncbi.nlm.nih.gov/articles/PMC8488021/) (2021): residual carrier risk and limits of detection.
 • ACMG/AMP. Standards and guidelines for the interpretation of sequence variants (2015): https://pubmed.ncbi.nlm.nih.gov/25741868/
 • ClinGen. Gene-Disease Validity Standard Operating Procedures, Version 12 (2026): https://www.clinicalgenome.org/docs/gene-disease-validity-standard-operating-procedures-version-12/
 

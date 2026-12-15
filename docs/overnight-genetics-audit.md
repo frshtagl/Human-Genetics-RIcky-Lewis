@@ -17,12 +17,22 @@ Mark every source, check, caveat and unresolved claim in this log. For content, 
 - **Checks:** `git diff --check`; targeted comparison of Chapter 3 and 13 answer-key sequences and counts plus all four options for Chapter 13 Q5; `bash scripts/render-mindmaps.sh`; `python3 scripts/validate-study-assets.py` (226 mapped questions, 780 unique chapter one-liners, 26 mindmaps); `python3 scripts/validate-release-contract.py`. No UI change; native app not launched in this batch.
 - **Baseline CI, not proof for this patch:** [Rust checks](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49599398768) and [Android APK Builder](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49599398683) passed on `b23e482`. Check this batch separately.
 
+- **Batch 01 exact-commit CI:** On `1d51b6b`, [Rust checks](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49601120200) and [Android APK Builder](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49601120160) both passed. This is build/test evidence, not hands-on app testing.
+
+## Batch 02 — Conditional carrier risk and testcross sampling
+
+- **Chapter 4, conditional probability and Q19.** Added a short natural-frequency example: one carrier remains among 101 negative screens under the explicit fictional assumptions. Reworked the repetitive Q19 so the learner applies a residual carrier probability rather than redoing the existing `1/120` problem. Correct answer remains C: `(2/3) × (1/101) × (1/4) = 1/606`. The clinical inputs are illustrative, not patient or population estimates. [ACMG carrier-screening practice resource](https://pmc.ncbi.nlm.nih.gov/articles/PMC8488021/) supports the negative-screen limitation; the worked denominator follows conditional probability.
+- **Chapter 5, recombination limits, linkage checklist, revision point 23 and Q18.** Clarified that the standard 50% bound is on the underlying probability, not every observed proportion. For example, 11 recombinants out of 20 can arise by sampling at a true 50%; the result cannot be read as 55 cM or proof of separate chromosomes. Answer C still applies. [Martin and Hospital, Genetics (2006)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1461428/) distinguishes expected recombination fraction from an estimate; the simple sample calculation does not depend on the paper's inbred-line design.
+- **Assessment trace.** Updated only the assessed-topic text for `C04-Q19` and `C05-Q18`; retained both learning outcomes, difficulty labels, cognitive levels, answer keys, and total question count.
+- **Checks:** clean `git diff --check`; exact arithmetic, 40 unchanged answer keys, four options in each edited item, exactly two altered topic mappings, and all 226 mapping IDs unchanged. Ran the pinned PlantUML renderer, `python3 scripts/validate-study-assets.py` and `python3 scripts/validate-release-contract.py`. No UI changes or hands-on app test.
+- **Carry forward:** Inspect the exact-commit CI runs. Chapter 13 Q5 now differs from Chapter 3 Q14, but still overlaps with Chapter 3 Q15 on placental mosaicism; a distinct worked predictive-value question is a candidate for a later pass after source and mapping review.
+
 ## Next review passes
 
 These are candidates, not findings. Prefer one coherent patch per pass. Record why a reviewed section did not need a change instead of adding content for its own sake.
 
-1. Chapters 4–5: audit pedigree risk, conditional probabilities, penetrance assumptions and linkage practice against worked answers and learning-outcome maps.
-2. Chapters 9–12: audit conceptual accuracy and repeated material across replication, gene expression and mutation/repair; prioritize errors that affect exam answers.
+1. Chapters 4–5: first conditional-risk and linkage pass completed in Batch 02. Wider pedigree and penetrance checks remain optional after higher-priority issues.
+2. Chapters 9–12: first remove concrete quiz overlap. Chapter 11 Q11 and Chapter 12 Q9 both use a skipped 93-base coding exon; Chapter 12 Q9 and Q10 both calculate frame from length. Chapter 11 Q15 and Chapter 12 Q12 both ask how Alu gets machinery. Keep one foundational item per mechanism and make the other assess a different consequence, preserving or explicitly correcting the outcome map. Then review Chapter 9 §9.5 against Chapter 12 §12.7 for overlapping repair teaching.
 3. Chapters 1–2 or 6–8: review one additional topic and its draft questions for claims, uncertainty, and redundant or obvious distractors.
 4. Study UI: inspect quiz feedback, keyboard focus, and narrow-screen handling. Make changes only when an issue is reproducible and the native entry point can be exercised. Don't change styling for its own sake.
 5. Final: verify the branch HEAD and exact-SHA workflows, summarize completed and deferred work, and report the compare link and rollback guidance.

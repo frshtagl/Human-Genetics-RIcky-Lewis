@@ -495,7 +495,7 @@ x — 4 cM — z — 6 cM — y
 The alternative order would not explain the pairwise distances as simply. A third marker therefore helps determine the relative order of loci.
 
 5.23 WHY RECOMBINATION FREQUENCY CANNOT EXCEED 50%
-For two loci, the observed recombinant fraction approaches 50% as the loci become very far apart or assort independently. It does not exceed 50% in the ordinary two-locus model.
+For two loci, the underlying recombination probability approaches 50% when linkage becomes undetectable and is 50% for independently assorting loci in the ordinary two-locus model. That limit applies to the underlying probability, not every observed sample proportion [R17].
 
 Why?
 Multiple crossovers can occur between distant loci. An odd number of crossovers can produce a recombinant arrangement, whereas an even number can restore the original parental arrangement at the two markers. These hidden crossovers cause the observed recombinant fraction to underestimate the true number of crossover events over long distances.
@@ -516,7 +516,7 @@ Use a consistent sequence:
 6. Divide recombinant offspring by total informative offspring.
 7. Multiply by 100 to obtain RF.
 8. Convert to approximate map distance in cM for short intervals.
-9. Check that the answer does not exceed 50%.
+9. If the observed sample proportion exceeds 50%, confirm the phase and class labels and consider sampling variation. Do not turn it into a map distance.
 10. If asked for an offspring probability, use the gamete frequencies and the appropriate probability rule.
 
 WORKED LINKAGE PROBLEM
@@ -673,7 +673,7 @@ HIGH-YIELD FACTS TO MEMORIZE
 20. Parental and recombinant classes can only be identified after the original cis/trans phase is known.
 21. RF = recombinant offspring ÷ total informative offspring × 100.
 22. One cM approximates 1% recombination for short intervals.
-23. Recombination frequency approaches but does not exceed 50% in the ordinary two-locus model.
+23. The underlying recombination probability is at most 50% in the standard model; a finite sample can contain more than 50% recombinants.
 24. Genetic map distance is not the same as physical distance in base pairs.
 25. A LOD score of +3 is strong evidence for linkage; it is not a direct measure of physical distance.
 26. A haplotype is a set of variants on one chromosome; LD is non-random association of alleles in a population.
@@ -813,8 +813,8 @@ Answer: B. Recombination frequency is the number of recombinant offspring divide
 17. For two closely spaced linked loci, a genetic map distance of approximately 1 centimorgan corresponds to which observation? A. One base pair separates the loci. B. The loci must be on different chromosomes. C. There is a 50% recombination frequency. D. Approximately 1% recombinant offspring are observed in an appropriate testcross.
 Answer: D. One centimorgan is approximately equivalent to a 1% recombination frequency for short intervals. It is a genetic map unit, not a fixed physical distance in base pairs; recombination rates vary across the genome.
 
-18. Two loci show a recombination frequency close to 50%. Which conclusion is justified? A. The loci are definitely on different chromosomes. B. The loci are tightly linked. C. They assort approximately independently; they may be on different chromosomes or far apart on the same chromosome. D. No crossing over occurred.
-Answer: C. A recombination frequency near 50% indicates that the loci behave as if unlinked. Pairwise recombination data alone cannot distinguish loci on different chromosomes from loci far apart on the same chromosome, because multiple crossovers can obscure linkage.
+18. A correctly classified two-point testcross yields 11 recombinant offspring out of 20. Which interpretation is justified? A. The underlying recombination probability is 55%. B. The loci must be exactly 55 cM apart. C. A sample proportion of 55% can arise by chance when the underlying probability is 50%. D. The result proves the loci are on different chromosomes.
+Answer: C. The observed proportion is 11/20, but random sampling can yield more than half recombinants even when the underlying probability is 50%. This small sample does not establish map distance or distinguish loci on different chromosomes from widely separated loci on one chromosome.
 
 19. A linkage analysis produces a LOD score of +3 under the tested genetic model. What does this result traditionally indicate? A. The loci are separated by three centimorgans. B. Three genes are linked. C. The data are approximately 1,000 times more likely under linkage than under no linkage. D. Recombination frequency is 3%.
 Answer: C. A LOD score is the base-10 logarithm of the likelihood ratio comparing linkage with no linkage under a specified model. A score of +3 corresponds to a likelihood ratio of 1,000:1 in favour of linkage; it is not a direct measure of physical distance.
@@ -901,6 +901,7 @@ SELECTED REFERENCES
 [R14] NCBI Bookshelf. The Hh Blood Group and Bombay Phenotype. https://www.ncbi.nlm.nih.gov/books/NBK2268/
 [R15] National Lipid Association. Update on familial hypercholesterolemia: expert clinical consensus. Journal of Clinical Lipidology. 2026. https://www.lipidjournal.com/article/S1933-2874(26)00010-3/fulltext
 [R16] GeneReviews. Glossary: Homoplasmy and heteroplasmy. https://www.ncbi.nlm.nih.gov/books/NBK5191/
+[R17] Martin OC, Hospital F. Two- and Three-Locus Tests for Linkage Analysis Using Recombinant Inbred Lines. Genetics (2006). https://pmc.ncbi.nlm.nih.gov/articles/PMC1461428/ (general framework: expected recombination fraction versus its estimate).
 
 EDITORIAL NOTE
 This resource is for education and examination preparation. It is not a substitute for a genetics professional's assessment, laboratory interpretation or medical care.
