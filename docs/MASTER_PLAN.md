@@ -26,7 +26,7 @@ Latest Rust-verified development commit: 3b54daf808de3c05bbb09d29f5ed1db2bef5322
 - Native text/table rendering, adjustable reading font size, bookmarks and FTS5 search.
 - Light/dark mode and teal, violet and amber accent palettes.
 - Full-screen mindmap image viewer with zoom and scroll-based panning.
-- Interactive Quiz with 187 MCQs across all thirteen chapters, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2 and 3 retain their short-answer exercises alongside MCQs.
+- Interactive Quiz with 192 MCQs across all thirteen chapters, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2 and 3 retain their short-answer exercises alongside MCQs.
 - Default application UI baseline: the newer expandable global study drawer, seven navigation destinations, chapter/section jumps, dark/light mode, teal/violet/amber palettes, and one-question-at-a-time Quiz with chapter filtering and previous/next controls. Do not restore the older navigation layout.
 - Android compile/target SDK: API 36 (build-tools 36.0.0).
 
@@ -215,7 +215,7 @@ Next chapter: Chapter 3.
 - Updated parser tests, Quiz chapter-filter tests, validator expected IDs, README, manifest, audit and handoff.
 - Current bank: 176 MCQs across all thirteen chapters. Chapters 2 and 3 retain their short-answer exercises.
 
-Next chapter: Chapter 8.
+Next chapter: Chapter 9.
 
 
 ### Chapter 4 — completed second pass
@@ -264,3 +264,15 @@ Next chapter: Chapter 7.
 - Current bank: 187 MCQs across all thirteen chapters.
 
 Next chapter: Chapter 8.
+
+
+### Chapter 8 — completed first pass
+
+- Rewrote all 10 existing MCQs and added five new items, for 15 total.
+- 6 C2 and 9 C3 questions; 6 Intermediate and 9 Advanced.
+- Mapped all eight Chapter 8 learning objectives and updated cognitive-level metadata.
+- Correct-answer positions A/B/C/D = 4/4/4/3, with no repeated four-item pattern.
+- Updated parser tests, Quiz bank counts, asset validator, maps, audit and handoff.
+- Current bank: 192 MCQs across all thirteen chapters.
+
+Next chapter: Chapter 9.

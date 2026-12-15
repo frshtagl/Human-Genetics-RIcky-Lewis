@@ -293,6 +293,6 @@ No account, analytics, advertising or cloud sync is used. Search indexes, bookma
 
 ## New study tools
 
-- **MCQ Practice:** a dedicated interactive tab containing 187 MCQs across all thirteen chapters. Learners can filter by chapter, select one of four options, check answers, read explanations, track a session score and reset a session. Chapters 2 and 3 retain their original short-answer self-tests alongside their new MCQ banks.
+- **MCQ Practice:** a dedicated interactive tab containing 192 MCQs across all thirteen chapters. Learners can filter by chapter, select one of four options, check answers, read explanations, track a session score and reset a session. Chapters 2 and 3 retain their original short-answer self-tests alongside their new MCQ banks.
 - **Reader palettes:** switch between teal, violet and amber accents while retaining light/dark mode.
 - **Mindmaps:** 25 PlantUML maps cover all thirteen chapters. They are rendered as offline SVGs and open in the existing full-screen zoom/pan viewer.

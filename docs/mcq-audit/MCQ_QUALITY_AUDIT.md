@@ -29,7 +29,7 @@
 - Three repeated assessment targets were redesigned so the bank tests distinct learning points rather than repeating the same recall fact.
 - Twelve additional question sets received more plausible, topic-relevant distractors.
 - Four further items were refocused to assess previously under-tested learning outcomes: Hardy–Weinberg carrier-frequency calculation, epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging.
-- Correct-answer positions are balanced across the current bank: **A=49, B=48, C=46, D=44**. Chapter 1 and Chapter 2 also avoid repeated four-question answer-position patterns.
+- Correct-answer positions are balanced across the current bank: **A=50, B=49, C=48, D=45**. Chapter 1 and Chapter 2 also avoid repeated four-question answer-position patterns.
 - The original bank remained at 138 during its first-pass audit. Chapters 2 and 3 subsequently added 38 mapped MCQs, bringing the current bank to 176.
 
 ## Target and distractor revisions
@@ -280,3 +280,25 @@ Clinical stems require the learner to locate the interrupted developmental step 
 The bank now tests complex-trait architecture, QTL interpretation, population-specific heritability, Manhattan plots, twin concordance, GWAS association and linkage disequilibrium, PRS calibration, leptin resistance, case-control sampling, rapid prevalence change, liability thresholds, gene–environment interaction, twin-based heritability calculation, adoption-study limitations and cohort design.
 
 The calculation item states the simplified twin-model assumptions. The study-design items distinguish participant selection by outcome from classification by exposure. The GWAS and PRS items explicitly separate statistical association and relative risk from causality or deterministic diagnosis.
+
+
+## Chapter 8 — C2/C3 MCQ upgrade (15 December 2026)
+
+**Status:** Rewrote all 10 original items and added five application-focused items, for 15 MCQs total. All eight learning objectives are represented.
+
+| Measure | Result |
+|---|---:|
+| MCQs after upgrade | 15 |
+| New MCQs added | 5 |
+| C2 — Understanding | 6 |
+| C3 — Application | 9 |
+| Intermediate | 6 |
+| Advanced | 9 |
+| Correct answer positions A / B / C / D | 4 / 4 / 4 / 3 |
+| Chapter learning outcomes represented | 8 of 8 |
+
+### Item-writing and coverage
+
+The revised bank covers synaptic communication, circadian pacemaking, PER2, cataplexy, tolerance, heritability, bipolar disorder, C4A and synaptic pruning, trio sequencing, neurexin–neuroligin, FKBP5 gene–environment interaction, orexin and narcolepsy type 1, the distinction between tolerance/dependence/addiction, common versus rare autism risk, and polygenic risk-score interpretation.
+
+The distractors distinguish circadian timing from orexin deficiency, statistical genetic association from deterministic diagnosis, and tolerance from dependence and addiction. Gene–environment findings are presented as probabilistic associations rather than individual predictions.
