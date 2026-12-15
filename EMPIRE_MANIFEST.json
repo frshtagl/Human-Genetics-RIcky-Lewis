@@ -392,7 +392,7 @@
       },
       {
         "step": 15,
-        "task": "Wire all 202 structured MCQs into the Quiz UI with chapter filtering, selectable answers, per-question feedback, explanations, reset and session scoring; preserve short-answer practice in Chapters 2 and 3.",
+        "task": "Wire all 226 structured MCQs into the Quiz UI with chapter filtering, selectable answers, per-question feedback, explanations, reset and session scoring; preserve short-answer practice in Chapters 2 and 3.",
         "status": "completed"
       },
       {
