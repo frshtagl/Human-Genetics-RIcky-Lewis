@@ -73,7 +73,7 @@ Human Genetics is a private, offline-first scientific reading app. The interface
 
 ## Quiz
 
-- The Quiz tab uses the current 202-question bank across all thirteen chapters.
+- The Quiz tab uses the current 226-question bank across all thirteen chapters.
 - Each question has four selectable options, a Check Answer action, immediate correct/incorrect feedback, the verified correct option and the original explanation.
 - The chapter filter includes MCQs from every chapter. Chapters 2 and 3 also retain their original short-answer self-tests in the Reader.
 - A session score counts correct and answered questions; changing the chapter filter or pressing Reset clears the session. Display only the active question card, collapse inactive cards without layout gaps, and preserve each question's answer state when navigating.
