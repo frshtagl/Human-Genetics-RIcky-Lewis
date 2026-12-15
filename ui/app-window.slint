@@ -706,6 +706,10 @@ export component AppWindow inherits Window {
     callback quiz-reset-requested();
     callback quiz-filter-changed(int);
     callback quiz-step-requested(int);
+    callback one-liner-filter-changed(int);
+    changed one-liner-filter => {
+        root.one-liner-filter-changed(root.one-liner-filter);
+    }
     changed quiz-chapter-filter => {
         root.quiz-reset-token += 1;
         root.quiz-reset-requested();
@@ -1917,7 +1921,6 @@ export component AppWindow inherits Window {
                     current-index <=> root.one-liner-filter;
                 }
                 for group in root.one-liner-groups : Rectangle {
-                    visible: root.one-liner-filter == 0 || root.one-liner-filter == group.chapter_number;
                     background: root.surface-color;
                     border-radius: 14px;
                     border-width: 1px;
@@ -2017,7 +2020,7 @@ export component AppWindow inherits Window {
                     font-weight: 800;
                 }
                 Text {
-                    text: "138 existing questions across Chapters 1 and 4–13. Chapters 2 and 3 keep their short-answer self-tests in the Reader.";
+                    text: "Choose a chapter to practise its MCQs. Chapters 2 and 3 also retain their original short-answer self-tests in Reader.";
                     color: root.muted-color;
                     font-size: 13px;
                     wrap: word-wrap;
@@ -2029,8 +2032,8 @@ export component AppWindow inherits Window {
                     model: [
                         "All MCQs",
                         "Chapter 1",
-                        "Chapter 2 · short-answer",
-                        "Chapter 3 · short-answer",
+                        "Chapter 2 · MCQs + short answers",
+                        "Chapter 3 · MCQs + short answers",
                         "Chapter 4",
                         "Chapter 5",
                         "Chapter 6",
@@ -2089,13 +2092,13 @@ export component AppWindow inherits Window {
                         padding: 14px;
                         spacing: 6px;
                         Text {
-                            text: "SHORT-ANSWER PRACTICE";
+                            text: "ADDITIONAL SHORT-ANSWER PRACTICE";
                             color: root.accent-color;
                             font-size: 11px;
                             font-weight: 800;
                         }
                         Text {
-                            text: "This chapter uses short-answer self-tests rather than MCQs. Open the chapter in Reader to practise these questions.";
+                            text: "This chapter includes MCQs here and retains its original short-answer self-test. Open the chapter in Reader for that separate exercise.";
                             color: root.body-color;
                             font-size: 13px;
                             wrap: word-wrap;
@@ -2103,28 +2106,35 @@ export component AppWindow inherits Window {
                         }
                     }
                 }
-                for item in root.quiz-questions : QuizQuestionCard {
-                    visible: root.quiz-current-question-index == item.index;
-                    chapter-label: item.chapter;
-                    question-label: item.question_label;
-                    stem: item.stem;
-                    option-a: item.option_a;
-                    option-b: item.option_b;
-                    option-c: item.option_c;
-                    option-d: item.option_d;
-                    correct-option: item.correct_option;
-                    explanation: item.explanation;
-                    reset-token: root.quiz-reset-token;
-                    dark-mode: root.dark-mode;
-                    surface-color: root.surface-color;
-                    outline-color: root.border-color;
-                    text-color: root.text-color;
-                    body-color: root.body-color;
-                    muted-color: root.muted-color;
-                    accent-color: root.accent-color;
-                    accent-soft-color: root.accent-soft-color;
-                    accent-text-color: root.accent-text-color;
-                    answered(correct) => { root.quiz-question-answered(correct); }
+                // Keep each question card's answer state, but collapse inactive cards to zero height.
+                // The zero-spacing wrapper prevents hidden questions from leaving gaps in the scroll layout.
+                VerticalBox {
+                    width: 100%;
+                    spacing: 0px;
+                    for item in root.quiz-questions : QuizQuestionCard {
+                        visible: root.quiz-current-question-index == item.index;
+                        height: root.quiz-current-question-index == item.index ? self.preferred-height : 0px;
+                        chapter-label: item.chapter;
+                        question-label: item.question_label;
+                        stem: item.stem;
+                        option-a: item.option_a;
+                        option-b: item.option_b;
+                        option-c: item.option_c;
+                        option-d: item.option_d;
+                        correct-option: item.correct_option;
+                        explanation: item.explanation;
+                        reset-token: root.quiz-reset-token;
+                        dark-mode: root.dark-mode;
+                        surface-color: root.surface-color;
+                        outline-color: root.border-color;
+                        text-color: root.text-color;
+                        body-color: root.body-color;
+                        muted-color: root.muted-color;
+                        accent-color: root.accent-color;
+                        accent-soft-color: root.accent-soft-color;
+                        accent-text-color: root.accent-text-color;
+                        answered(correct) => { root.quiz-question-answered(correct); }
+                    }
                 }
                 if root.quiz-question-count > 0 : HorizontalBox {
                     width: 100%;
