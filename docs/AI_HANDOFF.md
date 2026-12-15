@@ -252,3 +252,16 @@ The bank contained 195 questions after the Chapter 9 assessment upgrade. Chapter
 - One-liner selection now updates the Rust model and summary from the shared chapter filter. Drawer links and the ComboBox remain synchronised.
 - Inactive Quiz cards now collapse to zero height inside a zero-spacing layout, preserving each question's submitted answer when navigating. This avoids blank-space gaps caused by Slint's layout behavior for invisible elements.
 - Required checks: `cargo fmt --check`, `cargo test`, manifest schema validation, study-asset validation, Rust checks and Android APK/AAB workflows. Physical-device QA for chapter switching, answer retention, feedback, score/reset and scrolling remains pending.
+
+## 5.16 Final Chapters 11–13 MCQ upgrade (15 December 2026)
+
+- Development branch: `genetics-depth-foundation`; base checkpoint: `e35aff374fe7bb0bc61cbedb857f30f0a29b52e1` (49 Rust tests, Android APK and signed AAB workflows passed).
+- Chapter 11 now contains 15 MCQs (8 revised + 7 added), mapped to all 6 outcomes.
+- Chapter 12 now contains 17 MCQs (8 revised + 9 added), mapped to all 15 outcomes. Q17 tests homologous recombination versus non-homologous end joining.
+- Chapter 13 now contains 16 MCQs (8 revised + 8 added), mapped to all 13 outcomes.
+- The complete Quiz bank is now 226 MCQs across all thirteen chapters. Chapters 1–10 contain 178; the final three contain 48.
+- Global correct-answer positions are A/B/C/D = 59/58/57/52. New chapter sequences have balanced answer keys, no triple repeats and no repeated four-question patterns.
+- Both MCQ maps classify every item by learning outcome, C2/C3 level and difficulty. CI validates the completeness and reviewed status of the cognitive map.
+- Chapters 1–13 have completed the C2/C3 second-pass upgrade. Chapters 2 and 3 retain their original short-answer self-tests alongside MCQs.
+- Parser tests expect 226 questions; the new-chapter parser test expects 63 questions across Chapters 10–13. Quiz-filter tests cover 15, 17 and 16 questions in Chapters 11–13.
+- New CI runs are pending for the current content commit. Do not claim APK/AAB or Rust checks passed on the new commit until the live workflow results are inspected. Physical-device QA remains pending.
