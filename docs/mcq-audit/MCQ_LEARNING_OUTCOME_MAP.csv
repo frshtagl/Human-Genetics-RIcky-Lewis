@@ -98,30 +98,54 @@ C10-Q12,LO09,Advanced,Chaperone-assisted folding and aggregation control
 C10-Q13,LO10,Advanced,SRP-dependent ER targeting
 C10-Q14,LO10,Advanced,N-linked glycosylation in ER protein processing
 C10-Q15,LO10,Intermediate,Polyubiquitin recognition and proteasomal degradation
-C11-Q01,LO02,Basic,"Transcriptome definition"
-C11-Q02,LO01,Intermediate,"Promoter DNA methylation"
-C11-Q03,LO03,Intermediate,"Histone marks and active promoters"
-C11-Q04,LO03,Intermediate,"DNMT1 maintenance methylation"
-C11-Q05,LO04,Intermediate,"Canonical miRNA processing"
-C11-Q06,LO05,Intermediate,"Alternative splicing"
-C11-Q07,LO04,Intermediate,"Microprotein versus microRNA"
-C11-Q08,LO06,Intermediate,"LINE and SINE retrotransposition"
-C12-Q01,LO01,Basic,"Mutation versus mutant cell or clone"
-C12-Q02,LO04,Basic,"Sickle-cell missense substitution"
-C12-Q03,LO07,Intermediate,"Transversion and missense consequence"
-C12-Q04,LO09,Intermediate,"FMR1 CGG repeat expansion"
-C12-Q05,LO14,Intermediate,"Nucleotide-excision repair"
-C12-Q06,LO03,Advanced,"Mosaic fraction and limits of germline inference"
-C12-Q07,LO08,Intermediate,"Exon skipping and the downstream reading frame"
-C12-Q08,LO15,Intermediate,"VUS interpretation"
-C13-Q01,LO01,Basic,"Karyotype notation"
-C13-Q02,LO03,Intermediate,"Balanced reciprocal translocation detection"
-C13-Q03,LO06,Intermediate,"cfDNA screening versus diagnosis"
-C13-Q04,LO04,Basic,"Meiosis-I nondisjunction"
-C13-Q05,LO08,Intermediate,"Robertsonian translocation"
-C13-Q06,LO09,Advanced,"Pericentric inversion recombination"
-C13-Q07,LO12,Intermediate,"Uniparental isodisomy"
-C13-Q08,LO13,Intermediate,"Maternal UPD15 and Prader–Willi syndrome"
+C11-Q01,LO02,Intermediate,Placental trophoblast gene-expression programmes
+C11-Q02,LO02,Intermediate,Developmental gamma-to-beta globin switching
+C11-Q03,LO02,Advanced,Transcriptomics versus proteomics interpretation
+C11-Q04,LO01,Intermediate,Mitotic epigenetic memory and germline reprogramming
+C11-Q05,LO01,Intermediate,DNMT1 maintenance methylation after replication
+C11-Q06,LO03,Advanced,Histone acetylation and chromatin accessibility
+C11-Q07,LO03,Advanced,Residue-specific histone methylation marks
+C11-Q08,LO04,Intermediate,Canonical Drosha Exportin-5 Dicer miRNA processing
+C11-Q09,LO04,Advanced,Argonaute RISC target repression
+C11-Q10,LO04,Intermediate,Microprotein versus microRNA evidence
+C11-Q11,LO05,Intermediate,In-frame exon skipping and domain loss
+C11-Q12,LO05,Advanced,Alternative splicing and nonsense-mediated decay
+C11-Q13,LO06,Intermediate,Endogenous retroviral genomic remnants
+C11-Q14,LO06,Intermediate,snRNA function in spliceosomal RNA processing
+C11-Q15,LO06,Advanced,Autonomous LINE and non-autonomous SINE activity
+C12-Q01,LO01,Intermediate,Mutation versus mutant clone terminology
+C12-Q02,LO02,Intermediate,Population polymorphism threshold and clinical meaning
+C12-Q03,LO03,Advanced,Gonadal mosaicism and recurrence risk
+C12-Q04,LO04,Intermediate,HBB sickle-cell structural variant versus beta-thalassaemia
+C12-Q05,LO04,Advanced,Collagen triple-helix glycine substitution
+C12-Q06,LO05,Intermediate,DMD reading-frame genotype-phenotype relationship
+C12-Q07,LO06,Intermediate,Spontaneous deamination versus induced UV damage
+C12-Q08,LO07,Intermediate,Transition transversion and missense classification
+C12-Q09,LO08,Advanced,Splice-site exon skipping and frame interpretation
+C12-Q10,LO09,Intermediate,Frameshift versus in-frame deletion
+C12-Q11,LO10,Advanced,Pseudogene-mediated non-allelic recombination
+C12-Q12,LO10,Advanced,Alu SINE insertion and LINE-1 machinery
+C12-Q13,LO11,Intermediate,Enhancer variant and tissue-specific expression
+C12-Q14,LO12,Intermediate,G6PD conditional phenotype and oxidative triggers
+C12-Q15,LO13,Advanced,UV photoproduct and alkylated-base damage recognition
+C12-Q16,LO15,Intermediate,VUS interpretation and evidence-based reclassification
+C12-Q17,LO14,Advanced,Homologous recombination versus non-homologous end joining
+C13-Q01,LO01,Intermediate,Centromere kinetochore p arm q arm and telomere landmarks
+C13-Q02,LO02,Intermediate,Acrocentric chromosome classification
+C13-Q03,LO03,Intermediate,Karyotype notation for trisomy 21
+C13-Q04,LO07,Advanced,Karyotyping a balanced reciprocal translocation
+C13-Q05,LO03,Advanced,cfDNA screening and diagnostic confirmation
+C13-Q06,LO04,Intermediate,Meiosis-I nondisjunction gamete outcomes
+C13-Q07,LO06,Advanced,Mosaic Turner syndrome and tissue-specific cell lines
+C13-Q08,LO05,Intermediate,Triploidy versus chromosome-specific aneuploidy
+C13-Q09,LO08,Advanced,Balanced Robertsonian translocation and reproductive risk
+C13-Q10,LO09,Advanced,Pericentric versus paracentric inversion recombination
+C13-Q11,LO10,Intermediate,Isochromosome arm dosage consequences
+C13-Q12,LO11,Intermediate,Ring chromosome terminal loss and instability
+C13-Q13,LO12,Advanced,UPD heterodisomy versus isodisomy
+C13-Q14,LO13,Advanced,Chromosome-15 UPD imprinting consequences
+C13-Q15,LO08,Advanced,Chromothripsis complex chromosome rearrangement
+C13-Q16,LO03,Intermediate,Targeted interphase FISH versus genome-wide methods
 C01-Q01,LO03,Intermediate,Complementary strand sequence and antiparallel orientation
 C01-Q02,LO03,Intermediate,GC content and duplex thermal stability
 C01-Q03,LO06,Intermediate,Exon retention in an untranslated region
