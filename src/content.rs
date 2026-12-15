@@ -889,6 +889,7 @@ mod tests {
     #[test]
     fn all_existing_mcqs_are_parsed_with_four_options_and_verified_answers() {
         let questions = super::all_quiz_questions();
+        // Keep the parser's chapter inventory aligned with the expanded, reviewed 226-question bank.
         let expected_counts = [25, 18, 20, 20, 20, 15, 15, 15, 15, 15, 15, 17, 16];
         assert_eq!(questions.len(), expected_counts.iter().sum::<usize>());
 
