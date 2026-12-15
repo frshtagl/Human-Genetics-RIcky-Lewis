@@ -866,7 +866,7 @@ mod tests {
                 question.stem
             );
         }
-        assert_eq!(distribution, [55, 55, 53, 53]);
+        assert_eq!(distribution, [45, 45, 43, 43]);
 
         // Prevent a visible A-B-C-D answer cycle from making the bank guessable.
         for (chapter, answers) in answers_by_chapter {

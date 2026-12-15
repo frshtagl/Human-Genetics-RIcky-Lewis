@@ -29,7 +29,7 @@
 - Three repeated assessment targets were redesigned so the bank tests distinct learning points rather than repeating the same recall fact.
 - Twelve additional question sets received more plausible, topic-relevant distractors.
 - Four further items were refocused to assess previously under-tested learning outcomes: Hardy–Weinberg carrier-frequency calculation, epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging.
-- Correct-answer positions are balanced across the current bank: **A=55, B=55, C=53, D=53**. Chapter 1 and Chapter 2 also avoid repeated four-question answer-position patterns.
+- Correct-answer positions are balanced across the current bank: **A=45, B=45, C=43, D=43**. Chapter 1 and Chapter 2 also avoid repeated four-question answer-position patterns.
 - The original bank remained at 138 during its first-pass audit. Chapters 2 and 3 subsequently added 38 mapped MCQs, bringing the current bank to 176.
 
 ## Target and distractor revisions
