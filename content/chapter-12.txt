@@ -132,11 +132,11 @@ The DNA damage response coordinates repair with cell-cycle checkpoints and, when
 
 Inherited defects in repair or damage-response genes can cause recognisable syndromes:
 • Xeroderma pigmentosum (XP) commonly involves defective nucleotide excision repair or related UV-damage responses, causing extreme photosensitivity and a greatly increased skin-cancer risk.
-• Lynch syndrome results from inherited defects in mismatch-repair genes and predisposes to several cancers; microsatellite instability can be a laboratory clue.
+• Lynch syndrome is an inherited cancer predisposition linked to defective mismatch repair. It can result from a germline pathogenic variant in a mismatch-repair gene or an EPCAM deletion that silences MSH2. High microsatellite instability (MSI-H) in a colorectal tumour is a clue to mismatch-repair deficiency, not proof of Lynch syndrome. For example, acquired MLH1 promoter methylation in a sporadic tumour can produce the same MSI-H result.
 • Ataxia-telangiectasia is caused by biallelic pathogenic variants in ATM, a kinase central to double-strand break signalling, checkpoints and apoptosis. Features can include progressive ataxia, telangiectasia, immune problems and cancer susceptibility.
 • Some forms of trichothiodystrophy involve genes used in transcription and nucleotide excision repair. The phenotype and cancer risk are not identical to those of XP.
 
-Translesion DNA polymerases can bypass some lesions so replication can continue. This is damage tolerance, not removal of the lesion. Because bypass can be error-prone, it may preserve cell survival while increasing mutation risk.
+Exam distinction: Most XP forms impair removal of UV lesions through NER. In XP variant (XP-V), NER is intact, but defective POLH-encoded polymerase eta impairs bypass of certain UV lesions. Chapter 9, Section 9.5.4 explains how bypass helps a stalled replication fork without removing the lesion.
 
 HIGH-YIELD COMPARISON
 | Variant or pathway | Main event | Key consequence or distinction |

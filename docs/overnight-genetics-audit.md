@@ -36,12 +36,21 @@ Mark every source, check, caveat and unresolved claim in this log. For content, 
 - **Assessment trace:** Updated the assessed topics for `C12-Q09` and `C12-Q12`; same learning-outcome IDs, cognitive levels, difficulties and answer letters (B and B). No change to Chapter 11.
 - **Checks:** Clean `git diff --check`; verified that all Chapter 12 answer letters, counts and identifiers are unchanged, both changed items still have four distinct choices, and only their two topic labels changed. The pinned PlantUML renderer, study-asset checks and release-contract checks passed. No UI change or hands-on testing; check this commit's exact CI separately.
 
+- **Batch 03 exact-commit CI:** On `35f5fb1`, [Rust checks](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49621631565) and [Android APK Builder](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49621631567) passed. This did not exercise the app by hand.
+
+## Batch 04 — DNA repair: separate mechanism from clinical interpretation
+
+- **Chapter 9 §9.5.2–4:** Kept the lesion-to-pathway reference table and checkpoint explanation because they serve the chapter’s fork and fidelity focus. In §9.5.4 replaced the repeated Lynch association with a cross-reference to Chapter 12; kept the Fanconi and BRCA pathway examples.
+- **Chapter 12 §12.7.5:** Made the XP versus XP-V distinction explicit and linked back to Chapter 9 for the bypass mechanism. [GeneReviews: Xeroderma Pigmentosum](https://www.ncbi.nlm.nih.gov/books/NBK1397/) confirms intact NER and altered POLH in XP-V.
+- **Chapter 12 §12.7.5:** Clarified that MSI-H in a colorectal tumour is not itself a Lynch diagnosis. Explained why acquired MLH1 methylation can produce the same result in a sporadic tumour, and why an inherited EPCAM deletion is relevant to MSH2. [GeneReviews: Lynch Syndrome, Diagnosis](https://www.ncbi.nlm.nih.gov/books/NBK1211/#hnpcc.Diagnosis) and [tumour interpretation table](https://www.ncbi.nlm.nih.gov/books/NBK1211/table/hnpcc.T.tumor_tissue_test_results_interp/) support these distinctions. No diagnostic thresholds or patient recommendations were added.
+- **Checks:** `git diff --check`; targeted check of section headings, cross-references, and unchanged MCQ sections in Chapters 9 and 12; pinned PlantUML renderer, study-asset validator, and release-contract validator. No native UI changes or hands-on testing.
+
 ## Next review passes
 
 These are candidates, not findings. Prefer one coherent patch per pass. Record why a reviewed section did not need a change instead of adding content for its own sake.
 
 1. Chapters 4–5: first conditional-risk and linkage pass completed in Batch 02. Wider pedigree and penetrance checks remain optional after higher-priority issues.
-2. Chapters 9–12: first quiz-overlap pass completed in Batch 03. Next, compare Chapter 9 §9.5 with Chapter 12 §12.7 and distinguish repair mechanism from clinical/application material without removing useful context.
+2. Chapters 9–12: initial quiz and DNA-repair overlap passes completed in Batches 03–04. The overview table and detailed mechanisms serve different purposes; no further deduplication there needed in this pass.
 3. Chapters 1–2 or 6–8: review one additional topic and its draft questions for claims, uncertainty, and redundant or obvious distractors.
 4. Study UI: inspect quiz feedback, keyboard focus, and narrow-screen handling. Make changes only when an issue is reproducible and the native entry point can be exercised. Don't change styling for its own sake.
 5. Final: verify the branch HEAD and exact-SHA workflows, summarize completed and deferred work, and report the compare link and rollback guidance.
