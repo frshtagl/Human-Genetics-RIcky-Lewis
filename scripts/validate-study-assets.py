@@ -46,7 +46,7 @@ if invalid_counts:
 # short-answer exercises alongside separate MCQ sections.
 MCQ_MAP = ROOT / "docs" / "mcq-audit" / "MCQ_LEARNING_OUTCOME_MAP.csv"
 EXPECTED_MCQ_COUNTS = {1: 25, 2: 18, 3: 20, 4: 20, 5: 20, 6: 15, 7: 15, 8: 15, 9: 15,
-                       10: 8, 11: 8, 12: 8, 13: 8}
+                       10: 15, 11: 8, 12: 8, 13: 8}
 # Number of learning outcomes in the corresponding chapter objective block.
 LEARNING_OUTCOME_COUNTS = {1: 16, 2: 11, 3: 11, 4: 9, 5: 11, 6: 7, 7: 9, 8: 8, 9: 7,
                            10: 10, 11: 6, 12: 15, 13: 13}
