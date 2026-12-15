@@ -52,12 +52,20 @@ Mark every source, check, caveat and unresolved claim in this log. For content, 
 - Retained the cross-chapter split: Chapter 9 §9.5.4 now names Lynch syndrome in its reference to Chapter 12 §12.7.5, where the detailed material lives. The existing Rust tests and release workflows were not changed. No new scientific claim beyond the [GeneReviews evidence cited in Batch 04](https://www.ncbi.nlm.nih.gov/books/NBK1211/).
 - **Checks:** `git diff --check`; replayed the Chapter 9 keyword assertions from both failing Rust tests against the failed and corrected source and confirmed the quiz block is unchanged. The pinned PlantUML renderer, study-asset validator and release-contract validator passed. The exact-commit Rust and Android workflows are the end-to-end check; neither substitutes for hands-on UI testing.
 
+- **Batch 05 exact-commit CI:** [Rust checks](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49646146724) and [Android APK Builder](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49646146758) both passed on `050ae41`. The two Batch 04 coverage failures are resolved.
+
+## Batch 06 — Heritability does not predict response to instruction
+
+- **Chapter 8 §8.3 and Q6:** Replaced the definition-only recall question, which overlapped with Chapter 7 Q3 and Chapter 1 Q19. The revised fictional example contrasts a heritability estimate for variation in cognitive test scores with a change in the average score after a randomized intervention. It does not assign a numerical gain or imply an updated heritability estimate.
+- **Evidence:** [MedlinePlus Genetics](https://medlineplus.gov/genetics/understanding/inheritance/heritability/) for population and environment dependence; [Ritchie and Tucker-Drob (2018)](https://pubmed.ncbi.nlm.nih.gov/29911926/) for the distinction between education–score correlations and estimates of instruction-related effects. The question's hypothetical experiment is not attributed to that meta-analysis.
+- **Assessment trace and checks:** `C08-Q06` retains LO03, difficulty, cognitive level and key B. Verified unchanged Chapter 8 headings, question count and answer letters; four options; Chapter 8's existing Rust coverage cues; and only one changed topic mapping. `git diff --check`, pinned PlantUML renderer, study-asset and release-contract checks passed. No UI change or hands-on testing; exact-commit workflows tracked separately.
+
 ## Next review passes
 
 These are candidates, not findings. Prefer one coherent patch per pass. Record why a reviewed section did not need a change instead of adding content for its own sake.
 
 1. Chapters 4–5: first conditional-risk and linkage pass completed in Batch 02. Wider pedigree and penetrance checks remain optional after higher-priority issues.
 2. Chapters 9–12: initial quiz and DNA-repair overlap passes completed in Batches 03–04. The overview table and detailed mechanisms serve different purposes; no further deduplication there needed in this pass.
-3. Before more content edits, check exact-commit Rust/Android CI for Batch 05. Then compare Chapter 7 Q3, Chapter 8 Q6 and Chapter 1 Q19, which overlap on interpreting a population-specific heritability estimate.
+3. Chapter 8 Q6 now tests intervention versus variation. Keep the general definition in Chapter 1 Q19; Chapter 7 Q3 could still be made distinct in a future quantitative-genetics pass. Check Batch 06 exact-commit CI before expanding.
 4. Study UI: inspect quiz feedback, keyboard focus, and narrow-screen handling. Make changes only when an issue is reproducible and the native entry point can be exercised. Don't change styling for its own sake.
 5. Final: verify the branch HEAD and exact-SHA workflows, summarize completed and deferred work, and report the compare link and rollback guidance.
