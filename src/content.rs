@@ -831,11 +831,11 @@ mod tests {
     #[test]
     fn quiz_bank_extracts_answered_questions_from_new_chapters() {
         let questions = super::quiz_questions();
-        assert_eq!(questions.len(), 32);
-        for chapter in 10..=13 {
+        assert_eq!(questions.len(), 39);
+        for (chapter, expected) in [(10, 15), (11, 8), (12, 8), (13, 8)] {
             assert_eq!(
                 questions.iter().filter(|question| question.chapter_number == chapter).count(),
-                8,
+                expected,
                 "Unexpected quiz count for chapter {chapter}"
             );
         }
