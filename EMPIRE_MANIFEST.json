@@ -2,9 +2,9 @@
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
   "last_updated": "2026-12-15",
-  "last_verified_at": "2026-12-15T15:26:02.728Z",
-  "last_verified_commit": "e35aff374fe7bb0bc61cbedb857f30f0a29b52e1",
-  "last_commit_summary": "Expanded the MCQ bank to 226 questions. Chapters 11–13 now have 15, 17 and 16 revised C2/C3 questions, mapped to all learning outcomes. CI for this commit is pending.",
+  "last_verified_at": "2026-12-15T15:55:59.685Z",
+  "last_verified_commit": "8294b578010874c310ac5f71393cedf1324c1c33",
+  "last_commit_summary": "Verified 226-question Genetics Quiz: 50 Rust tests passed; all 226 learning-outcome and C2/C3 mappings plus manifest schema validated; ARM64 APK and signed AAB builds and artifact uploads passed. Physical-device QA remains pending.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -114,7 +114,7 @@
       "Verify live PR head, base, state, and mergeability before each work session.",
       "Require relevant CI checks to pass before recommending merge."
     ],
-    "handoff": "2026-12-15 development state: branch genetics-depth-foundation is based on verified checkpoint e35aff374fe7bb0bc61cbedb857f30f0a29b52e1, where Rust checks (49 tests), ARM64 APK and signed AAB passed. New work expands the Quiz to 226 MCQs and completes C2/C3 upgrades across Chapters 1–13; CI for the new commit is pending. Chapters 2 and 3 retain their short-answer exercises. Main history must be reconciled without force-pushing before promotion. Physical-device QA remains pending. Never bypass CI."
+    "handoff": "2026-12-15 verified development state: branch genetics-depth-foundation, source commit 8294b578010874c310ac5f71393cedf1324c1c33. Rust checks passed (50 tests); asset validation passed for all 226 MCQs and both audit maps; manifest schema validation passed; ARM64 APK and signed AAB builds/artifact uploads passed. Chapters 1–13 have completed C2/C3 upgrades. Chapters 2 and 3 retain their original short-answer exercises alongside MCQs. Physical-device Quiz, navigation and mindmap QA remains pending. Main history must be reconciled without force-pushing before promotion. Never bypass CI."
   },
   "ci_pipeline": {
     "provider": "GitHub Actions",
@@ -318,7 +318,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "The complete Quiz contains 226 MCQs across all thirteen chapters. All chapters have completed C2/C3 upgrades and learning-outcome/cognitive/difficulty mapping. CI for the new content commit is pending; physical-device QA remains outstanding.",
+    "last_commit_summary": "Verified 226 MCQs across all thirteen chapters. Rust checks (50 tests), MCQ map validation, manifest schema validation, Android ARM64 APK and signed AAB builds passed on source commit 8294b578010874c310ac5f71393cedf1324c1c33. Physical-device QA remains pending.",
     "checklist": [
       {
         "step": 1,
@@ -337,7 +337,7 @@
       },
       {
         "step": 4,
-        "task": "Provide the interactive MCQ Practice tab for all 138 existing questions from Chapters 1 and 4–13, with chapter filtering, selectable options, per-question feedback and explanations; preserve Chapters 2–3 short-answer self-tests.",
+        "task": "Provide the interactive MCQ Practice tab for all 226 questions across all thirteen chapters, with chapter filtering, selectable options, per-question feedback and explanations; preserve Chapters 2–3 short-answer self-tests.",
         "status": "completed"
       },
       {
@@ -347,13 +347,13 @@
       },
       {
         "step": 6,
-        "task": "Pass Rust all-target checks, all unit tests, mindmap rendering, one-liner validation, Android AAB release-contract validation and manifest schema validation on the final content-quality tree.",
+        "task": "Pass Rust all-target checks and all unit tests, mindmap rendering, one-liner validation, 226-question MCQ and cognitive-map validation, Android AAB release-contract validation and manifest schema validation on the verified content tree.",
         "status": "completed"
       },
       {
         "step": 7,
-        "task": "Android arm64 APK build and artifact upload passed on the content-quality validation tree; a signed AAB build remains to be completed on the approved release branch.",
-        "status": "in_progress"
+        "task": "Build and upload the Android ARM64 APK and signed AAB on the verified 226-question source commit.",
+        "status": "completed"
       },
       {
         "step": 8,
@@ -402,7 +402,7 @@
       },
       {
         "step": 17,
-        "task": "Synchronise README, manifest, master plan, AI handoff and curriculum with the verified 226-question interactive Quiz and latest CI evidence.",
+        "task": "Synchronise README, manifest, master plan, AI handoff and curriculum with the verified 226-question Quiz and latest CI evidence.",
         "status": "completed"
       },
       {
@@ -447,7 +447,7 @@
       },
       {
         "step": 26,
-        "task": "Implement one-question-at-a-time Quiz navigation with chapter filtering, previous/next controls and session scoring while preserving all 138 MCQs and the separate Chapters 2–3 short-answer exercises.",
+        "task": "Implement and test one-question-at-a-time Quiz navigation with chapter filtering, previous/next controls and session scoring while preserving all 226 MCQs and the separate Chapters 2–3 short-answer exercises.",
         "status": "completed"
       },
       {
@@ -519,9 +519,9 @@
     "The owner prefers not to block progress waiting for APK/AAB workflows unless requested; continue other work while they run, but report their status accurately.",
     "Update the manifest, master plan and handoff when verified project state or approved scope changes.",
     "Report branch, commit, CI result, artifact link when requested, and remaining device-only checks. Never claim physical-device QA without evidence.",
-    "The latest Rust-verified source baseline is 3b54daf808de3c05bbb09d29f5ed1db2bef53223: Rust checks and all 30 tests passed in run 49079405586. Latest signed APK/AAB artifacts passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2 (runs 49078413190 and 49078413182); builds for 3b54 are in progress. Physical-device QA remains pending.",
+    "Latest verified source commit is 8294b578010874c310ac5f71393cedf1324c1c33: Rust checks passed with 50 tests; the asset validator validated all 226 MCQ learning-outcome and cognitive mappings; manifest schema validation passed; Android ARM64 APK and signed AAB builds/artifact uploads passed (Rust run 49581563239, APK run 49581563303, AAB run 49581563235). Physical-device QA remains pending.",
     "Focused scientific audits of Chapters 10–13 are complete. Next, audit Chapters 1–9 against their source material and references. Preserve exactly 60 unique One-liners per chapter; CI now rejects duplicate statements and incorrect counts.",
-    "The current interactive Quiz presents 226 MCQs across all thirteen chapters with chapter filtering, answer selection, feedback, explanations, session scoring and reset. Chapters 2 and 3 retain their short-answer exercises. C2/C3 second-pass upgrades are complete for Chapters 1–13. The latest content commit's CI must be checked live; physical-device QA remains pending."
+    "The current interactive Quiz presents 226 MCQs across all thirteen chapters with chapter filtering, answer selection, feedback, explanations, session scoring and reset. Chapters 2 and 3 retain their short-answer exercises. C2/C3 second-pass upgrades are complete for Chapters 1–13. CI passed on source commit 8294b578010874c310ac5f71393cedf1324c1c33; physical-device QA remains pending."
   ],
   "owner_setup_required": [
     "If in-place test APK upgrades are wanted, configure both GitHub Actions repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD with a single-key development keystore. Do not send the keystore or password in chat.",
