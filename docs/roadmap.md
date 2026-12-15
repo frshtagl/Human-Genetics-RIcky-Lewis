@@ -75,12 +75,9 @@
 
 These remain deferred until M3 is stable and the owner approves the next phase.
 
-### MCQ upscaling checkpoint — 15 December 2026
+### Earlier MCQ checkpoint — superseded 15 December 2026
 
-- The interactive Quiz now contains 226 MCQs across all thirteen chapters. Chapters 2 and 3 have dedicated MCQ sections while retaining their original short-answer exercises.
-- C2/C3 upgrades are complete for Chapters 1–10 (178 questions); Chapters 11–13 remain in sequence.
-- Chapter 10 has 15 questions covering all ten learning outcomes, with plausible mechanism-based distractors and explanations.
-- Physical Android interaction QA for chapter selection, answer-state retention, feedback, score/reset and scrolling remains pending.
+- This intermediate checkpoint preceded the final Chapter 11–13 C2/C3 upgrade. See the final 226-question checkpoint below for the current bank and coverage.
 
 ### Final C2/C3 bank checkpoint — 15 December 2026
 
