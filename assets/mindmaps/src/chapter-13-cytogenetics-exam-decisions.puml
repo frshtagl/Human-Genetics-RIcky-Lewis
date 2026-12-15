@@ -1,0 +1,21 @@
+@startmindmap
+!theme plain
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 16
+skinparam shadowing false
+* EXAM MAP: MATCH QUESTION TO EVIDENCE
+** Where did a segment move?
+*** Karyotype: large visible rearrangements
+*** FISH: only the region the probe targets
+** Is a segment gained or lost?
+*** Array: copy number, not arrangement
+*** Array can miss balanced changes
+left side
+** Who supplied the copies?
+*** SNP array: can flag isodisomy
+*** Parental markers: assess origin
+** Is the result diagnostic?
+*** cfDNA: screening, largely placental
+*** Mosaic fraction: specific to sampled cells
+@endmindmap

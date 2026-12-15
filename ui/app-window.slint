@@ -1642,12 +1642,26 @@ export component AppWindow inherits Window {
             }
         }
         if root.study-chapter-number == 13 : MindmapViewer {
-            map-title: "CHROMOSOMES · STRUCTURE AND ABNORMALITIES";
-            map-summary: "Chromosome anatomy → detection → numerical changes → structural changes → UPD.";
+            map-title: "CHROMOSOMES · COUNT, DOSAGE AND ORIGIN";
+            map-summary: "Work out chromosome number, segment dosage and parental origin separately.";
             map-image: @image-url("../assets/mindmaps/rendered/chapter-13-chromosomes-structure-abnormalities.svg");
-
-
-            map-alt: "Chapter 13 PlantUML mindmap: CHROMOSOMES · STRUCTURE AND ABNORMALITIES";
+            map-alt: "Chromosome reasoning map with branches for count, segment dosage and parental origin.";
+            surface-color: root.surface-color;
+            frame-border-color: root.border-color;
+            text-color: root.text-color;
+            body-color: root.body-color;
+            muted-color: root.muted-color;
+            accent-color: root.accent-color;
+            dark-mode: root.dark-mode;
+            open-requested(image_value, title_value, summary_value, alt_value) => {
+                root.show_mindmap(image_value, title_value, summary_value, alt_value);
+            }
+        }
+        if root.study-chapter-number == 13 : MindmapViewer {
+            map-title: "CYTOGENETICS · MATCH QUESTION TO EVIDENCE";
+            map-summary: "Choose what to measure: structure, dosage or parental origin. Check what the sample can tell you.";
+            map-image: @image-url("../assets/mindmaps/rendered/chapter-13-cytogenetics-exam-decisions.svg");
+            map-alt: "Exam decision map for selecting and interpreting cytogenetic evidence.";
             surface-color: root.surface-color;
             frame-border-color: root.border-color;
             text-color: root.text-color;

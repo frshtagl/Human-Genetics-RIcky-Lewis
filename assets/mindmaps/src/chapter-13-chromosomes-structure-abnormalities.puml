@@ -4,34 +4,20 @@ skinparam backgroundColor #F8FAFC
 skinparam defaultFontName "DejaVu Sans"
 skinparam defaultFontSize 16
 skinparam shadowing false
-* CHROMOSOME STRUCTURE AND ABNORMALITIES
-** Chromosome anatomy
-*** 46 chromosomes, 23 pairs
-*** p and q arms; centromere and kinetochore
-*** Telomeres, replication origins and chromatin
-*** CENP-A and acrocentric chromosomes
-** Karyotype notation and detection
-*** ISCN: chromosome count, complement and abnormality
-*** Metaphase preparation and G-banding
-*** FISH: targeted loci
-*** Microarray: copy-number gains and losses
-*** cfDNA: placental screening, not diagnosis
-** Numerical abnormalities
-*** Aneuploidy and polyploidy
-*** Meiosis I versus meiosis II nondisjunction
-*** Anaphase lag and mosaicism
-*** Trisomies 13, 18 and 21
-*** Sex-chromosome aneuploidies
-** Structural abnormalities
-*** Deletion and duplication
-*** Reciprocal, insertional and Robertsonian translocations
-*** Balanced versus unbalanced rearrangements
-*** Paracentric and pericentric inversions
-*** Isochromosomes and ring chromosomes
-*** Chromothripsis
-** Uniparental disomy
-*** Heterodisomy and isodisomy
-*** Trisomy rescue and monosomy rescue
-*** Imprinting: Prader-Willi and Angelman
-*** Isodisomy can expose recessive variants
+* CHROMOSOMES: COUNT, DOSAGE, ORIGIN
+** Count chromosomes
+*** S phase doubles DNA, not chromosomes
+*** Meiosis I error: no normal-count products
+*** Meiosis II error: two normal-count products
+*** One chromosome versus a whole set
+left side
+** Count the DNA segments
+*** rob(14;21): count 21q copies, not just the total
+*** Reciprocal: alternate can preserve dosage
+*** Inversion: locate the centromere first
+*** Isochromosome: one arm gained, one lost
+** Ask who supplied the copies
+*** Heterodisomy: different homologues
+*** Isodisomy: copies of the same homologue
+*** Imprinting versus recessive unmasking
 @endmindmap
