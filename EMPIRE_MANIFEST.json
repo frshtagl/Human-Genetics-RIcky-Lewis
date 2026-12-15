@@ -2,9 +2,9 @@
   "manifest_version": "2.1.0",
   "schema_version": "1.0.0",
   "last_updated": "2026-12-15",
-  "last_verified_at": "2026-12-14T12:01:56.012Z",
-  "last_verified_commit": "2ebcd993d3405a5e330b8603550652db033c21b8",
-  "last_commit_summary": "Chapter 10 now has 15 C2/C3 MCQs across all ten learning outcomes. The full bank has 202 questions; Quiz and chapter-specific One-liner selection now avoid hidden-layout gaps.",
+  "last_verified_at": "2026-12-15T15:26:02.728Z",
+  "last_verified_commit": "e35aff374fe7bb0bc61cbedb857f30f0a29b52e1",
+  "last_commit_summary": "Chapter 10 expanded to 15 C2/C3 MCQs; the bank now has 202 questions. Quiz and One-liner chapter filtering are fixed. Rust checks (49 tests), signed ARM64 APK and signed AAB passed on the verified checkpoint.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -114,7 +114,7 @@
       "Verify live PR head, base, state, and mergeability before each work session.",
       "Require relevant CI checks to pass before recommending merge."
     ],
-    "handoff": "2026-12-15 live state: PR #1 was merged into main, promoting the new drawer-based UI. The approved development branch genetics-depth-foundation now contains Chapter 1–10 C2/C3 MCQ upgrades. The current bank has 202 MCQs across all thirteen chapters; Chapters 2 and 3 retain their short-answer exercises alongside MCQs. Main remains one commit ahead of the development branch's shared ancestor; reconcile main history without force-pushing before opening a new promotion PR. Chapter 11 is next. Never bypass CI."
+    "handoff": "2026-12-15 verified checkpoint: branch genetics-depth-foundation, commit e35aff374fe7bb0bc61cbedb857f30f0a29b52e1. The current bank has 202 MCQs across all thirteen chapters; Chapters 1–10 (178 questions) have completed C2/C3 upgrades, and Chapters 11–13 are next. Chapters 2 and 3 retain short-answer exercises alongside MCQs. Rust checks (49 tests), manifest validation, ARM64 APK build and signed AAB build passed. Main remains one commit ahead of the development branch's shared ancestor; reconcile main history without force-pushing before opening a promotion PR. Physical-device QA remains pending. Never bypass CI."
   },
   "ci_pipeline": {
     "provider": "GitHub Actions",
@@ -137,8 +137,8 @@
         "Chapter mindmap and one-liner coverage validation",
         "Android AAB release-contract regression validation"
       ],
-      "latest_verified_run_id": 49079405586,
-      "latest_verified_commit": "3b54daf808de3c05bbb09d29f5ed1db2bef53223"
+      "latest_verified_run_id": 49574552218,
+      "latest_verified_commit": "e35aff374fe7bb0bc61cbedb857f30f0a29b52e1"
     },
     "android_apk": {
       "path": ".github/workflows/android-apk.yml",
@@ -163,11 +163,11 @@
         "name": "Human-Genetics-Android-APK",
         "filename": "human-genetics-arm64.apk",
         "retention_days": 30,
-        "verified_run_id": 49078413190,
-        "verified_commit": "0ce6a611487402b615dfb6b78d70bab8415f7bf2",
-        "verified_artifact_id": 16661566546,
-        "verified_size_bytes": 12819027,
-        "expires_at": "2027-01-12T06:50:43Z"
+        "verified_run_id": 49574552656,
+        "verified_commit": "e35aff374fe7bb0bc61cbedb857f30f0a29b52e1",
+        "verified_artifact_id": 16897381445,
+        "verified_size_bytes": 12815863,
+        "expires_at": "2027-01-14T15:24:32Z"
       },
       "signing": {
         "mode": "persistent_development_key_if_secrets_configured_else_ephemeral",
@@ -181,10 +181,11 @@
         "never_commit_secrets": true,
         "upgrade_note": "The latest verified workflow used the ephemeral fallback (runner environment showed the temporary keystore and default development password). To keep signing identity between builds, configure both repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD. If neither is configured, each build uses a temporary key; if only one is configured, the build fails. Switching from an old ephemeral-signed install to a persistent key requires one uninstall/reinstall."
       },
-      "verified_run_id": 49078413190,
-      "verified_commit": "0ce6a611487402b615dfb6b78d70bab8415f7bf2",
-      "verified_artifact_id": 16661566546,
-      "verified_size_bytes": 12819027
+      "verified_run_id": 49574552656,
+      "verified_commit": "e35aff374fe7bb0bc61cbedb857f30f0a29b52e1",
+      "verified_artifact_id": 16897381445,
+      "verified_size_bytes": 12815863,
+      "expires_at": "2027-01-14T15:24:32Z"
     },
     "android_aab": {
       "path": ".github/workflows/android-aab.yml",
@@ -224,13 +225,13 @@
         "never_commit_secrets": true,
         "description": "The persistent owner-managed Play upload keystore is configured and has signed the latest AAB successfully. CI verified the JAR signature and confirmed that the AAB signer certificate SHA-256 matches the public certificate exported from that keystore. Google Play App Signing enrollment and Play Console registration remain unverified."
       },
-      "latest_verified_run_id": 49078413182,
+      "latest_verified_run_id": 49574552330,
       "latest_verified_pr_run_id": 49006221994,
-      "latest_verified_commit": "0ce6a611487402b615dfb6b78d70bab8415f7bf2",
-      "latest_verified_at": "2026-12-13T06:51:57Z",
-      "latest_verified_artifact_id": 16660907415,
-      "latest_verified_artifact_size_bytes": 21773611,
-      "latest_verified_artifact_expires_at": "2027-01-12T06:51:52Z",
+      "latest_verified_commit": "e35aff374fe7bb0bc61cbedb857f30f0a29b52e1",
+      "latest_verified_at": "2026-12-15T15:26:02.728Z",
+      "latest_verified_artifact_id": 16896478753,
+      "latest_verified_artifact_size_bytes": 21760666,
+      "latest_verified_artifact_expires_at": "2027-01-14T15:24:58Z",
       "latest_signer_certificate_match": true
     }
   },
@@ -317,7 +318,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Chapters 1–10 have completed C2/C3 MCQ upgrades: 178 questions covering all 99 learning outcomes across these chapters. The full bank now has 202 MCQs; Chapters 11–13 are next.",
+    "last_commit_summary": "Chapters 1–10 have completed C2/C3 MCQ upgrades: 178 questions covering all 99 learning outcomes across these chapters. The full bank has 202 MCQs. Rust checks, signed ARM64 APK and signed AAB passed; Chapters 11–13 are next and physical-device QA remains pending.",
     "checklist": [
       {
         "step": 1,
@@ -520,7 +521,7 @@
     "Report branch, commit, CI result, artifact link when requested, and remaining device-only checks. Never claim physical-device QA without evidence.",
     "The latest Rust-verified source baseline is 3b54daf808de3c05bbb09d29f5ed1db2bef53223: Rust checks and all 30 tests passed in run 49079405586. Latest signed APK/AAB artifacts passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2 (runs 49078413190 and 49078413182); builds for 3b54 are in progress. Physical-device QA remains pending.",
     "Focused scientific audits of Chapters 10–13 are complete. Next, audit Chapters 1–9 against their source material and references. Preserve exactly 60 unique One-liners per chapter; CI now rejects duplicate statements and incorrect counts.",
-    "The current interactive Quiz presents 202 MCQs across all thirteen chapters with chapter filtering, answer selection, feedback, explanations, session scoring and reset. Chapters 2 and 3 retain their short-answer exercises. C2/C3 second-pass upgrades are complete for Chapters 1–10; Chapter 11 is next. Physical-device QA is still pending."
+    "The current interactive Quiz presents 202 MCQs across all thirteen chapters with chapter filtering, answer selection, feedback, explanations, session scoring and reset. Chapters 2 and 3 retain their short-answer exercises. C2/C3 second-pass upgrades are complete for Chapters 1–10; Chapter 11 is next. The verified checkpoint e35aff374fe7bb0bc61cbedb857f30f0a29b52e1 passed Rust checks (49 tests), signed ARM64 APK and signed AAB workflows. Physical-device QA is still pending."
   ],
   "owner_setup_required": [
     "If in-place test APK upgrades are wanted, configure both GitHub Actions repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD with a single-key development keystore. Do not send the keystore or password in chat.",
