@@ -26,7 +26,7 @@ Latest Rust-verified development commit: 3b54daf808de3c05bbb09d29f5ed1db2bef5322
 - Native text/table rendering, adjustable reading font size, bookmarks and FTS5 search.
 - Light/dark mode and teal, violet and amber accent palettes.
 - Full-screen mindmap image viewer with zoom and scroll-based panning.
-- Interactive Quiz with 195 MCQs across all thirteen chapters, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2 and 3 retain their short-answer exercises alongside MCQs.
+- Interactive Quiz with 226 MCQs across all thirteen chapters, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2 and 3 retain their short-answer exercises alongside MCQs.
 - Default application UI baseline: the newer expandable global study drawer, seven navigation destinations, chapter/section jumps, dark/light mode, teal/violet/amber palettes, and one-question-at-a-time Quiz with chapter filtering and previous/next controls. Do not restore the older navigation layout.
 - Android compile/target SDK: API 36 (build-tools 36.0.0).
 
@@ -289,3 +289,12 @@ Chapter 10 is now upgraded to 15 C2/C3 questions covering all ten objectives; co
 - Fixed One-liner chapter selection so the Rust model supplies only the selected chapter's group and the drawer and ComboBox share the same filter state.
 - Fixed Quiz labels for Chapters 2 and 3, which now correctly advertise both MCQs and retained short-answer practice. Inactive question cards collapse to zero height inside a zero-spacing layout while keeping their individual answer state.
 - Rust, manifest, content and Android workflow verification is required before treating this checkpoint as complete. Physical-device QA remains pending.
+
+### Final Chapters 11–13 C2/C3 upgrade — 15 December 2026
+
+- Chapter 11: 15 MCQs (8 revised, 7 new), all 6 learning outcomes mapped; 6 C2 and 9 C3.
+- Chapter 12: 17 MCQs (8 revised, 9 new), all 15 learning outcomes mapped; 6 C2 and 11 C3.
+- Chapter 13: 16 MCQs (8 revised, 8 new), all 13 learning outcomes mapped; 6 C2 and 10 C3.
+- The complete Quiz now contains 226 MCQs. Chapters 1–10 account for 178 questions; Chapters 11–13 account for 48. Global answer-position distribution is A/B/C/D = 59/58/57/52.
+- Parser assertions, chapter filters, answer-key distribution, learning-outcome map, cognitive-level map and CI validator have been updated. The validator rejects missing or unreviewed C2/C3 mappings.
+- CI for the new content commit must pass before this checkpoint is marked verified. Physical Android Quiz QA remains pending.
