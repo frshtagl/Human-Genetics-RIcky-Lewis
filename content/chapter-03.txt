@@ -153,7 +153,7 @@ These are diagnostic procedures, not the same as screening tests. The appropriat
 A genetic variant in a parent's germline may be passed to offspring. A birth defect caused only by an environmental exposure during one pregnancy is not automatically inherited by the next generation, although some exposures can affect reproductive cells or future reproductive health.
 
 3.7.4 CELL-FREE DNA SCREENING: WHAT IT CAN AND CANNOT TELL YOU
-Cell-free DNA (cfDNA) screening analyses short DNA fragments in maternal blood. The pregnancy-associated fraction is derived mainly from placental trophoblast cells; it is not a direct sample of fetal cells. cfDNA is a highly sensitive screening option for common autosomal trisomies 21, 18 and 13, but it estimates risk rather than establishing a fetal diagnosis.
+Cell-free DNA (cfDNA) screening analyses short DNA fragments in maternal blood. The sample contains cfDNA from the pregnant person and the placenta. The “fetal fraction” is the proportion of total plasma cfDNA contributed by the pregnancy, mainly from placental trophoblast. It is not a count or sample of fetal cells. cfDNA is a highly sensitive screening option for common autosomal trisomies 21, 18 and 13, but it estimates risk rather than establishing a fetal diagnosis.
 
 The 2025 Society for Maternal-Fetal Medicine (SMFM) Consult Series #74 recommends that cfDNA screening for trisomies 21, 18 and 13 be routinely available after pretest counselling. Screening for sex-chromosome aneuploidies is an opt-in consideration requiring appropriate counselling. The guidance does not recommend routine general-population cfDNA screening for microdeletion conditions; diagnostic testing is preferred when diagnostic information about a fetal copy-number variant is wanted.
 
@@ -166,7 +166,7 @@ Screening estimates the chance of a condition; diagnostic testing analyses sampl
 
 | Method | What it measures and its main limitation |
 | --- | --- |
-| cfDNA screening | Mainly placental trophoblast-derived DNA in maternal blood; estimates risk and is not diagnostic. |
+| cfDNA screening | Estimates risk from a placental signal within a mixed plasma DNA sample; not diagnostic. |
 | Chorionic villus sampling (CVS) | Samples placental chorionic villi; confined placental mosaicism can complicate interpretation. |
 | Amniocentesis | Samples amniotic fluid containing fetal cells for diagnostic testing; generally performed later than CVS. |
 | Ultrasound | Assesses fetal anatomy and development; cannot exclude every chromosome or single-gene condition. |
@@ -400,7 +400,7 @@ Spermatogenesis — Production of sperm cells from germ-cell precursors in the s
 Trophoblast — Outer cell layer of the blastocyst that contributes to the placenta.
 Teratogen — Environmental agent or exposure capable of disrupting prenatal development.
 Confined placental mosaicism — Chromosomally distinct cell line restricted to placental tissue rather than the fetus.
-Cell-free DNA (cfDNA) screening — Prenatal screening of circulating DNA fragments, largely derived from placental trophoblast, to estimate risk of selected fetal chromosome conditions.
+Cell-free DNA (cfDNA) screening — Prenatal screening of mixed circulating DNA; the pregnancy-associated fraction comes primarily from the placenta.
 
 
 SELECTED REFERENCES

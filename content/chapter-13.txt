@@ -67,7 +67,7 @@ Different methods answer different questions:
 A single test is not best for every clinical question. If the concern is a balanced rearrangement, karyotyping or a suitable targeted structural assay may be more informative than a dosage-only microarray. If the concern is a small deletion or duplication, CMA often provides greater resolution than a conventional karyotype.
 
 13.2.2 Prenatal sampling and cell-free DNA screening
-Chorionic villus sampling (CVS) obtains placental tissue; amniocentesis obtains cells from amniotic fluid. These are diagnostic sampling procedures used for chromosome or molecular testing. Cell-free DNA (cfDNA) screening analyses DNA fragments in the pregnant person's blood. Most of the pregnancy-associated cfDNA signal originates from placental trophoblasts, so the test estimates risk rather than directly karyotyping fetal cells.
+Chorionic villus sampling (CVS) obtains placental tissue; amniocentesis obtains cells from amniotic fluid. These are diagnostic sampling procedures used for chromosome or molecular testing. Cell-free DNA (cfDNA) screening analyses DNA fragments in the pregnant person's blood. The plasma sample contains both maternal and placental cfDNA. The placenta supplies most of the pregnancy-associated fraction, which is why the screen estimates risk rather than directly karyotyping fetal cells.
 
 A cfDNA result is a screening result, not a diagnosis. A positive screen requires appropriate counselling and an offer of diagnostic confirmation, commonly by CVS or amniocentesis, before decisions that depend on a confirmed chromosome result. A negative screen reduces the risk of the conditions tested but does not exclude every chromosome or genetic condition. Confined placental mosaicism, a vanishing twin, maternal chromosome variation and other biological factors can contribute to discordant results. The choice and interpretation of prenatal testing should follow current professional guidance and the individual's informed preferences.
 
@@ -188,8 +188,8 @@ Answer: D. The first number gives the total chromosome count, XX gives the sex-c
 4. A couple with recurrent pregnancy loss is found to have one phenotypically unaffected partner who may carry a large balanced reciprocal translocation. Which conventional test is most directly suited to display the chromosome exchange? A. Karyotyping of appropriately prepared metaphase chromosomes. B. Chromosomal microarray alone, because it detects every balanced exchange. C. A routine biochemical assay of serum proteins. D. A standard single-gene PCR assay without chromosome-specific primers.
 Answer: A. Karyotyping can display large balanced structural rearrangements. A dosage-based chromosomal microarray generally misses a balanced exchange with no net gain or loss; targeted FISH can help when the suspected loci are known.
 
-5. A pregnant person's cell-free DNA screen reports a high risk for trisomy 21. Which next interpretation is most appropriate? A. The fetus has a confirmed trisomy because cfDNA directly counts fetal metaphase chromosomes. B. A negative diagnostic test is unnecessary if the screen has a high risk score. C. The result is a screening estimate, largely reflecting placental DNA; diagnostic confirmation such as CVS or amniocentesis should be offered before decisions that require a confirmed result. D. The result proves that the pregnant person has trisomy 21.
-Answer: C. cfDNA screening analyses pregnancy-associated fragments that largely originate from placental trophoblasts. It estimates risk rather than directly diagnosing fetal chromosomes; confined placental mosaicism and other factors can cause discordance.
+5. An educational case shows a high-risk cfDNA result for trisomy 21, but chromosome testing of amniotic-fluid cells finds no extra chromosome 21. Which mechanism could explain the discordance? A. The screen directly counted amniotic-fluid cells and showed the same chromosome result. B. The chromosome count in amniotic-fluid cells always matches the count in every placental cell. C. An extra chromosome 21 was present in some placental cells contributing cfDNA but not in the sampled amniotic-fluid cells. D. Replication in a euploid cell selectively added one new chromosome 21 without affecting the rest of its genome.
+Answer: C. Confined placental mosaicism can yield an elevated placental signal even if the tested amniotic-fluid cells do not show the change. This is one possible explanation, not proof that placental mosaicism occurred. The screen and the diagnostic sample do not measure the same cell population.
 
 6. In a simple meiosis I nondisjunction event, homologous chromosomes fail to separate. Which gamete pattern is expected after meiosis II? A. All four gametes have an abnormal chromosome number because both homologues entered the same meiosis-I product. B. Two gametes are normal and two are abnormal because only sister chromatids fail in meiosis II. C. All four gametes are normal because meiosis II corrects the error. D. The event necessarily produces four diploid gametes and triploidy.
 Answer: A. In a simple meiosis I nondisjunction event, both homologues enter one daughter cell and neither enters the other. After meiosis II, all four gametes are abnormal. In a simple meiosis II event, two gametes are usually normal and two abnormal.
@@ -230,7 +230,7 @@ Anaphase lag — Failure of a chromosome or chromatid to enter a daughter nucleu
 Centromere — Chromosome region where the kinetochore assembles.
 Chromothripsis — Extensive chromosome fragmentation and complex reassembly in a catastrophic event.
 Chromosomal microarray (CMA) — Genome-wide assay for DNA copy-number gains and losses.
-cfDNA screening — Prenatal screening that analyses cell-free DNA fragments, mainly of placental origin, in maternal blood.
+cfDNA screening — Risk screening from mixed maternal and placental plasma DNA; see Chapter 3 for fetal fraction and no-call results.
 Heterodisomy — Inheritance of two different homologues from one parent.
 Ideogram — Schematic representation of chromosome structure and banding.
 Isochromosome — Chromosome with two copies of one arm and loss of the other.
@@ -246,7 +246,7 @@ SELECTED REFERENCES
 • Supplied Human Genetics textbook, Chapter 13, “Chromosomes,” sections 13.1–13.5.
 • National Human Genome Research Institute, [Chromosome Abnormalities Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Chromosome-Abnormalities-Fact-Sheet).
 • Society for Maternal-Fetal Medicine, [Consult Series #74: Cell-free DNA screening for aneuploidies: Updated guidance](https://publications.smfm.org/publications/620-society-for-maternal-fetal-medicine-consult-series-74cell/) (2025).
-• [Prenatal cell-free DNA screening of chromosome abnormalities: ACMG/CAP technical standard](https://pmc.ncbi.nlm.nih.gov/articles/PMC13772124/) (2025).
+• [Prenatal cell-free DNA screening of chromosome abnormalities: ACMG/CAP technical standard](https://pmc.ncbi.nlm.nih.gov/articles/PMC13772124/).
 • Riggs ER, et al. [Technical standards for the interpretation and reporting of constitutional copy-number variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC7313390/). *Genetics in Medicine* (2020).
 • del Gaudio D, et al. [Diagnostic testing for uniparental disomy: ACMG points to consider](https://pubmed.ncbi.nlm.nih.gov/32296163/) (2020).
 • Alberts B, et al. [Meiosis, Molecular Biology of the Cell](https://www.ncbi.nlm.nih.gov/books/NBK26840/).
