@@ -302,35 +302,68 @@ ACTIVE RECALL
 
 MCQ SELF-TEST
 
-1. A trait influenced by several genes and environmental exposures is best described as: A. complex or multifactorial B. A single-gene Mendelian trait C. An environment-only trait with no genetic contribution D. A mitochondrial trait transmitted exclusively through mothers
-Answer: A. A complex trait includes both genetic and environmental influences. It need not follow a simple Mendelian ratio.
+1. A trait is influenced by several genes and environmental exposures. Which classification best describes it? A. A single-gene Mendelian trait. B. A complex or multifactorial trait. C. An environment-only trait with no genetic contribution. D. A mitochondrial trait transmitted exclusively through mothers.
+Answer: B. A complex or multifactorial trait reflects combined genetic and non-genetic influences. It may be polygenic, but the terms are not identical: polygenic describes contributions from multiple loci, while complex describes the combined architecture that can include environment and development.
 
-2. A quantitative trait locus (QTL) is: A. a single causal gene proven to determine a quantitative trait B. a protein that directly measures phenotypic variance C. a genomic region associated with variation in a quantitative trait D. a clinical cutoff used to convert a continuous trait into a diagnosis
-Answer: C. A QTL is a genomic region associated with quantitative variation; it may contain or tag one or more contributing variants and is not necessarily a proven single causal gene.
+2. A research group identifies a genomic region associated with variation in adult height. Which statement best describes a quantitative trait locus (QTL)? A. It is always one proven causal gene. B. It is a protein that directly measures phenotypic variance. C. It is a genomic region associated with variation in a quantitative trait and may contain or tag contributing variants. D. It is a clinical cutoff that converts a continuous trait into a diagnosis.
+Answer: C. A QTL is a genomic region associated with quantitative variation. It may contain one or more contributing variants or be linked to a causal region; identification of a QTL does not automatically prove which variant or gene is causal.
 
-3. What does a heritability estimate describe in a defined population? A. It is the percentage of one person's trait caused by genes. B. It is fixed for all populations. C. A high value proves the environment is irrelevant. D. It estimates the genetic contribution to phenotypic variance in a specified population and environment.
-Answer: D. Heritability is population- and environment-specific variance attribution, not individual determinism.
+3. A study reports that height has high heritability in one population. Which interpretation is correct? A. The estimate gives the percentage of each person's height caused by genes. B. The estimate must be identical in every population. C. Environmental influences are irrelevant to height. D. It estimates the genetic contribution to phenotypic variance in that defined population and environment.
+Answer: D. Heritability is a population-level estimate of how much observed variation is statistically attributable to genetic differences under specified environmental conditions. It is not an individual percentage and can change across populations or environments.
 
-4. A GWAS Manhattan plot has a peak above the genome-wide significance threshold. What does this indicate? A. The plotted variant is proven causal B. The variant has the largest biological effect C. Strong statistical evidence of association in that genomic region, not proof of causality D. The gene is expressed in every tissue
-Answer: C. A peak above the threshold indicates statistical association under the study model; linkage disequilibrium and further fine-mapping or functional studies are needed to identify causal variants.
+4. A Manhattan plot shows a genomic peak above the genome-wide significance threshold. What is the most defensible interpretation? A. The lead variant is proven to be the causal mutation. B. The region shows strong statistical evidence of association under the study model, but causality requires further investigation. C. The peak necessarily has the largest biological effect in the genome. D. The associated gene must be expressed in every tissue.
+Answer: B. A Manhattan-plot peak above the threshold indicates strong statistical association. Linkage disequilibrium may cause a marker to tag a nearby causal variant, and fine-mapping and functional studies are needed to establish causality. Statistical significance does not directly measure effect size.
 
-5. If MZ twin concordance is higher than DZ concordance, this supports: A. no genetic contribution B. a possible inherited contribution, subject to study assumptions C. proof of one causal gene D. complete penetrance
-Answer: B. Higher MZ than DZ concordance supports genetic influence, but shared and non-shared environments and study design must be considered.
+5. In a twin study, concordance for a trait is higher in monozygotic twins than in dizygotic twins. Which conclusion is most appropriate? A. The trait is determined by one fully penetrant gene. B. Environmental factors have no effect. C. The pattern supports a genetic contribution, but shared environment, ascertainment and study assumptions still matter. D. The trait must be mitochondrial.
+Answer: C. Higher monozygotic than dizygotic concordance supports genetic influence because monozygotic twins share more genetic variation on average. It does not prove a single-gene cause or eliminate environmental contributions and possible study biases.
 
-6. A GWAS identifies a SNP associated with a disease. The best conclusion is: A. the SNP must be the causal variant B. the disease is inherited in a Mendelian ratio C. the SNP or a linked region is statistically associated with disease in the study population D. the disease is inevitable in carriers
-Answer: C. GWAS signals are associations; linkage disequilibrium may mean the marker is not causal.
+6. A GWAS identifies a SNP associated with a disease, and the SNP lies in linkage disequilibrium with several nearby variants. What can be concluded from the association alone? A. The lead SNP must alter the disease-related protein. B. The marker or a linked genomic region is statistically associated with disease in the study population; the causal variant remains to be identified. C. The disease follows a simple Mendelian ratio. D. Every carrier will develop the disease.
+Answer: B. GWAS detects statistical associations between markers and traits. A marker can be associated because it is correlated with a nearby causal variant through linkage disequilibrium. Association alone does not prove molecular causation or predict an individual's outcome with certainty.
 
-7. A PRS is most appropriately interpreted as: A. a definitive diagnosis B. a direct measurement of disease severity C. a substitute for clinical examination D. a relative genetic-risk estimate that requires calibration and population context
-Answer: D. A PRS is a relative-risk estimate and must be validated in an appropriate population.
+7. A polygenic risk score places a person in a higher-risk group for a common disease. Which interpretation is most appropriate? A. The person has a confirmed diagnosis. B. The person will inevitably develop the disease. C. The score replaces family history and clinical assessment. D. The score estimates relative genetic susceptibility and requires validation, calibration and population context.
+Answer: D. A polygenic risk score combines the effects of many variants to estimate relative genetic susceptibility. Its performance depends on the population and study context; it is not a diagnosis, a guarantee of disease or a substitute for clinical assessment.
 
-8. Which hormone is produced mainly by adipose tissue and signals energy stores? A. Leptin B. Ghrelin C. Insulin-like growth factor only D. Melatonin
-Answer: A. Leptin is secreted mainly by adipocytes and provides information about energy stores.
+8. An individual with obesity has high circulating leptin but little expected reduction in appetite. Which mechanism is most consistent with this observation? A. Complete absence of adipose tissue. B. Leptin is produced only by the thyroid gland. C. Reduced responsiveness to leptin signalling despite high circulating leptin, often described as leptin resistance. D. Leptin directly determines body weight independently of environment.
+Answer: C. Leptin is produced mainly by adipose tissue and signals energy stores to regulatory pathways. High circulating leptin with a weak physiological response is consistent with reduced leptin responsiveness, not necessarily a lack of leptin production. Body weight remains multifactorial.
 
-9. Which design compares people with a condition to a suitable group without the condition, often selecting participants according to outcome status? A. Prospective cohort study B. Cross-sectional study C. Randomised controlled trial D. Case-control study
-Answer: D. Case-control studies select participants by outcome status and compare prior exposures or characteristics between cases and controls.
+9. A study recruits participants because they have a disease and selects a comparison group without the disease. Researchers then compare their previous exposures. Which design is being used? A. Case-control study. B. Prospective cohort study. C. Randomised controlled trial. D. Ecological time-series study.
+Answer: A. A case-control study selects participants according to outcome status and compares prior exposures or characteristics between cases and controls. A cohort study instead groups participants by exposure or another baseline characteristic and follows outcomes over time.
 
-10. A rapid rise in obesity prevalence over one generation most strongly indicates: A. a rapid change in the human genome B. environmental and social changes interacting with inherited susceptibility C. that genes do not influence weight D. that BMI directly measures genotype
-Answer: B. Gene frequencies do not usually change enough in one generation to explain a large population shift; environmental changes can alter expression of inherited susceptibility.
+10. Obesity prevalence rises markedly within one generation while the population gene pool changes little. Which explanation best fits this observation? A. Environmental and social changes can alter the expression of inherited susceptibility across the population. B. The human genome must have changed completely within one generation. C. Genetic factors cannot contribute to body weight. D. Body-mass index directly measures genotype.
+Answer: A. A rapid population-level change is unlikely to result from large changes in allele frequencies over one generation. Food environments, activity patterns, sleep, stress and other social or environmental factors can interact with inherited susceptibility and shift the distribution of body weight.
+
+11. A condition is diagnosed as present or absent, but many genetic and environmental factors contribute continuously to underlying risk. Which model best explains how a discrete diagnosis can arise? A. Complete dominance at one locus. B. A single mitochondrial mutation in every case. C. Codominance between two alleles. D. The liability-threshold model, in which the condition appears when combined liability crosses a threshold.
+Answer: D. The liability-threshold model proposes that multiple genetic and environmental influences contribute to a continuous underlying liability. A clinical phenotype is observed when liability exceeds a threshold, even though the diagnosis itself is recorded as present or absent.
+
+12. A genetic variant increases disease risk much more strongly among smokers than among non-smokers. Which concept best describes this pattern? A. Gene–environment interaction. B. Gene–environment correlation. C. Complete penetrance. D. Locus heterogeneity.
+Answer: A. Gene–environment interaction occurs when the effect of a genotype differs across environmental exposures, or the effect of an exposure differs by genotype. Gene–environment correlation is different: genetic differences are statistically related to the environments people encounter or select.
+
+13. A simplified twin analysis reports monozygotic correlation of 0.70 and dizygotic correlation of 0.40. Using the basic estimate h² ≈ 2(rMZ − rDZ), what is the approximate heritability estimate? A. 0.30. B. 0.60. C. 0.70. D. 1.10.
+Answer: B. Applying the simplified formula gives h² ≈ 2(0.70 − 0.40) = 0.60. This is a model-dependent estimate, not an individual genetic percentage; interpretation depends on assumptions about shared environments, ascertainment and the study design.
+
+14. An adopted child resembles biological relatives more than adoptive relatives for a measured trait. Which conclusion is most appropriate? A. The observation supports a genetic contribution, but prenatal environment, selective placement and study design must still be considered. B. The trait is proven to be controlled by one gene. C. The adoptive environment has no effect on any trait. D. Adoption studies cannot provide information about genetic influences.
+Answer: A. Adoption designs can help separate genetic relatedness from the rearing environment, but they are not free from confounding. Prenatal exposures, selective placement, contact with biological relatives and the representativeness of the sample can affect interpretation.
+
+15. Researchers classify participants by an exposure at baseline and follow them over time to measure new disease cases. Which design is most suitable for estimating incidence and establishing temporal order? A. Case-control study selected by disease status. B. Cross-sectional study measuring exposure and disease at one time. C. Cohort study following exposed and unexposed groups over time. D. Case series containing only affected participants.
+Answer: C. A cohort study classifies participants by exposure or another baseline characteristic and follows them to observe outcomes. It can estimate incidence and establish that the measured exposure preceded the outcome. Case-control studies begin with outcome status, while cross-sectional studies measure exposure and outcome at a single time.
+
+ANSWER KEY QUICK LIST
+1. B
+2. C
+3. D
+4. B
+5. C
+6. B
+7. D
+8. C
+9. A
+10. A
+11. D
+12. A
+13. B
+14. A
+15. C
+
 
 GLOSSARY
 

@@ -866,7 +866,7 @@ mod tests {
                 question.stem
             );
         }
-        assert_eq!(distribution, [47, 46, 45, 44]);
+        assert_eq!(distribution, [49, 48, 46, 44]);
 
         // Prevent a visible A-B-C-D answer cycle from making the bank guessable.
         for (chapter, answers) in answers_by_chapter {
@@ -889,10 +889,10 @@ mod tests {
     #[test]
     fn all_existing_mcqs_are_parsed_with_four_options_and_verified_answers() {
         let questions = super::all_quiz_questions();
-        assert_eq!(questions.len(), 182, "The chapter files should yield 182 distinct MCQs");
+        assert_eq!(questions.len(), 187, "The chapter files should yield 187 distinct MCQs");
 
         let expected_counts = [
-            (1, 25), (2, 18), (3, 20), (4, 20), (5, 20), (6, 15), (7, 10), (8, 10), (9, 12),
+            (1, 25), (2, 18), (3, 20), (4, 20), (5, 20), (6, 15), (7, 15), (7, 10), (8, 10), (9, 12),
             (10, 8), (11, 8), (12, 8), (13, 8),
         ];
         for (chapter, expected) in expected_counts {
@@ -965,6 +965,14 @@ mod tests {
         assert_eq!(chapter_six.options[1], "It describes sex-chromosome complement but does not alone establish gonadal anatomy, hormone response, gender identity or sexual orientation.");
         assert_eq!(chapter_six.correct_option, 1);
         assert!(chapter_six.explanation.contains("A karyotype describes chromosome constitution"));
+
+        let chapter_seven = questions.iter()
+            .find(|question| question.chapter_number == 7 && question.question_number == 1)
+            .expect("Chapter 7 complex-trait bank is parsed from inline choices");
+        assert_eq!(chapter_seven.stem, "A trait is influenced by several genes and environmental exposures. Which classification best describes it?");
+        assert_eq!(chapter_seven.options[1], "A complex or multifactorial trait.");
+        assert_eq!(chapter_seven.correct_option, 1);
+        assert!(chapter_seven.explanation.contains("genetic and non-genetic influences"));
 
         let chapter_ten = questions.iter()
             .find(|question| question.chapter_number == 10 && question.question_number == 1)

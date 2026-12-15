@@ -48,16 +48,16 @@ C06-Q06,LO03,Advanced,"X-linked dominant transmission from affected father"
 C06-Q07,LO04,Intermediate,"Sex-limited trait versus sex-linked inheritance"
 C06-Q08,LO05,Advanced,"Random X inactivation and cellular mosaicism"
 C06-Q09,LO05,Advanced,"Barr-body number from X-chromosome count"
-C07-Q01,LO01,Basic,"Complex-trait definition"
-C07-Q02,LO02,Intermediate,"Quantitative trait locus"
-C07-Q03,LO03,Intermediate,"Population-specific heritability"
-C07-Q04,LO05,Intermediate,"Manhattan plot and genome-wide significance"
-C07-Q05,LO04,Intermediate,"Twin concordance and genetic influence"
-C07-Q06,LO06,Intermediate,"Association versus causality"
-C07-Q07,LO08,Intermediate,"Polygenic risk-score interpretation"
-C07-Q08,LO07,Basic,"Leptin and adipose signalling"
-C07-Q09,LO09,Intermediate,"Case-control study design"
-C07-Q10,LO07,Intermediate,"Rapid prevalence change and environment"
+C07-Q01,LO01,Intermediate,"Complex and multifactorial trait classification"
+C07-Q02,LO02,Intermediate,"Quantitative trait locus and causal-variant limitations"
+C07-Q03,LO03,Intermediate,"Population-specific heritability interpretation"
+C07-Q04,LO05,Advanced,"Manhattan plot and genome-wide significance"
+C07-Q05,LO04,Advanced,"Twin concordance and genetic influence"
+C07-Q06,LO06,Advanced,"GWAS association, linkage disequilibrium and causality"
+C07-Q07,LO08,Intermediate,"Polygenic risk score calibration and interpretation"
+C07-Q08,LO07,Advanced,"Leptin resistance and adipose signalling"
+C07-Q09,LO09,Intermediate,"Case-control design and outcome-based sampling"
+C07-Q10,LO07,Advanced,"Rapid prevalence change and gene-environment effects"
 C08-Q01,LO01,Basic,"Synaptic communication"
 C08-Q02,LO02,Basic,"Central circadian pacemaker"
 C08-Q03,LO02,Intermediate,"PER2 and familial sleep phase"
@@ -181,3 +181,8 @@ C06-Q12,LO05,Intermediate,XIST long non-coding RNA and chromosome silencing
 C06-Q13,LO06,Intermediate,Genomic imprinting versus anticipation
 C06-Q14,LO06,Advanced,Parent-of-origin mechanisms in Prader-Willi and Angelman syndromes
 C06-Q15,LO07,Advanced,Risk calculation in an X-linked recessive cross with an affected father
+C07-Q11,LO02,Advanced,Liability-threshold model for multifactorial disease
+C07-Q12,LO07,Advanced,Gene-environment interaction versus correlation
+C07-Q13,LO03,Advanced,Simplified twin-based heritability calculation
+C07-Q14,LO04,Intermediate,Adoption-study inference and limitations
+C07-Q15,LO09,Advanced,Cohort design, incidence and temporal ordering
