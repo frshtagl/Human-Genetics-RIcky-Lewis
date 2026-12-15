@@ -866,7 +866,7 @@ mod tests {
                 question.stem
             );
         }
-        assert_eq!(distribution, [50, 50, 49, 46]);
+        assert_eq!(distribution, [54, 54, 53, 49]);
 
         // Prevent a visible A-B-C-D answer cycle from making the bank guessable.
         for (chapter, answers) in answers_by_chapter {
@@ -889,7 +889,7 @@ mod tests {
     #[test]
     fn all_existing_mcqs_are_parsed_with_four_options_and_verified_answers() {
         let questions = super::all_quiz_questions();
-        let expected_counts = [25, 18, 20, 20, 20, 15, 15, 15, 15, 8, 8, 8, 8];
+        let expected_counts = [25, 18, 20, 20, 20, 15, 15, 15, 15, 15, 8, 8, 8];
         assert_eq!(questions.len(), expected_counts.iter().sum::<usize>());
 
         for (index, expected) in expected_counts.into_iter().enumerate() {
@@ -984,9 +984,17 @@ mod tests {
         let chapter_ten = questions.iter()
             .find(|question| question.chapter_number == 10 && question.question_number == 1)
             .expect("Chapter 10 question 1 is parsed from inline choices");
-        assert_eq!(chapter_ten.stem, "Which component distinguishes one common amino acid from another?");
-        assert_eq!(chapter_ten.options[1], "R group");
-        assert_eq!(chapter_ten.correct_option, 1);
+        assert_eq!(chapter_ten.stem, "A missense variant replaces a buried leucine with lysine in a globular enzyme. Which chemical change most directly explains a possible loss of protein stability?");
+        assert_eq!(chapter_ten.options[0], "The R group changes from nonpolar and hydrophobic to positively charged.");
+        assert_eq!(chapter_ten.correct_option, 0);
+        assert!(chapter_ten.explanation.contains("side-chain R group"));
+
+        let chapter_ten_last = questions.iter()
+            .find(|question| question.chapter_number == 10 && question.question_number == 15)
+            .expect("Chapter 10 question 15 is parsed");
+        assert!(chapter_ten_last.stem.contains("26S proteasome"));
+        assert_eq!(chapter_ten_last.correct_option, 0);
+        assert!(chapter_ten_last.explanation.contains("Polyubiquitin chains"));
     }
 
     #[test]
