@@ -484,8 +484,7 @@
       "Do not add unrelated study systems, simulations or AI features during this milestone.",
       "Use the existing 138 MCQs as the first source for Quiz expansion; do not generate duplicate or unsupported answer keys. Keep Chapters 2 and 3 short-answer self-tests distinct.",
       "The owner has requested a chapter-by-chapter C2/C3 MCQ upgrade across all thirteen chapters. Preserve existing short-answer exercises in Chapters 2 and 3 while adding dedicated MCQ sections when those chapters are reached; do not delete or replace the short-answer work."
-    ],
-    "completion_criteria": []
+    ]
   },
   "future_roadmap": [
     {
