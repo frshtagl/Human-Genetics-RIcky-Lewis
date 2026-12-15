@@ -762,65 +762,88 @@ ACTIVE RECALL — SHORT-ANSWER QUESTIONS
 
 MCQ SELF-TEST
 
-1. In an Aa × Aa cross, genotype AA is lethal. What proportion of surviving offspring is expected to be Aa? A. 1/4 B. 1/3 C. 2/3 D. 1/2
-Answer: C. The 1 AA class is removed; 2 of the 3 surviving genotype units are Aa.
+1. In an Aa × Aa cross, the AA genotype is embryonically lethal, while Aa and aa offspring survive. Among surviving offspring, what proportion is expected to be heterozygous Aa? A. 1/4. B. 2/3. C. 1/2. D. 3/4.
+Answer: B. Before selection, the genotype ratio is 1 AA : 2 Aa : 1 aa. Removing the lethal AA class leaves three surviving genotype units, two of which are Aa, so the conditional proportion is 2/3. The calculation must use the surviving offspring as the denominator.
 
-2. Which statement about multiple alleles is correct? A. A population may contain more than two alleles at a locus. B. One diploid person normally carries three alleles at one autosomal locus. C. Multiple alleles always produce codominance. D. Multiple alleles prevent Mendelian segregation.
-Answer: A. The population can contain many alleles, while one diploid person generally carries two.
+2. A population has three common alleles at an autosomal blood-group locus, but each individual is diploid. Which statement is correct? A. Each person normally carries all three alleles. B. A population can contain more than two alleles at a locus, while one diploid individual generally carries only two. C. Multiple alleles prevent Mendelian segregation. D. Every additional allele must represent a separate gene.
+Answer: B. Multiple alleles describes variation present across a population. A diploid individual ordinarily carries two alleles at one autosomal locus, even when the population contains several alternatives. The existence of multiple alleles does not abolish segregation.
 
-3. The AB blood group is an example of: A. Complete dominance B. Incomplete dominance C. Codominance D. Recessive epistasis
-Answer: C. Both A and B antigens are expressed.
+3. An individual with genotype IᴬIᴮ expresses both A and B antigens on red blood cells. Which inheritance relationship is demonstrated? A. Complete dominance of Iᴬ over Iᴮ. B. Incomplete dominance between Iᴬ and Iᴮ. C. Recessive epistasis. D. Codominance.
+Answer: D. In the AB blood group, both Iᴬ and Iᴮ alleles are expressed in the heterozygote, producing both antigens. This is codominance, not incomplete dominance or complete dominance of one allele over the other.
 
-4. A heterozygote has an intermediate phenotype. This is: A. Complete dominance B. Incomplete dominance C. Epistasis D. Pleiotropy
-Answer: B. The heterozygote lies between the two homozygous phenotypes.
+4. A red-flowered plant crossed with a white-flowered plant produces pink heterozygous offspring. Which pattern best explains the intermediate heterozygous phenotype? A. Incomplete dominance. B. Codominance. C. Complete dominance. D. Locus heterogeneity.
+Answer: A. In incomplete dominance, the heterozygote has a phenotype intermediate between the two homozygotes. In codominance, both parental traits are expressed distinctly rather than blending into an intermediate phenotype.
 
-5. A genotype-positive person has no detectable disease features. This is most directly an example of: A. Variable expressivity B. Pleiotropy C. Locus heterogeneity D. Incomplete penetrance
-Answer: D. Penetrance concerns whether the phenotype is expressed at all.
+5. A person carries a pathogenic variant known to cause an adult-onset disorder, but has no detectable features at the age of 25. Which interpretation is most appropriate if some carriers never develop the condition? A. Variable expressivity. B. Pleiotropy. C. Locus heterogeneity. D. Incomplete penetrance.
+Answer: D. Penetrance describes whether a person with a genotype expresses the associated phenotype. If some variant carriers do not develop detectable features, penetrance is incomplete. Variable expressivity instead describes differences in severity or features among people who do express the condition.
 
-6. One gene affects the eye, skeleton and cardiovascular system. This is: A. Pleiotropy B. Epistasis C. Genetic heterogeneity D. Linkage disequilibrium
-Answer: A. One gene influences multiple traits or systems.
+6. A pathogenic variant in one gene produces abnormalities in the eyes, skeleton and cardiovascular system. Which genetic concept best describes this effect? A. Locus heterogeneity. B. Complementation. C. Pleiotropy. D. Linkage disequilibrium.
+Answer: C. Pleiotropy occurs when variation in one gene influences multiple traits, tissues or organ systems. Locus heterogeneity refers to different genes producing a similar phenotype, while complementation and linkage disequilibrium describe different genetic relationships.
 
-7. Variants in several different genes cause a similar retinal disease. This is: A. Allelic dominance B. Locus heterogeneity C. Complete penetrance D. Homoplasmy
-Answer: B. Different loci can produce a similar phenotype.
+7. Several unrelated families have a similar inherited retinal disease, but pathogenic variants are found in different genes in different families. Which concept best explains the observation? A. Locus heterogeneity. B. Allelic exclusion. C. Incomplete penetrance. D. Codominance.
+Answer: A. Locus heterogeneity occurs when variants in different genes cause a similar or overlapping phenotype. It is important in genetic testing because a clinically similar disorder may require analysis of multiple possible genes.
 
-8. Two recessive conditions caused by defects in different genes can produce an unaffected child through: A. Linkage B. Complementation C. Crossing over D. Heteroplasmy
-Answer: B. Each parent may provide a functional allele at the gene defective in the other parent.
+8. Two parents each have a recessive disorder with the same clinical appearance, but the pathogenic variants are in different genes. Their child is unaffected because each parent supplies a functional allele at the gene affected in the other parent. What is this phenomenon? A. Epistasis. B. Anticipation. C. Heteroplasmy. D. Complementation.
+Answer: D. Complementation occurs when recessive defects in different genes restore a functional pathway in the offspring because each parent supplies a working copy of the gene that is defective in the other. If both parents had pathogenic variants in the same gene, the same rescue would not be expected.
 
-9. The Bombay phenotype is caused by a defect that prevents production of: A. A antigen B. B antigen C. Rh antigen D. H antigen
-Answer: D. H antigen is the precursor required for A and B antigen expression on red cells; without it, A or B antigens cannot be displayed there.
+9. An individual has genotype Iᴬi at the ABO locus but lacks functional H antigen because of biallelic loss of FUT1 function. Routine red-cell typing does not show A antigen. Which explanation is most likely? A. Iᴬ is not expressed because it is always recessive. B. The individual has a mitochondrial mutation affecting ABO. C. The missing H precursor prevents A-antigen expression on red cells, producing the Bombay phenotype. D. The individual must have genotype ii.
+Answer: C. H antigen is the precursor on which A and B antigens are built. In the Bombay phenotype, defective H-antigen production prevents expression of A or B antigens on red cells even when the person carries an Iᴬ or Iᴮ allele. This can make routine typing appear misleadingly O-like.
 
-10. In a two-gene pathway, a homozygous recessive genotype at one locus masks the phenotype normally determined by a second locus. This is an example of: A. Codominance B. Pleiotropy C. Epistasis D. Incomplete penetrance
-Answer: C. Epistasis occurs when variation at one locus modifies or masks the phenotypic effect of a different locus.
+10. In a pigment pathway, a homozygous recessive genotype at gene H prevents pigment production regardless of the genotype at gene B. Which interaction is demonstrated? A. Codominance. B. Pleiotropy. C. Incomplete penetrance. D. Epistasis.
+Answer: D. Epistasis occurs when variation at one locus modifies or masks the phenotypic effect of another locus. Here the recessive genotype at H blocks the pathway, so the B-locus genotype cannot determine the visible pigment phenotype.
 
-11. A mitochondrial disorder caused by a pathogenic variant in a nuclear gene may show: A. Only maternal inheritance B. No inheritance C. Autosomal or X-linked inheritance, depending on the gene D. Only paternal inheritance
-Answer: C. Nuclear genes follow their own chromosome-based inheritance pattern.
+11. A patient has a mitochondrial disorder caused by a pathogenic variant in a nuclear gene encoding a mitochondrial respiratory-chain protein. Which inheritance pattern is possible? A. Autosomal or X-linked inheritance, depending on the nuclear gene. B. Maternal mitochondrial inheritance only. C. Paternal mitochondrial inheritance only. D. No familial transmission because the protein functions in mitochondria.
+Answer: A. Mitochondrial function depends on proteins encoded by both mitochondrial DNA and nuclear DNA. A pathogenic variant in a nuclear gene follows the inheritance pattern of that nuclear chromosome, such as autosomal or X-linked inheritance; it is not automatically maternally inherited.
 
-12. Heteroplasmy refers to: A. A mixture of mtDNA variants within a cell or tissue B. Two different nuclear chromosome numbers C. Two alleles at different nuclear loci D. A chromosome crossover
-Answer: A. Mutant and wild-type mtDNA molecules can coexist.
+12. A muscle biopsy contains both wild-type and pathogenic mitochondrial DNA molecules within the same cells. What is this mixture called? A. Codominance. B. Locus heterogeneity. C. Heteroplasmy. D. Linkage disequilibrium.
+Answer: C. Heteroplasmy refers to the coexistence of different mitochondrial DNA genotypes, commonly wild-type and mutant molecules, within a cell or tissue. The proportion can vary among cells and tissues.
 
-13. The threshold effect means: A. Every mutant mtDNA molecule causes disease immediately. B. All tissues have identical vulnerability. C. mtDNA is inherited from both parents. D. Disease appears when mutant load impairs tissue function beyond a critical level.
-Answer: D. Clinical expression depends on mutant proportion and tissue susceptibility.
+13. A patient with a mitochondrial DNA variant has severe symptoms in one tissue but mild or absent symptoms in another. Which concept best explains this difference? A. All tissues have identical mitochondrial mutant loads. B. The mitochondrial genome is inherited from both parents equally. C. The variant must be absent from the unaffected tissue. D. A tissue-specific threshold effect: clinical dysfunction appears when the mutant load exceeds that tissue's functional tolerance.
+Answer: D. Mitochondrial disease expression depends on heteroplasmy, tissue energy requirements and the proportion of mutant mitochondrial DNA. A tissue may remain functional below its threshold but become impaired when the mutant load exceeds it. Different tissues can therefore show different severity.
 
-14. Crossing over occurs between: A. Sister chromatids of one chromosome only B. Non-sister chromatids of homologous chromosomes C. Two unrelated chromosomes D. Mitochondrial and nuclear DNA
-Answer: B. Homologous chromosomes exchange corresponding DNA segments during meiosis I.
+14. During prophase I of meiosis, homologous chromosomes pair and exchange corresponding DNA segments. Between which chromatids does crossing over normally occur? A. Nonsister chromatids of homologous chromosomes. B. Sister chromatids of the same chromosome only. C. Two unrelated nonhomologous chromosomes. D. Nuclear DNA and mitochondrial DNA.
+Answer: A. Meiotic crossing over normally occurs between nonsister chromatids of homologous chromosomes during prophase I. This creates recombinant chromatids and contributes to genetic variation.
 
-15. In the phase AB/ab, which gametes are recombinant? A. AB and ab B. AB and Ab C. Ab and aB D. ab and aB
-Answer: C. The original parental combinations are AB and ab.
+15. A heterozygous individual has chromosome phase AB/ab. A testcross produces gametes from this individual. Which gamete types are recombinant? A. AB and ab. B. AB and Ab. C. Ab and aB. D. ab and aB.
+Answer: C. In AB/ab, AB and ab are the parental haplotypes. The recombinant haplotypes are Ab and aB because they contain new allele combinations generated by crossing over between the loci.
 
-16. If 12 of 100 testcross offspring are recombinant, RF is: A. 12% B. 6% C. 24% D. 50%
-Answer: A. 12/100 × 100 = 12%.
+16. In a testcross, 12 of 100 offspring have recombinant phenotypes. What is the estimated recombination frequency between the two loci? A. 6%. B. 12%. C. 24%. D. 50%.
+Answer: B. Recombination frequency is the number of recombinant offspring divided by the total offspring, multiplied by 100. Here 12/100 × 100 = 12%. It estimates linkage-map distance for short intervals but is not a direct measurement of physical base-pair distance.
 
-17. One centimorgan corresponds approximately to: A. 1 base pair B. 1% recombination over a short interval C. 50% recombination D. One chromosome
-Answer: B. A cM is a genetic map unit based on recombination frequency.
+17. For two closely spaced linked loci, a genetic map distance of approximately 1 centimorgan corresponds to which observation? A. One base pair separates the loci. B. The loci must be on different chromosomes. C. There is a 50% recombination frequency. D. Approximately 1% recombinant offspring are observed in an appropriate testcross.
+Answer: D. One centimorgan is approximately equivalent to a 1% recombination frequency for short intervals. It is a genetic map unit, not a fixed physical distance in base pairs; recombination rates vary across the genome.
 
-18. A two-locus recombination frequency near 50% means: A. The loci must be on different chromosomes. B. The loci are very tightly linked. C. Crossing over never occurs. D. The loci assort approximately independently; they may be on different chromosomes or far apart on the same chromosome.
-Answer: D. Pairwise RF cannot distinguish these two possibilities.
+18. Two loci show a recombination frequency close to 50%. Which conclusion is justified? A. The loci are definitely on different chromosomes. B. The loci are tightly linked. C. They assort approximately independently; they may be on different chromosomes or far apart on the same chromosome. D. No crossing over occurred.
+Answer: C. A recombination frequency near 50% indicates that the loci behave as if unlinked. Pairwise recombination data alone cannot distinguish loci on different chromosomes from loci far apart on the same chromosome, because multiple crossovers can obscure linkage.
 
-19. A LOD score of +3 traditionally indicates: A. 1,000:1 likelihood in favour of linkage under the tested model B. Three centimorgans C. Three genes are linked D. 3% recombination
-Answer: A. LOD is a logarithm of a likelihood ratio.
+19. A linkage analysis produces a LOD score of +3 under the tested genetic model. What does this result traditionally indicate? A. The loci are separated by three centimorgans. B. Three genes are linked. C. The data are approximately 1,000 times more likely under linkage than under no linkage. D. Recombination frequency is 3%.
+Answer: C. A LOD score is the base-10 logarithm of the likelihood ratio comparing linkage with no linkage under a specified model. A score of +3 corresponds to a likelihood ratio of 1,000:1 in favour of linkage; it is not a direct measure of physical distance.
 
-20. A GWAS marker is associated with a disease because it is correlated with a nearby causal variant. This relationship is explained by: A. Codominance B. Pleiotropy only C. Homoplasmy D. Linkage disequilibrium
-Answer: D. LD can cause a marker to tag a nearby causal variant.
+20. A GWAS marker is associated with a disease because it is correlated with a nearby causal variant, even though the marker itself is not functional. Which population-genetic relationship explains this association? A. Pleiotropy. B. Linkage disequilibrium. C. Codominance. D. Heteroplasmy.
+Answer: B. Linkage disequilibrium is the non-random association of alleles at different loci in a population. A marker can therefore tag a nearby causal variant and show association without itself being the functional cause of disease.
+
+ANSWER KEY QUICK LIST
+1. B
+2. B
+3. D
+4. A
+5. D
+6. C
+7. A
+8. D
+9. C
+10. D
+11. A
+12. C
+13. D
+14. A
+15. C
+16. B
+17. D
+18. C
+19. C
+20. B
+
 
 GLOSSARY
 Allelic heterogeneity — different pathogenic variants in one gene cause the same or related phenotype.

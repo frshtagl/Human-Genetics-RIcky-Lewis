@@ -866,7 +866,7 @@ mod tests {
                 question.stem
             );
         }
-        assert_eq!(distribution, [50, 50, 48, 48]);
+        assert_eq!(distribution, [55, 55, 53, 53]);
 
         // Prevent a visible A-B-C-D answer cycle from making the bank guessable.
         for (chapter, answers) in answers_by_chapter {
@@ -949,6 +949,14 @@ mod tests {
         assert_eq!(chapter_four.options[1], "Separation of homologous chromosomes during meiosis I.");
         assert_eq!(chapter_four.correct_option, 1);
         assert!(chapter_four.explanation.contains("law of segregation"));
+
+        let chapter_five = questions.iter()
+            .find(|question| question.chapter_number == 5 && question.question_number == 1)
+            .expect("Chapter 5 C2/C3 bank is parsed from inline choices");
+        assert_eq!(chapter_five.stem, "In an Aa × Aa cross, the AA genotype is embryonically lethal, while Aa and aa offspring survive. Among surviving offspring, what proportion is expected to be heterozygous Aa?");
+        assert_eq!(chapter_five.options[1], "2/3.");
+        assert_eq!(chapter_five.correct_option, 1);
+        assert!(chapter_five.explanation.contains("conditional proportion"));
 
         let chapter_six = questions.iter()
             .find(|question| question.chapter_number == 6 && question.question_number == 1)
