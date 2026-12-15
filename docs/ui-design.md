@@ -107,3 +107,5 @@ Human Genetics is a private, offline-first scientific reading app. The interface
 - Keep the Appearance controls in the fixed drawer header area, outside the chapter ScrollView, so dark mode and palette selection remain discoverable regardless of scroll position.
 - Ocean, Violet and Amber are full light/dark palettes, not accent-only variations. Save the selected palette in the existing local preferences table. Palette options must stretch evenly within the available width rather than using fixed 80px widths; verify at 320dp and 360dp.
 - Keep text size controls compact on 360 dp screens. Test at 360 dp width and verify that the SAVE and font-size controls remain fully visible.
+
+The Quiz currently presents 226 explained MCQs across all thirteen chapters. Chapters 2 and 3 retain their separate short-answer self-tests.
