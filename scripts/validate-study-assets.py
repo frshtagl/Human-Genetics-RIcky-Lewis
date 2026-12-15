@@ -46,7 +46,7 @@ if invalid_counts:
 # short-answer exercises alongside separate MCQ sections.
 MCQ_MAP = ROOT / "docs" / "mcq-audit" / "MCQ_LEARNING_OUTCOME_MAP.csv"
 EXPECTED_MCQ_COUNTS = {1: 25, 2: 18, 3: 20, 4: 20, 5: 20, 6: 15, 7: 15, 8: 15, 9: 15,
-                       10: 15, 11: 8, 12: 8, 13: 8}
+                       10: 15, 11: 15, 12: 17, 13: 16}
 # Number of learning outcomes in the corresponding chapter objective block.
 LEARNING_OUTCOME_COUNTS = {1: 16, 2: 11, 3: 11, 4: 9, 5: 11, 6: 7, 7: 9, 8: 8, 9: 7,
                            10: 10, 11: 6, 12: 15, 13: 13}
@@ -90,6 +90,35 @@ if missing_ids or unexpected_ids:
     raise SystemExit(f"{MCQ_MAP}: incomplete MCQ mapping; missing={missing_ids}, unexpected={unexpected_ids}")
 print(f"Validated {len(mapped_ids)} MCQ learning-outcome mappings and provisional difficulty labels: " +
       ", ".join(f"{level}={difficulty_counts[level]}" for level in ("Basic", "Intermediate", "Advanced")) + ".")
+
+COGNITIVE_MAP = ROOT / "docs" / "mcq-audit" / "MCQ_COGNITIVE_LEVEL_MAP.csv"
+cognitive_ids = set()
+cognitive_counts = Counter()
+with COGNITIVE_MAP.open(encoding="utf-8", newline="") as handle:
+    reader = csv.DictReader(handle)
+    required_columns = {"question_id", "cognitive_level", "review_status"}
+    if set(reader.fieldnames or []) != required_columns:
+        raise SystemExit(f"{COGNITIVE_MAP}: expected columns {sorted(required_columns)}")
+    for line_number, row in enumerate(reader, 2):
+        question_id = row["question_id"].strip()
+        if question_id not in expected_ids:
+            raise SystemExit(f"{COGNITIVE_MAP}:{line_number}: unexpected question ID {question_id!r}")
+        if question_id in cognitive_ids:
+            raise SystemExit(f"{COGNITIVE_MAP}:{line_number}: duplicate question ID {question_id}")
+        level = row["cognitive_level"].strip()
+        if level not in {"C2", "C3"}:
+            raise SystemExit(f"{COGNITIVE_MAP}:{line_number}: expected C2 or C3, got {level!r}")
+        if not row["review_status"].strip().startswith("Reviewed "):
+            raise SystemExit(f"{COGNITIVE_MAP}:{line_number}: question has not been reviewed")
+        cognitive_ids.add(question_id)
+        cognitive_counts[level] += 1
+
+missing_cognitive = sorted(expected_ids - cognitive_ids)
+unexpected_cognitive = sorted(cognitive_ids - expected_ids)
+if missing_cognitive or unexpected_cognitive:
+    raise SystemExit(f"{COGNITIVE_MAP}: incomplete cognitive-level map; missing={missing_cognitive}, unexpected={unexpected_cognitive}")
+print(f"Validated {len(cognitive_ids)} reviewed cognitive-level mappings: " +
+      ", ".join(f"{level}={cognitive_counts[level]}" for level in ("C2", "C3")) + ".")
 
 sources = sorted(MINDMAP_SOURCE.glob("chapter-*.puml"))
 if len(sources) < 20:
