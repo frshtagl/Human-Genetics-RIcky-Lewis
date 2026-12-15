@@ -4,7 +4,7 @@
   "last_updated": "2026-12-15",
   "last_verified_at": "2026-12-14T12:01:56.012Z",
   "last_verified_commit": "db9056f8a55e3f28b0f9baf4847d79f01ca82402",
-  "last_commit_summary": "Chapter 1 C2/C3 MCQ upgrade and audit metadata are complete; the study-assets validator now correctly recognises all 16 Chapter 1 learning outcomes.",
+  "last_commit_summary": "Chapter 2 added 18 high-yield C2/C3 MCQs while preserving its short-answer self-test; the bank now has 156 questions across Chapters 1, 2 and 4–13.",
   "purpose": "Canonical operating instructions for AI agents and contributors. Read this manifest and its schema before changing repository files, branches, commits, or workflows.",
   "authority_model": {
     "manifest": "Authoritative for project intent, approved constraints, architecture boundaries, active milestone, and handoff rules.",
@@ -114,7 +114,7 @@
       "Verify live PR head, base, state, and mergeability before each work session.",
       "Require relevant CI checks to pass before recommending merge."
     ],
-    "handoff": "2026-12-15 live state: PR #7 merged the integrated new UI and course-content candidate into genetics-depth-foundation at b72d06d3fe6d98d557a260504b884360dc5635e7. The app's default UI on the development branch is now the newer expandable drawer, seven destinations, appearance palettes and one-question Quiz. The 13 chapters, 780 unique One-liners, 138 MCQs and 25 mindmap sources are integrated. Main remains the repository default branch until PR #1 is merged. Main has nine commits since the common ancestor, changing eight overlapping files; every main-tree path is present in the development tree. Reconcile main history by creating a merge commit on genetics-depth-foundation with main as second parent and the newer development tree as the conflict resolution. Then verify PR #1 mergeability and all required checks before merging PR #1 to main. Never force-push or bypass checks."
+    "handoff": "2026-12-15 live state: PR #1 was merged into main at cca97795d35fa8b9263cbeb3dab9d03269cd672e, promoting the new drawer-based UI. The development branch genetics-depth-foundation contains the subsequent Chapter 1 and Chapter 2 C2/C3 MCQ upgrades. The current bank has 156 MCQs across Chapters 1, 2 and 4–13; Chapter 3 remains short-answer-only pending its chapter pass. Main is one commit ahead and the development branch six commits ahead from common ancestor 1862f1039c1d5edb93a48bbb6ad8f159942ca51b; reconcile main history without force-pushing before opening a new promotion PR. Never bypass CI."
   },
   "ci_pipeline": {
     "provider": "GitHub Actions",
@@ -272,10 +272,10 @@
     "Never claim tests, reviews, builds, or milestones are complete without checking evidence.",
     "The Android AAB workflow signs release bundles with a private upload key; do not add pull_request triggers or expose signing secrets to untrusted pull-request code.",
     "The owner explicitly approved chapter-wide PlantUML mindmaps, an image-style open/zoom/pan viewer and expanded chapter-wise One-liners. These are in scope; do not add chapters beyond Chapter 13 or unrelated study systems without approval.",
-    "When expanding Quiz, parse the existing MCQ formats in Chapters 1 and 4–13, verify every option and answer key, and retain explanations. Do not misclassify the short-answer self-tests in Chapters 2 and 3 or invent answers.",
-    "Do not switch the visible Quiz UI to the full 138-question model as a reveal-all list; add chapter filtering and per-question selection/feedback/score first.",
-    "Keep the Quiz in per-question selection mode with chapter filtering and feedback; do not regress to reveal-all answers. Keep Chapters 2–3 short-answer exercises distinct. The current Quiz is untimed.",
-    "The first-pass scientific/key review of all 138 MCQs is recorded in docs/mcq-audit/MCQ_QUALITY_AUDIT.md. Do not describe learning-outcome mapping, difficulty labelling or second-pass distractor calibration as complete until those are recorded.",
+    "When expanding Quiz, parse MCQ formats in Chapters 1, 2 and 4–13, verify every option and answer key, and retain explanations. Keep Chapter 2 and 3 short-answer self-tests intact alongside any MCQ sections.",
+    "Do not switch the visible Quiz UI to a reveal-all list; keep per-question selection/feedback/score. The current bank has 156 MCQs.",
+    "Keep the Quiz in per-question selection mode with chapter filtering and feedback; do not regress to reveal-all answers. Preserve short-answer exercises in Chapters 2 and 3; Chapter 2 also has a separate MCQ section. The current Quiz is untimed.",
+    "The first-pass scientific/key review of the original 138-question baseline is recorded in docs/mcq-audit/MCQ_QUALITY_AUDIT.md. The C2/C3 second-pass upgrade is complete for Chapters 1 and 2 only; do not describe all 156 questions as upgraded until all chapters are audited.",
     "Keep the newer drawer-based reader UI as the default application interface. Preserve its matching ui/app-window.slint and src/lib.rs navigation/filter logic; do not replace them with the older content-branch layout.",
     "Keep main unchanged except through the reviewed PR #1 promotion. To reconcile its nine main-only commits, merge main into genetics-depth-foundation with the integrated development tree selected for the eight overlapping legacy UI/content files; preserve all main paths and commit history."
   ],
@@ -316,7 +316,7 @@
     "status": "in_progress",
     "branch": "genetics-depth-foundation",
     "pull_request": 1,
-    "last_commit_summary": "Chapter 1's 25 MCQs are rewritten (9 C2, 16 C3), mapped across 16 outcomes, with separate cognitive-level metadata. The study-assets validator's stale Chapter 1 outcome limit was corrected from 12 to 16.",
+    "last_commit_summary": "Chapter 1 and Chapter 2 MCQ upgrades are complete: 43 upgraded questions total (17 C2, 26 C3), with all 27 chapter learning outcomes mapped across both chapters. Chapter 2 retains its original short-answer test; total bank is 156.",
     "checklist": [
       {
         "step": 1,
@@ -385,17 +385,17 @@
       },
       {
         "step": 14,
-        "task": "Implement and test the format-aware Rust parser for all 138 existing MCQs, including separate option rows, inline options, inline answers and separate answer-key explanations; keep Chapters 2–3 short-answer self-tests distinct.",
+        "task": "Implement and test the format-aware Rust parser for all 156 current MCQs, including separate option rows, inline options, inline answers and separate answer-key explanations; keep Chapter 3 short-answer self-test distinct and preserve Chapter 2's short-answer exercise.",
         "status": "completed"
       },
       {
         "step": 15,
-        "task": "Wire all 138 structured MCQs into the Quiz UI with chapter filtering, selectable answers, per-question feedback, explanations, reset and session scoring; preserve Chapters 2–3 short-answer practice.",
+        "task": "Wire all 156 structured MCQs into the Quiz UI with chapter filtering, selectable answers, per-question feedback, explanations, reset and session scoring; preserve short-answer practice in Chapters 2 and 3.",
         "status": "completed"
       },
       {
         "step": 16,
-        "task": "Complete physical-device QA for the new 138-question interactive Quiz and the visual refinement: verify chapter filters, option selection, feedback, explanation, score/reset, All MCQs scrolling performance, navigation, anchors, themes and mindmap pan/zoom.",
+        "task": "Complete physical-device QA for the 156-question interactive Quiz and visual refinement: verify chapter filters, option selection, feedback, explanation, score/reset, All MCQs scrolling performance, navigation, anchors, themes and mindmap pan/zoom.",
         "status": "pending"
       },
       {
@@ -455,7 +455,7 @@
       },
       {
         "step": 28,
-        "task": "Complete the chapter-by-chapter C2/C3 MCQ upgrade beginning with Chapter 1; retain stable IDs and existing useful questions, then add dedicated MCQ banks to Chapters 2 and 3 without removing their short-answer practice.",
+        "task": "Complete the chapter-by-chapter C2/C3 MCQ upgrade: Chapter 1 and Chapter 2 are complete; proceed with Chapter 3 while preserving its short-answer self-test, then continue Chapters 4–13.",
         "status": "in_progress"
       }
     ],
@@ -464,7 +464,7 @@
       "Chapters 10–13 follow the supplied textbook learning outcomes and section structure, with explanations, revision material and explained MCQs.",
       "All thirteen chapters appear in the One-liners tab with exactly 60 distinct, non-duplicative, exam-focused points per chapter.",
       "At least one PlantUML mindmap covers each of the thirteen chapters; new maps render to local SVG and open in the existing zoom/pan viewer.",
-      "The Quiz presents all 138 existing MCQs from Chapters 1 and 4–13 with chapter filtering, selectable options, per-question feedback, verified answers, original explanations, session scoring and reset; Chapters 2 and 3 retain separate short-answer self-tests.",
+      "The Quiz presents all 156 current MCQs from Chapters 1, 2 and 4–13 with chapter filtering, selectable options, per-question feedback, verified answers, explanations, session scoring and reset; Chapters 2 and 3 retain separate short-answer self-tests.",
       "Teal, violet and amber accent palettes work alongside the existing light/dark mode.",
       "Manifest validation, Rust checks and tests, signed ARM64 APK build and signed AAB build pass on the final commit.",
       "Physical-device interaction QA verifies navigation, anchors, font sizing, theme palette, quiz and mindmap pan/zoom.",
@@ -519,7 +519,7 @@
     "Report branch, commit, CI result, artifact link when requested, and remaining device-only checks. Never claim physical-device QA without evidence.",
     "The latest Rust-verified source baseline is 3b54daf808de3c05bbb09d29f5ed1db2bef53223: Rust checks and all 30 tests passed in run 49079405586. Latest signed APK/AAB artifacts passed on 0ce6a611487402b615dfb6b78d70bab8415f7bf2 (runs 49078413190 and 49078413182); builds for 3b54 are in progress. Physical-device QA remains pending.",
     "Focused scientific audits of Chapters 10–13 are complete. Next, audit Chapters 1–9 against their source material and references. Preserve exactly 60 unique One-liners per chapter; CI now rejects duplicate statements and incorrect counts.",
-    "The current interactive Quiz presents all 138 existing MCQs from Chapters 1 and 4–13 with chapter filtering, answer selection, feedback, explanations, session scoring and reset. Chapters 2–3 remain short-answer exercises. Physical-device QA is still pending."
+    "The current interactive Quiz presents 156 MCQs from Chapters 1, 2 and 4–13 with chapter filtering, answer selection, feedback, explanations, session scoring and reset. Chapters 2 and 3 retain short-answer exercises. Physical-device QA is still pending."
   ],
   "owner_setup_required": [
     "If in-place test APK upgrades are wanted, configure both GitHub Actions repository secrets ANDROID_RELEASE_KEYSTORE_BASE64 and ANDROID_RELEASE_KEYSTORE_PASSWORD with a single-key development keystore. Do not send the keystore or password in chat.",

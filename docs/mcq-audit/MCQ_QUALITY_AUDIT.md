@@ -1,13 +1,14 @@
 # MCQ Quality Audit
 
 **Audit date:** 15 December 2026  
-**Scope:** All 138 parsed MCQs in Chapters 1 and 4–13. Chapters 2 and 3 retain their separate short-answer exercises.
+**Scope:** All 156 current parsed MCQs in Chapters 1, 2 and 4–13. Chapter 2 retains its short-answer exercise alongside MCQs; Chapter 3 remains short-answer-only pending its chapter pass.
 
 ## Coverage
 
 | Chapter | Question ID range | Questions reviewed | Result |
 |---|---|---:|---|
 | 1 — The Information in a Human Genome | C01-Q01–C01-Q25 | 25 | Rewritten: 9 C2 and 16 C3; all 16 learning outcomes mapped; distractor and rationale review completed |
+| 2 — Cells, biological molecules, stem cells and chromosome architecture | C02-Q01–C02-Q18 | 18 | New bank: 8 C2 and 10 C3; all 11 learning outcomes mapped; short-answer self-test retained |
 | 4 — Single-gene Inheritance | C04-Q01–C04-Q20 | 20 | First-pass scientific review passed |
 | 5 — Beyond Mendel's Laws | C05-Q01–C05-Q20 | 20 | First-pass scientific review passed |
 | 6 — Sex Development and Imprinting | C06-Q01–C06-Q09 | 9 | First-pass scientific review passed |
@@ -18,17 +19,17 @@
 | 11 — Gene Expression and Epigenetics | C11-Q01–C11-Q08 | 8 | First-pass scientific review passed |
 | 12 — Gene Mutation | C12-Q01–C12-Q08 | 8 | First-pass scientific review passed |
 | 13 — Chromosomes | C13-Q01–C13-Q08 | 8 | First-pass scientific review passed |
-| **Total** | **138 unique IDs** | **138** | **138/138 reviewed** |
+| **Total** | **156 unique IDs** | **156** | **Original 138 baseline reviewed; all 156 mapped; 43 C2/C3-upgraded** |
 
 ## First-pass findings
 
-- All 138 stems, four-option sets, correct-answer positions and explanations were inspected for scientific correctness and a defensible best answer.
+- All 138 original-baseline stems, four-option sets, correct-answer positions and explanations were inspected for scientific correctness and a defensible best answer; the 18 Chapter 2 additions received a separate C2/C3 review.
 - No incorrect correct-answer key was identified in this first pass.
 - Three repeated assessment targets were redesigned so the bank tests distinct learning points rather than repeating the same recall fact.
 - Twelve additional question sets received more plausible, topic-relevant distractors.
 - Four further items were refocused to assess previously under-tested learning outcomes: Hardy–Weinberg carrier-frequency calculation, epistasis, Manhattan-plot interpretation and nucleosome/chromatin packaging.
-- Correct-answer letters were preserved during these revisions. The global distribution remains **A=35, B=35, C=34, D=34**.
-- The bank remains at 138 questions; no questions were added or removed.
+- Correct-answer positions are balanced across the current bank: **A=40, B=40, C=38, D=38**. Chapter 1 and Chapter 2 also avoid repeated four-question answer-position patterns.
+- The original bank remained at 138 during its first-pass audit. Chapter 2 subsequently added 18 mapped MCQs, bringing the current bank to 156.
 
 ## Target and distractor revisions
 
@@ -142,3 +143,28 @@ The revised set maps across all sixteen Chapter 1 learning outcomes. Quantitativ
 ### Remaining chapter sequence
 
 Chapter 1 is the first completed upgrade. Chapters 4–13 remain mapped but their C2/C3 labels and distractor calibration are pending. The owner has now requested MCQ coverage across all thirteen chapters: when Chapters 2 and 3 are reached, add dedicated MCQ sections while preserving their existing short-answer exercises.
+
+
+## Chapter 2 — C2/C3 MCQ bank (15 December 2026)
+
+**Status:** Complete first pass; 18 new MCQs added as a separate section. The existing 13-question short-answer self-test remains unchanged.
+
+| Measure | Result |
+|---|---:|
+| MCQs added | 18 |
+| C2 — Understanding | 8 |
+| C3 — Application | 10 |
+| Intermediate | 8 |
+| Advanced | 10 |
+| Correct answer positions A / B / C / D | 5 / 5 / 4 / 4 |
+| Chapter learning outcomes represented | 11 of 11 |
+
+### Item-writing and coverage
+
+The bank tests somatic/germ-cell ploidy, cell-specific gene expression, prokaryotic cell structure, lipid chemistry, secretory protein trafficking, mannose-6-phosphate sorting, membrane transport, receptor tyrosine kinase signalling, dynein and motile cilia, anaphase chromosome counting, p53 checkpoints, stem-cell potency and niches, iPSC quality control, microbiota/microbiome distinctions, nucleosome structure, kinetochore function and telomere protection.
+
+Distractors are built around common confusions (ploidy versus germline identity, simple versus facilitated diffusion, active transport, centromere versus kinetochore, totipotency versus pluripotency, and microbiota versus microbiome). Explanations state the mechanism and distinguish the tempting alternatives.
+
+### Assessment-format preservation
+
+Chapter 2's existing short-answer self-test and answer explanations were retained. The new `MCQ SELF-TEST` is a separate section parsed by the existing Quiz parser. Chapter 3 remains short-answer-only until its own chapter pass.

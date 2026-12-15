@@ -48,7 +48,7 @@ PR #1 remains open and not mergeable. The live branch comparison reports main 9 
 - One-liners: 780 total, exactly 60 unique statements per chapter; CI rejects duplicate statements and incorrect counts.
 - PlantUML mindmaps: 25 source files covering all thirteen chapters.
 - Additional visuals: two inheritance diagrams and three Chapter 9 reference figures.
-- MCQ content inventory: 138 distinct questions in Chapters 1 and 4–13. The Rust function all_quiz_questions() parses all 138 into structured stems, four options, correct-option indices and explanations. The Quiz UI now uses the full bank with chapter filtering, selectable answers, per-question feedback, explanations, session score and reset. Chapters 2 and 3 retain separate short-answer self-tests. The current mode is untimed.
+- MCQ content inventory: 156 distinct questions in Chapters 1, 2 and 4–13. The Rust function all_quiz_questions() parses them into structured stems, four options, correct-option indices and explanations. The Quiz UI uses the full bank with chapter filtering, selectable answers, per-question feedback, explanations, session score and reset. Chapters 2 and 3 retain separate short-answer self-tests; Chapter 2 now also has an MCQ bank. The current mode is untimed.
 - The optional private textbook package is local-only. Never upload its PDFs, extracted pages or page images to the public repository.
 
 Preserve all chapter IDs, section anchors, content, one-liners, search targets, block indices, callbacks, maps and existing offline features. No new Cargo dependencies without explicit owner approval. Do not add Chapter 14 or unrelated systems.
@@ -156,7 +156,7 @@ Continue the master plan step by step. Make small tested changes, update the han
 - The source format remains compatible with `all_quiz_questions()`: each item has four inline A–D choices and an inline `Answer:` explanation. No parser or UI schema change was required for Chapter 1.
 - `docs/mcq-audit/MCQ_LEARNING_OUTCOME_MAP.csv` retains its validator-required four-column schema. The new `docs/mcq-audit/MCQ_COGNITIVE_LEVEL_MAP.csv` tags Chapter 1 as C2/C3 and marks other existing chapters Pending until their chapter-level audit is completed.
 - Chapters 2 and 3 currently contain short-answer exercises and no MCQ bank. The owner now requests MCQs for all chapters. Preserve the short-answer work and add separate MCQ sections when those chapters are reached; update parser tests that currently expect no MCQs in Chapters 2–3.
-- Next sequence: Chapter 2, then Chapter 3, then Chapters 4–13 in order. For each chapter, first inspect learning outcomes and existing assessment, then rewrite/rebalance items, update mapping and audit log, validate parsed count/answers, and run Rust/CI checks before proceeding to the next chapter.
+- Next sequence: Chapter 3, then Chapters 4–13 in order. For each chapter, first inspect learning outcomes and existing assessment, then rewrite/rebalance items, update mapping and audit log, validate parsed count/answers, and run Rust/CI checks before proceeding to the next chapter.
 - Do not inflate question counts just to increase volume. Retain useful existing questions and stable IDs; add items only where learning-outcome coverage or a meaningful application task is missing.
 
 
@@ -171,3 +171,14 @@ Continue the master plan step by step. Make small tested changes, update the han
 ## 5.5 Chapter 1 validator outcome-count correction
 
 The second CI run confirmed the MCQ map schema was restored, then found a stale hard-coded validator limit: `LEARNING_OUTCOME_COUNTS[1]` was 12 while `content/chapter-01.txt` contains 16 learning outcomes. The Chapter 1 mappings to LO13 are valid; the validator is corrected to 16. Do not weaken the assessment map or remove valid outcome coverage to work around the stale count.
+
+
+## 5.7 Chapter 2 MCQ upgrade (15 December 2026)
+
+- Added 18 MCQs as a separate `MCQ SELF-TEST` section in `content/chapter-02.txt`. The original 13-question short-answer self-test and answer explanations remain unchanged.
+- Chapter 2 bank: 8 C2, 10 C3; 8 Intermediate and 10 Advanced. All eleven chapter learning outcomes are mapped.
+- Correct-answer positions A/B/C/D = 5/5/4/4; no three identical consecutive answers and no repeated four-question answer-position pattern.
+- The current bank contains 156 MCQs: Chapters 1 (25), 2 (18), and 4–13 (113). Chapter 3 remains short-answer-only until its chapter pass.
+- Updated parser tests, Quiz chapter-filter test, asset validator and mapping files. The asset validator now expects 156 IDs and eleven Chapter 2 learning outcomes.
+- Chapter 1 verification on commit `f322932939d9571d848cefeace648d12fcea51c7`: Rust checks passed; Android arm64 APK build passed; signed ARM64 AAB build and signature/content verification passed.
+- Next: Chapter 3. Preserve its existing short-answer self-test and add a separate MCQ bank; then continue Chapters 4–13.

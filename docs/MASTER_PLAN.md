@@ -26,12 +26,12 @@ Latest Rust-verified development commit: 3b54daf808de3c05bbb09d29f5ed1db2bef5322
 - Native text/table rendering, adjustable reading font size, bookmarks and FTS5 search.
 - Light/dark mode and teal, violet and amber accent palettes.
 - Full-screen mindmap image viewer with zoom and scroll-based panning.
-- Interactive Quiz with the existing MCQ bank from Chapters 1 and 4–13, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. A new chapter-by-chapter C2/C3 quality upgrade is underway; Chapters 2–3 will gain MCQs while retaining their short-answer exercises.
+- Interactive Quiz with 156 MCQs from Chapters 1, 2 and 4–13, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapter 2 retains its short-answer exercise alongside MCQs; Chapter 3 remains short-answer-only until its chapter pass.
 - Default application UI baseline: the newer expandable global study drawer, seven navigation destinations, chapter/section jumps, dark/light mode, teal/violet/amber palettes, and one-question-at-a-time Quiz with chapter filtering and previous/next controls. Do not restore the older navigation layout.
 - Android compile/target SDK: API 36 (build-tools 36.0.0).
 
 
-All 138 MCQs have a first-pass key review, a primary learning outcome and a provisional difficulty label. Chapter 4 Q13 now tests two-generation transmission and age-specific phenotype risk (LO08). The Q05/Q15 overlap has been resolved: Q05 tests why father-to-son X-linked transmission is incompatible, while Q15 tests maternal transmission and carrier-daughter risk. The revised Quiz and map overlay have been rendered at 360 logical pixels. Next verify touch panning, rotation and return navigation on Android.
+The original 138-question baseline has a first-pass key review, a primary learning outcome and a provisional difficulty label. Chapters 1 and 2 have now received a second-pass C2/C3 upgrade, including 43 questions with stronger distractors and expanded rationales; the current bank has 156 questions. Chapter 4 Q13 now tests two-generation transmission and age-specific phenotype risk (LO08). The Q05/Q15 overlap has been resolved: Q05 tests why father-to-son X-linked transmission is incompatible, while Q15 tests maternal transmission and carrier-daughter risk. The revised Quiz and map overlay have been rendered at 360 logical pixels. Next verify touch panning, rotation and return navigation on Android.
 - Optional private local textbook package; private PDFs and extracted pages remain outside the public repository.
 
 Latest verified checks and Android artifacts (not all from the same commit):
@@ -192,3 +192,15 @@ The first Chapter 1 upgrade commit failed the shared asset validator because the
 
 
 The Chapter 1 C2/C3 mapping uses all sixteen outcomes present in the actual chapter objective block. A stale hard-coded count of twelve in `scripts/validate-study-assets.py` was corrected to sixteen; retain the chapter content and mapping as the source of truth.
+
+
+### Chapter 2 — completed first pass
+
+- Added 18 MCQs in a separate section; retained the original short-answer self-test.
+- 8 C2 and 10 C3 questions; 8 Intermediate and 10 Advanced.
+- Mapped all eleven Chapter 2 learning outcomes.
+- Correct-answer positions A/B/C/D = 5/5/4/4, with no repeated four-item pattern.
+- Updated parser tests, Quiz chapter-filter test, validator expected IDs, README, manifest, audit and handoff.
+- Current bank: 156 MCQs across Chapters 1, 2 and 4–13. Chapter 3 remains short-answer-only.
+
+Next chapter: Chapter 3.
