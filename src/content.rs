@@ -866,7 +866,7 @@ mod tests {
                 question.stem
             );
         }
-        assert_eq!(distribution, [50, 49, 48, 45]);
+        assert_eq!(distribution, [50, 50, 49, 46]);
 
         // Prevent a visible A-B-C-D answer cycle from making the bank guessable.
         for (chapter, answers) in answers_by_chapter {
@@ -889,18 +889,17 @@ mod tests {
     #[test]
     fn all_existing_mcqs_are_parsed_with_four_options_and_verified_answers() {
         let questions = super::all_quiz_questions();
-        assert_eq!(questions.len(), 192, "The chapter files should yield 192 distinct MCQs");
+        let expected_counts = [25, 18, 20, 20, 20, 15, 15, 15, 15, 8, 8, 8, 8];
+        assert_eq!(questions.len(), expected_counts.iter().sum::<usize>());
 
-        let expected_counts = [
-            (1, 25), (2, 18), (3, 20), (4, 20), (5, 20), (6, 15), (7, 15), (8, 15), (7, 10), (8, 10), (9, 12),
-            (10, 8), (11, 8), (12, 8), (13, 8),
-        ];
-        for (chapter, expected) in expected_counts {
-            assert_eq!(
-                questions.iter().filter(|question| question.chapter_number == chapter).count(),
-                expected,
-                "Unexpected MCQ count for Chapter {chapter}"
-            );
+        for (index, expected) in expected_counts.into_iter().enumerate() {
+            let chapter = index as u32 + 1;
+            let numbers: Vec<_> = questions.iter()
+                .filter(|question| question.chapter_number == chapter)
+                .map(|question| question.question_number)
+                .collect();
+            assert_eq!(numbers, (1..=expected).collect::<Vec<_>>(),
+                "Unexpected MCQ numbering for Chapter {chapter}");
         }
 
         assert!(questions.iter().any(|question| question.chapter_number == 3),
@@ -978,8 +977,8 @@ mod tests {
             .find(|question| question.chapter_number == 8 && question.question_number == 1)
             .expect("Chapter 8 behaviour-genetics bank is parsed from inline choices");
         assert_eq!(chapter_eight.stem, "A neuron releases neurotransmitter molecules that cross a synaptic cleft and bind receptors on a postsynaptic cell. Which structure is being described?");
-        assert_eq!(chapter_eight.options[1], "A synapse.");
-        assert_eq!(chapter_eight.correct_option, 1);
+        assert_eq!(chapter_eight.options[2], "A synapse.");
+        assert_eq!(chapter_eight.correct_option, 2);
         assert!(chapter_eight.explanation.contains("specialised junction"));
 
         let chapter_ten = questions.iter()

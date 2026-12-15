@@ -343,18 +343,11 @@ HIGH-YIELD FACTS
 
 COMMON EXAM TRAPS
 
-• Do not say Griffith proved DNA was the transforming principle; he demonstrated transformation.
-• Do not confuse the DNA sugar with RNA sugar.
-• Do not confuse purines with pyrimidines.
-• Do not place hydrogen bonds in the sugar-phosphate backbone; they connect complementary bases.
-• Do not write both DNA strands in the same direction when showing antiparallel pairing.
-• Do not say DNA polymerase synthesises 3′→5′; new DNA is synthesised 5′→3′.
-• Do not forget that DNA polymerase requires a primer.
-• Do not say both strands are synthesised continuously.
-• Do not confuse PCR amplification with DNA sequencing.
-• Do not confuse reverse-transcription PCR with real-time quantitative PCR.
-• Do not assume NGS reads an intact chromosome in one piece; many platforms sequence fragments and reconstruct the sequence computationally.
-• Do not treat a variant call as proof of pathogenicity.
+• Griffith established heritable transformation. Avery and colleagues identified DNA as its chemical carrier.
+• Hydrogen bonds join complementary bases across strands. Phosphodiester bonds link nucleotides along each strand.
+• Mark the fork direction first. Both daughter strands grow 5′→3′; only the leading strand grows continuously towards the fork.
+• A gap lacks nucleotides and needs polymerase. A nick has adjacent nucleotides and needs ligase.
+• Amplification increases copy number. Sequencing reads base order. Mean depth averages reads across positions; breadth counts the fraction reaching a stated depth.
 
 WORKED PROBLEMS
 
@@ -449,41 +442,50 @@ Why it matters: Crosslinks block strand separation and can stall replication for
 
 MCQ SELF-TEST
 
-1. Griffith's experiment demonstrated: A. that DNA replication is semiconservative B. bacterial transformation by a heritable factor C. the double-helical structure of DNA D. that the genetic code is read in triplets
-Answer: B. Griffith showed that a heritable transforming principle could convert live non-virulent bacteria into virulent bacteria.
+1. Griffith observed that an acquired trait persisted in descendants. Which conclusion does that observation alone support? A. The transferred material had a double-helical structure. B. Hereditary information could pass between cells. C. DNA was the chemical carrier of the trait. D. Protein was the chemical carrier of the trait.
+Answer: B. Persistence in descendants is evidence of heritable transformation. The observation identifies neither the molecule responsible nor its structure.
 
-2. In the Avery–MacLeod–McCarty experiment, transformation was abolished by: A. DNase B. protease C. ligase D. helicase
-Answer: A. DNase destroys DNA; loss of transformation after DNase treatment implicated DNA as the transforming principle.
+2. In Avery and colleagues’ study, removing protein left the transforming activity intact, while breaking down DNA abolished it. Which inference does this comparison support? A. Evidence for the direction in which DNA is copied. B. Evidence that each daughter duplex retains one old strand. C. Evidence that chromosomes contain histone proteins. D. DNA carried the information responsible for the inherited change.
+Answer: D. The later work linked the inherited effect to DNA. Neither observation measured strand orientation, replication products or chromatin packaging.
 
-3. The basic repeating unit of chromatin is the: A. Replication fork B. Sister chromatid C. Nucleosome D. Centromere
-Answer: C. A nucleosome consists of DNA wrapped around a histone octamer and is the basic repeating unit of chromatin.
+3. Two cells have the same DNA sequence at a locus. In one cell, the DNA between neighbouring nucleosome cores is shorter. What accounts for the difference? A. Histone cores are spaced more closely along the DNA. B. The order of bases in the DNA. C. The number of homologous chromosomes. D. The number of copies of that DNA segment.
+Answer: A. Each nucleosome core contains DNA wrapped around histones. Moving the cores changes packaging while the original sequence, chromosome count and copy number can stay the same.
 
-4. How many hydrogen bonds join G and C? A. One B. Three C. Two D. Four
-Answer: B. G–C base pairs have three hydrogen bonds; A–T pairs have two.
+4. In a sample of double-stranded human DNA, 18% of all bases are guanine. What fraction are adenine? A. 18%. B. 64%. C. 32%. D. 41%.
+Answer: C. Cytosine also accounts for 18%, leaving 64% for adenine and thymine together. Each therefore accounts for 32%. Assigning all 64% to adenine misses the second complementary pair.
 
-5. DNA strands are antiparallel because: A. one runs 5′→3′ and the other 3′→5′ B. both run 5′→3′ C. they contain different sugars D. one strand contains RNA
-Answer: A. The strands have opposite chemical polarity.
+5. One parental strand runs 5′ to 3′ from left to right on a diagram. Its partner is drawn directly below it with paired bases vertically aligned. Which end of the partner is on the left? A. The 3′ end, because paired strands have opposite polarities. B. The 5′ end, because complementary bases have matching polarities. C. Either end, depending on whether the first base is a purine. D. Either end, depending on which way the fork moves.
+Answer: A. Antiparallel strands place a 5′ end opposite a 3′ end. Fork movement determines which daughter strand is leading; it does not change the orientation of an existing duplex.
 
-6. DNA polymerase adds nucleotides to: A. the 3′-OH end of a growing strand B. the 5′ phosphate end C. any base without a primer D. the middle of the parental strand
-Answer: A. DNA polymerase adds the incoming nucleotide to the free 3′-OH group.
+6. A primer pairs correctly with a template, but its last sugar lacks a free 3′-OH. What happens when DNA polymerase reaches that end? A. Synthesis continues from the primer’s 5′ end. B. The next nucleotide pairs and becomes covalently attached as usual. C. Ligase extends the primer one base at a time. D. The next phosphodiester bond cannot form at that end.
+Answer: D. Extension requires the terminal 3′-OH for bond formation. Correct base pairing alone cannot supply it, and ligase seals nicks between adjacent ends rather than extending primers.
 
-7. Okazaki fragments are produced on the: A. leading strand B. lagging strand C. RNA strand only D. parental strand before replication
-Answer: B. The lagging strand is synthesised discontinuously as Okazaki fragments.
+7. A replication fork moves right. A daughter fragment starts near the fork and grows leftward. Which description fits that fragment? A. Leading strand, growing 5′ to 3′. B. Lagging strand, growing 5′ to 3′. C. Leading strand, growing 3′ to 5′. D. Lagging strand, growing 3′ to 5′.
+Answer: B. The fragment grows away from the advancing fork, so it is an Okazaki fragment on the lagging strand. Both daughter strands grow 5′ to 3′; their direction relative to the fork distinguishes them.
 
-8. Which enzyme separates the parental DNA strands at the replication fork? A. Ligase B. Primase C. Helicase D. Telomerase
-Answer: C. Helicase unwinds the double helix and separates the parental strands.
+8. At a fork, RNA primers have been replaced by DNA. Adjacent fragments have all their bases but still have breaks in the sugar-phosphate backbone. Which activity is missing? A. Helicase opening the duplex. B. Primase starting a new fragment. C. DNA ligase sealing a nick. D. Polymerase inserting a missing nucleotide.
+Answer: C. A nick is a break between adjacent nucleotides with no base missing. Polymerase can fill a gap; ligase joins the remaining backbone ends.
 
-9. Which sequence gives the correct order of a typical PCR cycle? A. Extension, denaturation, annealing B. Annealing, extension, denaturation C. Replication, translation, transcription D. Denaturation, annealing, extension
-Answer: D. PCR cycles through denaturation, annealing and extension.
+9. Two identical target molecules undergo three ideal rounds of doubling. How many target molecules are present at the end, including the starting molecules? A. 6. B. 8. C. 12. D. 16.
+Answer: D. The count doubles from 2 to 4 to 8 to 16. Eight is the fold increase after three doublings, whereas the question asks for the final number of molecules.
 
-10. Sanger sequencing depends on: A. DNA ligase joining fragments after polymerase extension B. DNA polymerase proofreading removing mismatched bases C. restriction endonucleases cutting at specific recognition sites D. incorporation of dideoxynucleotides lacking a 3′-OH to terminate chain extension
-Answer: D. A ddNTP lacks the 3′-OH required for further extension, terminating the chain.
+10. A Sanger product ends immediately after a labelled ddG was incorporated. What can be inferred at that position? A. The new strand ends in guanine opposite template cytosine. B. The new strand ends in cytosine opposite template guanine. C. The template ends in G and cannot be copied further. D. The new strand ends in guanine opposite template guanine.
+Answer: A. The label identifies the incorporated base in the new strand. It paired with template C. The missing 3′-OH terminates this product even if the template continues.
 
-11. Next-generation sequencing is characterised by: A. sequencing one DNA molecule only B. no computational analysis C. massively parallel sequencing of many fragments D. reading only RNA
-Answer: C. NGS reads many DNA fragments in parallel and uses computational reconstruction.
+11. Two genomic regions have the same sequence over the full length of a short read. Why might that read be excluded when calculating coverage at one of the regions? A. Identical sequence prevents complementary base pairing. B. A read can cover an exon but cannot cover an intron. C. Its sequence alone cannot establish which region it came from. D. Sequencing depth counts the number of chromosomes in the sample.
+Answer: C. Both locations explain the read equally well. An analysis restricted to uniquely placed reads cannot assign it confidently to either region. The ambiguity concerns location, not whether the bases were sequenced.
 
-12. A 30× coverage value means: A. each chromosome has exactly 30 genes B. each base is always read exactly 30 times C. the DNA has 30% GC content D. average representation is about 30 reads per position, although coverage varies
-Answer: D. Coverage is an average; some regions have higher or lower depth.
+12. A sequencing report lists a mean depth of 30× but zero reads at one position. Which conclusion follows from the read data at that position? A. Both copies match the reference. B. The genotype is undetermined there. C. Both copies carry a deletion. D. Each copy was read about 15 times.
+Answer: B. Mean depth summarises many positions. With no reads at this position there is no local base call, and absent coverage alone does not establish a deletion.
+
+13. A cell begins with DNA in which both strands carry a heavy label. It copies its DNA twice using only light material. Under semiconservative replication, what proportion of the resulting duplexes still contain a heavy strand? A. One quarter. B. All. C. One half. D. Three quarters.
+Answer: C. After the first round both duplexes are hybrids. Each hybrid produces one hybrid and one all-light duplex in the second round, leaving two of four duplexes with an original strand.
+
+14. A student explains that one daughter strand needs repeated primers because both parental templates have opposite polarity. Which additional fact completes that explanation? A. DNA ligase can act on only one of the two templates. B. DNA polymerase can extend a new strand only at its 3′ end. C. Helicase unwinds only the leading-strand template. D. Each origin produces only one fork.
+Answer: B. Fixed synthesis polarity allows continuous growth towards the moving fork on one template. On the other, newly exposed template must be copied in separate runs, each with its own starting end.
+
+15. Four bases in a region have read depths of 0, 2, 6 and 8. What are the mean depth and the fraction of bases covered by at least one read? A. 16× and 100%. B. 4× and 100%. C. 16× and 75%. D. 4× and 75%.
+Answer: D. Sixteen base observations across four positions give a mean depth of 4×. Three of the four positions have at least one read, so coverage breadth at that threshold is 75%.
 
 GLOSSARY
 
@@ -512,6 +514,7 @@ Nucleotide excision repair — Removes bulky, helix-distorting DNA lesions.
 Translesion synthesis — Damage tolerance by specialised polymerases copying across a lesion.
 SELECTED REFERENCES
 
+• Alberts B, et al. Molecular Biology of the Cell, 4th ed. (2002). DNA Replication Mechanisms. https://www.ncbi.nlm.nih.gov/books/NBK26850/
 • Alberts B, et al. Molecular Biology of the Cell. NCBI Bookshelf: DNA Repair. https://www.ncbi.nlm.nih.gov/books/NBK26879/
 • GeneReviews. Xeroderma Pigmentosum. https://www.ncbi.nlm.nih.gov/books/NBK1397/
 • GeneReviews. Lynch Syndrome. Last update 17 September 2026. https://www.ncbi.nlm.nih.gov/books/NBK1211/

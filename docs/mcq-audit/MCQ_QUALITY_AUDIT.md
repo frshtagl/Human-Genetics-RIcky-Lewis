@@ -1,7 +1,7 @@
 # MCQ Quality Audit
 
 **Audit date:** 15 December 2026  
-**Scope:** All 176 current parsed MCQs across Chapters 1–13. Chapters 2 and 3 retain their original short-answer exercises alongside their new MCQ banks.
+**Scope:** All 195 current parsed MCQs across Chapters 1–13. Chapters 2 and 3 retain their original short-answer exercises alongside their new MCQ banks.
 
 ## Coverage
 
@@ -10,17 +10,17 @@
 | 1 — The Information in a Human Genome | C01-Q01–C01-Q25 | 25 | Rewritten: 9 C2 and 16 C3; all 16 learning outcomes mapped; distractor and rationale review completed |
 | 2 — Cells, biological molecules, stem cells and chromosome architecture | C02-Q01–C02-Q18 | 18 | New bank: 8 C2 and 10 C3; all 11 learning outcomes mapped; short-answer self-test retained |
 | 3 — Meiosis, development, prenatal genetics and aging | C03-Q01–C03-Q20 | 20 | New bank: 8 C2 and 12 C3; all 11 learning outcomes mapped; short-answer self-test retained |
-| 4 — Single-gene Inheritance | C04-Q01–C04-Q20 | 20 | First-pass scientific review passed |
-| 5 — Beyond Mendel's Laws | C05-Q01–C05-Q20 | 20 | First-pass scientific review passed |
-| 6 — Sex Development and Imprinting | C06-Q01–C06-Q09 | 9 | First-pass scientific review passed |
-| 7 — Complex Traits | C07-Q01–C07-Q10 | 10 | First-pass scientific review passed |
-| 8 — Genetics of Behavior | C08-Q01–C08-Q10 | 10 | First-pass scientific review passed |
-| 9 — DNA, Replication and Sequencing | C09-Q01–C09-Q12 | 12 | First-pass scientific review passed |
+| 4 — Single-gene Inheritance | C04-Q01–C04-Q20 | 20 | C2/C3 review complete |
+| 5 — Beyond Mendel's Laws | C05-Q01–C05-Q20 | 20 | C2/C3 review complete |
+| 6 — Sex Development and Imprinting | C06-Q01–C06-Q15 | 15 | C2/C3 review complete |
+| 7 — Complex Traits | C07-Q01–C07-Q15 | 15 | C2/C3 review complete |
+| 8 — Genetics of Behavior | C08-Q01–C08-Q15 | 15 | C2/C3 review complete |
+| 9 — DNA, Replication and Sequencing | C09-Q01–C09-Q15 | 15 | C2/C3 review complete |
 | 10 — Gene Action: DNA to Protein | C10-Q01–C10-Q08 | 8 | First-pass scientific review passed |
 | 11 — Gene Expression and Epigenetics | C11-Q01–C11-Q08 | 8 | First-pass scientific review passed |
 | 12 — Gene Mutation | C12-Q01–C12-Q08 | 8 | First-pass scientific review passed |
 | 13 — Chromosomes | C13-Q01–C13-Q08 | 8 | First-pass scientific review passed |
-| **Total** | **176 unique IDs** | **176** | **Original 138 baseline reviewed; all 176 mapped; 83 C2/C3-upgraded** |
+| **Total** | **195 unique IDs** | **195** | **163 C2/C3 questions across Chapters 1–9** |
 
 ## First-pass findings
 
@@ -302,3 +302,7 @@ The calculation item states the simplified twin-model assumptions. The study-des
 The revised bank covers synaptic communication, circadian pacemaking, PER2, cataplexy, tolerance, heritability, bipolar disorder, C4A and synaptic pruning, trio sequencing, neurexin–neuroligin, FKBP5 gene–environment interaction, orexin and narcolepsy type 1, the distinction between tolerance/dependence/addiction, common versus rare autism risk, and polygenic risk-score interpretation.
 
 The distractors distinguish circadian timing from orexin deficiency, statistical genetic association from deterministic diagnosis, and tolerance from dependence and addiction. Gene–environment findings are presented as probabilistic associations rather than individual predictions.
+
+## Chapter 9 — DNA structure and replication
+
+Revised Q01–Q12 and added Q13–Q15. All seven chapter objectives are assessed. Six questions target understanding and nine target application. Answer positions A/B/C/D occur 3/4/4/4 times. Distractors distinguish strand polarity from fork direction, a nick from a gap, and average read depth from coverage at a particular base.

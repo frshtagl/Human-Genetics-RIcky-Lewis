@@ -26,7 +26,7 @@ Latest Rust-verified development commit: 3b54daf808de3c05bbb09d29f5ed1db2bef5322
 - Native text/table rendering, adjustable reading font size, bookmarks and FTS5 search.
 - Light/dark mode and teal, violet and amber accent palettes.
 - Full-screen mindmap image viewer with zoom and scroll-based panning.
-- Interactive Quiz with 192 MCQs across all thirteen chapters, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2 and 3 retain their short-answer exercises alongside MCQs.
+- Interactive Quiz with 195 MCQs across all thirteen chapters, chapter filtering, selectable options, per-question feedback, explanations, session score and reset. Chapters 2 and 3 retain their short-answer exercises alongside MCQs.
 - Default application UI baseline: the newer expandable global study drawer, seven navigation destinations, chapter/section jumps, dark/light mode, teal/violet/amber palettes, and one-question-at-a-time Quiz with chapter filtering and previous/next controls. Do not restore the older navigation layout.
 - Android compile/target SDK: API 36 (build-tools 36.0.0).
 
@@ -275,4 +275,8 @@ Next chapter: Chapter 8.
 - Updated parser tests, Quiz bank counts, asset validator, maps, audit and handoff.
 - Current bank: 192 MCQs across all thirteen chapters.
 
-Next chapter: Chapter 9.
+### Chapter 9 — second-pass review
+
+All seven objectives are represented across 15 questions (6 understanding, 9 application). The bank covers 195 questions across 13 chapters. The replication map now focuses on strand polarity, parental-strand inheritance and fragment completion.
+
+Next: review Chapter 10’s eight questions against its ten objectives, then continue through Chapters 11–13 in order.
