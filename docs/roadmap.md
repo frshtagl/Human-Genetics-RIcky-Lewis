@@ -40,12 +40,13 @@
 
 ### Study workflow
 
-- [x] Implement and test a format-aware Rust parser for all 138 existing MCQs, including structured stems, four options, correct answers and explanations.
-- [x] Wire all 138 structured questions into the Quiz UI with chapter filtering, selectable options, per-question feedback, explanations, session scoring and reset.
+- [x] Implement and test a format-aware Rust parser for all 202 MCQs, including structured stems, four options, correct answers and explanations.
+- [x] Wire all 202 structured questions into the Quiz UI with chapter filtering, selectable options, per-question feedback, explanations, session scoring and reset.
 - [x] Retain the separate short-answer self-tests in Chapters 2 and 3 rather than misclassifying them as MCQs.
-- [ ] Complete physical-device QA for the 138-question Quiz screen, chapter filtering, selection, feedback, scoring and reset.
+- [ ] Complete physical-device QA for the 202-question Quiz screen, chapter filtering, selection, feedback, scoring and reset.
 - [ ] Consider a separate randomized/timed exam mode only if it adds value without cluttering the study-practice workflow.
-- [ ] Preserve the existing 780 One-liners and add no duplicate or low-value filler.
+- [x] Preserve the existing 780 One-liners and provide chapter-specific filtering from both the drawer and the filter control.
+- [x] Collapse non-selected One-liner groups and inactive Quiz cards so they do not leave blank layout space; retain answer state while navigating questions.
 - [ ] Verify all 25 mindmaps open correctly, remain legible at phone scale and pan/zoom without clipping.
 - [ ] Review tables, long scientific terms, section navigation and reader font-size controls on-device.
 
@@ -73,3 +74,10 @@
 - Any chapter beyond Chapter 13.
 
 These remain deferred until M3 is stable and the owner approves the next phase.
+
+### MCQ upscaling checkpoint — 15 December 2026
+
+- The interactive Quiz now contains 202 MCQs across all thirteen chapters. Chapters 2 and 3 have dedicated MCQ sections while retaining their original short-answer exercises.
+- C2/C3 upgrades are complete for Chapters 1–10 (178 questions); Chapters 11–13 remain in sequence.
+- Chapter 10 has 15 questions covering all ten learning outcomes, with plausible mechanism-based distractors and explanations.
+- Physical Android interaction QA for chapter selection, answer-state retention, feedback, score/reset and scrolling remains pending.
