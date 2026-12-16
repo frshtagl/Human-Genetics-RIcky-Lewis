@@ -76,12 +76,21 @@ Mark every source, check, caveat and unresolved claim in this log. For content, 
 - **Evidence:** [Hill, Goddard and Visscher (2008)](https://journals.plos.org/plosgenetics/article?id=10.1371%2Fjournal.pgen.1000008) distinguishes additive and non-additive genetic variance. The question follows the existing chapter formulas; the figures are fictional, not estimates for any human trait.
 - **Assessment trace and checks:** `C07-Q03` keeps LO03, difficulty, cognitive level and key D. Verified exact arithmetic, headings, 15 unchanged answer keys, four options, Chapter 7 Rust coverage cues, and one changed topic mapping. `git diff --check`, pinned PlantUML renderer, study-asset and release-contract checks passed. No UI or workflow changes.
 
+- **Batch 08 exact-commit CI:** [Rust checks](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49680334905) and [Android APK Builder](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49680335051) passed on `7bb6b41`, the last commit changing app content. The APK run uploaded a non-expired `Human-Genetics-Android-APK` artifact at the time of this review.
+
+## Native quiz UI handoff — source review only
+
+- Reviewed `QuizOption` and `QuizQuestionCard` in `ui/app-window.slint`, and quiz state and navigation in `src/lib.rs`. The feedback panel explicitly provides correctness, the keyed answer and an explanation. The Rust tests exercise quiz filtering and navigation bounds, not rendered layout or input accessibility.
+- Two candidates need device verification: wrapped text inside fixed-height choice rows may not fit at narrow widths; the custom touch controls have no explicit keyboard-focus logic in the choice component. Neither was reproduced on a device. No UI code was changed.
+- Test on a native Android device or emulator using the linked Batch 08 APK artifact, plus a desktop build for keyboard behavior. In **Quiz → Chapter 13**, try Q5 and another long-answer question at a narrow viewport and with large text. Confirm that the full choice is visible and tappable, check one correct and one incorrect answer, and verify the explanation, one score increment per submission, back/forward state and reset. On desktop, also check Tab/Shift+Tab, visible focus and Enter/Space; on Android use TalkBack to check labels, selected state and feedback.
+- Limits: the connected environment did not provide a native display session, Cargo, or Android device/emulator tooling. Successful build jobs do not establish that these UI interactions work. A failed device check should be captured at its exact build SHA and viewport before any layout or input patch.
+
 ## Next review passes
 
 These are candidates, not findings. Prefer one coherent patch per pass. Record why a reviewed section did not need a change instead of adding content for its own sake.
 
 1. Chapters 4–5: first conditional-risk and linkage pass completed in Batch 02. Wider pedigree and penetrance checks remain optional after higher-priority issues.
 2. Chapters 9–12: initial quiz and DNA-repair overlap passes completed in Batches 03–04. The overview table and detailed mechanisms serve different purposes; no further deduplication there needed in this pass.
-3. Chapter 1 Q19, Chapter 7 Q3/Q13 and Chapter 8 Q6 now test different heritability skills. Check Batch 08 exact-commit CI. No further changes needed to these questions before the handoff.
-4. Study UI: inspect quiz feedback, keyboard focus, and narrow-screen handling. Make changes only when an issue is reproducible and the native entry point can be exercised. Don't change styling for its own sake.
+3. Chapter 1 Q19, Chapter 7 Q3/Q13 and Chapter 8 Q6 now test different heritability skills. Batch 08 passed exact-commit CI.
+4. Study UI: source review complete. Device and keyboard checks remain open; see the native quiz handoff above.
 5. Final: verify the branch HEAD and exact-SHA workflows, summarize completed and deferred work, and report the compare link and rollback guidance.
