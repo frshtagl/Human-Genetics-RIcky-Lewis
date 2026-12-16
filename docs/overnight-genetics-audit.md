@@ -68,12 +68,20 @@ Mark every source, check, caveat and unresolved claim in this log. For content, 
 - **Evidence:** [SMFM Consult Series #74, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC13344640/) explicitly describes the dependence of PPV on prevalence, sensitivity and specificity. The cohort counts and result are a worked example of that relationship, not data from the guidance.
 - **Assessment trace and checks:** `C13-Q05` retains LO03, Advanced difficulty, cognitive level and key C. Verified 16 unchanged answer letters, four options, both Rust Chapter 13 topic lists, exact cohort arithmetic and one changed topic mapping. `git diff --check`, pinned PlantUML renderer, study-asset and release-contract checks passed. No change to Chapter 3 or hands-on UI testing.
 
+- **Batch 07 exact-commit CI:** Both [Rust checks](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49669419408) and [Android APK Builder](https://github.com/frshtagl/Human-Genetics-RIcky-Lewis/actions/runs/49669419501) passed on `3d87519`.
+
+## Batch 08 — Distinguish broad- and narrow-sense heritability
+
+- **Chapter 7 §7.3.3 and Q3:** Replaced a duplicate of Chapter 1 Q19 with a variance-component calculation. Chapter 1 keeps the population-level definition, Chapter 7 Q13 keeps the twin-correlation calculation, and Chapter 8 Q6 tests what a change in the mean does and does not imply. The new fictional example uses the same phenotypic-variance denominator in both calculations and changes only the numerator.
+- **Evidence:** [Hill, Goddard and Visscher (2008)](https://journals.plos.org/plosgenetics/article?id=10.1371%2Fjournal.pgen.1000008) distinguishes additive and non-additive genetic variance. The question follows the existing chapter formulas; the figures are fictional, not estimates for any human trait.
+- **Assessment trace and checks:** `C07-Q03` keeps LO03, difficulty, cognitive level and key D. Verified exact arithmetic, headings, 15 unchanged answer keys, four options, Chapter 7 Rust coverage cues, and one changed topic mapping. `git diff --check`, pinned PlantUML renderer, study-asset and release-contract checks passed. No UI or workflow changes.
+
 ## Next review passes
 
 These are candidates, not findings. Prefer one coherent patch per pass. Record why a reviewed section did not need a change instead of adding content for its own sake.
 
 1. Chapters 4–5: first conditional-risk and linkage pass completed in Batch 02. Wider pedigree and penetrance checks remain optional after higher-priority issues.
 2. Chapters 9–12: initial quiz and DNA-repair overlap passes completed in Batches 03–04. The overview table and detailed mechanisms serve different purposes; no further deduplication there needed in this pass.
-3. Chapter 8 Q6 now tests intervention versus variation. Keep the general definition in Chapter 1 Q19; Chapter 7 Q3 could still be made distinct in a future quantitative-genetics pass. Check Batch 07 exact-commit CI before expanding.
+3. Chapter 1 Q19, Chapter 7 Q3/Q13 and Chapter 8 Q6 now test different heritability skills. Check Batch 08 exact-commit CI. No further changes needed to these questions before the handoff.
 4. Study UI: inspect quiz feedback, keyboard focus, and narrow-screen handling. Make changes only when an issue is reproducible and the native entry point can be exercised. Don't change styling for its own sake.
 5. Final: verify the branch HEAD and exact-SHA workflows, summarize completed and deferred work, and report the compare link and rollback guidance.
